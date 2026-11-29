@@ -157,3 +157,6 @@ button.account-chevron {
 
 .journey-group-controls{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px}
 .journey-group-controls button{min-height:44px}
+
+.passport-city{fill:#304944;stroke:#faf9f1;paint-order:stroke;font-family:system-ui,sans-serif;font-weight:600}
+.passport-map-key{font-size:12px;line-height:1.45;color:#435a52}

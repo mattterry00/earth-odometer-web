@@ -357,7 +357,7 @@ function journeyCollection(key, route){
  return route.collection || (historyJourneys.has(key) ? 'History' : 'American Classics');
 }
 function journeyGroupControls(){
- return '<div class="journey-group-controls">'+atlasButton('expand-groups','Expand all journey groups','Expand all','outline')+atlasButton('collapse-groups','Collapse all journey groups','Collapse all','outline')+'</div>';
+ return '<div class="journey-group-controls">'+atlasButton('expand-groups','Expand all journey groups','Expand all','pill')+atlasButton('collapse-groups','Collapse all journey groups','Collapse all','pill')+'</div>';
 }
 function catalogSection(entries, starter){
  const available=entries.filter(([,route])=>Boolean(route.starter)===starter);
@@ -383,7 +383,7 @@ function atlasJourneys(){
  const available=Object.entries(destinations).filter(([,d])=>d.miles&&!d.archived).sort(byJourneyDistance);
  const paused=pausedJourneyEntries();
  const pausedSection=paused.length?'<section><h2>Paused journeys ('+paused.length+')</h2>'+paused.map(destinationCard).join('')+'</section>':'';
- return mark()+'<h1>Journeys</h1>'+journeyGroupControls()+inPersonJourneySection()+journeyChoices()+pausedSection+current+catalogSection(available,true)+catalogSection(available,false);
+ return mark()+'<h1>Journeys</h1>'+inPersonJourneySection()+journeyChoices()+pausedSection+current+journeyGroupControls()+catalogSection(available,true)+catalogSection(available,false);
 }
 function completedJourneyRecords(){
  const records=Object.keys(bestMiles).map(key=>[key,destinations[key]]).filter(([key,d])=>d?.miles&&bestMiles[key]>=d.miles);
@@ -401,18 +401,14 @@ function personalJourneyMap(){
  const keys=new Set([...Object.keys(bestMiles),...Object.keys(pausedRuns),...Object.values(activeRuns).map(run=>run.key)]);
  const places=[];
  for(const key of keys){
-  const scene=sceneFor(key);
-  if(!scene || !destinations[key]?.miles)continue;
-  const [lon,lat]=scene.location;
-  const hawaii=lon < -150 && lat < 25;
-  const x=hawaii ? 42+(lon+156)*12 : (lon+126)*10;
-  const y=hawaii ? 292-(lat-21)*12 : (51-lat)*12;
+  if(!passportRouteStarts[key] || !destinations[key]?.miles)continue;
+  const [x,y,hawaii]=passportRouteStarts[key];
   places.push({key,x,y,hawaii});
  }
  if(!places.length)return '<p class="journey-sequence">Start a journey to add its location to your map.</p>';
  const inset=places.some(p=>p.hawaii)?'<rect x="12" y="266" width="90" height="58" rx="5" fill="#edf4f1" stroke="#70958f"/><text x="55" y="318" text-anchor="middle" font-size="11">Hawaiʻi</text>':'';
  const links=places.map(({key,x,y})=>`<button class="outline" data-map-key="${key}" data-x="${x}" data-y="${y}" data-atlas="destination-${key}">${destinations[key].name}</button>`).join('');
- return '<section class="passport-map"><div class="passport-map-frame" role="group" aria-label="Locations of your virtual journeys"><svg viewBox="0 0 610 330" aria-hidden="true"><image href="assets/journey-map.svg" width="610" height="330"/>'+inset+'</svg><div class="passport-pins"></div></div><div class="passport-map-controls"><button class="outline" data-map-scale="0.5" aria-label="Zoom out">−</button><button class="outline" data-map-scale="2" aria-label="Zoom in">+</button><button class="outline" data-map-scale="0">Reset map</button></div><details><summary>Journeys on the map ('+places.length+')</summary><div class="journey-map-legend">'+links+'</div></details></section>';
+ return '<section class="passport-map"><div class="passport-map-frame" role="group" aria-label="Locations of your virtual journeys"><svg viewBox="0 0 610 330" aria-hidden="true"><image href="assets/journey-map.svg" width="610" height="330"/>'+inset+'</svg><div class="passport-pins"></div></div><div class="passport-map-controls"><button class="outline" data-map-scale="0.5" aria-label="Zoom out">−</button><button class="outline" data-map-scale="2" aria-label="Zoom in">+</button><button class="outline" data-map-scale="0">Reset map</button></div><p class="passport-map-key" hidden>Solid lines show journey progress. Dotted lines show the rest of each mapped route. Map detail: Natural Earth.</p><details><summary>Journeys on the map ('+places.length+')</summary><div class="journey-map-legend">'+links+'</div></details></section>';
 
 }
 function atlasPassport(){
