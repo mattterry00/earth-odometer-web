@@ -37,12 +37,14 @@ const modes = ['foot','road'];
 const modeLabel = {foot:'Walking & Running',road:'By road'};
 const modeFor = key => destinations[key]?.mode || (key==='route66'?'road':'foot');
 const byJourneyDistance=([,a],[,b])=>(a.miles??Infinity)-(b.miles??Infinity);
-for (const mode of modes) {
- const routes = Object.entries(destinations)
-  .filter(([key, route]) => route.miles > 0 && modeFor(key) === mode)
-  .sort(byJourneyDistance);
- routes.forEach(([, route], index) => { route.starter = index < 10; });
-}
+// Keep the original starter catalog stable as new routes join the atlas.
+const starterJourneyKeys = [
+ 'vegas', 'freedom', 'centralpark', 'bostoncommon', 'northendwalk', 'landsendwalk',
+ 'parkreturn', 'stonyman', 'lanternwalk', 'teapartywalk', 'stripdrive', 'oklahomaroad',
+ 'panhandleroad', 'cadescove', 'skylinedrive', 'artistsdrive', 'redrockdrive',
+ 'brycedrive', 'archesdrive', 'craterdrive'
+];
+for (const key of starterJourneyKeys) destinations[key].starter = true;
 const activeRuns = {};
 const bestMiles = {};
 const pausedRuns = {};
@@ -261,7 +263,7 @@ async function previewInPersonRoute(key){
  } catch {
   target.textContent='The route map could not be loaded.';
  }
- target.insertAdjacentHTML('beforeend','<p>On iPhone, choose Directions to start, then '+action+' this route in person to record your trip and earn its dated stamp.</p><a href="guide.html#in-person">In-person journey guide</a> · <a href="in-person/SOURCES.md">Map credits</a>');
+ target.insertAdjacentHTML('beforeend',(route.parkURL?'<p><a href="'+route.parkURL+'" target="_blank" rel="noopener">Park information and alerts</a></p>':'')+'<p>On iPhone, choose Directions to start, then '+action+' this route in person to record your trip and earn its dated stamp.</p><a href="guide.html#in-person">In-person journey guide</a> · <a href="in-person/SOURCES.md">Map credits</a>');
 }
 function inPersonJourneyAction(key){
  if(!destinations[key]?.miles)return '';

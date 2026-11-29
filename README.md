@@ -9,7 +9,7 @@ Public marketing site and interactive concept demo for Earth Odometer.
 - Responsive marketing homepage, features, and planned pricing
 - Interactive dashboard with simulated lifetime, today, and year mileage
 - Earth laps, Moon progress, and mileage breakdown across seven transport categories
-- Three free and twelve Plus preview journeys, with a single active virtual journey
+- Ten free walking or running journeys and ten free driving journeys, with additional national park routes in Premium. One walking and one driving journey can run at the same time.
 - Earnable stamps and medals
 - Browser-local demo state, reset and sample controls
 

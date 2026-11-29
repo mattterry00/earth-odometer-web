@@ -241,7 +241,7 @@ const sharedJourneyScenes = {
   "whitemountainswalk": "appalachian"
 };
 
-function sceneFor(key){ return journeyScenes[sharedJourneyScenes[key] || key]; }
+function sceneFor(key){ return destinations[key]?.scene || journeyScenes[sharedJourneyScenes[key] || key]; }
 const closingIllustrations = {
   vegas: 'checkpoints/vegas-strat',
   freedom: 'checkpoints/bunker-hill',
@@ -277,6 +277,6 @@ const closingIllustrations = {
 function destinationIllustration(key){
  const route=destinations[key];
  if(!route)return '';
- const art=closingIllustrations[key];
+ const art=route.closingArt || closingIllustrations[key];
  return '<figure class="destination-photo">'+placeArt(art,route.name+' illustration')+'<figcaption><strong>'+route.name+'</strong></figcaption></figure>';
 }

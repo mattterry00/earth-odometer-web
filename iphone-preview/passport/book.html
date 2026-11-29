@@ -3,7 +3,7 @@
 <div class="folio"><span>Journey passport</span><b>Contents</b></div><h2>Stamp index</h2>
 <label for="stamp-search">Find a stamp</label><input id="stamp-search" type="search" placeholder="City, state, or journey">
 <label for="stamp-filter">Show</label><select id="stamp-filter"><option value="all">All stamps</option><option value="earned">Earned</option><option value="upcoming">Upcoming</option></select>
-<p id="match-count" aria-live="polite"></p><div id="stamp-results"></div></section><article class="leaf" id="leaf" tabindex="-1"></article></section><script src="../journeys/freedom-map.js"></script><script src="../journeys/appalachian-map.js"></script><script src="../journeys/coastal-park-maps.js"></script><script src="../journeys/catalog.js"></script><script src="../journeys/guides.js"></script><script src="stops.js"></script><script src="field-notes.js"></script><script src="checkpoint-map.js"></script><script src="completed-map.js"></script><script src="imprint.js"></script><script>
+<p id="match-count" aria-live="polite"></p><div id="stamp-results"></div></section><article class="leaf" id="leaf" tabindex="-1"></article></section><script src="../journeys/freedom-map.js"></script><script src="../journeys/appalachian-map.js"></script><script src="../journeys/coastal-park-maps.js"></script><script src="../journeys/catalog.js"></script><script src="../journeys/national-parks.js"></script><script src="../journeys/guides.js"></script><script src="stops.js"></script><script src="field-notes.js"></script><script src="checkpoint-map.js"></script><script src="completed-map.js"></script><script src="imprint.js"></script><script>
 const sampleBook=new URLSearchParams(location.search).get('demo')==='1';
 if(sampleBook){
  const sampleCities=['Boston','Chicago','St. Louis','Santa Monica','Bellagio Fountains'];
@@ -85,7 +85,7 @@ function routeMap(s){
  return '<div class="city-atlas"><img src="../assets/'+s.image+'.jpg" alt="'+s.city+' illustrated skyline">'+checkpointMap(s)+'</div>';
 }
 function coverNote(stop, journey){
- const title=fieldNotes[stop.city]?.title || journey?.note?.title;
+ const title=fieldNotes[stop.city]?.title || journey?.note?.title || journey?.guide?.[0]?.[0];
  return title?'<p class="caption"><i>'+title+'</i></p>':'';
 }
 function newJourneyPage(s,earned){
@@ -95,7 +95,7 @@ function newJourneyPage(s,earned){
  const stamp=earned?'<button class="stamp" data-open aria-label="View '+s.city+' route map">'+passportImprint(s.city,'../assets/'+s.image+'.jpg',s.finish?'JOURNEY FINISH':'CHECKPOINT')+'</button>':'<div class="lock"><small>Stamp locked</small><b>'+s.city+'</b></div>';
  return '<div class="folio"><span>'+label+' stamp</span><b>Folio '+number+'</b></div><div class="field-heading"><h2>'+s.city+'</h2>'+inkMark(earned?(s.finish?'Completed':'Reached'):'')+'</div><p class="caption">'+d.name+' · Virtual mile '+s.mile.toLocaleString()+'</p>'+
  (detail?routeMap(s)+'<p class="map-copy">'+d.name+' · '+label+' reached at '+s.mile.toLocaleString()+' mi</p><button class="action" data-close>← Back to stamp</button>':'<div class="plate">'+stamp+'</div><p class="hint">'+(earned?'Earned on '+d.name+'. Tap the stamp to see the route.':remaining+' journey miles to go. '+(activeJourney.split(',').includes(s.journey)?'Your new miles count toward this checkpoint.':pausedJourneys.includes(s.journey)?'This journey is paused. Resume it from Journeys to keep earning stamps.':activeJourney?'Choose this route in Journeys to begin.':'Start this route from Journeys to begin earning stamps.'))+'</p>')+
- (earned&&!sampleBook?'<button class="action" data-share-stamp>Share '+(s.finish?'journey':'checkpoint')+'</button>':'')+(detail?(fieldNote(s.city)||journeyFieldNote(d)):coverNote(s,d))+
+ (earned&&!sampleBook?'<button class="action" data-share-stamp>Share '+(s.finish?'journey':'checkpoint')+'</button>':'')+(detail?(fieldNote(s.city)||(d.note?journeyFieldNote(d):'')):coverNote(s,d))+
  '<div class="folio-nav"><button data-step="-1" aria-label="Previous passport page">‹</button><span aria-live="polite">Page '+(page+1)+' of '+stops.length+'</span><button data-step="1" aria-label="Next passport page" '+(page===stops.length-1?'disabled':'')+'>›</button></div>';
 }
 function draw(direction){

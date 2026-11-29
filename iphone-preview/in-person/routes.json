@@ -241,5 +241,405 @@
     "art": "atlas/desert",
     "startNote": "Follow the mapped Earth Odometer driving edition from Chicago to Santa Monica. Historic alignments vary.",
     "source": "OpenStreetMap"
+  },
+  {
+    "id": "walkarch",
+    "title": "Double Arch",
+    "place": "Arches National Park",
+    "walking": true,
+    "art": "journeys/parks/walkarch-cover",
+    "startNote": "Begin at Double Arch trailhead. Follow the mapped path to Double Arch and return to the start. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/arch/index.htm"
+  },
+  {
+    "id": "walkbadl",
+    "title": "Saddle Pass",
+    "place": "Badlands National Park",
+    "walking": true,
+    "art": "journeys/parks/walkbadl-cover",
+    "startNote": "Begin at Saddle Pass trailhead. Follow the mapped path to Castle and Medicine Root junction and return to the start. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/badl/index.htm"
+  },
+  {
+    "id": "walkbrca",
+    "title": "Water Canyon on the Mossy Cave Trail",
+    "place": "Bryce Canyon National Park",
+    "walking": true,
+    "art": "journeys/parks/walkbrca-cover",
+    "startNote": "Begin at Mossy Cave trailhead. Follow the mapped path to Water Canyon turnaround and return to the start. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/brca/index.htm"
+  },
+  {
+    "id": "walkgrca",
+    "title": "South Kaibab to Ooh Aah Point",
+    "place": "Grand Canyon National Park",
+    "walking": true,
+    "art": "journeys/parks/walkgrca-cover",
+    "startNote": "Begin at South Kaibab trailhead. Follow the mapped path to Ooh Aah Point and return to the start. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/grca/index.htm"
+  },
+  {
+    "id": "walkglac",
+    "title": "Avalanche Lake Shore",
+    "place": "Glacier National Park",
+    "walking": true,
+    "art": "journeys/parks/walkglac-cover",
+    "startNote": "Begin at Avalanche Lake Trail junction on Trail of the Cedars. Follow the mapped path to Far shore of Avalanche Lake and return to the start. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/glac/index.htm"
+  },
+  {
+    "id": "walkyell",
+    "title": "Indian Pond to Storm Point",
+    "place": "Yellowstone National Park",
+    "walking": true,
+    "art": "journeys/parks/walkyell-cover",
+    "startNote": "Begin at Storm Point trailhead at Indian Pond. Follow the mapped path to Storm Point and return to the start. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/yell/index.htm"
+  },
+  {
+    "id": "walkyose",
+    "title": "May Lake",
+    "place": "Yosemite National Park",
+    "walking": true,
+    "art": "journeys/parks/walkyose-cover",
+    "startNote": "Begin at May Lake parking area. Follow the mapped path to May Lake and return to the start. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/yose/index.htm"
+  },
+  {
+    "id": "walkromo",
+    "title": "Bear Lake Loop",
+    "place": "Rocky Mountain National Park",
+    "walking": true,
+    "art": "journeys/parks/walkromo-cover",
+    "startNote": "Begin at Bear Lake trail entrance. Follow the mapped circuit back to the start. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/romo/index.htm"
+  },
+  {
+    "id": "walkacad",
+    "title": "Wonderland Coast",
+    "place": "Acadia National Park",
+    "walking": true,
+    "art": "journeys/parks/walkacad-cover",
+    "startNote": "Begin at Wonderland trailhead on Seawall Road. Follow the mapped path to Wonderland shore and return to the start. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/acad/index.htm"
+  },
+  {
+    "id": "walkzion",
+    "title": "Canyon Overlook",
+    "place": "Zion National Park",
+    "walking": true,
+    "art": "journeys/parks/walkzion-cover",
+    "startNote": "Begin at Canyon Overlook trailhead. Follow the mapped path to Canyon Overlook and return to the start. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/zion/index.htm"
+  },
+  {
+    "id": "walkjotr",
+    "title": "Ryan Mountain",
+    "place": "Joshua Tree National Park",
+    "walking": true,
+    "art": "journeys/parks/walkjotr-cover",
+    "startNote": "Begin at Ryan Mountain trailhead. Follow the mapped path to Ryan Mountain summit and return to the start. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/jotr/index.htm"
+  },
+  {
+    "id": "walksagu",
+    "title": "Freeman Homestead Loop",
+    "place": "Saguaro National Park",
+    "walking": true,
+    "art": "journeys/parks/walksagu-cover",
+    "startNote": "Begin at Freeman Homestead trailhead. Follow the mapped circuit back to the start. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/sagu/index.htm"
+  },
+  {
+    "id": "walkgrte",
+    "title": "Taggart Lake Out and Back",
+    "place": "Grand Teton National Park",
+    "walking": true,
+    "art": "journeys/parks/walkgrte-cover",
+    "startNote": "Begin at Taggart Lake trailhead. Follow the mapped path to Taggart Lake shore and return to the start. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/grte/index.htm"
+  },
+  {
+    "id": "walkpefo",
+    "title": "Blue Mesa Loop",
+    "place": "Petrified Forest National Park",
+    "walking": true,
+    "art": "journeys/parks/walkpefo-cover",
+    "startNote": "Begin at Blue Mesa sun shelter. Follow the mapped circuit back to the start. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/pefo/index.htm"
+  },
+  {
+    "id": "walkgrba",
+    "title": "Lehman Creek Ascent",
+    "place": "Great Basin National Park",
+    "walking": true,
+    "art": "journeys/parks/walkgrba-cover",
+    "startNote": "Begin at Upper Lehman Creek Campground trailhead. Follow the mapped route to Wheeler Peak Campground area. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/grba/index.htm"
+  },
+  {
+    "id": "walkcany",
+    "title": "Grand View Point Rim Walk",
+    "place": "Canyonlands National Park",
+    "walking": true,
+    "art": "journeys/parks/walkcany-cover",
+    "startNote": "Begin at Grand View Point overlook. Follow the mapped path to End of the Grand View Point rim trail and return to the start. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/cany/index.htm"
+  },
+  {
+    "id": "walkcrla",
+    "title": "Garfield Peak",
+    "place": "Crater Lake National Park",
+    "walking": true,
+    "art": "journeys/parks/walkcrla-cover",
+    "startNote": "Begin at Garfield Peak trail near Crater Lake Lodge. Follow the mapped path to Garfield Peak summit and return to the start. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/crla/index.htm"
+  },
+  {
+    "id": "walklavo",
+    "title": "Lassen Peak",
+    "place": "Lassen Volcanic National Park",
+    "walking": true,
+    "art": "journeys/parks/walklavo-cover",
+    "startNote": "Begin at Lassen Peak trailhead. Follow the mapped path to Lassen Peak summit area and return to the start. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/lavo/index.htm"
+  },
+  {
+    "id": "walkmora",
+    "title": "Shriner Peak Lookout",
+    "place": "Mount Rainier National Park",
+    "walking": true,
+    "art": "journeys/parks/walkmora-cover",
+    "startNote": "Begin at Shriner Peak trailhead on State Route 123. Follow the mapped path to Shriner Peak fire lookout and return to the start. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/mora/index.htm"
+  },
+  {
+    "id": "walkolym",
+    "title": "Hall of Mosses",
+    "place": "Olympic National Park",
+    "walking": true,
+    "art": "journeys/parks/walkolym-cover",
+    "startNote": "Begin at Hall of Mosses signed trail junction. Follow the mapped circuit back to the start. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/olym/index.htm"
+  },
+  {
+    "id": "eocadillac",
+    "title": "Cadillac Summit Road",
+    "place": "Acadia National Park",
+    "walking": false,
+    "art": "journeys/parks/eocadillac-cover",
+    "startNote": "Begin at Park Loop Road turnoff. Follow the mapped route to Cadillac summit parking. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/acad/index.htm"
+  },
+  {
+    "id": "eojenny",
+    "title": "Jenny Lake Scenic Drive",
+    "place": "Grand Teton National Park",
+    "walking": false,
+    "art": "journeys/parks/eojenny-cover",
+    "startNote": "Begin at North Jenny Lake Junction. Follow the mapped route to Teton Park Road near South Jenny Lake. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/grte/index.htm"
+  },
+  {
+    "id": "eosunroad",
+    "title": "Going-to-the-Sun Road",
+    "place": "Glacier National Park",
+    "walking": false,
+    "art": "journeys/parks/eosunroad-cover",
+    "startNote": "Begin at Apgar Visitor Center junction. Follow the mapped route to St. Mary at US 89. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/glac/index.htm"
+  },
+  {
+    "id": "eofirehole",
+    "title": "Firehole Canyon Drive",
+    "place": "Yellowstone National Park",
+    "walking": false,
+    "art": "journeys/parks/eofirehole-cover",
+    "startNote": "Begin at Northern entrance near Madison Junction. Follow the mapped route to Southern exit to Grand Loop Road. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/yell/index.htm"
+  },
+  {
+    "id": "eobearlake",
+    "title": "Bear Lake Road",
+    "place": "Rocky Mountain National Park",
+    "walking": false,
+    "art": "journeys/parks/eobearlake-cover",
+    "startNote": "Begin at Beaver Meadows road junction. Follow the mapped route to Bear Lake parking approach. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/romo/index.htm"
+  },
+  {
+    "id": "eoglacierpoint",
+    "title": "Badger Pass to Glacier Point",
+    "place": "Yosemite National Park",
+    "walking": false,
+    "art": "journeys/parks/eoglacierpoint-cover",
+    "startNote": "Begin at Badger Pass Ski Area junction. Follow the mapped route to Glacier Point parking. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/yose/index.htm"
+  },
+  {
+    "id": "eobeargulch",
+    "title": "Bear Gulch Road",
+    "place": "Pinnacles National Park",
+    "walking": false,
+    "art": "journeys/parks/eobeargulch-cover",
+    "startNote": "Begin at East entrance road near Bench Trailhead. Follow the mapped route to Moses Spring parking at Bear Gulch. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/pinn/index.htm"
+  },
+  {
+    "id": "eokeysview",
+    "title": "Keys View Road",
+    "place": "Joshua Tree National Park",
+    "walking": false,
+    "art": "journeys/parks/eokeysview-cover",
+    "startNote": "Begin at Park Boulevard turnoff. Follow the mapped route to Keys View parking. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/jotr/index.htm"
+  },
+  {
+    "id": "eodantesview",
+    "title": "Dantes View Road",
+    "place": "Death Valley National Park",
+    "walking": false,
+    "art": "journeys/parks/eodantesview-cover",
+    "startNote": "Begin at Highway 190 turnoff. Follow the mapped route to Dantes View overlook parking. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/deva/index.htm"
+  },
+  {
+    "id": "eobadlands",
+    "title": "Badlands Loop Road",
+    "place": "Badlands National Park",
+    "walking": false,
+    "art": "journeys/parks/eobadlands-cover",
+    "startNote": "Begin at Northeast park entrance. Follow the mapped route to Pinnacles park entrance. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/badl/index.htm"
+  },
+  {
+    "id": "eograndview",
+    "title": "Island in the Sky to Grand View Point",
+    "place": "Canyonlands National Park",
+    "walking": false,
+    "art": "journeys/parks/eograndview-cover",
+    "startNote": "Begin at Island in the Sky Visitor Center junction. Follow the mapped route to Grand View Point parking entrance. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/cany/index.htm"
+  },
+  {
+    "id": "eofruita",
+    "title": "Fruita to Capitol Gorge",
+    "place": "Capitol Reef National Park",
+    "walking": false,
+    "art": "journeys/parks/eofruita-cover",
+    "startNote": "Begin at Fruita Visitor Center junction. Follow the mapped route to Capitol Gorge road junction. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/care/index.htm"
+  },
+  {
+    "id": "eobluemesa",
+    "title": "Blue Mesa Approach",
+    "place": "Petrified Forest National Park",
+    "walking": false,
+    "art": "journeys/parks/eobluemesa-cover",
+    "startNote": "Begin at Petrified Forest Road junction. Follow the mapped route to Blue Mesa scenic loop entrance. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/pefo/index.htm"
+  },
+  {
+    "id": "eomahogany",
+    "title": "Mahogany Hammock Road",
+    "place": "Everglades National Park",
+    "walking": false,
+    "art": "journeys/parks/eomahogany-cover",
+    "startNote": "Begin at Main Park Road turnoff. Follow the mapped route to Mahogany Hammock trail parking. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/ever/index.htm"
+  },
+  {
+    "id": "eolassen",
+    "title": "Lassen Volcanic Highway",
+    "place": "Lassen Volcanic National Park",
+    "walking": false,
+    "art": "journeys/parks/eolassen-cover",
+    "startNote": "Begin at Southwest Entrance Station. Follow the mapped route to Manzanita Lake Entrance Station. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/lavo/index.htm"
+  },
+  {
+    "id": "eomesatop",
+    "title": "Mesa Top Archaeology Loop",
+    "place": "Mesa Verde National Park",
+    "walking": false,
+    "art": "journeys/parks/eomesatop-cover",
+    "startNote": "Begin at One-way loop entrance on Chapin Mesa. Follow the mapped route to Return to the loop junction. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/meve/index.htm"
+  },
+  {
+    "id": "eodesertview",
+    "title": "Desert View Drive",
+    "place": "Grand Canyon National Park",
+    "walking": false,
+    "art": "journeys/parks/eodesertview-cover",
+    "startNote": "Begin at South Rim village road junction. Follow the mapped route to East park boundary on State Route 64. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/grca/index.htm"
+  },
+  {
+    "id": "eochisos",
+    "title": "Chisos Basin Road",
+    "place": "Big Bend National Park",
+    "walking": false,
+    "art": "journeys/parks/eochisos-cover",
+    "startNote": "Begin at Basin Road junction. Follow the mapped route to Chisos Basin lodge parking. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/bibe/index.htm"
+  },
+  {
+    "id": "eohurricane",
+    "title": "Hurricane Ridge Road",
+    "place": "Olympic National Park",
+    "walking": false,
+    "art": "journeys/parks/eohurricane-cover",
+    "startNote": "Begin at Port Angeles Visitor Center junction. Follow the mapped route to Hurricane Ridge parking. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/olym/index.htm"
+  },
+  {
+    "id": "eosunrise",
+    "title": "Sunrise Road",
+    "place": "Mount Rainier National Park",
+    "walking": false,
+    "art": "journeys/parks/eosunrise-cover",
+    "startNote": "Begin at State Route 410 junction. Follow the mapped route to Sunrise parking. Check park conditions before you set out.",
+    "source": "National Park Service",
+    "parkURL": "https://www.nps.gov/mora/index.htm"
   }
 ]

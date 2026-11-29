@@ -176,7 +176,7 @@ const journeyGuides = {
 };
 
 function guideChapters(key) {
-  return key==='stripdrive'?journeyGuides.vegas:journeyGuides[key];
+  return extraJourneys[key]?.guide || (key==='stripdrive'?journeyGuides.vegas:journeyGuides[key]);
  }
 function journeyGuide(key) {
   const chapters=guideChapters(key);
