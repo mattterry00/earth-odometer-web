@@ -488,13 +488,26 @@ function bindMedalSwing(){
  cleanUpMedalSwing=()=>{stop();rail.removeEventListener('scroll',scroll);reduced.removeEventListener('change',change);};
 }
 let profileOrigin = 'Home';
+let lastJourneyMarkup = null;
+let lastJourneyUnits = null;
 function render(){
+ const journeyMarkup = tab === 'Journeys' ? atlasJourneys() : null;
+ const refreshingJourneys = journeyMarkup !== null && lastJourneyMarkup !== null;
+ if (refreshingJourneys && journeyMarkup === lastJourneyMarkup && preferences.units === lastJourneyUnits) return;
+ const scrollOffset = refreshingJourneys ? main.scrollTop : 0;
+ const inPersonExpanded = refreshingJourneys && main.querySelector('details')?.open;
+ lastJourneyMarkup = journeyMarkup;
+ lastJourneyUnits = preferences.units;
  const legacy=tab==='Profile'||tab==='History';
  nav.innerHTML=tabs.map(n=>`<button data-tab="${n}" ${tab===n?'aria-current="page"':''}>${svg(n)}<span>${n}</span></button>`).join('');
  main.className=legacy?'':'atlas '+tab.toLowerCase();
  const backTarget=tab==='History'?'Profile':profileOrigin;
  const backLabel='Back to '+backTarget;
- main.innerHTML=(legacy?atlasButton('account-back',backLabel,'<span aria-hidden="true"></span>','account-chevron'):atlasButton('profile','Open profile',svg('Profile'),'profile-access'))+({Home:atlasHome,Journeys:atlasJourneys,Passport:atlasPassport,Medals:atlasMedals,Profile:profile,History:history})[tab]();main.scrollTop=0;localizeDistances(main);const tracking=document.querySelector('#tracking-demo');if(tracking)tracking.value=preferences.trackingDemo;bindMedalSwing();
+ main.innerHTML=(legacy?atlasButton('account-back',backLabel,'<span aria-hidden="true"></span>','account-chevron'):atlasButton('profile','Open profile',svg('Profile'),'profile-access'))+(journeyMarkup ?? ({Home:atlasHome,Passport:atlasPassport,Medals:atlasMedals,Profile:profile,History:history})[tab]());
+ if (inPersonExpanded) main.querySelector('details').open = true;
+ localizeDistances(main);
+ main.scrollTop = scrollOffset;
+ const tracking=document.querySelector('#tracking-demo');if(tracking)tracking.value=preferences.trackingDemo;bindMedalSwing();
 }
 icons.Medals='m8 3 4 6 4-6M7 3h10l-2 7m-6 0L7 3m5 5a6 6 0 1 0 0 12 6 6 0 0 0 0-12m-2 11-1 3 3-1 3 1-1-3';
 function go(n){dialog.close();tab=n;render()}
