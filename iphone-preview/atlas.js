@@ -407,7 +407,7 @@ function personalJourneyMap(){
  }
  if(!places.length)return '<p class="journey-sequence">Start a journey to add its location to your map.</p>';
  const inset=places.some(p=>p.hawaii)?'<rect x="12" y="266" width="90" height="58" rx="5" fill="#edf4f1" stroke="#70958f"/><text x="55" y="318" text-anchor="middle" font-size="11">Hawaiʻi</text>':'';
- const links=places.map(({key,x,y})=>`<button class="outline" data-map-key="${key}" data-x="${x}" data-y="${y}" data-atlas="destination-${key}">${destinations[key].name}</button>`).join('');
+ const links=places.map(({key,x,y})=>`<button class="outline" data-map-progress="${journeyMiles(destinations[key])}" data-map-key="${key}" data-x="${x}" data-y="${y}" data-atlas="destination-${key}">${destinations[key].name}</button>`).join('');
  return '<section class="passport-map"><div class="passport-map-frame" role="group" aria-label="Locations of your virtual journeys"><svg viewBox="0 0 610 330" aria-hidden="true"><image href="assets/journey-map.svg" width="610" height="330"/>'+inset+'</svg><div class="passport-pins"></div></div><div class="passport-map-controls"><button class="outline" data-map-scale="0.5" aria-label="Zoom out">−</button><button class="outline" data-map-scale="2" aria-label="Zoom in">+</button><button class="outline" data-map-scale="0">Reset map</button></div><p class="passport-map-key" hidden>Solid lines show journey progress. Dotted lines show the rest of each mapped route. Map detail: Natural Earth.</p><details><summary>Journeys on the map ('+places.length+')</summary><div class="journey-map-legend">'+links+'</div></details></section>';
 
 }
@@ -498,11 +498,18 @@ let profileOrigin = 'Home';
 const journeyGroupState = new Map();
 let lastJourneyMarkup = null;
 let lastJourneyUnits = null;
+let lastPassportMarkup = null;
+let lastPassportUnits = null;
 function render(){
  const journeyMarkup = tab === 'Journeys' ? atlasJourneys() : null;
  const refreshingJourneys = journeyMarkup !== null && lastJourneyMarkup !== null;
  if (refreshingJourneys && journeyMarkup === lastJourneyMarkup && preferences.units === lastJourneyUnits) return;
  const refreshingPassport = tab === 'Passport' && main.classList.contains('passport');
+ const passportMarkup = tab === 'Passport' ? atlasPassport() : null;
+ // A native status refresh can arrive while the first pinch is in progress.
+ if (refreshingPassport && passportMarkup === lastPassportMarkup && preferences.units === lastPassportUnits) return;
+ lastPassportMarkup = passportMarkup;
+ lastPassportUnits = preferences.units;
  const scrollOffset = refreshingJourneys || refreshingPassport ? main.scrollTop : 0;
  for (const group of main.querySelectorAll('[data-journey-group]')) journeyGroupState.set(group.dataset.journeyGroup,group.open);
  lastJourneyMarkup = journeyMarkup;
@@ -512,7 +519,7 @@ function render(){
  main.className=legacy?'':'atlas '+tab.toLowerCase();
  const backTarget=tab==='History'?'Profile':profileOrigin;
  const backLabel='Back to '+backTarget;
- main.innerHTML=(legacy?atlasButton('account-back',backLabel,'<span aria-hidden="true"></span>','account-chevron'):atlasButton('profile','Open profile',svg('Profile'),'profile-access'))+(journeyMarkup ?? ({Home:atlasHome,Passport:atlasPassport,Medals:atlasMedals,Profile:profile,History:history})[tab]());
+ main.innerHTML=(legacy?atlasButton('account-back',backLabel,'<span aria-hidden="true"></span>','account-chevron'):atlasButton('profile','Open profile',svg('Profile'),'profile-access'))+(journeyMarkup ?? passportMarkup ?? ({Home:atlasHome,Passport:atlasPassport,Medals:atlasMedals,Profile:profile,History:history})[tab]());
  for (const group of main.querySelectorAll('[data-journey-group]')) {
   if (journeyGroupState.has(group.dataset.journeyGroup)) group.open=journeyGroupState.get(group.dataset.journeyGroup);
  }

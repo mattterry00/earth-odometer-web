@@ -83,10 +83,31 @@ function bindPassportMap(){
  const pins=[...frame.parentElement.querySelectorAll('[data-map-key]')];
  const camera=passportCamera, pointers=new Map();
  const limit=(value,min,max)=>Math.min(max,Math.max(min,value));
- let detailLayer,waiting=false;
+ let detailLayer;
  const labels=mapElement('g',{'aria-hidden':'true'});
  svg.append(labels);
  const legend=frame.parentElement.querySelector('.passport-map-key');
+ const detailKey=legend.textContent;
+ let loading=false;
+ function prepareDetails(){
+  if(loading||detailLayer)return;
+  loading=true;
+  loadPassportDetails().then(()=>{
+   if(!frame.isConnected)return;
+   detailLayer=makeDetailLayer(pins);
+   svg.insertBefore(detailLayer,labels);
+   legend.textContent=detailKey;
+   draw();
+  }).catch(()=>{
+   if(!frame.isConnected)return;
+   const retry=document.createElement('button');
+   retry.className='outline';
+   retry.textContent='Retry map detail';
+   retry.onclick=()=>{prepareDetails();draw();};
+   legend.replaceChildren('Map detail could not load. ',retry);
+   legend.hidden=camera.zoom<2;
+  }).finally(()=>{loading=false;});
+ }
  function draw(){
   const width=610/camera.zoom,height=330/camera.zoom;
   camera.x=limit(camera.x,width/2,610-width/2);
@@ -94,13 +115,8 @@ function bindPassportMap(){
   svg.setAttribute('viewBox',[camera.x-width/2,camera.y-height/2,width,height].join(' '));
   const groups=[],sx=frame.clientWidth/width,sy=frame.clientHeight/height;
   const detailed=camera.zoom>=2;
-  if(detailed&&!detailLayer&&!waiting){
-   waiting=true;
-   loadPassportDetails().then(()=>{
-    if(!frame.isConnected)return;
-    detailLayer=makeDetailLayer(pins);svg.insertBefore(detailLayer,labels);draw();
-   }).catch(()=>{legend.hidden=false;legend.textContent='Map detail could not load. Reopen Passport to try again.';});
-  }
+  legend.hidden=!detailed;
+  if(detailed&&!detailLayer&&loading)legend.textContent='Loading map detail…';
   if(detailLayer){
    detailLayer.style.display=detailed?'':'none';
    legend.hidden=!detailed;
@@ -177,6 +193,7 @@ function bindPassportMap(){
  frame.onpointerup=frame.onpointercancel=e=>pointers.delete(e.pointerId);
  frame.onpointerleave=e=>{if(!frame.hasPointerCapture(e.pointerId))pointers.delete(e.pointerId)};
  frame.addEventListener('click',e=>{if(moved&&e.detail){e.stopPropagation();e.preventDefault()}},true);
+ prepareDetails();
  draw();
  passportMapObserver=new ResizeObserver(draw);
  passportMapObserver.observe(frame);
