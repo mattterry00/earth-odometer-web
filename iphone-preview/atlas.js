@@ -224,7 +224,7 @@ function selectionControl(key){
 function destinationCard([key,d]){
  const locked=!!d.miles&&!canTravel(key)&&!routeFinished(key);
  const access=d.starter?'Free':locked?'🔒 Premium':'Premium';
- const progress=Object.hasOwn(pausedRuns,key)?'Paused · '+pausedRuns[key].toLocaleString()+' / ':'';
+ const progress=routeFinished(key)?'Completed · ':activeRuns[modeFor(key)]?.key===key?'Active · ':Object.hasOwn(pausedRuns,key)?'Paused · '+pausedRuns[key].toLocaleString()+' / ':'';
  return atlasButton('destination-'+key,'Explore '+d.name+(locked?', locked Premium journey':''),placeArt(d.thumb||d.art,d.name)+'<span><strong>'+d.name+'</strong><small>'+d.region+'</small><small>'+(d.miles?progress+d.miles.toLocaleString()+' mi · '+modeLabel[modeFor(key)]+' · '+access:'Upcoming journey')+'</small></span>›','atlas-card strip'+(locked?' journey-locked':''));
 
 }
@@ -375,7 +375,7 @@ function atlasJourneys(){
    (stop?atlasButton('chapter-'+mode,stop.city,placeArt(stop.image,stop.city)+'<span>'+caps('NEXT CHECKPOINT')+'<strong>'+stop.city+'</strong></span>','atlas-card strip'):'')+
    atlasButton('pause-'+mode,'Pause '+d.name,'Pause journey','outline wide');
  }).join('');
- const available=Object.entries(destinations).filter(([key,d])=>d.miles&&!d.archived&&activeRuns[modeFor(key)]?.key!==key&&!routeFinished(key)).sort(byJourneyDistance);
+ const available=Object.entries(destinations).filter(([,d])=>d.miles&&!d.archived).sort(byJourneyDistance);
  const paused=pausedJourneyEntries();
  const pausedSection=paused.length?'<section><h2>Paused journeys ('+paused.length+')</h2>'+paused.map(destinationCard).join('')+'</section>':'';
  return mark()+'<h1>Journeys</h1>'+inPersonJourneySection()+journeyChoices()+pausedSection+current+catalogSection(available,true)+catalogSection(available,false);
