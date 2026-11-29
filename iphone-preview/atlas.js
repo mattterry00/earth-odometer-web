@@ -264,18 +264,24 @@ async function previewInPersonRoute(key){
  } catch {
   target.textContent='The route map could not be loaded.';
  }
- target.insertAdjacentHTML('beforeend',(route.parkURL?'<p><a href="'+route.parkURL+'" target="_blank" rel="noopener">Park information and alerts</a></p>':'')+'<p>On iPhone, choose Directions to start, then '+action+' this route in person to record your trip and earn its dated stamp.</p><a href="guide.html#in-person">In-person journey guide</a> · <a href="in-person/SOURCES.md">Map credits</a>');
+ target.insertAdjacentHTML('beforeend',(route.parkURL?'<p><a href="'+route.parkURL+'" target="_blank" rel="noopener">Park information and alerts</a></p>':'')+'<p>On iPhone, choose Directions to start for driving directions, then '+action+' this route in person to record your trip and earn its dated stamp.</p><a href="guide.html#in-person">In-person journey guide</a> · <a href="in-person/SOURCES.md">Map credits</a>');
 }
 function inPersonJourneyAction(key){
  if(!destinations[key]?.miles)return '';
  const label=modeFor(key)==='road'?'Drive this route in person':'Walk this route in person';
  return atlasButton('in-person-'+key,label,label,'outline wide');
 }
+function journeyGroup(id, label, count, content, expanded=false){
+ return '<details class="journey-group" data-journey-group="'+id+'"'+(expanded?' open':'')+'><summary>'+label+' <span class="group-count">('+count+')</span></summary>'+content+'</details>';
+}
 function inPersonJourneySection(){
- return '<details><summary>In-person journeys</summary>'+Object.keys(destinations).filter(key=>destinations[key].miles>0&&!destinations[key].archived).map(key=>{
-  const name=destinations[key].name;
-  return atlasButton('destination-'+key,'Open '+name,name+'　›','outline wide');
- }).join('')+'</details>';
+ const routes=Object.entries(destinations).filter(([,route])=>route.miles>0&&!route.archived).sort(byJourneyDistance);
+ const groups=modes.map(mode=>{
+  const matching=routes.filter(([key])=>modeFor(key)===mode);
+  const links=matching.map(([key,route])=>atlasButton('destination-'+key,'Open '+route.name,route.name+'　›','outline wide')).join('');
+  return journeyGroup('in-person-'+mode,mode==='foot'?'Walking &amp; Running':'Driving',matching.length,links);
+ }).join('');
+ return journeyGroup('in-person','In-person journeys',routes.length,groups);
 }
 function destinationDetail(key){
  const d=destinations[key];
@@ -353,12 +359,12 @@ function catalogSection(entries, starter){
  if(!available.length)return '';
  const cards=list=>list.map(([key,route])=>'<div data-catalog-mode="'+modeFor(key)+'">'+destinationCard([key,route])+'</div>').join('');
  const title=starter?'Free journeys':'Premium journeys';
- if(starter)return '<section><h2>'+title+'</h2>'+cards(available)+'</section>';
+ const tier=starter?'free':'premium';
  const groups=['Landmarks','National Parks','History','Other journeys'].map(name=>{
   const group=available.filter(([key,route])=>journeyCollection(key,route)===name);
-  return group.length?'<h3>'+name+'</h3>'+cards(group):'';
+  return group.length?journeyGroup(tier+'-'+name,name,group.length,cards(group)):'';
  }).join('');
- return '<section><h2>'+title+'</h2>'+groups+'</section>';
+ return journeyGroup(tier,title,available.length,groups,true);
 }
 function atlasJourneys(){
  const current=modes.map(mode=>{
@@ -488,6 +494,7 @@ function bindMedalSwing(){
  cleanUpMedalSwing=()=>{stop();rail.removeEventListener('scroll',scroll);reduced.removeEventListener('change',change);};
 }
 let profileOrigin = 'Home';
+const journeyGroupState = new Map();
 let lastJourneyMarkup = null;
 let lastJourneyUnits = null;
 function render(){
@@ -495,7 +502,9 @@ function render(){
  const refreshingJourneys = journeyMarkup !== null && lastJourneyMarkup !== null;
  if (refreshingJourneys && journeyMarkup === lastJourneyMarkup && preferences.units === lastJourneyUnits) return;
  const scrollOffset = refreshingJourneys ? main.scrollTop : 0;
- const inPersonExpanded = refreshingJourneys && main.querySelector('details')?.open;
+ if (lastJourneyMarkup !== null) {
+  for (const group of main.querySelectorAll('[data-journey-group]')) journeyGroupState.set(group.dataset.journeyGroup,group.open);
+ }
  lastJourneyMarkup = journeyMarkup;
  lastJourneyUnits = preferences.units;
  const legacy=tab==='Profile'||tab==='History';
@@ -504,7 +513,9 @@ function render(){
  const backTarget=tab==='History'?'Profile':profileOrigin;
  const backLabel='Back to '+backTarget;
  main.innerHTML=(legacy?atlasButton('account-back',backLabel,'<span aria-hidden="true"></span>','account-chevron'):atlasButton('profile','Open profile',svg('Profile'),'profile-access'))+(journeyMarkup ?? ({Home:atlasHome,Passport:atlasPassport,Medals:atlasMedals,Profile:profile,History:history})[tab]());
- if (inPersonExpanded) main.querySelector('details').open = true;
+ for (const group of main.querySelectorAll('[data-journey-group]')) {
+  if (journeyGroupState.has(group.dataset.journeyGroup)) group.open=journeyGroupState.get(group.dataset.journeyGroup);
+ }
  localizeDistances(main);
  main.scrollTop = scrollOffset;
  const tracking=document.querySelector('#tracking-demo');if(tracking)tracking.value=preferences.trackingDemo;bindMedalSwing();
