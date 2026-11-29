@@ -1,0 +1,182 @@
+[
+  {
+    "id": "parkreturn",
+    "title": "Central Park West Side",
+    "place": "North end to Loop complete",
+    "walking": true,
+    "art": "journeys/centralpark",
+    "startNote": "Begin at the Start marker and follow the mapped path to the finish. The next GPS check appears as you travel.",
+    "source": "OpenStreetMap"
+  },
+  {
+    "id": "morrobay",
+    "title": "Morro Bay to Cayucos",
+    "place": "California coast",
+    "walking": false,
+    "art": "journeys/landmarks/morrobay",
+    "startNote": "Begin at Morro Rock waterfront and follow the mapped drive via Highway 1 at Toro Creek to Cayucos Pier approach.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "natchez",
+    "title": "Natchez Bluff and Under-the-Hill",
+    "place": "Natchez, Mississippi",
+    "walking": false,
+    "art": "journeys/landmarks/natchez",
+    "startNote": "Begin at Rosalie Mansion district and follow the mapped drive via Bluff Park to Silver Street riverfront.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "reflectingpool",
+    "title": "Lincoln Memorial and Reflecting Pool",
+    "place": "Washington, D.C.",
+    "walking": true,
+    "art": "journeys/landmarks/reflectingpool",
+    "startNote": "Begin at Lincoln Memorial plaza and follow the mapped route via Reflecting Pool north side to World War II Memorial.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "moonwalk",
+    "title": "Jackson Square and the Moon Walk",
+    "place": "New Orleans, Louisiana",
+    "walking": true,
+    "art": "journeys/landmarks/moonwalk",
+    "startNote": "Begin at St Louis Cathedral and follow the mapped route via Washington Artillery Park to Moon Walk near Toulouse Street.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "rainbowrow",
+    "title": "Rainbow Row to the Pineapple Fountain",
+    "place": "Charleston, South Carolina",
+    "walking": true,
+    "art": "journeys/landmarks/rainbowrow",
+    "startNote": "Begin at Rainbow Row and follow the mapped route via Exchange Building to Pineapple Fountain.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "pikeplace",
+    "title": "Pike Place to the Seattle Waterfront",
+    "place": "Seattle, Washington",
+    "walking": true,
+    "art": "journeys/landmarks/pikeplace",
+    "startNote": "Begin at Pike Place Market entrance and follow the mapped route via Pike Street Hillclimb to Seattle Great Wheel.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "embarcadero",
+    "title": "San Francisco’s Embarcadero",
+    "place": "San Francisco, California",
+    "walking": true,
+    "art": "journeys/landmarks/embarcadero",
+    "startNote": "Begin at Ferry Building plaza and follow the mapped route via Pier 23 to Pier 39 sea lion docks.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "honkytonk",
+    "title": "Broadway to the Nashville Pedestrian Bridge",
+    "place": "Nashville, Tennessee",
+    "walking": true,
+    "art": "journeys/landmarks/honkytonk",
+    "startNote": "Begin at Broadway at Fifth Avenue and follow the mapped route via Broadway at Second Avenue to East bank bridge landing.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "oldport",
+    "title": "Portland’s Old Port Waterfront",
+    "place": "Portland, Maine",
+    "walking": true,
+    "art": "journeys/landmarks/oldport",
+    "startNote": "Begin at Old Port at Milk Street and follow the mapped route via Fore Street to Casco Bay ferry terminal entrance.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "santafe",
+    "title": "Santa Fe Plaza and Cathedral Walk",
+    "place": "Santa Fe, New Mexico",
+    "walking": true,
+    "art": "journeys/landmarks/santafe",
+    "startNote": "Begin at Santa Fe Plaza and follow the mapped route via Palace of the Governors to Cathedral Basilica forecourt.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "threewaters",
+    "title": "Clemente Bridge to the Point",
+    "place": "Pittsburgh, Pennsylvania",
+    "walking": true,
+    "art": "journeys/landmarks/threewaters",
+    "startNote": "Begin at North Shore end of Clemente Bridge and follow the mapped route via Fort Duquesne Boulevard to Point State Park fountain.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "oakcreekdrive",
+    "title": "Sedona through Oak Creek Canyon",
+    "place": "Arizona",
+    "walking": false,
+    "art": "journeys/landmarks/oakcreekdrive",
+    "startNote": "Begin at Uptown Sedona and follow the mapped route via Slide Rock approach to Oak Creek Vista parking.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "palmsdrive",
+    "title": "Palm Springs to Tramway Road",
+    "place": "California",
+    "walking": false,
+    "art": "journeys/landmarks/palmsdrive",
+    "startNote": "Begin at Downtown Palm Springs and follow the mapped route via Tramway Road junction to Valley Station arrival area.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "riverway",
+    "title": "Moab’s Colorado River Scenic Byway",
+    "place": "Utah",
+    "walking": false,
+    "art": "journeys/landmarks/riverway",
+    "startNote": "Begin at Moab Main Street and follow the mapped route via Colorado River bridge approach to Fisher Towers trailhead parking.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "coquilledrive",
+    "title": "Bandon to Coquille River Lighthouse",
+    "place": "Oregon",
+    "walking": false,
+    "art": "journeys/landmarks/coquilledrive",
+    "startNote": "Begin at Face Rock viewpoint and follow the mapped route via Bullards Beach park approach to Coquille River Lighthouse parking.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "capelights",
+    "title": "Cape Elizabeth Lighthouse Coast",
+    "place": "Maine",
+    "walking": false,
+    "art": "journeys/landmarks/capelights",
+    "startNote": "Begin at Portland Head Light parking and follow the mapped route via Cape Elizabeth town center to Two Lights State Park parking.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "ancientcity",
+    "title": "St Augustine’s Bridge of Lions Drive",
+    "place": "Florida",
+    "walking": false,
+    "art": "journeys/landmarks/ancientcity",
+    "startNote": "Begin at Cathedral Place at the plaza and follow the mapped route via Bridge of Lions to St Augustine Lighthouse approach.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "gulfshore",
+    "title": "Bay St Louis to Biloxi",
+    "place": "Mississippi",
+    "walking": false,
+    "art": "journeys/landmarks/gulfshore",
+    "startNote": "Begin at Bay St Louis waterfront and follow the mapped route via Gulfport Beach Boulevard to Biloxi Lighthouse district.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "northshore",
+    "title": "Duluth to Two Harbors",
+    "place": "Minnesota",
+    "walking": false,
+    "art": "journeys/landmarks/northshore",
+    "startNote": "Begin at Duluth Aerial Lift Bridge and follow the mapped route via Scenic Drive at Knife River to Two Harbors lighthouse parking.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  }
+]

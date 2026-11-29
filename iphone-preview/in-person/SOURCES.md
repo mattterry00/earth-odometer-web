@@ -60,3 +60,7 @@ The paths below follow public trail and road centerlines published by the Nation
 ## Landmark journeys
 
 The U.S. landmark walks and drives use ordered OpenStreetMap paths from the walking and driving profiles at https://routing.openstreetmap.de/. The path files are derived data under ODbL 1.0. Virtual checkpoint mileage follows the distance along each mapped leg.
+
+## Long-distance itineraries
+
+The twenty longer routes use walking or driving geometry from the OpenStreetMap routing service at routing.openstreetmap.de. Mileage and chapter distances are measured along each ordered itinerary. The two Atlantic to Pacific journeys are original itineraries. Conditions and access can change.

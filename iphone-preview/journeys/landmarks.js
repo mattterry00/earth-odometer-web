@@ -1252,11 +1252,1039 @@ const landmarkJourneys = [
         "The nickname comes from the canopy that closes over stretches of M-119. The route follows its bends through Good Hart before reaching the more open streets of Cross Village."
       ]
     ]
+  },
+  {
+    "id": "walkcontinent",
+    "name": "Atlantic to Pacific on Foot",
+    "region": "Boston to San Francisco",
+    "mode": "foot",
+    "miles": 3739.1,
+    "art": "journeys/landmarks/walkcontinent",
+    "closingArt": "journeys/landmarks/walkcontinent-finish",
+    "checkpointArt": [
+      "journeys/landmarks/walkhudson",
+      "journeys/landmarks/threewaters-finish",
+      "atlas/compass",
+      "StLouisStamp",
+      "journeys/landmarks/kansascity",
+      "journeys/landmarks/denver",
+      "journeys/landmarks/cheyenne",
+      "journeys/landmarks/saltlake",
+      "journeys/landmarks/reno",
+      "journeys/landmarks/sacramento",
+      "atlas/compass",
+      "journeys/landmarks/walkcontinent-finish"
+    ],
+    "intro": "Walk from Castle Island, Boston to Baker Beach, San Francisco, with milestones along the way in Albany, Pittsburgh, Columbus, St. Louis, Kansas City, Denver, Cheyenne, Salt Lake City, Reno, Sacramento, San Jose.",
+    "points": [
+      [
+        "Castle Island, Boston",
+        0
+      ],
+      [
+        "Albany",
+        182.51
+      ],
+      [
+        "Pittsburgh",
+        635.69
+      ],
+      [
+        "Columbus",
+        840.33
+      ],
+      [
+        "St. Louis",
+        1301.06
+      ],
+      [
+        "Kansas City",
+        1582.66
+      ],
+      [
+        "Denver",
+        2234.35
+      ],
+      [
+        "Cheyenne",
+        2371.42
+      ],
+      [
+        "Salt Lake City",
+        2866.17
+      ],
+      [
+        "Reno",
+        3395.02
+      ],
+      [
+        "Sacramento",
+        3554.02
+      ],
+      [
+        "San Jose",
+        3686.55
+      ],
+      [
+        "Baker Beach, San Francisco",
+        3739.1
+      ]
+    ],
+    "location": [
+      -122.48319,
+      37.793699
+    ],
+    "guide": [
+      [
+        "From harbor to prairie",
+        "Castle Island faces Boston Harbor. Follow your westbound progress through Albany and Pittsburgh, then watch the distance between major cities grow after the Mississippi River crossing at St. Louis."
+      ],
+      [
+        "Two western crossings",
+        "Beyond Denver the itinerary bends north through Cheyenne, then west to Salt Lake City and Reno. The California approach passes through Sacramento and San Jose before reaching the Pacific at Baker Beach."
+      ]
+    ]
+  },
+  {
+    "id": "walkmanhattan",
+    "name": "Manhattan Tip to Tip",
+    "region": "New York City",
+    "mode": "foot",
+    "miles": 13.47,
+    "art": "journeys/landmarks/walkmanhattan",
+    "closingArt": "journeys/landmarks/walkmanhattan-finish",
+    "checkpointArt": [
+      "journeys/landmarks/walkmanhattan",
+      "journeys/landmarks/walkmanhattan",
+      "journeys/landmarks/walkmanhattan-finish"
+    ],
+    "intro": "Walk from The Battery to Inwood Hill Park, with milestones along the way in Chelsea Market, Columbus Circle.",
+    "points": [
+      [
+        "The Battery",
+        0
+      ],
+      [
+        "Chelsea Market",
+        2.87
+      ],
+      [
+        "Columbus Circle",
+        5.24
+      ],
+      [
+        "Inwood Hill Park",
+        13.47
+      ]
+    ],
+    "location": [
+      -73.921777,
+      40.872845
+    ],
+    "guide": [
+      [
+        "At the southern tip",
+        "The Battery faces the harbor where ferries fan out from lower Manhattan. From sea level the island stretches north through narrow downtown streets and the wider avenues of Midtown."
+      ],
+      [
+        "The island turns green",
+        "Above Columbus Circle the route continues toward Inwood Hill Park. Its wooded slopes and tidal shoreline give the northern end of Manhattan a very different finish from the Battery."
+      ]
+    ]
+  },
+  {
+    "id": "walkchicago",
+    "name": "Chicago Lakefront Traverse",
+    "region": "Chicago, Illinois",
+    "mode": "foot",
+    "miles": 18.94,
+    "art": "journeys/landmarks/walkchicago",
+    "closingArt": "journeys/landmarks/walkchicago-finish",
+    "checkpointArt": [
+      "journeys/landmarks/walkchicago",
+      "journeys/landmarks/walkchicago",
+      "journeys/landmarks/walkchicago",
+      "journeys/landmarks/walkchicago-finish"
+    ],
+    "intro": "Walk from South Shore Cultural Center to Hollywood Avenue Beach, with milestones along the way in Promontory Point, DuSable Harbor, Montrose Harbor.",
+    "points": [
+      [
+        "South Shore Cultural Center",
+        0
+      ],
+      [
+        "Promontory Point",
+        2.76
+      ],
+      [
+        "DuSable Harbor",
+        10.16
+      ],
+      [
+        "Montrose Harbor",
+        16.97
+      ],
+      [
+        "Hollywood Avenue Beach",
+        18.94
+      ]
+    ],
+    "location": [
+      -87.651802,
+      41.985398
+    ],
+    "guide": [
+      [
+        "A city facing the water",
+        "Start by the South Shore Cultural Center and trace the lake north toward Promontory Point. The skyline shifts from a distant silhouette to the backdrop of the harbor."
+      ],
+      [
+        "Beyond downtown",
+        "North of the Chicago River the shore opens into parkland and harbors. Montrose Harbor makes a final landmark before the sand at Hollywood Avenue Beach."
+      ]
+    ]
+  },
+  {
+    "id": "walksf",
+    "name": "Ferry Building to Ocean Beach",
+    "region": "San Francisco, California",
+    "mode": "foot",
+    "miles": 11.53,
+    "art": "journeys/landmarks/walksf",
+    "closingArt": "journeys/landmarks/walksf-finish",
+    "checkpointArt": [
+      "journeys/landmarks/walksf",
+      "journeys/landmarks/walksf",
+      "journeys/landmarks/walksf",
+      "journeys/landmarks/walksf-finish"
+    ],
+    "intro": "Walk from Ferry Building to Ocean Beach at Judah, with milestones along the way in Pier 39, Fort Point, Baker Beach.",
+    "points": [
+      [
+        "Ferry Building",
+        0
+      ],
+      [
+        "Pier 39",
+        1.53
+      ],
+      [
+        "Fort Point",
+        6.0
+      ],
+      [
+        "Baker Beach",
+        7.97
+      ],
+      [
+        "Ocean Beach at Judah",
+        11.53
+      ]
+    ],
+    "location": [
+      -122.50918,
+      37.760791
+    ],
+    "guide": [
+      [
+        "From the bay side",
+        "Start beneath the Ferry Building clock and follow the northern waterfront past Pier 39. The piers turn toward the Golden Gate as the sheltered bay narrows."
+      ],
+      [
+        "Facing the open Pacific",
+        "At Fort Point the bridge spans the entrance to the bay. The route then turns down the ocean side of the peninsula, past Baker Beach to Ocean Beach at Judah Street."
+      ]
+    ]
+  },
+  {
+    "id": "walkcapital",
+    "name": "Mount Vernon to the National Mall",
+    "region": "Virginia and Washington, D.C.",
+    "mode": "foot",
+    "miles": 16.54,
+    "art": "journeys/landmarks/walkcapital",
+    "closingArt": "journeys/landmarks/walkcapital-finish",
+    "checkpointArt": [
+      "journeys/landmarks/walkcapital",
+      "journeys/landmarks/walkcapital",
+      "journeys/landmarks/walkcapital-finish"
+    ],
+    "intro": "Walk from Mount Vernon trailhead to Lincoln Memorial, with milestones along the way in Alexandria waterfront, Gravelly Point.",
+    "points": [
+      [
+        "Mount Vernon trailhead",
+        0
+      ],
+      [
+        "Alexandria waterfront",
+        9.13
+      ],
+      [
+        "Gravelly Point",
+        13.93
+      ],
+      [
+        "Lincoln Memorial",
+        16.54
+      ]
+    ],
+    "location": [
+      -77.0496,
+      38.889279
+    ],
+    "guide": [
+      [
+        "Following the Potomac",
+        "From the Mount Vernon trailhead the river leads toward Alexandria. The waterfront there opens onto a broad reach of the Potomac, once the working approach to the port."
+      ],
+      [
+        "Crossing into the capital",
+        "Beyond Alexandria, Gravelly Point offers a low riverfront perspective on the capital. The last section crosses into Washington and ends at the steps of the Lincoln Memorial."
+      ]
+    ]
+  },
+  {
+    "id": "walkmaine",
+    "name": "Casco Bay to Kennebunkport",
+    "region": "Maine",
+    "mode": "foot",
+    "miles": 31.15,
+    "art": "journeys/landmarks/walkmaine",
+    "closingArt": "journeys/landmarks/walkmaine-finish",
+    "checkpointArt": [
+      "journeys/landmarks/walkmaine",
+      "journeys/landmarks/walkmaine",
+      "journeys/landmarks/walkmaine-finish"
+    ],
+    "intro": "Walk from Portland ferry terminal to Dock Square, with milestones along the way in Old Orchard Beach pier, Biddeford City Hall.",
+    "points": [
+      [
+        "Portland ferry terminal",
+        0
+      ],
+      [
+        "Old Orchard Beach pier",
+        14.64
+      ],
+      [
+        "Biddeford City Hall",
+        20.38
+      ],
+      [
+        "Dock Square",
+        31.15
+      ]
+    ],
+    "location": [
+      -70.476612,
+      43.361786
+    ],
+    "guide": [
+      [
+        "Starting on Casco Bay",
+        "Portland’s ferry terminal faces the islands of Casco Bay. Traveling south brings a different stretch of Atlantic shore into view at the pier in Old Orchard Beach."
+      ],
+      [
+        "A river town finish",
+        "The itinerary links Biddeford with Dock Square in Kennebunkport. The marshes and tidal river near the finish mark a change from the open beach earlier in the journey."
+      ]
+    ]
+  },
+  {
+    "id": "walkchesapeake",
+    "name": "Potomac Country to the Capital",
+    "region": "Maryland and Washington, D.C.",
+    "mode": "foot",
+    "miles": 59.07,
+    "art": "journeys/landmarks/walkchesapeake",
+    "closingArt": "journeys/landmarks/walkchesapeake-finish",
+    "checkpointArt": [
+      "journeys/landmarks/walkchesapeake",
+      "journeys/landmarks/walkchesapeake",
+      "journeys/landmarks/walkchesapeake",
+      "journeys/landmarks/walkchesapeake-finish"
+    ],
+    "intro": "Walk from Brunswick riverfront to Lincoln Memorial, with milestones along the way in Point of Rocks, Great Falls Tavern, Georgetown waterfront.",
+    "points": [
+      [
+        "Brunswick riverfront",
+        0
+      ],
+      [
+        "Point of Rocks",
+        10.31
+      ],
+      [
+        "Great Falls Tavern",
+        43.86
+      ],
+      [
+        "Georgetown waterfront",
+        57.74
+      ],
+      [
+        "Lincoln Memorial",
+        59.07
+      ]
+    ],
+    "location": [
+      -77.0496,
+      38.889279
+    ],
+    "guide": [
+      [
+        "Along the river corridor",
+        "Brunswick and Point of Rocks sit where railways and canals followed the Potomac through Maryland. The first two checkpoints trace the same river that eventually reaches the capital."
+      ],
+      [
+        "From falls to tidewater",
+        "Great Falls Tavern marks a chapter in the history of canal travel. Downstream the itinerary reaches Georgetown’s waterfront before its final approach to the Lincoln Memorial."
+      ]
+    ]
+  },
+  {
+    "id": "walkjersey",
+    "name": "Liberty to the Jersey Shore",
+    "region": "New Jersey",
+    "mode": "foot",
+    "miles": 63.46,
+    "art": "journeys/landmarks/walkjersey",
+    "closingArt": "journeys/landmarks/walkjersey-finish",
+    "checkpointArt": [
+      "journeys/landmarks/walkjersey",
+      "journeys/landmarks/walkjersey",
+      "journeys/landmarks/walkjersey-finish"
+    ],
+    "intro": "Walk from Liberty State Park to Asbury Park boardwalk, with milestones along the way in Newark Penn Station, Perth Amboy waterfront.",
+    "points": [
+      [
+        "Liberty State Park",
+        0
+      ],
+      [
+        "Newark Penn Station",
+        7.88
+      ],
+      [
+        "Perth Amboy waterfront",
+        27.42
+      ],
+      [
+        "Asbury Park boardwalk",
+        63.46
+      ]
+    ],
+    "location": [
+      -74.000027,
+      40.221006
+    ],
+    "guide": [
+      [
+        "Looking across the Hudson",
+        "Liberty State Park looks across the Hudson toward lower Manhattan. This route turns inland through Newark before heading south to meet the water again at Perth Amboy."
+      ],
+      [
+        "An Atlantic boardwalk",
+        "From the Raritan Bay area the journey turns toward the Atlantic coast. The finish on the Asbury Park boardwalk trades the harbor skyline for an open ocean horizon."
+      ]
+    ]
+  },
+  {
+    "id": "walkpa",
+    "name": "Philadelphia to the National Mall",
+    "region": "Pennsylvania to Washington, D.C.",
+    "mode": "foot",
+    "miles": 184.35,
+    "art": "journeys/landmarks/walkpa",
+    "closingArt": "journeys/landmarks/walkpa-finish",
+    "checkpointArt": [
+      "journeys/landmarks/walkpa",
+      "journeys/landmarks/walkpa",
+      "journeys/landmarks/walkpa",
+      "journeys/landmarks/walkpa-finish"
+    ],
+    "intro": "Walk from Independence Hall to Lincoln Memorial, with milestones along the way in Wilmington riverfront, Conowingo Dam crossing, Baltimore Inner Harbor.",
+    "points": [
+      [
+        "Independence Hall",
+        0
+      ],
+      [
+        "Wilmington riverfront",
+        30.09
+      ],
+      [
+        "Conowingo Dam crossing",
+        100.61
+      ],
+      [
+        "Baltimore Inner Harbor",
+        142.01
+      ],
+      [
+        "Lincoln Memorial",
+        184.35
+      ]
+    ],
+    "location": [
+      -77.0496,
+      38.889279
+    ],
+    "guide": [
+      [
+        "Leaving Independence Hall",
+        "The journey begins on Philadelphia’s Independence Square and heads southwest toward the Christina River in Wilmington. This first leg connects two river cities in the Delaware Valley."
+      ],
+      [
+        "Two capitals",
+        "After the Susquehanna crossing and Baltimore’s Inner Harbor, the route reaches Washington. The walk ends at the Lincoln Memorial, connecting Philadelphia’s independence landmarks with the National Mall."
+      ]
+    ]
+  },
+  {
+    "id": "walkhudson",
+    "name": "Hudson Valley to Manhattan",
+    "region": "New York",
+    "mode": "foot",
+    "miles": 156.19,
+    "art": "journeys/landmarks/walkhudson",
+    "closingArt": "journeys/landmarks/walkhudson-finish",
+    "checkpointArt": [
+      "journeys/landmarks/walkhudson",
+      "atlas/compass",
+      "atlas/compass",
+      "journeys/landmarks/walkhudson-finish"
+    ],
+    "intro": "Walk from Albany riverfront to Manhattan High Line, with milestones along the way in Hudson station, Poughkeepsie riverfront, Peekskill waterfront.",
+    "points": [
+      [
+        "Albany riverfront",
+        0
+      ],
+      [
+        "Hudson station",
+        37.92
+      ],
+      [
+        "Poughkeepsie riverfront",
+        76.49
+      ],
+      [
+        "Peekskill waterfront",
+        112.22
+      ],
+      [
+        "Manhattan High Line",
+        156.19
+      ]
+    ],
+    "location": [
+      -74.007499,
+      40.73947
+    ],
+    "guide": [
+      [
+        "From the state capital",
+        "The river gives this journey its direction. From Albany the itinerary links Hudson and Poughkeepsie, where the broad tidal river cuts between the hills of the Hudson Valley."
+      ],
+      [
+        "Into Manhattan",
+        "Peekskill marks the final valley checkpoint before the city. The walk ends at the High Line entrance in Chelsea, where a former elevated freight railway has become a public park."
+      ]
+    ]
+  },
+  {
+    "id": "drivecontinent",
+    "name": "Atlantic to Pacific Road Trip",
+    "region": "Maryland to California",
+    "mode": "road",
+    "miles": 3085.22,
+    "art": "journeys/landmarks/drivecontinent",
+    "closingArt": "journeys/landmarks/drivecontinent-finish",
+    "checkpointArt": [
+      "journeys/landmarks/reflectingpool",
+      "StLouisStamp",
+      "journeys/landmarks/kansascity",
+      "journeys/landmarks/denver",
+      "journeys/landmarks/saltlake",
+      "journeys/landmarks/reno",
+      "journeys/landmarks/drivecontinent-finish"
+    ],
+    "intro": "Drive from Ocean City beachfront to Ocean Beach, San Francisco, with milestones along the way in Washington, D.C., St. Louis, Kansas City, Denver, Salt Lake City, Reno.",
+    "points": [
+      [
+        "Ocean City beachfront",
+        0
+      ],
+      [
+        "Washington, D.C.",
+        137.96
+      ],
+      [
+        "St. Louis",
+        969.79
+      ],
+      [
+        "Kansas City",
+        1218.55
+      ],
+      [
+        "Denver",
+        1821.84
+      ],
+      [
+        "Salt Lake City",
+        2342.4
+      ],
+      [
+        "Reno",
+        2861.89
+      ],
+      [
+        "Ocean Beach, San Francisco",
+        3085.22
+      ]
+    ],
+    "location": [
+      -122.509089,
+      37.760014
+    ],
+    "guide": [
+      [
+        "Leaving the Atlantic",
+        "Begin beside the Maryland shore and head toward Washington. St. Louis marks the Mississippi crossing, and Kansas City leads into the long plains approach to Denver."
+      ],
+      [
+        "Across the West",
+        "The drive links Denver, Salt Lake City and Reno before the Sierra crossing. On the far side of California’s Central Valley, San Francisco’s Ocean Beach brings the journey back to sea level."
+      ]
+    ]
+  },
+  {
+    "id": "drivemiss",
+    "name": "Mississippi Sound to the French Quarter",
+    "region": "Mississippi to Louisiana",
+    "mode": "road",
+    "miles": 88.81,
+    "art": "journeys/landmarks/drivemiss",
+    "closingArt": "journeys/landmarks/drivemiss-finish",
+    "checkpointArt": [
+      "journeys/landmarks/drivemiss",
+      "journeys/landmarks/drivemiss-finish"
+    ],
+    "intro": "Drive from Biloxi Lighthouse to New Orleans French Quarter, with milestones along the way in Bay St Louis waterfront.",
+    "points": [
+      [
+        "Biloxi Lighthouse",
+        0
+      ],
+      [
+        "Bay St Louis waterfront",
+        27.58
+      ],
+      [
+        "New Orleans French Quarter",
+        88.81
+      ]
+    ],
+    "location": [
+      -90.063429,
+      29.9585
+    ],
+    "guide": [
+      [
+        "The Mississippi Sound",
+        "Biloxi’s lighthouse stands near the shore of Mississippi Sound. The coast leads west to Bay St Louis, where water, road and rail crossings converge near the old town."
+      ],
+      [
+        "Into New Orleans",
+        "The road continues into Louisiana and ends near Jackson Square. After the open waters of the Sound, the French Quarter brings the Mississippi River and the city’s streets together."
+      ]
+    ]
+  },
+  {
+    "id": "driveutah",
+    "name": "Moab to Capitol Reef",
+    "region": "Utah",
+    "mode": "road",
+    "miles": 144.8,
+    "art": "journeys/landmarks/driveutah",
+    "closingArt": "journeys/landmarks/driveutah-finish",
+    "checkpointArt": [
+      "journeys/landmarks/driveutah",
+      "journeys/landmarks/driveutah",
+      "journeys/landmarks/driveutah-finish"
+    ],
+    "intro": "Drive from Moab Main Street to Fruita historic district, with milestones along the way in Green River, Hanksville.",
+    "points": [
+      [
+        "Moab Main Street",
+        0
+      ],
+      [
+        "Green River",
+        52.06
+      ],
+      [
+        "Hanksville",
+        109.17
+      ],
+      [
+        "Fruita historic district",
+        144.8
+      ]
+    ],
+    "location": [
+      -111.240066,
+      38.287652
+    ],
+    "guide": [
+      [
+        "Out of canyon country",
+        "The drive starts in Moab and bends toward Green River. The town takes its name from the waterway that crosses this dry country before joining the Colorado River."
+      ],
+      [
+        "Orchards below the cliffs",
+        "West of Hanksville the journey reaches Fruita in Capitol Reef. Irrigated orchards occupy a sheltered valley below cliffs that reveal layer after layer of ancient sediment."
+      ]
+    ]
+  },
+  {
+    "id": "drivemaine",
+    "name": "Portland to Penobscot Bay",
+    "region": "Maine",
+    "mode": "road",
+    "miles": 78.77,
+    "art": "journeys/landmarks/drivemaine",
+    "closingArt": "journeys/landmarks/drivemaine-finish",
+    "checkpointArt": [
+      "journeys/landmarks/drivemaine",
+      "journeys/landmarks/drivemaine-finish"
+    ],
+    "intro": "Drive from Portland waterfront to Rockland harbor, with milestones along the way in Bath waterfront.",
+    "points": [
+      [
+        "Portland waterfront",
+        0
+      ],
+      [
+        "Bath waterfront",
+        34.7
+      ],
+      [
+        "Rockland harbor",
+        78.77
+      ]
+    ],
+    "location": [
+      -69.108997,
+      44.10394
+    ],
+    "guide": [
+      [
+        "Along the Maine coast",
+        "Portland’s working waterfront gives way to the route toward Bath. The Kennebec River opens wide there, linking the city’s shipbuilding waterfront with the Gulf of Maine."
+      ],
+      [
+        "Rockland Harbor",
+        "The final approach reaches Penobscot Bay at Rockland. Its long breakwater shelters the harbor, a different kind of waterfront from the tidal river crossing in Bath."
+      ]
+    ]
+  },
+  {
+    "id": "drivearizona",
+    "name": "Sedona to the Grand Canyon",
+    "region": "Arizona",
+    "mode": "road",
+    "miles": 115.35,
+    "art": "journeys/landmarks/drivearizona",
+    "closingArt": "journeys/landmarks/drivearizona-finish",
+    "checkpointArt": [
+      "journeys/landmarks/drivearizona",
+      "journeys/landmarks/drivearizona",
+      "journeys/landmarks/drivearizona-finish"
+    ],
+    "intro": "Drive from Uptown Sedona to Desert View, with milestones along the way in Flagstaff, Cameron.",
+    "points": [
+      [
+        "Uptown Sedona",
+        0
+      ],
+      [
+        "Flagstaff",
+        29.81
+      ],
+      [
+        "Cameron",
+        82.42
+      ],
+      [
+        "Desert View",
+        115.35
+      ]
+    ],
+    "location": [
+      -111.826153,
+      36.040803
+    ],
+    "guide": [
+      [
+        "Out of the red rocks",
+        "The route climbs from Sedona toward Flagstaff, exchanging red sandstone scenery for the high country. From Flagstaff it turns north toward Cameron and the Little Colorado River."
+      ],
+      [
+        "An eastern canyon view",
+        "The final approach comes from the east to Desert View. The watchtower stands near the canyon rim, where the Colorado River bends through the broad eastern reach of the Grand Canyon."
+      ]
+    ]
+  },
+  {
+    "id": "driveminn",
+    "name": "Lake Superior Border Drive",
+    "region": "Minnesota",
+    "mode": "road",
+    "miles": 147.42,
+    "art": "journeys/landmarks/driveminn",
+    "closingArt": "journeys/landmarks/driveminn-finish",
+    "checkpointArt": [
+      "journeys/landmarks/driveminn",
+      "journeys/landmarks/driveminn",
+      "journeys/landmarks/driveminn-finish"
+    ],
+    "intro": "Drive from Duluth lift bridge to Grand Portage National Monument, with milestones along the way in Two Harbors, Grand Marais harbor.",
+    "points": [
+      [
+        "Duluth lift bridge",
+        0
+      ],
+      [
+        "Two Harbors",
+        28.61
+      ],
+      [
+        "Grand Marais harbor",
+        112.24
+      ],
+      [
+        "Grand Portage National Monument",
+        147.42
+      ]
+    ],
+    "location": [
+      -89.685941,
+      47.960935
+    ],
+    "guide": [
+      [
+        "From the lift bridge",
+        "Duluth’s Aerial Lift Bridge stands over the ship canal at the western end of Lake Superior. From here the North Shore road leads toward Two Harbors and Grand Marais."
+      ],
+      [
+        "At Grand Portage",
+        "The finish reaches Grand Portage near the Canadian border while remaining in Minnesota. The name recalls the overland carrying route connecting Lake Superior with waterways farther inland."
+      ]
+    ]
+  },
+  {
+    "id": "driveoregon",
+    "name": "Cape to Cape on the Oregon Coast",
+    "region": "Oregon",
+    "mode": "road",
+    "miles": 184.11,
+    "art": "journeys/landmarks/driveoregon",
+    "closingArt": "journeys/landmarks/driveoregon-finish",
+    "checkpointArt": [
+      "journeys/landmarks/driveoregon",
+      "journeys/landmarks/driveoregon",
+      "journeys/landmarks/driveoregon-finish"
+    ],
+    "intro": "Drive from Cape Arago to Cape Meares parking, with milestones along the way in Florence, Newport bayfront.",
+    "points": [
+      [
+        "Cape Arago",
+        0
+      ],
+      [
+        "Florence",
+        59.34
+      ],
+      [
+        "Newport bayfront",
+        108.95
+      ],
+      [
+        "Cape Meares parking",
+        184.11
+      ]
+    ],
+    "location": [
+      -123.973351,
+      45.485692
+    ],
+    "guide": [
+      [
+        "From Cape Arago",
+        "The starting headland looks out over the Pacific near Coos Bay. Heading north through Florence brings the Siuslaw River crossing and the central Oregon coast into the journey."
+      ],
+      [
+        "The northern headland",
+        "Newport’s bayfront faces a sheltered estuary rather than the open ocean. The final leg returns to the exposed coast and the lighthouse headland at Cape Meares."
+      ]
+    ]
+  },
+  {
+    "id": "drivecoastca",
+    "name": "San Francisco to Monterey Bay",
+    "region": "California",
+    "mode": "road",
+    "miles": 122.72,
+    "art": "journeys/landmarks/drivecoastca",
+    "closingArt": "journeys/landmarks/drivecoastca-finish",
+    "checkpointArt": [
+      "journeys/landmarks/drivecoastca",
+      "journeys/landmarks/drivecoastca",
+      "journeys/landmarks/drivecoastca-finish"
+    ],
+    "intro": "Drive from San Francisco Ferry Building to Monterey Cannery Row, with milestones along the way in Half Moon Bay, Santa Cruz Wharf.",
+    "points": [
+      [
+        "San Francisco Ferry Building",
+        0
+      ],
+      [
+        "Half Moon Bay",
+        30.81
+      ],
+      [
+        "Santa Cruz Wharf",
+        79.29
+      ],
+      [
+        "Monterey Cannery Row",
+        122.72
+      ]
+    ],
+    "location": [
+      -121.9008,
+      36.615775
+    ],
+    "guide": [
+      [
+        "Down the peninsula",
+        "From the San Francisco waterfront the itinerary crosses to Half Moon Bay. South of town the Pacific shoreline replaces the sheltered views of the bay at the start."
+      ],
+      [
+        "Around Monterey Bay",
+        "Santa Cruz Wharf marks the northern side of Monterey Bay. The final leg curves around the bay to Cannery Row, where former sardine canneries line the waterfront."
+      ]
+    ]
+  },
+  {
+    "id": "driveflorida",
+    "name": "St Augustine to Miami Beach",
+    "region": "Florida",
+    "mode": "road",
+    "miles": 339.32,
+    "art": "journeys/landmarks/driveflorida",
+    "closingArt": "journeys/landmarks/driveflorida-finish",
+    "checkpointArt": [
+      "journeys/landmarks/driveflorida",
+      "journeys/landmarks/driveflorida",
+      "journeys/landmarks/driveflorida",
+      "journeys/landmarks/driveflorida-finish"
+    ],
+    "intro": "Drive from Bridge of Lions to Miami Beach Ocean Drive, with milestones along the way in Daytona Beach, Cocoa Beach, Palm Beach.",
+    "points": [
+      [
+        "Bridge of Lions",
+        0
+      ],
+      [
+        "Daytona Beach",
+        53.15
+      ],
+      [
+        "Cocoa Beach",
+        133.2
+      ],
+      [
+        "Palm Beach",
+        265.51
+      ],
+      [
+        "Miami Beach Ocean Drive",
+        339.32
+      ]
+    ],
+    "location": [
+      -80.131254,
+      25.780045
+    ],
+    "guide": [
+      [
+        "Following Florida south",
+        "Leave St Augustine by the Bridge of Lions and head toward Daytona Beach and Cocoa Beach. The checkpoints follow Florida’s Atlantic side across a long sequence of barrier-island communities."
+      ],
+      [
+        "Ocean Drive finish",
+        "Palm Beach marks the last major checkpoint before Miami Beach. The route ends on Ocean Drive, where pastel buildings face the palms and sand of the Atlantic shore."
+      ]
+    ]
+  },
+  {
+    "id": "drivecarolina",
+    "name": "Savannah to the Outer Banks",
+    "region": "Georgia and the Carolinas",
+    "mode": "road",
+    "miles": 506.85,
+    "art": "journeys/landmarks/drivecarolina",
+    "closingArt": "journeys/landmarks/drivecarolina-finish",
+    "checkpointArt": [
+      "journeys/landmarks/drivecarolina",
+      "journeys/landmarks/drivecarolina",
+      "journeys/landmarks/drivecarolina-finish"
+    ],
+    "intro": "Drive from Savannah riverfront to Nags Head oceanfront, with milestones along the way in Charleston waterfront, Wilmington riverfront.",
+    "points": [
+      [
+        "Savannah riverfront",
+        0
+      ],
+      [
+        "Charleston waterfront",
+        107.65
+      ],
+      [
+        "Wilmington riverfront",
+        276.59
+      ],
+      [
+        "Nags Head oceanfront",
+        506.85
+      ]
+    ],
+    "location": [
+      -75.632503,
+      35.952948
+    ],
+    "guide": [
+      [
+        "Three coastal cities",
+        "Savannah, Charleston and Wilmington all face waterways that connected their ports to the Atlantic. The route links their waterfronts before heading toward the North Carolina barrier islands."
+      ],
+      [
+        "Onto the Outer Banks",
+        "Beyond Wilmington the final leg reaches Nags Head. Sand, dunes and the open Atlantic give the journey a distinctly different finish from the riverfront streets of Savannah."
+      ]
+    ]
   }
 ];
 for (const {id, location, ...route} of landmarkJourneys) {
  extraJourneys[id] = {
   ...route, collection: 'Landmarks', roadBook: true, scene: {location},
-  stamp: route.closingArt, checkpointArt: [route.art, route.closingArt]
+  stamp: route.closingArt, checkpointArt: route.checkpointArt || [route.art, route.closingArt]
  };
 }
+
+// Keep earlier routes addressable for existing journeys and earned stamps.
+for (const id of ["ancientcity", "capelights", "coquilledrive", "embarcadero", "gulfshore", "honkytonk", "moonwalk", "morrobay", "natchez", "northshore", "oakcreekdrive", "oldport", "palmsdrive", "parkreturn", "pikeplace", "rainbowrow", "reflectingpool", "riverway", "santafe", "threewaters"]) extraJourneys[id].archived = true;

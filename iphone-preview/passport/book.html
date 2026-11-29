@@ -23,6 +23,10 @@ try{pausedJourneys=JSON.parse(new URLSearchParams(location.search).get('paused')
 // Keep catalog indices for sharing after sorting the book for this reader.
 const catalogOrder=stops.slice();
 if(!sampleBook){
+ for(let i=stops.length-1;i>=0;i--){
+  const stop=stops[i];
+  if(extraJourneys[stop.journey]?.archived && !stopEarned(stop) && !Object.hasOwn(progress,stop.journey))stops.splice(i,1);
+ }
  const rank=s=>stopEarned(s)?(s.finish||s.completed?0:1):2;
  stops.sort((a,b)=>rank(a)-rank(b));
 }

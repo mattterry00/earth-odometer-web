@@ -38,10 +38,11 @@ const byJourneyDistance=([,a],[,b])=>(a.miles??Infinity)-(b.miles??Infinity);
 // Keep the original starter catalog stable as new routes join the atlas.
 const starterJourneyKeys = [
  'vegas', 'freedom', 'centralpark', 'bostoncommon', 'northendwalk', 'landsendwalk',
- 'parkreturn', 'stonyman', 'lanternwalk', 'teapartywalk', 'stripdrive', 'oklahomaroad',
+ 'walkmanhattan', 'stonyman', 'lanternwalk', 'teapartywalk', 'stripdrive', 'oklahomaroad',
  'panhandleroad', 'cadescove', 'skylinedrive', 'artistsdrive', 'redrockdrive',
  'brycedrive', 'archesdrive', 'craterdrive'
 ];
+destinations.parkreturn.starter = true; // Honor the original free route for returning users.
 for (const key of starterJourneyKeys) destinations[key].starter = true;
 const activeRuns = {};
 const bestMiles = {};
@@ -271,7 +272,7 @@ function inPersonJourneyAction(key){
  return atlasButton('in-person-'+key,label,label,'outline wide');
 }
 function inPersonJourneySection(){
- return '<details><summary>In-person journeys</summary>'+Object.keys(destinations).filter(key=>destinations[key].miles>0).map(key=>{
+ return '<details><summary>In-person journeys</summary>'+Object.keys(destinations).filter(key=>destinations[key].miles>0&&!destinations[key].archived).map(key=>{
   const name=destinations[key].name;
   return atlasButton('destination-'+key,'Open '+name,name+'　›','outline wide');
  }).join('')+'</details>';
@@ -368,7 +369,7 @@ function atlasJourneys(){
    (stop?atlasButton('chapter-'+mode,stop.city,placeArt(stop.image,stop.city)+'<span>'+caps('NEXT CHECKPOINT')+'<strong>'+stop.city+'</strong></span>','atlas-card strip'):'')+
    atlasButton('pause-'+mode,'Pause '+d.name,'Pause journey','outline wide');
  }).join('');
- const available=Object.entries(destinations).filter(([key,d])=>d.miles&&activeRuns[modeFor(key)]?.key!==key&&!routeFinished(key)).sort(byJourneyDistance);
+ const available=Object.entries(destinations).filter(([key,d])=>d.miles&&!d.archived&&activeRuns[modeFor(key)]?.key!==key&&!routeFinished(key)).sort(byJourneyDistance);
  const paused=pausedJourneyEntries();
  const pausedSection=paused.length?'<section><h2>Paused journeys ('+paused.length+')</h2>'+paused.map(destinationCard).join('')+'</section>':'';
  return mark()+'<h1>Journeys</h1>'+inPersonJourneySection()+journeyChoices()+pausedSection+current+catalogSection(available,true)+catalogSection(available,false);
@@ -504,7 +505,7 @@ document.addEventListener('click',event=>{
  if(b.dataset.card){share(b.dataset.card);return}
  if(action==='choose-foot'||action==='choose-road'){
   const mode=action.slice(7);
-  const choices=Object.entries(destinations).filter(([key,d])=>d.miles && modeFor(key)===mode && !routeFinished(key) && activeRuns[mode]?.key!==key).sort(byJourneyDistance);
+  const choices=Object.entries(destinations).filter(([key,d])=>d.miles && !d.archived && modeFor(key)===mode && !routeFinished(key) && activeRuns[mode]?.key!==key).sort(byJourneyDistance);
   open(mode==='foot'?'Choose a walking or running journey':'Choose a driving journey',
    '<div class="atlas journey-picker">'+(catalogSection(choices,true)+catalogSection(choices,false) || '<p>You have completed every available journey of this type.</p>')+'</div>');
   return;
