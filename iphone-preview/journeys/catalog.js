@@ -60,9 +60,9 @@ const extraJourneys = {
  }
 };
 // Short alternatives reuse the illustrated landmarks from the full routes.
-extraJourneys.stripdrive={...extraJourneys.vegas, mode:'road',name:'Las Vegas Boulevard Drive',
+extraJourneys.stripdrive={...extraJourneys.vegas, art:'journeys/stripdrive',mapKey:'vegas',mode:'road',name:'Las Vegas Boulevard Drive',
  intro:'Take a virtual evening drive up the Strip. Driving miles carry you from Mandalay Bay past the Bellagio fountains and the Venetian to The STRAT.'};
-extraJourneys.bostoncommon={...extraJourneys.freedom,name:'Boston Common to the Old State House',miles:0.8,
+extraJourneys.bostoncommon={...extraJourneys.freedom,art:'journeys/bostoncommon',mapKey:'freedom',name:'Boston Common to the Old State House',miles:0.8,
  region:'Downtown Boston',intro:'Start on the Common and walk the opening stretch of the virtual Freedom Trail to the Old State House.',
  points:extraJourneys.freedom.points.slice(0,2),checkpointArt:extraJourneys.freedom.checkpointArt.slice(0,1),stamp:extraJourneys.freedom.checkpointArt[0]};
 // Collectible sections use the same virtual mileposts as their parent journey.
@@ -76,7 +76,7 @@ for(const [id,parent,start,end,name,intro] of walkingSections){
  const base=extraJourneys[parent],segment=base.points.slice(start,end+1);
  const points=segment.map(([place,mile,x,y])=>[place,Number((mile-segment[0][1]).toFixed(2)),x,y]);
  const checkpointArt=base.checkpointArt.slice(start,end);
- extraJourneys[id]={...base,name,intro,region:segment[0][0]+' to '+segment.at(-1)[0],
+ extraJourneys[id]={...base,art:'journeys/'+id,mapKey:parent,name,intro,region:segment[0][0]+' to '+segment.at(-1)[0],
   points,checkpointArt,mapOffset:start,miles:points.at(-1)[1],stamp:checkpointArt.at(-1)};
 }
 const roadCities=[
@@ -168,7 +168,7 @@ extraJourneys.skylinedrive = {
   "mode": "road",
   "collection": "National Parks",
   "miles": 105.5,
-  "art": "checkpoints/shenandoah",
+  "art": "journeys/skylinedrive",
   "stamp": "checkpoints/shenandoah",
   "intro": "Follow the Blue Ridge from the park’s northern entrance to its southern end. Earn stamps at the gaps along the way.",
   "note": {
@@ -243,7 +243,7 @@ extraJourneys.teapartywalk = {
   "mode": "foot",
   "collection": "History",
   "miles": 0.25,
-  "art": "journeys/freedom",
+  "art": "journeys/teapartywalk",
   "stamp": "journeys/freedom",
   "intro": "Follow a short virtual downtown walk from the seat of colonial government to the meeting place at the center of the tea protest. The quarter mile is a curated target.",
   "note": {
@@ -447,7 +447,7 @@ extraJourneys.craterdrive = {
 function journeyRouteMap(d,value){
  if(d.roadBook)return '<ol class="route-itinerary">'+d.points.map(([city,mile])=>'<li><span>'+city+'</span><b>'+mile+' mi'+(value>=mile?' ✓':'')+'</b></li>').join('')+'</ol>';
  const maps={vegas:vegasGeoMap,freedom:freedomGeoMap,centralpark:centralParkGeoMap,goldengate:goldenGateGeoMap,appalachian:appalachianGeoMap};
- const key=d.art.split('/').at(-1),map=maps[key];
+ const key=d.mapKey || d.art.split('/').at(-1),map=maps[key];
  const paths=map.legs.slice(d.mapOffset||0,(d.mapOffset||0)+d.points.length-1).map((path,i)=>{
   const start=d.points[i][1],end=d.points[i+1][1];
   const completed=Math.max(0,Math.min(1,(value-start)/(end-start)));

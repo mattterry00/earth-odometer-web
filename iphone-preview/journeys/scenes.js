@@ -253,7 +253,7 @@ const closingIllustrations = {
   northendwalk: 'checkpoints/old-north-church',
   landsendwalk: 'checkpoints/baker-beach',
   parkreturn: 'checkpoints/west-drive',
-  whitemountainswalk: 'checkpoints/white-mountains',
+  whitemountainswalk: 'journeys/closing/whitemountainswalk',
   prairieroad: 'TulsaStamp',
   oklahomaroad: 'OklahomaStamp',
   panhandleroad: 'AlbuquerqueStamp',

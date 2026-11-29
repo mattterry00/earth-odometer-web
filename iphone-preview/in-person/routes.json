@@ -49,7 +49,7 @@
     "title": "Las Vegas Boulevard Drive",
     "place": "Mandalay Bay to The STRAT",
     "walking": false,
-    "art": "journeys/vegas",
+    "art": "journeys/stripdrive",
     "startNote": "Begin at the Start marker and follow the mapped path to the finish. The next GPS check appears as you travel.",
     "source": "OpenStreetMap"
   },
@@ -58,7 +58,7 @@
     "title": "Boston Common to the Old State House",
     "place": "Downtown Boston",
     "walking": true,
-    "art": "journeys/freedom",
+    "art": "journeys/bostoncommon",
     "startNote": "Begin at the Start marker and follow the mapped path to the finish. The next GPS check appears as you travel.",
     "source": "Boston Freedom Trail GIS"
   },
@@ -67,7 +67,7 @@
     "title": "North End to Charlestown",
     "place": "Old State House to Bunker Hill",
     "walking": true,
-    "art": "journeys/freedom",
+    "art": "journeys/northendwalk",
     "startNote": "Begin at the Start marker and follow the mapped path to the finish. The next GPS check appears as you travel.",
     "source": "Boston Freedom Trail GIS"
   },
@@ -76,7 +76,7 @@
     "title": "Lands End to the Golden Gate",
     "place": "Lands End to Golden Gate Bridge",
     "walking": true,
-    "art": "journeys/goldengate",
+    "art": "journeys/landsendwalk",
     "startNote": "Begin at the Start marker and follow the mapped path to the finish. The next GPS check appears as you travel.",
     "source": "OpenStreetMap"
   },
@@ -85,7 +85,7 @@
     "title": "White Mountains to Katahdin",
     "place": "White Mountains to Katahdin",
     "walking": true,
-    "art": "journeys/appalachian",
+    "art": "journeys/whitemountainswalk",
     "startNote": "Begin at the Start marker and follow the mapped path to the finish. The next GPS check appears as you travel.",
     "source": "National Park Service and Appalachian Trail Conservancy"
   },
@@ -148,7 +148,7 @@
     "title": "Skyline Drive",
     "place": "Shenandoah National Park",
     "walking": false,
-    "art": "checkpoints/shenandoah",
+    "art": "journeys/skylinedrive",
     "startNote": "Begin at the Start marker and follow the mapped path to the finish. The next GPS check appears as you travel.",
     "source": "National Park Service, Shenandoah"
   },
@@ -166,7 +166,7 @@
     "title": "Boston Tea Party Meeting Walk",
     "place": "Boston, Massachusetts",
     "walking": true,
-    "art": "journeys/freedom",
+    "art": "journeys/teapartywalk",
     "startNote": "Begin at the Start marker and follow the mapped path to the finish. The next GPS check appears as you travel.",
     "source": "OpenStreetMap"
   },
