@@ -7,3 +7,5 @@ Keep iphone-preview/guide.html identical to Preview/guide.html in the app reposi
 Every journey, including upcoming previews, must have a cover and a visibly different closing illustration. Compare the two scenes side by side for new or changed routes. Use the same pair in the interactive website demo.
 
 Every new playable walking or driving journey requires an ordered, attributed real-world GPS path, matching mode and endpoints, working directions and arrival reminder, and an in-person action below the virtual controls. Verify the route in the iPhone app and website demo. Upcoming concepts need a defined itinerary before they become playable.
+
+For launch, both catalogs contain 50 U.S. walks and 50 U.S. drives. Reserve international routes for a later update. Use the original Central Park, Freedom Trail and Golden Gate covers as visual references. Aim for almost photographic depth and architecture with natural light, subtle brushwork and clearly different opening and closing views.

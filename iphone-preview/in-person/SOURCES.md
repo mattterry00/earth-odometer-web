@@ -59,4 +59,4 @@ The paths below follow public trail and road centerlines published by the Nation
 
 ## Landmark journeys
 
-The ten landmark walks and ten drives use ordered OpenStreetMap paths from the walking and driving profiles at https://routing.openstreetmap.de/. The path files are derived data under ODbL 1.0. Virtual checkpoint mileage follows the distance along each mapped leg.
+The U.S. landmark walks and drives use ordered OpenStreetMap paths from the walking and driving profiles at https://routing.openstreetmap.de/. The path files are derived data under ODbL 1.0. Virtual checkpoint mileage follows the distance along each mapped leg.

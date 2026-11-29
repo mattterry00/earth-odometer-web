@@ -29,8 +29,6 @@ const destinations = {
  ...extraJourneys,
  boston: {name:'Virtual Boston Marathon',region:'Boston, Massachusetts, USA',art:'atlas/boston',thumb:'atlas/harbor',stamp:'atlas/stamp',map:'atlas/boston-map',miles:26.2,start:26.2,chapter:'Massachusetts State House',chapterArt:'atlas/chapter'},
  route66: {name:'Route 66',region:'Chicago to Santa Monica',art:'atlas/desert',thumb:'atlas/desert',stamp:'checkpoints/santa-monica',map:'RouteMap',miles:2448,start:842,chapter:'Oklahoma City',chapterArt:'OklahomaStamp'},
- europe: {name:'Across Europe',region:'River cities and skylines · Featuring Paris',spotlight:'Paris, France',intro:'Follow Europe’s river cities through the landmarks on their banks. In the Paris preview, look for the iron lattice of the Eiffel Tower above the Seine.',art:'EuropeArtwork',stamp:'EuropeArtwork',chapter:'European cityscapes'},
- world: {name:'World Cruiser',region:'Landscapes across continents · Featuring Japan',spotlight:'Mount Fuji, Japan',intro:'Explore how people have pictured the places they travel to. This preview takes you to Japan, where one mountain appears again and again in pilgrimage routes and artists’ prints.',art:'WorldArtwork',stamp:'WorldArtwork',chapter:'Around the globe'}
 };
 const placeArt=(file,alt='',cls='')=>`<img class="${cls}" src="assets/${file}.jpg" alt="${alt}">`;
 const modes = ['foot','road'];
@@ -82,7 +80,7 @@ function applyDeviceMiles(mode,tokens,applied,totals){
  let changed=false;
  for(const [key,token] of Object.entries(tokens)){
   const credited=applied[token]||0, miles=totals[token]||0;
-  if(miles<=credited)continue;
+  if(miles<=credited || !destinations[key]?.miles)continue;
   const delta=miles-credited;
   if(activeRuns[mode]?.key===key)activeRuns[mode].initialMiles+=delta;
   else if(Object.hasOwn(pausedRuns,key)){
@@ -175,7 +173,9 @@ function restoreJourneyState(storageKey=journeyStorageKey){
   Object.assign(bestMiles,state.bestMiles);Object.assign(pausedRuns,state.pausedRuns);
   for(const mode of modes){
    const run=state.activeRuns?.[mode];
-   if(run&&destinations[run.key]?.miles&&modeFor(run.key)===mode)activeRuns[mode]=run;
+   if(run && !destinations[run.key] && run.key){
+    pausedRuns[run.key]=Math.max(bestMiles[run.key]||0,run.initialMiles||0);
+   }else if(run&&destinations[run.key]?.miles&&modeFor(run.key)===mode)activeRuns[mode]=run;
   }
   const old=state.activeRun;
   if(state.version===1&&old&&destinations[old.key]?.miles){
@@ -185,7 +185,7 @@ function restoreJourneyState(storageKey=journeyStorageKey){
   for(const key of Object.keys(pausedRuns))if(routeFinished(key))delete pausedRuns[key];
   for(const mode of modes)if(routeFinished(activeRuns[mode]?.key))delete activeRuns[mode];
   dismissedPausedNotice=state.dismissedPausedNotice||'';
-  lastCompletion=state.lastCompletion||null;
+  lastCompletion=destinations[state.lastCompletion?.key]?.miles?state.lastCompletion:null;
   pendingFinishes=(state.pendingFinishes||[]).filter(f=>routeFinished(f.key));
   if(updateJourneyProgress())saveJourneyState();
  }catch{journeyStorageAvailable=false;}
@@ -390,15 +390,18 @@ function personalJourneyMap(){
   const scene=sceneFor(key);
   if(!scene || !destinations[key]?.miles)continue;
   const [lon,lat]=scene.location;
-  const x=(lon+126)*10, y=(51-lat)*12;
+  const hawaii=lon < -150 && lat < 25;
+  const x=hawaii ? 42+(lon+156)*12 : (lon+126)*10;
+  const y=hawaii ? 292-(lat-21)*12 : (51-lat)*12;
   let place=places.find(p=>Math.hypot(p.x-x,p.y-y)<12);
   if(!place){place={x,y,keys:[]};places.push(place);}
   place.keys.push(key);
  }
  if(!places.length)return '<p class="journey-sequence">Start a journey to add its location to your map.</p>';
+ const inset=places.some(place=>place.keys.includes('mauidrive')) ? '<rect x="12" y="266" width="90" height="58" rx="5" fill="#edf4f1" stroke="#70958f"/><text x="55" y="318" text-anchor="middle" font-size="11">Hawaiʻi</text>' : '';
  const pins=places.map((place,i)=>`<g transform="translate(${place.x} ${place.y})"><circle r="10" fill="#235450" stroke="white" stroke-width="2"/><text y="3.5" text-anchor="middle" fill="white" font-size="11">${i+1}</text></g>`).join('');
  const legend=places.flatMap((place,i)=>place.keys.map(key=>atlasButton('destination-'+key,destinations[key].name+' map pin','<b>'+String(i+1)+'</b>　'+destinations[key].name,'outline'))).join('');
- return '<svg viewBox="0 0 610 330" class="personal-journey-map" role="img" aria-label="Locations of your virtual journeys"><image href="assets/journey-map.svg" width="610" height="330"/>'+pins+'</svg><div class="journey-map-legend">'+legend+'</div>';
+ return '<svg viewBox="0 0 610 330" class="personal-journey-map" role="img" aria-label="Locations of your virtual journeys"><image href="assets/journey-map.svg" width="610" height="330"/>'+inset+pins+'</svg><div class="journey-map-legend">'+legend+'</div>';
 }
 function atlasPassport(){
  const map=passportMode==='map';
