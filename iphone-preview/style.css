@@ -154,3 +154,6 @@ button.account-chevron {
 .passport-map-controls button{min-height:44px;min-width:44px}
 .passport-map-controls button:disabled{opacity:.45}
 .passport-map summary{cursor:pointer;padding:8px 0}
+
+.journey-group-controls{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px}
+.journey-group-controls button{min-height:44px}

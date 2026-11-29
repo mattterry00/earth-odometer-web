@@ -307,7 +307,7 @@ extraJourneys.redrockdrive = {
   "name": "Red Rock Canyon Scenic Drive",
   "region": "Red Rock Canyon, Nevada",
   "mode": "road",
-  "collection": "Other journeys",
+  "collection": "American Classics",
   "miles": 13,
   "art": "journeys/redrockdrive",
   "stamp": "journeys/redrockdrive",
