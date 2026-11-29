@@ -56,3 +56,7 @@ The paths below follow public trail and road centerlines published by the Nation
 | Chisos Basin Road | Big Bend National Park | [Park information](https://www.nps.gov/places/window-view-trail.htm) | [Line data](https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Roads/FeatureServer/0/query?objectIds=5131&outSR=4326&returnGeometry=true&f=geojson) |
 | Hurricane Ridge Road | Olympic National Park | [Park information](https://www.nps.gov/places/000/hurricane-ridge-road.htm) | [Line data](https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Roads/FeatureServer/0/query?objectIds=24231,24299,24410,24632,25182,25878,26298,26312,26332,26402,26521,26615,26647,27023,27387,27620,28242,28406,28750,29096,29363,29606,30099,30242&outSR=4326&returnGeometry=true&f=geojson) |
 | Sunrise Road | Mount Rainier National Park | [Park information](https://www.nps.gov/places/emmons-vista-trailhead.htm) | [Line data](https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Roads/FeatureServer/0/query?objectIds=29369&outSR=4326&returnGeometry=true&f=geojson) |
+
+## Landmark journeys
+
+The ten landmark walks and ten drives use ordered OpenStreetMap paths from the walking and driving profiles at https://routing.openstreetmap.de/. The path files are derived data under ODbL 1.0. Virtual checkpoint mileage follows the distance along each mapped leg.

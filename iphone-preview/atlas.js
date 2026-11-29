@@ -353,7 +353,7 @@ function catalogSection(entries, starter){
  const cards=list=>list.map(([key,route])=>'<div data-catalog-mode="'+modeFor(key)+'">'+destinationCard([key,route])+'</div>').join('');
  const title=starter?'Free journeys':'Premium journeys';
  if(starter)return '<section><h2>'+title+'</h2>'+cards(available)+'</section>';
- const groups=['National Parks','History','Other journeys'].map(name=>{
+ const groups=['Landmarks','National Parks','History','Other journeys'].map(name=>{
   const group=available.filter(([key,route])=>journeyCollection(key,route)===name);
   return group.length?'<h3>'+name+'</h3>'+cards(group):'';
  }).join('');

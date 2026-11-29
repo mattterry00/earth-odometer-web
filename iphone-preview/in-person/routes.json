@@ -641,5 +641,185 @@
     "startNote": "Begin at State Route 410 junction. Follow the mapped route to Sunrise parking. Check park conditions before you set out.",
     "source": "National Park Service",
     "parkURL": "https://www.nps.gov/mora/index.htm"
+  },
+  {
+    "id": "brooklyn",
+    "title": "Brooklyn Bridge Promenade",
+    "place": "New York City",
+    "walking": true,
+    "art": "journeys/landmarks/brooklyn",
+    "startNote": "Begin at Manhattan promenade entrance and follow the mapped walk via Brooklyn Bridge towers to Tillary Street exit.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "sanantonio",
+    "title": "San Antonio River Walk",
+    "place": "San Antonio, Texas",
+    "walking": true,
+    "art": "journeys/landmarks/sanantonio",
+    "startNote": "Begin at Arneson River Theatre and follow the mapped walk via River Bend to Commerce Street river landing.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "chicagoriver",
+    "title": "Chicago Riverwalk",
+    "place": "Chicago, Illinois",
+    "walking": true,
+    "art": "journeys/landmarks/chicagoriver",
+    "startNote": "Begin at Lake Street bridge and follow the mapped walk via LaSalle Street bridge to DuSable Bridge.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "royalmile",
+    "title": "Edinburgh Royal Mile",
+    "place": "Edinburgh, Scotland",
+    "walking": true,
+    "art": "journeys/landmarks/royalmile",
+    "startNote": "Begin at Castle Esplanade and follow the mapped walk via St Giles’ Cathedral to Holyrood Palace gates.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "seine",
+    "title": "Along the Seine to Notre-Dame",
+    "place": "Paris, France",
+    "walking": true,
+    "art": "journeys/landmarks/seine",
+    "startNote": "Begin at Pont des Arts and follow the mapped walk via Pont Neuf to Notre-Dame forecourt.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "charlesbridge",
+    "title": "Charles Bridge to Kampa",
+    "place": "Prague, Czechia",
+    "walking": true,
+    "art": "journeys/landmarks/charlesbridge",
+    "startNote": "Begin at Old Town Bridge Tower and follow the mapped walk via Lesser Town bridge towers to Kampa riverfront.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "venice",
+    "title": "Rialto to Piazza San Marco",
+    "place": "Venice, Italy",
+    "walking": true,
+    "art": "journeys/landmarks/venice",
+    "startNote": "Begin at Rialto Bridge and follow the mapped walk via Campo San Salvador to Piazza San Marco.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "oldcity",
+    "title": "Philadelphia Old City Walk",
+    "place": "Philadelphia, Pennsylvania",
+    "walking": true,
+    "art": "journeys/landmarks/oldcity",
+    "startNote": "Begin at Independence Hall and follow the mapped walk via Christ Church to Elfreth’s Alley.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "lisbon",
+    "title": "Lisbon’s Tagus Waterfront",
+    "place": "Lisbon, Portugal",
+    "walking": true,
+    "art": "journeys/landmarks/lisbon",
+    "startNote": "Begin at Praça do Comércio and follow the mapped walk via Ribeira das Naus to Cais do Sodré.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "canalring",
+    "title": "Amsterdam Canal Ring Walk",
+    "place": "Amsterdam, Netherlands",
+    "walking": true,
+    "art": "journeys/landmarks/canalring",
+    "startNote": "Begin at Westerkerk and follow the mapped walk via Leidsegracht to Seven Bridges viewpoint.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "floridakeys",
+    "title": "Across the Seven Mile Bridge",
+    "place": "Florida Keys",
+    "walking": false,
+    "art": "journeys/landmarks/floridakeys",
+    "startNote": "Begin at Marathon approach and follow the mapped drive via Seven Mile Bridge to Little Duck Key.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "morrobay",
+    "title": "Morro Bay to Cayucos",
+    "place": "California coast",
+    "walking": false,
+    "art": "journeys/landmarks/morrobay",
+    "startNote": "Begin at Morro Rock waterfront and follow the mapped drive via Highway 1 at Toro Creek to Cayucos Pier approach.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "columbiagorge",
+    "title": "Historic Columbia River Highway",
+    "place": "Oregon",
+    "walking": false,
+    "art": "journeys/landmarks/columbiagorge",
+    "startNote": "Begin at Vista House and follow the mapped drive via Latourell Falls to Bridal Veil Falls approach.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "monterey",
+    "title": "Monterey’s Ocean View Boulevard",
+    "place": "Monterey Peninsula, California",
+    "walking": false,
+    "art": "journeys/landmarks/monterey",
+    "startNote": "Begin at Cannery Row and follow the mapped drive via Lovers Point to Asilomar State Beach.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "tahoe",
+    "title": "Lake Tahoe’s East Shore",
+    "place": "Nevada",
+    "walking": false,
+    "art": "journeys/landmarks/tahoe",
+    "startNote": "Begin at Incline Village and follow the mapped drive via Sand Harbor approach to Cave Rock.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "highlands",
+    "title": "Inverness to Fort Augustus",
+    "place": "Scottish Highlands",
+    "walking": false,
+    "art": "journeys/landmarks/highlands",
+    "startNote": "Begin at Inverness Castle district and follow the mapped drive via Drumnadrochit to Fort Augustus canal.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "romanticroad",
+    "title": "Rothenburg to Dinkelsbühl",
+    "place": "Bavaria, Germany",
+    "walking": false,
+    "art": "journeys/landmarks/romanticroad",
+    "startNote": "Begin at Rothenburg city gates and follow the mapped drive via Feuchtwangen to Dinkelsbühl town gates.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "amalfi",
+    "title": "Amalfi Coast Road",
+    "place": "Campania, Italy",
+    "walking": false,
+    "art": "journeys/landmarks/amalfi",
+    "startNote": "Begin at Positano’s upper road and follow the mapped drive via Praiano to Amalfi waterfront.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "rhine",
+    "title": "Bacharach to Boppard",
+    "place": "Middle Rhine, Germany",
+    "walking": false,
+    "art": "journeys/landmarks/rhine",
+    "startNote": "Begin at Bacharach riverfront and follow the mapped drive via Sankt Goar to Boppard waterfront.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "natchez",
+    "title": "Natchez Bluff and Under-the-Hill",
+    "place": "Natchez, Mississippi",
+    "walking": false,
+    "art": "journeys/landmarks/natchez",
+    "startNote": "Begin at Rosalie Mansion district and follow the mapped drive via Bluff Park to Silver Street riverfront.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
   }
 ]

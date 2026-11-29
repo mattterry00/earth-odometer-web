@@ -1,7 +1,5 @@
 // Keep the lettering inside the oval even when a checkpoint has a long name.
-let impressionNumber = 0;
 function passportImprint(city, artwork, legend = 'VIRTUAL JOURNEY') {
- const id = 'imprint-' + (++impressionNumber);
  const ink = '#185654';
  const escape = value => String(value).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
  const measure = document.createElement('canvas').getContext('2d');
@@ -27,11 +25,15 @@ function passportImprint(city, artwork, legend = 'VIRTUAL JOURNEY') {
  const frame = wide
   ? '<rect x="7" y="8" width="226" height="180" rx="15" stroke-width="3"/><rect x="13" y="14" width="214" height="168" rx="11" stroke-width="1.3" stroke-dasharray="2 3"/>'
   : '<ellipse cx="120" cy="98" rx="113" ry="90" stroke-width="3.2"/><ellipse cx="120" cy="98" rx="108" ry="85" stroke-width="1.4"/><ellipse cx="120" cy="98" rx="103" ry="80" stroke-dasharray="1 4" stroke-width="1.3"/>';
- return `<svg viewBox="0 0 240 196" role="img" aria-label="${escape(city)} illustrated passport stamp" style="display:block;width:100%;transform:rotate(-4deg)" xmlns="http://www.w3.org/2000/svg">
- <defs><clipPath id="${id}-window">${aperture}</clipPath></defs>
+ // A regular HTML image also loads local artwork in the bundled iPhone view.
+ const photoStyle = wide
+  ? 'left:17.92%;top:25%;width:64.16%;height:33.67%;border-radius:50%'
+  : 'left:18.75%;top:26.02%;width:62.5%;height:32.65%;border-radius:8% / 18.75%';
+ return `<span style="position:relative;display:block;transform:rotate(-4deg)" role="img" aria-label="${escape(city)} illustrated passport stamp">
+ <img alt="" src="${escape(artwork)}" style="position:absolute;display:block;object-fit:cover;${photoStyle}">
+ <svg viewBox="0 0 240 196" aria-hidden="true" style="position:relative;display:block;width:100%;height:auto" xmlns="http://www.w3.org/2000/svg">
  <g fill="none" stroke="${ink}">${frame}</g>
  <g fill="${ink}" text-anchor="middle"><text x="120" y="43" font-family="Georgia,serif" font-weight="bold" font-size="11" textLength="102" lengthAdjust="spacingAndGlyphs">EARTH ODOMETER</text></g>
- <image href="${escape(artwork)}" x="43" y="49" width="154" height="66" preserveAspectRatio="xMidYMid slice" clip-path="url(#${id}-window)"/>
  <g fill="none" stroke="${ink}" stroke-width="1.4">${aperture}</g>
- <g fill="${ink}" text-anchor="middle">${labels}<text x="120" y="${wide?171:165}" font-family="sans-serif" font-size="8" letter-spacing="0.6">${escape(legend)}</text></g></svg>`;
+ <g fill="${ink}" text-anchor="middle">${labels}<text x="120" y="${wide?171:165}" font-family="sans-serif" font-size="8" letter-spacing="0.6">${escape(legend)}</text></g></svg></span>`;
 }
