@@ -222,11 +222,13 @@ function selectionControl(key){
  return saved+atlasButton(action+key,(paused?'Resume ':'Start ')+d.name,label,'pill wide');
 }
 function destinationCard([key,d]){
- const locked=!!d.miles&&!canTravel(key)&&!routeFinished(key);
+ const completed=routeFinished(key);
+ const locked=!!d.miles&&!canTravel(key)&&!completed;
  const access=d.starter?'Free':locked?'🔒 Premium':'Premium';
- const progress=routeFinished(key)?'Completed · ':activeRuns[modeFor(key)]?.key===key?'Active · ':Object.hasOwn(pausedRuns,key)?'Paused · '+pausedRuns[key].toLocaleString()+' / ':'';
- return atlasButton('destination-'+key,'Explore '+d.name+(locked?', locked Premium journey':''),placeArt(d.thumb||d.art,d.name)+'<span><strong>'+d.name+'</strong><small>'+d.region+'</small><small>'+(d.miles?progress+d.miles.toLocaleString()+' mi · '+modeLabel[modeFor(key)]+' · '+access:'Upcoming journey')+'</small></span>›','atlas-card strip'+(locked?' journey-locked':''));
-
+ const progress=activeRuns[modeFor(key)]?.key===key?'Active · ':Object.hasOwn(pausedRuns,key)?'Paused · '+pausedRuns[key].toLocaleString()+' / ':'';
+ const stamp=completed?'<b class="journey-completed-stamp"><i aria-hidden="true">✓</i> Completed</b>':'';
+ const label='Explore '+d.name+(completed?', completed':locked?', locked Premium journey':'');
+ return atlasButton('destination-'+key,label,placeArt(d.thumb||d.art,d.name)+'<span><strong>'+d.name+'</strong>'+stamp+'<small>'+d.region+'</small><small>'+(d.miles?progress+d.miles.toLocaleString()+' mi · '+modeLabel[modeFor(key)]+' · '+access:'Upcoming journey')+'</small></span>›','atlas-card strip'+(locked?' journey-locked':''));
 }
 function journeyPoster(d){
  return '<div class="journey-poster">'+placeArt(d.art,d.name+' illustrated journey')+
