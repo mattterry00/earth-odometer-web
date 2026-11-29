@@ -271,7 +271,7 @@ async function previewInPersonRoute(key){
 function inPersonJourneyAction(key){
  if(!destinations[key]?.miles)return '';
  const label=modeFor(key)==='road'?'Drive this route in person':'Walk this route in person';
- return atlasButton('in-person-'+key,label,label,'outline wide');
+ return atlasButton('in-person-'+key,label,label,'pill wide');
 }
 function journeyGroup(id, label, count, content, expanded=false){
  return '<details class="journey-group" data-journey-group="'+id+'"'+(expanded?' open':'')+'><summary>'+label+' <span class="group-count">('+count+')</span></summary>'+content+'</details>';
@@ -383,8 +383,10 @@ function atlasJourneys(){
  return mark()+'<h1>Journeys</h1>'+inPersonJourneySection()+journeyChoices()+pausedSection+current+catalogSection(available,true)+catalogSection(available,false);
 }
 function completedJourneyRecords(){
- return Object.keys(bestMiles).map(key=>[key,destinations[key]]).filter(([key,d])=>d?.miles&&bestMiles[key]>=d.miles).map(([key,d])=>
+ const records=Object.keys(bestMiles).map(key=>[key,destinations[key]]).filter(([key,d])=>d?.miles&&bestMiles[key]>=d.miles);
+ const cards=records.map(([key,d])=>
  atlasButton('completed-'+key,'View completed '+d.name,'<div class="summary-imprint">'+passportImprint(d.name,'assets/'+d.stamp+'.jpg','JOURNEY FINISH')+'</div><span><strong>'+d.name+'</strong><small class="chip">✓　Journey completed</small><small>'+d.miles.toLocaleString()+' virtual miles</small></span>','atlas-card stamp-record')).join('');
+ return records.length?journeyGroup('passport-completed','Completed journeys',records.length,cards):'';
 }
 function completedJourneyDetail(key){
  const d=destinations[key];
@@ -402,15 +404,13 @@ function personalJourneyMap(){
   const hawaii=lon < -150 && lat < 25;
   const x=hawaii ? 42+(lon+156)*12 : (lon+126)*10;
   const y=hawaii ? 292-(lat-21)*12 : (51-lat)*12;
-  let place=places.find(p=>Math.hypot(p.x-x,p.y-y)<12);
-  if(!place){place={x,y,keys:[]};places.push(place);}
-  place.keys.push(key);
+  places.push({key,x,y,hawaii});
  }
  if(!places.length)return '<p class="journey-sequence">Start a journey to add its location to your map.</p>';
- const inset=places.some(place=>place.keys.includes('mauidrive')) ? '<rect x="12" y="266" width="90" height="58" rx="5" fill="#edf4f1" stroke="#70958f"/><text x="55" y="318" text-anchor="middle" font-size="11">Hawaiʻi</text>' : '';
- const pins=places.map((place,i)=>`<g transform="translate(${place.x} ${place.y})"><circle r="10" fill="#235450" stroke="white" stroke-width="2"/><text y="3.5" text-anchor="middle" fill="white" font-size="11">${i+1}</text></g>`).join('');
- const legend=places.flatMap((place,i)=>place.keys.map(key=>atlasButton('destination-'+key,destinations[key].name+' map pin','<b>'+String(i+1)+'</b>　'+destinations[key].name,'outline'))).join('');
- return '<svg viewBox="0 0 610 330" class="personal-journey-map" role="img" aria-label="Locations of your virtual journeys"><image href="assets/journey-map.svg" width="610" height="330"/>'+inset+pins+'</svg><div class="journey-map-legend">'+legend+'</div>';
+ const inset=places.some(p=>p.hawaii)?'<rect x="12" y="266" width="90" height="58" rx="5" fill="#edf4f1" stroke="#70958f"/><text x="55" y="318" text-anchor="middle" font-size="11">Hawaiʻi</text>':'';
+ const links=places.map(({key,x,y})=>`<button class="outline" data-map-key="${key}" data-x="${x}" data-y="${y}" data-atlas="destination-${key}">${destinations[key].name}</button>`).join('');
+ return '<section class="passport-map"><div class="passport-map-frame" role="group" aria-label="Locations of your virtual journeys"><svg viewBox="0 0 610 330" aria-hidden="true"><image href="assets/journey-map.svg" width="610" height="330"/>'+inset+'</svg><div class="passport-pins"></div></div><div class="passport-map-controls"><button class="outline" data-map-scale="0.5" aria-label="Zoom out">−</button><button class="outline" data-map-scale="2" aria-label="Zoom in">+</button><button class="outline" data-map-scale="0">Reset map</button></div><details><summary>Journeys on the map ('+places.length+')</summary><div class="journey-map-legend">'+links+'</div></details></section>';
+
 }
 function atlasPassport(){
  const map=passportMode==='map';
@@ -503,10 +503,9 @@ function render(){
  const journeyMarkup = tab === 'Journeys' ? atlasJourneys() : null;
  const refreshingJourneys = journeyMarkup !== null && lastJourneyMarkup !== null;
  if (refreshingJourneys && journeyMarkup === lastJourneyMarkup && preferences.units === lastJourneyUnits) return;
- const scrollOffset = refreshingJourneys ? main.scrollTop : 0;
- if (lastJourneyMarkup !== null) {
-  for (const group of main.querySelectorAll('[data-journey-group]')) journeyGroupState.set(group.dataset.journeyGroup,group.open);
- }
+ const refreshingPassport = tab === 'Passport' && main.classList.contains('passport');
+ const scrollOffset = refreshingJourneys || refreshingPassport ? main.scrollTop : 0;
+ for (const group of main.querySelectorAll('[data-journey-group]')) journeyGroupState.set(group.dataset.journeyGroup,group.open);
  lastJourneyMarkup = journeyMarkup;
  lastJourneyUnits = preferences.units;
  const legacy=tab==='Profile'||tab==='History';
@@ -518,6 +517,7 @@ function render(){
  for (const group of main.querySelectorAll('[data-journey-group]')) {
   if (journeyGroupState.has(group.dataset.journeyGroup)) group.open=journeyGroupState.get(group.dataset.journeyGroup);
  }
+ bindPassportMap();
  localizeDistances(main);
  main.scrollTop = scrollOffset;
  const tracking=document.querySelector('#tracking-demo');if(tracking)tracking.value=preferences.trackingDemo;bindMedalSwing();
