@@ -27,15 +27,10 @@ const landmarkJourneys = [
       40.695722
     ],
     "guide": [
-      [
-        "A crossing above the traffic",
-        "When the bridge opened in 1883, the East River still separated two independent cities. Walk between the stone towers and look along the diagonal stays toward Brooklyn, which joined New York City in 1898."
-      ],
-      [
-        "Reading the cables",
-        "The thick main cables dip between the towers. The slender vertical suspenders hang from them to carry the deck. The raised promenade lets you see both systems from the middle of the bridge."
-      ]
-    ]
+    ["A crossing above the traffic", "When the bridge opened in 1883, the East River still separated two independent cities. Walk between the stone towers and look along the diagonal stays toward Brooklyn, which joined New York City in 1898."],
+    ["Why the towers are so tall", "Stand the shape of a cable in your imagination against the Manhattan skyline. Its lowest point is out over the water, and its ends rise to the towers before descending toward anchorages on land. A footstep on the deck adds weight to a system that reaches all the way back to shore. The stone arches frame a view, but they also carry a load."],
+    ["Reading the cables", "The thick main cables dip between the towers. The slender vertical suspenders hang from them to carry the deck. The raised promenade lets you see both systems from the middle of the bridge."]
+  ]
   },
   {
     "id": "sanantonio",
@@ -65,15 +60,10 @@ const landmarkJourneys = [
       29.423987
     ],
     "guide": [
-      [
-        "A theater split by a river",
-        "At the Arneson River Theatre the audience sits on grassy steps and the performers occupy the opposite bank. The water between them doubles as a very unusual orchestra pit."
-      ],
-      [
-        "Below street level",
-        "Stairs bring the bustle of downtown within earshot, then drop you back beside cypress trunks and low bridges. This winding bend survived plans to straighten the river after a devastating flood."
-      ]
-    ]
+    ["A theater split by a river", "At the Arneson River Theatre the audience sits on grassy steps and the performers occupy the opposite bank. The water between them doubles as a very unusual orchestra pit."],
+    ["A city built on two levels", "Follow the underside of a street bridge with your eye, then look for a staircase climbing beside it. A person crossing downtown above can pass right over someone traveling along the river below. At the theater the water even separates the stage from the seats. A very short walk reveals three uses for the same bend: a channel, a walkway and a performance space."],
+    ["Below street level", "Stairs bring the bustle of downtown within earshot, then drop you back beside cypress trunks and low bridges. This winding bend survived plans to straighten the river after a devastating flood."]
+  ]
   },
   {
     "id": "chicagoriver",
@@ -103,15 +93,10 @@ const landmarkJourneys = [
       41.888375
     ],
     "guide": [
-      [
-        "The city beneath the streets",
-        "Chicago’s river was a working freight corridor before the downtown banks became a continuous public walk. From below Wacker Drive you can still see the layers of roads that serve the buildings above."
-      ],
-      [
-        "Bridges that open",
-        "Look for the little houses at the ends of the bridges. They sheltered the operators who raised the steel leaves to let vessels pass between Lake Michigan and the river."
-      ]
-    ]
+    ["The city beneath the streets", "Chicago’s river was a working freight corridor before the downtown banks became a continuous public walk. From below Wacker Drive you can still see the layers of roads that serve the buildings above."],
+    ["A bridge needs space to swing", "At the end of a bridge, look for the heavy structure beside the riverbank. A bascule bridge works like a balanced lever. A counterweight helps the roadway leaf rotate upward, opening a passage for vessels. On the Riverwalk you stand close to the pivot, an altogether different view of the crossing from the one a pedestrian gets on the deck."],
+    ["Bridges that open", "Look for the little houses at the ends of the bridges. They sheltered the operators who raised the steel leaves to let vessels pass between Lake Michigan and the river."]
+  ]
   },
   {
     "id": "oldcity",
@@ -141,15 +126,10 @@ const landmarkJourneys = [
       39.952748
     ],
     "guide": [
-      [
-        "A city argues for independence",
-        "The Pennsylvania State House became known as Independence Hall after delegates met here to debate the country’s future. From its broad brick façade, the walk heads toward the smaller scale of the riverfront streets."
-      ],
-      [
-        "An alley of working homes",
-        "On Elfreth’s Alley, narrow lots and street-facing doors preserve the feel of a neighborhood built for tradespeople. The houses are still homes, and their steps put everyday life close to the pavement."
-      ]
-    ]
+    ["A city argues for independence", "The Pennsylvania State House became known as Independence Hall after delegates met here to debate the country’s future. From its broad brick façade, the walk heads toward the smaller scale of the riverfront streets."],
+    ["What the scale of an alley tells you", "On Elfreth’s Alley, compare the width of a front door with the width of its whole house. Rooms, workspaces and neighbors fit remarkably close together. It is a useful change of scale after the civic buildings of Independence Square. The people who made, repaired and sold things in houses like these occupied a different kind of Philadelphia landmark."],
+    ["An alley of working homes", "On Elfreth’s Alley, narrow lots and street-facing doors preserve the feel of a neighborhood built for tradespeople. The houses are still homes, and their steps put everyday life close to the pavement."]
+  ]
   },
   {
     "id": "floridakeys",
@@ -179,15 +159,10 @@ const landmarkJourneys = [
       24.679801
     ],
     "guide": [
-      [
-        "A railway across the water",
-        "The original Seven Mile Bridge carried trains on the Overseas Railroad. Near Pigeon Key you can see how little dry ground was available for the workers who built this crossing."
-      ],
-      [
-        "Two generations of bridges",
-        "Today’s highway runs alongside portions of the older structure. Watch the two lines separate across open water on the way from the Marathon side toward Little Duck Key."
-      ]
-    ]
+    ["A railway across the water", "The original Seven Mile Bridge carried trains on the Overseas Railroad. Near Pigeon Key you can see how little dry ground was available for the workers who built this crossing."],
+    ["Reading the gap between the bridges", "Look sideways and the parallel spans seem surprisingly close. Now look along them and notice how often supports must repeat before reaching land. For the railway builders, every one of those supports meant carrying materials and people into open water. The older bridge makes the scale of that undertaking legible in a way a mileage sign never could."],
+    ["Two generations of bridges", "Today’s highway runs alongside portions of the older structure. Watch the two lines separate across open water on the way from the Marathon side toward Little Duck Key."]
+  ]
   },
   {
     "id": "morrobay",
@@ -255,15 +230,10 @@ const landmarkJourneys = [
       45.555189
     ],
     "guide": [
-      [
-        "A road built for the view",
-        "Vista House stands high above the Columbia River at Crown Point. The historic highway was designed to bring early motorists to perspectives like this while negotiating the steep walls of the gorge."
-      ],
-      [
-        "Into the waterfall country",
-        "West of Bridal Veil the highway winds between forested slopes and basalt cliffs. Near Latourell Creek the landscape that looked broad and distant from Crown Point closes in around the road."
-      ]
-    ]
+    ["A road built for the view", "Vista House stands high above the Columbia River at Crown Point. The historic highway was designed to bring early motorists to perspectives like this while negotiating the steep walls of the gorge."],
+    ["Why the falls face the highway", "Small streams descend from the high ground beside the gorge and suddenly meet a much deeper river valley. Where a lip of resistant rock survives, the stream drops away from it in a waterfall. Notice how the highway can link several falls without climbing to their sources. It follows the low side of the same dramatic change in elevation."],
+    ["Into the waterfall country", "West of Bridal Veil the highway winds between forested slopes and basalt cliffs. Near Latourell Creek the landscape that looked broad and distant from Crown Point closes in around the road."]
+  ]
   },
   {
     "id": "monterey",
@@ -293,15 +263,10 @@ const landmarkJourneys = [
       36.620065
     ],
     "guide": [
-      [
-        "The working bay",
-        "Cannery Row once packed sardines landed by Monterey’s fishing fleet. The old industrial buildings hug the shoreline because the water connected the boats, the canneries and their markets."
-      ],
-      [
-        "The edge of the peninsula",
-        "Beyond Lovers Point the waterfront grows more exposed. The road rounds the peninsula toward Asilomar, trading the shelter of Monterey Bay for rock shelves and the open Pacific."
-      ]
-    ]
+    ["The working bay", "Cannery Row once packed sardines landed by Monterey’s fishing fleet. The old industrial buildings hug the shoreline because the water connected the boats, the canneries and their markets."],
+    ["Where the shore turns a corner", "Trace the waterline around the tip of the peninsula. On the more sheltered bay side, wharves and cannery buildings could sit close to the water they depended on. Farther around, rock shelves take the full force of Pacific swell. A modest change in direction goes a long way toward explaining why people built such different things along neighboring stretches of shore."],
+    ["The edge of the peninsula", "Beyond Lovers Point the waterfront grows more exposed. The road rounds the peninsula toward Asilomar, trading the shelter of Monterey Bay for rock shelves and the open Pacific."]
+  ]
   },
   {
     "id": "tahoe",
@@ -331,15 +296,10 @@ const landmarkJourneys = [
       39.043749
     ],
     "guide": [
-      [
-        "The basin and the shore",
-        "Lake Tahoe lies high in the Sierra Nevada, ringed by mountain ridges. On the Nevada shore the highway alternates between wooded slopes and openings above the clear water."
-      ],
-      [
-        "Rock on the east shore",
-        "Sand Harbor is known for pale granite boulders along the water. Farther south, the road meets the much darker volcanic formation at Cave Rock, a place of significance to the Washoe people."
-      ]
-    ]
+    ["The basin and the shore", "Lake Tahoe lies high in the Sierra Nevada, ringed by mountain ridges. On the Nevada shore the highway alternates between wooded slopes and openings above the clear water."],
+    ["What makes the shallows look turquoise", "Beside the east shore, pale boulders remain visible through shallow water. Light returning from the bottom gives the water a much lighter appearance than the deep blue farther offshore. Pick a rock whose outline fades as it slopes down into the lake. That one edge shows why a single stretch of Tahoe can look like several different colors."],
+    ["Rock on the east shore", "Sand Harbor is known for pale granite boulders along the water. Farther south, the road meets the much darker volcanic formation at Cave Rock, a place of significance to the Washoe people."]
+  ]
   },
   {
     "id": "natchez",
@@ -407,15 +367,10 @@ const landmarkJourneys = [
       34.101663
     ],
     "guide": [
-      [
-        "Reading the stars",
-        "Look below each honoree’s name for the emblem that identifies their field of entertainment. Two stars a few steps apart can tell very different stories about how their recipients reached an audience."
-      ],
-      [
-        "The forecourt at the finish",
-        "The Chinese Theatre adds another Hollywood tradition. The named stars run along the public sidewalk. In the forecourt, performers pressed hands and shoes into wet cement, leaving impressions with very different shapes and sizes."
-      ]
-    ]
+    ["Reading the stars", "Look below each honoree’s name for the emblem that identifies their field of entertainment. Two stars a few steps apart can tell very different stories about how their recipients reached an audience."],
+    ["Two ways to leave a mark", "A Walk of Fame star gives performers and other honorees a shared format: a name, a star and a symbol for their field. At the Chinese Theatre forecourt, hands and shoes leave marks of quite different sizes. Compare the two side by side. One turns a career into a sign you can read, while the other records a physical encounter with wet cement."],
+    ["The forecourt at the finish", "The Chinese Theatre adds another Hollywood tradition. The named stars run along the public sidewalk. In the forecourt, performers pressed hands and shoes into wet cement, leaving impressions with very different shapes and sizes."]
+  ]
   },
   {
     "id": "highline",
@@ -445,15 +400,10 @@ const landmarkJourneys = [
       40.753051
     ],
     "guide": [
-      [
-        "A freight line above the streets",
-        "The High Line carried freight into Manhattan warehouses. Walking above the intersections makes the old railway’s purpose easy to see, especially where its deck passes straight through the Chelsea Market building."
-      ],
-      [
-        "At the rail yards",
-        "Farther north the park bends around the rail yards. Track and garden share the same narrow strip, with the open view across the yards giving the path a different scale."
-      ]
-    ]
+    ["A freight line above the streets", "The High Line carried freight into Manhattan warehouses. Walking above the intersections makes the old railway’s purpose easy to see, especially where its deck passes straight through the Chelsea Market building."],
+    ["Why the tracks meet the buildings", "Watch for the way the elevated line draws close to the walls of old industrial buildings. Freight trains once delivered goods at this height, above the street traffic below. A window that seems unusually close to a garden path makes more sense if you imagine a loading floor and a railcar alongside one another. The park preserves that unusual working height."],
+    ["At the rail yards", "Farther north the park bends around the rail yards. Track and garden share the same narrow strip, with the open view across the yards giving the path a different scale."]
+  ]
   },
   {
     "id": "reflectingpool",
@@ -635,15 +585,10 @@ const landmarkJourneys = [
       32.08168
     ],
     "guide": [
-      [
-        "A park on the city’s axis",
-        "Forsyth Park’s fountain stands on a path framed by live oaks. Heading north from here, the succession of small shaded squares gives Savannah’s street plan its distinctive walking rhythm."
-      ],
-      [
-        "A city above its wharves",
-        "Street level drops toward River Street, where brick warehouses face the Savannah River. Their height against the bluff tells you how cargo could meet one street below and another above."
-      ]
-    ]
+    ["A park on the city’s axis", "Forsyth Park’s fountain stands on a path framed by live oaks. Heading north from here, the succession of small shaded squares gives Savannah’s street plan its distinctive walking rhythm."],
+    ["The drop to River Street", "Near the river, the ground gives up its level grid of squares and drops toward the wharves. Ramps and stairs connect the upper city with streets at water level. Picture moving a heavy load between them. Savannah’s bluff offered higher ground for a town, but doing business with ships meant finding practical ways down the face of it."],
+    ["A city above its wharves", "Street level drops toward River Street, where brick warehouses face the Savannah River. Their height against the bluff tells you how cargo could meet one street below and another above."]
+  ]
   },
   {
     "id": "embarcadero",
@@ -863,15 +808,10 @@ const landmarkJourneys = [
       36.018767
     ],
     "guide": [
-      [
-        "A town for the builders",
-        "Boulder City grew up to house the people building Hoover Dam. Its low streets give little hint of the scale of the concrete structure waiting a short drive away in Black Canyon."
-      ],
-      [
-        "Crossing the crest",
-        "The roadway crosses the top of an arch-gravity dam. On one side lies Lake Mead. On the other the concrete face drops toward the Colorado River and the powerhouses below."
-      ]
-    ]
+    ["A town for the builders", "Boulder City grew up to house the people building Hoover Dam. Its low streets give little hint of the scale of the concrete structure waiting a short drive away in Black Canyon."],
+    ["An arch turned on its side", "From the crest, look at the curve of the dam from one canyon wall to the other. Water pressing against the upstream face transfers part of its force outward into the rock at the sides. The mass of concrete helps resist the load too. Black Canyon supplied more than a narrow place to build: its walls are part of how the structure works."],
+    ["Crossing the crest", "The roadway crosses the top of an arch-gravity dam. On one side lies Lake Mead. On the other the concrete face drops toward the Colorado River and the powerhouses below."]
+  ]
   },
   {
     "id": "oakcreekdrive",
@@ -939,15 +879,10 @@ const landmarkJourneys = [
       20.859701
     ],
     "guide": [
-      [
-        "From town to ravines",
-        "Leaving Pāʻia changes the rhythm of the drive. The highway turns inland and folds around stream valleys, where short bridges connect bends that look surprisingly close together on a map."
-      ],
-      [
-        "A peninsula below the highway",
-        "The side road descends toward a low shelf of land beside the ocean. At Keʻanae, cultivated ground and palms sit just inland from the rough black lava at the water’s edge."
-      ]
-    ]
+    ["From town to ravines", "Leaving Pāʻia changes the rhythm of the drive. The highway turns inland and folds around stream valleys, where short bridges connect bends that look surprisingly close together on a map."],
+    ["Why the road keeps turning inland", "Watch the way each stream cuts across the mountain’s seaward slope. To continue along the coast, the highway must bend into those cuts and back out again, often with a bridge at the narrow crossing. Down on Keʻanae the land projects out toward the ocean instead. A glance back uphill makes the winding shape of the drive much easier to understand."],
+    ["A peninsula below the highway", "The side road descends toward a low shelf of land beside the ocean. At Keʻanae, cultivated ground and palms sit just inland from the rough black lava at the water’s edge."]
+  ]
   },
   {
     "id": "palmsdrive",
@@ -1243,15 +1178,10 @@ const landmarkJourneys = [
       45.64243
     ],
     "guide": [
-      [
-        "Leaving Little Traverse Bay",
-        "Harbor Springs opens onto the broad water of Little Traverse Bay. Heading north, the road leaves the marina and enters a shoreline landscape of woods, bluffs and occasional lake views."
-      ],
-      [
-        "The tunnel near Good Hart",
-        "The nickname comes from the canopy that closes over stretches of M-119. The route follows its bends through Good Hart before reaching the more open streets of Cross Village."
-      ]
-    ]
+    ["Leaving Little Traverse Bay", "Harbor Springs opens onto the broad water of Little Traverse Bay. Heading north, the road leaves the marina and enters a shoreline landscape of woods, bluffs and occasional lake views."],
+    ["How trees make a ceiling", "Along M-119 the trunks stand on separate sides of the road, but the crowns spread toward the gap where they can reach light. Overlapping branches turn a road with no roof into a series of shaded rooms. An opening toward Lake Michigan feels especially bright after one of these stretches because your view has been framed so tightly by the trees."],
+    ["The tunnel near Good Hart", "The nickname comes from the canopy that closes over stretches of M-119. The route follows its bends through Good Hart before reaching the more open streets of Cross Village."]
+  ]
   },
   {
     "id": "walkcontinent",
@@ -1335,15 +1265,11 @@ const landmarkJourneys = [
       37.793699
     ],
     "guide": [
-      [
-        "From harbor to prairie",
-        "Castle Island faces Boston Harbor. Follow your westbound progress through Albany and Pittsburgh, then watch the distance between major cities grow after the Mississippi River crossing at St. Louis."
-      ],
-      [
-        "Two western crossings",
-        "Beyond Denver the itinerary bends north through Cheyenne, then west to Salt Lake City and Reno. The California approach passes through Sacramento and San Jose before reaching the Pacific at Baker Beach."
-      ]
-    ]
+    ["From harbor to prairie", "Castle Island faces Boston Harbor. Follow your westbound progress through Albany and Pittsburgh, then watch the distance between major cities grow after the Mississippi River crossing at St. Louis."],
+    ["Why river cities keep appearing", "At Pittsburgh the Allegheny and Monongahela meet to form the Ohio. Farther west the Mississippi at St. Louis and the Missouri at Kansas City mark other places where river traffic brought people and goods together. Walking between these cities gives their names a different meaning. Each is a point where many water journeys could connect, even before highways linked the dots."],
+    ["Two western crossings", "Beyond Denver the itinerary bends north through Cheyenne, then west to Salt Lake City and Reno. The California approach passes through Sacramento and San Jose before reaching the Pacific at Baker Beach."],
+    ["Harbor water and ocean surf", "The Boston start looks onto harbor water with land and islands breaking up the horizon. At Baker Beach the view opens directly toward the Pacific, with the Golden Gate headlands off to one side. Think back through the intervening miles of rivers, dry basins and mountains. Even the two saltwater bookends have quite different shapes."]
+  ]
   },
   {
     "id": "walkmanhattan",
@@ -1382,15 +1308,10 @@ const landmarkJourneys = [
       40.872845
     ],
     "guide": [
-      [
-        "At the southern tip",
-        "The Battery faces the harbor where ferries fan out from lower Manhattan. From sea level the island stretches north through narrow downtown streets and the wider avenues of Midtown."
-      ],
-      [
-        "The island turns green",
-        "Above Columbus Circle the route continues toward Inwood Hill Park. Its wooded slopes and tidal shoreline give the northern end of Manhattan a very different finish from the Battery."
-      ]
-    ]
+    ["At the southern tip", "The Battery faces the harbor where ferries fan out from lower Manhattan. From sea level the island stretches north through narrow downtown streets and the wider avenues of Midtown."],
+    ["A circle interrupts the grid", "At Columbus Circle, broad avenues converge near a corner of Central Park. Broadway runs diagonally through much of Manhattan’s more regular street grid, creating intersections that open up in unexpected ways. The circle gives you a moment to read the island in plan view before heading north, where the slopes around Inwood make the terrain itself much harder to overlook."],
+    ["The island turns green", "Above Columbus Circle the route continues toward Inwood Hill Park. Its wooded slopes and tidal shoreline give the northern end of Manhattan a very different finish from the Battery."]
+  ]
   },
   {
     "id": "walkchicago",
@@ -1434,15 +1355,10 @@ const landmarkJourneys = [
       41.985398
     ],
     "guide": [
-      [
-        "A city facing the water",
-        "Start by the South Shore Cultural Center and trace the lake north toward Promontory Point. The skyline shifts from a distant silhouette to the backdrop of the harbor."
-      ],
-      [
-        "Beyond downtown",
-        "North of the Chicago River the shore opens into parkland and harbors. Montrose Harbor makes a final landmark before the sand at Hollywood Avenue Beach."
-      ]
-    ]
+    ["A city facing the water", "Start by the South Shore Cultural Center and trace the lake north toward Promontory Point. The skyline shifts from a distant silhouette to the backdrop of the harbor."],
+    ["Harbors inside a freshwater lake", "Near DuSable or Montrose Harbor, compare the water inside the breakwater with the open lake beyond it. A long sweep of wind across Lake Michigan can build substantial waves. The harbor wall interrupts those waves and gives small boats a quieter place to tie up. A few steps of lakefront path can put a sheltered basin and an inland sea in the same view."],
+    ["Beyond downtown", "North of the Chicago River the shore opens into parkland and harbors. Montrose Harbor makes a final landmark before the sand at Hollywood Avenue Beach."]
+  ]
   },
   {
     "id": "walksf",
@@ -1486,15 +1402,10 @@ const landmarkJourneys = [
       37.760791
     ],
     "guide": [
-      [
-        "From the bay side",
-        "Start beneath the Ferry Building clock and follow the northern waterfront past Pier 39. The piers turn toward the Golden Gate as the sheltered bay narrows."
-      ],
-      [
-        "Facing the open Pacific",
-        "At Fort Point the bridge spans the entrance to the bay. The route then turns down the ocean side of the peninsula, past Baker Beach to Ocean Beach at Judah Street."
-      ]
-    ]
+    ["From the bay side", "Start beneath the Ferry Building clock and follow the northern waterfront past Pier 39. The piers turn toward the Golden Gate as the sheltered bay narrows."],
+    ["A fort built for a narrow passage", "Fort Point sits low beneath the southern end of the Golden Gate Bridge. From there the waterway narrows enough that ships entering the bay must pass close to land. That made the site valuable for harbor defense before the bridge existed. The tower above and the fort below use the same geographic pinch point for two entirely different purposes."],
+    ["Facing the open Pacific", "At Fort Point the bridge spans the entrance to the bay. The route then turns down the ocean side of the peninsula, past Baker Beach to Ocean Beach at Judah Street."]
+  ]
   },
   {
     "id": "walkcapital",
@@ -1533,15 +1444,10 @@ const landmarkJourneys = [
       38.889279
     ],
     "guide": [
-      [
-        "Following the Potomac",
-        "From the Mount Vernon trailhead the river leads toward Alexandria. The waterfront there opens onto a broad reach of the Potomac, once the working approach to the port."
-      ],
-      [
-        "Crossing into the capital",
-        "Beyond Alexandria, Gravelly Point offers a low riverfront perspective on the capital. The last section crosses into Washington and ends at the steps of the Lincoln Memorial."
-      ]
-    ]
+    ["Following the Potomac", "From the Mount Vernon trailhead the river leads toward Alexandria. The waterfront there opens onto a broad reach of the Potomac, once the working approach to the port."],
+    ["Where a flight path meets the river", "At Gravelly Point the approach to Reagan National Airport passes close to the riverfront. The broad, low ground that lets you see an aircraft against the sky also opens a long sightline toward Washington. Compare that open space with the built-up waterfront at Alexandria. In one stretch of the Potomac, the traveler’s point of arrival has shifted from wharf to runway."],
+    ["Crossing into the capital", "Beyond Alexandria, Gravelly Point offers a low riverfront perspective on the capital. The last section crosses into Washington and ends at the steps of the Lincoln Memorial."]
+  ]
   },
   {
     "id": "walkmaine",
@@ -1580,15 +1486,10 @@ const landmarkJourneys = [
       43.361786
     ],
     "guide": [
-      [
-        "Starting on Casco Bay",
-        "Portland’s ferry terminal faces the islands of Casco Bay. Traveling south brings a different stretch of Atlantic shore into view at the pier in Old Orchard Beach."
-      ],
-      [
-        "A river town finish",
-        "The itinerary links Biddeford with Dock Square in Kennebunkport. The marshes and tidal river near the finish mark a change from the open beach earlier in the journey."
-      ]
-    ]
+    ["Starting on Casco Bay", "Portland’s ferry terminal faces the islands of Casco Bay. Traveling south brings a different stretch of Atlantic shore into view at the pier in Old Orchard Beach."],
+    ["A pier and a mill town", "Old Orchard Beach sends a pier out over the surf, while Biddeford grew around the Saco River. Consider what each place wanted from the water. At the beach the waves themselves draw people to the shore. At the falls, moving water could power machinery. The relatively short inland turn at Biddeford takes this coastal journey into a very different economy."],
+    ["A river town finish", "The itinerary links Biddeford with Dock Square in Kennebunkport. The marshes and tidal river near the finish mark a change from the open beach earlier in the journey."]
+  ]
   },
   {
     "id": "walkchesapeake",
@@ -1632,15 +1533,10 @@ const landmarkJourneys = [
       38.889279
     ],
     "guide": [
-      [
-        "Along the river corridor",
-        "Brunswick and Point of Rocks sit where railways and canals followed the Potomac through Maryland. The first two checkpoints trace the same river that eventually reaches the capital."
-      ],
-      [
-        "From falls to tidewater",
-        "Great Falls Tavern marks a chapter in the history of canal travel. Downstream the itinerary reaches Georgetown’s waterfront before its final approach to the Lincoln Memorial."
-      ]
-    ]
+    ["Along the river corridor", "Brunswick and Point of Rocks sit where railways and canals followed the Potomac through Maryland. The first two checkpoints trace the same river that eventually reaches the capital."],
+    ["How a lock gets around a waterfall", "Near Great Falls, the Potomac drops through a rocky gorge. A canal boat needed a gentler way past. Lock gates could close around a boat while water raised or lowered it to the next level. Imagine dividing one unruly river drop into a staircase of quiet compartments. The tavern stood beside a piece of transportation engineering as well as a scenic river."],
+    ["From falls to tidewater", "Great Falls Tavern marks a chapter in the history of canal travel. Downstream the itinerary reaches Georgetown’s waterfront before its final approach to the Lincoln Memorial."]
+  ]
   },
   {
     "id": "walkjersey",
@@ -1679,15 +1575,10 @@ const landmarkJourneys = [
       40.221006
     ],
     "guide": [
-      [
-        "Looking across the Hudson",
-        "Liberty State Park looks across the Hudson toward lower Manhattan. This route turns inland through Newark before heading south to meet the water again at Perth Amboy."
-      ],
-      [
-        "An Atlantic boardwalk",
-        "From the Raritan Bay area the journey turns toward the Atlantic coast. The finish on the Asbury Park boardwalk trades the harbor skyline for an open ocean horizon."
-      ]
-    ]
+    ["Looking across the Hudson", "Liberty State Park looks across the Hudson toward lower Manhattan. This route turns inland through Newark before heading south to meet the water again at Perth Amboy."],
+    ["Which way is the water moving?", "At Perth Amboy the Arthur Kill meets Raritan Bay. Across the water is Staten Island, and the enclosed shoreline still belongs to the larger harbor system. At Asbury Park the ocean breaks against a beach that faces the open Atlantic. Following this route makes clear how much coast a traveler can pass before actually reaching an oceanfront boardwalk."],
+    ["An Atlantic boardwalk", "From the Raritan Bay area the journey turns toward the Atlantic coast. The finish on the Asbury Park boardwalk trades the harbor skyline for an open ocean horizon."]
+  ]
   },
   {
     "id": "walkpa",
@@ -1731,15 +1622,10 @@ const landmarkJourneys = [
       38.889279
     ],
     "guide": [
-      [
-        "Leaving Independence Hall",
-        "The journey begins on Philadelphia’s Independence Square and heads southwest toward the Christina River in Wilmington. This first leg connects two river cities in the Delaware Valley."
-      ],
-      [
-        "Two capitals",
-        "After the Susquehanna crossing and Baltimore’s Inner Harbor, the route reaches Washington. The walk ends at the Lincoln Memorial, connecting Philadelphia’s independence landmarks with the National Mall."
-      ]
-    ]
+    ["Leaving Independence Hall", "The journey begins on Philadelphia’s Independence Square and heads southwest toward the Christina River in Wilmington. This first leg connects two river cities in the Delaware Valley."],
+    ["A river wide enough to divide a journey", "At Conowingo the route crosses the Susquehanna, whose water soon reaches the head of Chesapeake Bay. The dam concentrates an enormous river crossing into a single recognizable checkpoint. Farther south, ships can reach Baltimore’s Inner Harbor from the same bay. Two very different sights along this walk belong to one connected body of water."],
+    ["Two capitals", "After the Susquehanna crossing and Baltimore’s Inner Harbor, the route reaches Washington. The walk ends at the Lincoln Memorial, connecting Philadelphia’s independence landmarks with the National Mall."]
+  ]
   },
   {
     "id": "walkhudson",
@@ -1783,15 +1669,10 @@ const landmarkJourneys = [
       40.73947
     ],
     "guide": [
-      [
-        "From the state capital",
-        "The river gives this journey its direction. From Albany the itinerary links Hudson and Poughkeepsie, where the broad tidal river cuts between the hills of the Hudson Valley."
-      ],
-      [
-        "Into Manhattan",
-        "Peekskill marks the final valley checkpoint before the city. The walk ends at the High Line entrance in Chelsea, where a former elevated freight railway has become a public park."
-      ]
-    ]
+    ["From the state capital", "The river gives this journey its direction. From Albany the itinerary links Hudson and Poughkeepsie, where the broad tidal river cuts between the hills of the Hudson Valley."],
+    ["A tide far from the sea", "Even far upriver, the Hudson rises and falls with the ocean tide. The term estuary describes that long tidal reach, although the water near Albany is fresh. A floating dock can tell you something a map cannot: the level beside the shore changes over the course of a day, long before a southbound traveler sees New York Harbor."],
+    ["Into Manhattan", "Peekskill marks the final valley checkpoint before the city. The walk ends at the High Line entrance in Chelsea, where a former elevated freight railway has become a public park."]
+  ]
   },
   {
     "id": "drivecontinent",
@@ -1850,15 +1731,11 @@ const landmarkJourneys = [
       37.760014
     ],
     "guide": [
-      [
-        "Leaving the Atlantic",
-        "Begin beside the Maryland shore and head toward Washington. St. Louis marks the Mississippi crossing, and Kansas City leads into the long plains approach to Denver."
-      ],
-      [
-        "Across the West",
-        "The drive links Denver, Salt Lake City and Reno before the Sierra crossing. On the far side of California’s Central Valley, San Francisco’s Ocean Beach brings the journey back to sea level."
-      ]
-    ]
+    ["Leaving the Atlantic", "Begin beside the Maryland shore and head toward Washington. St. Louis marks the Mississippi crossing, and Kansas City leads into the long plains approach to Denver."],
+    ["Where the plains meet a wall", "Kansas City and Denver lie far apart on the map, but the broad plains between them share a long horizon. Approaching the Front Range, distant peaks begin to hold their shape even as the nearest fields slip past. Denver sits at the foot of that rise. Reaching the city marks the beginning of the mountain crossing, rather than its summit."],
+    ["Across the West", "The drive links Denver, Salt Lake City and Reno before the Sierra crossing. On the far side of California’s Central Valley, San Francisco’s Ocean Beach brings the journey back to sea level."],
+    ["The other side of a rain shadow", "Around Reno, dry slopes sit on the eastern side of the Sierra Nevada. Moist Pacific air rising over the range loses much of its water on the western side. Crossing toward California carries the road back across that divide. After thousands of westbound miles, the Pacific has already helped shape the climate around you before you can see the ocean."]
+  ]
   },
   {
     "id": "drivemiss",
@@ -1892,15 +1769,10 @@ const landmarkJourneys = [
       29.9585
     ],
     "guide": [
-      [
-        "The Mississippi Sound",
-        "Biloxi’s lighthouse stands near the shore of Mississippi Sound. The coast leads west to Bay St Louis, where water, road and rail crossings converge near the old town."
-      ],
-      [
-        "Into New Orleans",
-        "The road continues into Louisiana and ends near Jackson Square. After the open waters of the Sound, the French Quarter brings the Mississippi River and the city’s streets together."
-      ]
-    ]
+    ["The Mississippi Sound", "Biloxi’s lighthouse stands near the shore of Mississippi Sound. The coast leads west to Bay St Louis, where water, road and rail crossings converge near the old town."],
+    ["The islands beyond the beach", "Biloxi and Bay St. Louis face Mississippi Sound, with a chain of barrier islands farther offshore. Those islands interrupt waves arriving from the open Gulf. In New Orleans the famous waterfront is shaped by something else entirely: the curve of a great river. Compare the long, low shoreline at the start with the bend in the Mississippi beside the French Quarter."],
+    ["Into New Orleans", "The road continues into Louisiana and ends near Jackson Square. After the open waters of the Sound, the French Quarter brings the Mississippi River and the city’s streets together."]
+  ]
   },
   {
     "id": "driveutah",
@@ -1939,15 +1811,10 @@ const landmarkJourneys = [
       38.287652
     ],
     "guide": [
-      [
-        "Out of canyon country",
-        "The drive starts in Moab and bends toward Green River. The town takes its name from the waterway that crosses this dry country before joining the Colorado River."
-      ],
-      [
-        "Orchards below the cliffs",
-        "West of Hanksville the journey reaches Fruita in Capitol Reef. Irrigated orchards occupy a sheltered valley below cliffs that reveal layer after layer of ancient sediment."
-      ]
-    ]
+    ["Out of canyon country", "The drive starts in Moab and bends toward Green River. The town takes its name from the waterway that crosses this dry country before joining the Colorado River."],
+    ["Why settlements gather near water", "Between Green River and Hanksville, broad stretches of bare ground make even a narrow band of trees easy to pick out. In dry country, a line of green can identify a stream well before you can see its channel. At Fruita the pattern becomes more regular. Rows of fruit trees show where people deliberately brought water to the land."],
+    ["Orchards below the cliffs", "West of Hanksville the journey reaches Fruita in Capitol Reef. Irrigated orchards occupy a sheltered valley below cliffs that reveal layer after layer of ancient sediment."]
+  ]
   },
   {
     "id": "drivemaine",
@@ -1981,15 +1848,10 @@ const landmarkJourneys = [
       44.10394
     ],
     "guide": [
-      [
-        "Along the Maine coast",
-        "Portland’s working waterfront gives way to the route toward Bath. The Kennebec River opens wide there, linking the city’s shipbuilding waterfront with the Gulf of Maine."
-      ],
-      [
-        "Rockland Harbor",
-        "The final approach reaches Penobscot Bay at Rockland. Its long breakwater shelters the harbor, a different kind of waterfront from the tidal river crossing in Bath."
-      ]
-    ]
+    ["Along the Maine coast", "Portland’s working waterfront gives way to the route toward Bath. The Kennebec River opens wide there, linking the city’s shipbuilding waterfront with the Gulf of Maine."],
+    ["Why build a ship inland?", "At Bath the Kennebec is wide enough for a large vessel, yet the shipyard is upstream from the open sea. A sheltered working shore and a navigable route out to sea can be more useful for construction than an exposed ocean beach. In Rockland, look at the great length of breakwater needed to give boats that protection on an open bay."],
+    ["Rockland Harbor", "The final approach reaches Penobscot Bay at Rockland. Its long breakwater shelters the harbor, a different kind of waterfront from the tidal river crossing in Bath."]
+  ]
   },
   {
     "id": "drivearizona",
@@ -2028,15 +1890,10 @@ const landmarkJourneys = [
       36.040803
     ],
     "guide": [
-      [
-        "Out of the red rocks",
-        "The route climbs from Sedona toward Flagstaff, exchanging red sandstone scenery for the high country. From Flagstaff it turns north toward Cameron and the Little Colorado River."
-      ],
-      [
-        "An eastern canyon view",
-        "The final approach comes from the east to Desert View. The watchtower stands near the canyon rim, where the Colorado River bends through the broad eastern reach of the Grand Canyon."
-      ]
-    ]
+    ["Out of the red rocks", "The route climbs from Sedona toward Flagstaff, exchanging red sandstone scenery for the high country. From Flagstaff it turns north toward Cameron and the Little Colorado River."],
+    ["Finding a second river in the story", "Near Cameron the route crosses the Little Colorado River. Its channel eventually joins the Colorado inside the Grand Canyon, downstream from where you cross it on the road. By Desert View, the deep sweep of canyon lets you picture how the drainage fits together. Two roadside encounters miles apart are parts of the same river system."],
+    ["An eastern canyon view", "The final approach comes from the east to Desert View. The watchtower stands near the canyon rim, where the Colorado River bends through the broad eastern reach of the Grand Canyon."]
+  ]
   },
   {
     "id": "driveminn",
@@ -2075,15 +1932,10 @@ const landmarkJourneys = [
       47.960935
     ],
     "guide": [
-      [
-        "From the lift bridge",
-        "Duluth’s Aerial Lift Bridge stands over the ship canal at the western end of Lake Superior. From here the North Shore road leads toward Two Harbors and Grand Marais."
-      ],
-      [
-        "At Grand Portage",
-        "The finish reaches Grand Portage near the Canadian border while remaining in Minnesota. The name recalls the overland carrying route connecting Lake Superior with waterways farther inland."
-      ]
-    ]
+    ["From the lift bridge", "Duluth’s Aerial Lift Bridge stands over the ship canal at the western end of Lake Superior. From here the North Shore road leads toward Two Harbors and Grand Marais."],
+    ["A portage is a land link in a water route", "Trading canoes could cover great distances on connected lakes and rivers, but rapids and waterfalls could break the chain. At Grand Portage an overland trail bypassed difficult water on the Pigeon River. Imagine carrying the boat as well as its cargo. That labor helps explain why a stretch of dry ground became one of the most important links on a water journey."],
+    ["At Grand Portage", "The finish reaches Grand Portage near the Canadian border while remaining in Minnesota. The name recalls the overland carrying route connecting Lake Superior with waterways farther inland."]
+  ]
   },
   {
     "id": "driveoregon",
@@ -2122,15 +1974,10 @@ const landmarkJourneys = [
       45.485692
     ],
     "guide": [
-      [
-        "From Cape Arago",
-        "The starting headland looks out over the Pacific near Coos Bay. Heading north through Florence brings the Siuslaw River crossing and the central Oregon coast into the journey."
-      ],
-      [
-        "The northern headland",
-        "Newport’s bayfront faces a sheltered estuary rather than the open ocean. The final leg returns to the exposed coast and the lighthouse headland at Cape Meares."
-      ]
-    ]
+    ["From Cape Arago", "The starting headland looks out over the Pacific near Coos Bay. Heading north through Florence brings the Siuslaw River crossing and the central Oregon coast into the journey."],
+    ["Why towns sit behind the headlands", "From a cape the strongest impression is often the open Pacific, but both Florence and Newport face sheltered river mouths. Boats need access to the sea and somewhere calmer to unload. Follow the water inland at either crossing and the pattern makes sense. The most useful waterfront for a coastal town can be around a bend from its most dramatic ocean view."],
+    ["The northern headland", "Newport’s bayfront faces a sheltered estuary rather than the open ocean. The final leg returns to the exposed coast and the lighthouse headland at Cape Meares."]
+  ]
   },
   {
     "id": "drivecoastca",
@@ -2169,15 +2016,10 @@ const landmarkJourneys = [
       36.615775
     ],
     "guide": [
-      [
-        "Down the peninsula",
-        "From the San Francisco waterfront the itinerary crosses to Half Moon Bay. South of town the Pacific shoreline replaces the sheltered views of the bay at the start."
-      ],
-      [
-        "Around Monterey Bay",
-        "Santa Cruz Wharf marks the northern side of Monterey Bay. The final leg curves around the bay to Cannery Row, where former sardine canneries line the waterfront."
-      ]
-    ]
+    ["Down the peninsula", "From the San Francisco waterfront the itinerary crosses to Half Moon Bay. South of town the Pacific shoreline replaces the sheltered views of the bay at the start."],
+    ["A bay with two working edges", "At Santa Cruz the wharf runs out from shore to reach deeper water. At Monterey the canneries lined the edge of the bay where boats brought in sardines. Look at the different shapes those activities left behind: a long finger reaching into the water at one end and a close row of shore buildings at the other."],
+    ["Around Monterey Bay", "Santa Cruz Wharf marks the northern side of Monterey Bay. The final leg curves around the bay to Cannery Row, where former sardine canneries line the waterfront."]
+  ]
   },
   {
     "id": "driveflorida",
@@ -2221,15 +2063,10 @@ const landmarkJourneys = [
       25.780045
     ],
     "guide": [
-      [
-        "Following Florida south",
-        "Leave St Augustine by the Bridge of Lions and head toward Daytona Beach and Cocoa Beach. The checkpoints follow Florida’s Atlantic side across a long sequence of barrier-island communities."
-      ],
-      [
-        "Ocean Drive finish",
-        "Palm Beach marks the last major checkpoint before Miami Beach. The route ends on Ocean Drive, where pastel buildings face the palms and sand of the Atlantic shore."
-      ]
-    ]
+    ["Following Florida south", "Leave St Augustine by the Bridge of Lions and head toward Daytona Beach and Cocoa Beach. The checkpoints follow Florida’s Atlantic side across a long sequence of barrier-island communities."],
+    ["Water on both sides of town", "Along much of this coast, barrier islands separate the ocean from lagoons or sheltered waterways. A bridge can take you from the mainland to an island well before the beach comes into view. At Miami Beach the contrast is especially clear: Biscayne Bay lies on one side of the city while the Atlantic surf faces the other."],
+    ["Ocean Drive finish", "Palm Beach marks the last major checkpoint before Miami Beach. The route ends on Ocean Drive, where pastel buildings face the palms and sand of the Atlantic shore."]
+  ]
   },
   {
     "id": "drivecarolina",
@@ -2268,15 +2105,10 @@ const landmarkJourneys = [
       35.952948
     ],
     "guide": [
-      [
-        "Three coastal cities",
-        "Savannah, Charleston and Wilmington all face waterways that connected their ports to the Atlantic. The route links their waterfronts before heading toward the North Carolina barrier islands."
-      ],
-      [
-        "Onto the Outer Banks",
-        "Beyond Wilmington the final leg reaches Nags Head. Sand, dunes and the open Atlantic give the journey a distinctly different finish from the riverfront streets of Savannah."
-      ]
-    ]
+    ["Three coastal cities", "Savannah, Charleston and Wilmington all face waterways that connected their ports to the Atlantic. The route links their waterfronts before heading toward the North Carolina barrier islands."],
+    ["Ports facing inland", "At Wilmington, ships reach the city by traveling up the Cape Fear River. Savannah and Charleston also owe their waterfronts to sheltered approaches from the sea. Nags Head puts the Atlantic itself in front of you. That final shift explains a distinction easy to miss on a road map: being a coastal city and having an ocean beach at your front door are different things."],
+    ["Onto the Outer Banks", "Beyond Wilmington the final leg reaches Nags Head. Sand, dunes and the open Atlantic give the journey a distinctly different finish from the riverfront streets of Savannah."]
+  ]
   }
 ];
 for (const {id, location, ...route} of landmarkJourneys) {
