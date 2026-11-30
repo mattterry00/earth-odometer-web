@@ -383,7 +383,7 @@ function atlasJourneys(){
  const available=Object.entries(destinations).filter(([,d])=>d.miles&&!d.archived).sort(byJourneyDistance);
  const paused=pausedJourneyEntries();
  const pausedSection=paused.length?'<section><h2>Paused journeys ('+paused.length+')</h2>'+paused.map(destinationCard).join('')+'</section>':'';
- return mark()+'<h1>Journeys</h1>'+inPersonJourneySection()+journeyChoices()+pausedSection+current+journeyGroupControls()+catalogSection(available,true)+catalogSection(available,false);
+ return mark()+'<h1>Journeys</h1>'+journeyChoices()+pausedSection+current+journeyGroupControls()+catalogSection(available,true)+catalogSection(available,false)+inPersonJourneySection();
 }
 function completedJourneyRecords(){
  const records=Object.keys(bestMiles).map(key=>[key,destinations[key]]).filter(([key,d])=>d?.miles&&bestMiles[key]>=d.miles);
