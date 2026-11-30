@@ -268,7 +268,7 @@ async function previewInPersonRoute(key){
  } catch {
   target.textContent='The route map could not be loaded.';
  }
- target.insertAdjacentHTML('beforeend',(route.parkURL?'<p><a href="'+route.parkURL+'" target="_blank" rel="noopener">Park information and alerts</a></p>':'')+'<p>On iPhone, choose Directions to start for driving directions, then '+action+' this route in person to record your trip and earn its dated stamp.</p><a href="guide.html#in-person">In-person journey guide</a> · <a href="in-person/SOURCES.md">Map credits</a>');
+ target.insertAdjacentHTML('beforeend',(route.parkURL?'<p><a href="'+route.parkURL+'" target="_blank" rel="noopener">Park information and alerts</a></p>':'')+'<p>On iPhone, choose Directions to start for driving directions, then '+action+' this route in person to record your trip and earn its dated stamp. During the outing or from its Passport stamp afterward, use Add photo to take or choose a picture. Tap Share photo to choose where it goes.</p><a href="guide.html#in-person">In-person journey guide</a> · <a href="in-person/SOURCES.md">Map credits</a>');
 }
 function inPersonJourneyAction(key){
  if(!destinations[key]?.miles)return '';
