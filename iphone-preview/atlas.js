@@ -221,14 +221,16 @@ function selectionControl(key){
  if(activeRun)return saved+'<p class="journey-sequence">'+destinations[activeRun.key].name+' is active. Switching pauses it and saves its progress.</p>'+atlasButton('switch-'+key,'Pause '+destinations[activeRun.key].name+' and '+(paused?'resume ':'start ')+d.name,'Pause current & '+(paused?'resume':'start')+' this journey','pill wide');
  return saved+atlasButton(action+key,(paused?'Resume ':'Start ')+d.name,label,'pill wide');
 }
-function destinationCard([key,d]){
- const completed=routeFinished(key);
+function destinationCard([key,d], context){
+ const inPerson=context==='in-person';
+ const completed=!inPerson&&routeFinished(key);
  const locked=!!d.miles&&!canTravel(key)&&!completed;
  const access=d.starter?'Free':locked?'🔒 Premium':'Premium';
  const progress=activeRuns[modeFor(key)]?.key===key?'Active · ':Object.hasOwn(pausedRuns,key)?'Paused · '+pausedRuns[key].toLocaleString()+' / ':'';
  const stamp=completed?'<b class="journey-completed-stamp"><i aria-hidden="true">✓</i> Completed</b>':'';
- const label='Explore '+d.name+(completed?', completed':locked?', locked Premium journey':'');
- return atlasButton('destination-'+key,label,placeArt(d.thumb||d.art,d.name)+'<span><strong>'+d.name+'</strong>'+stamp+'<small>'+d.region+'</small><small>'+(d.miles?progress+d.miles.toLocaleString()+' mi · '+modeLabel[modeFor(key)]+' · '+access:'Upcoming journey')+'</small></span>›','atlas-card strip'+(locked?' journey-locked':''));
+ const activity=inPerson?(modeFor(key)==='road'?'Drive in person':'Walk in person'):modeLabel[modeFor(key)];
+ const label=(inPerson?activity+' · ':'Explore ')+d.name+(completed?', completed':locked?', locked Premium journey':'');
+ return atlasButton((inPerson?'in-person-':'destination-')+key,label,placeArt(d.thumb||d.art,d.name)+'<span><strong>'+d.name+'</strong>'+stamp+'<small>'+d.region+'</small><small>'+(d.miles?(inPerson?'':progress)+d.miles.toLocaleString()+' mi · '+activity+' · '+access:'Upcoming journey')+'</small></span>›','atlas-card strip'+(locked?' journey-locked':''));
 }
 function journeyPoster(d){
  return '<div class="journey-poster">'+placeArt(d.art,d.name+' illustrated journey')+
@@ -280,7 +282,7 @@ function inPersonJourneySection(){
  const routes=Object.entries(destinations).filter(([,route])=>route.miles>0&&!route.archived).sort(byJourneyDistance);
  const groups=modes.map(mode=>{
   const matching=routes.filter(([key])=>modeFor(key)===mode);
-  const links=matching.map(([key,route])=>atlasButton('destination-'+key,'Open '+route.name,route.name+'　›','outline wide')).join('');
+  const links=matching.map(entry=>destinationCard(entry,'in-person')).join('');
   return journeyGroup('in-person-'+mode,mode==='foot'?'Walking &amp; Running':'Driving',matching.length,links);
  }).join('');
  return journeyGroup('in-person','In-person journeys',routes.length,groups);
