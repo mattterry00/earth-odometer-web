@@ -53,15 +53,24 @@ function showPage(next){
  toggle.textContent='Stamp index';toggle.setAttribute('aria-expanded','false');
  draw(direction);leaf.focus({preventScroll:true});
 }
+function stampJourney(s){
+ return s.journey?extraJourneys[s.journey].name:s.completed?'Virtual Boston Marathon':'Route 66';
+}
+function stampMode(s){
+ return (s.journey?extraJourneys[s.journey].mode==='road':!s.completed)?'Drive':'Walk / Run';
+}
+function stampType(s){return s.completed||s.finish?'Finish':s.end?'Checkpoint':'Start';}
+const indexOrder=stops.map((stop,page)=>({stop,page})).sort((a,b)=>
+ stampJourney(a.stop).localeCompare(stampJourney(b.stop)) || a.stop.mile-b.stop.mile);
 function renderIndex(){
  const needle=search.value.trim().toLowerCase().replaceAll('.','');
  const results=document.querySelector('#stamp-results');
  results.replaceChildren();
  let group='',count=0;
- stops.forEach((s,i)=>{
-  const journey=s.journey?extraJourneys[s.journey].name:s.completed?'Virtual Boston Marathon':'Route 66';
+ indexOrder.forEach(({stop:s,page:i})=>{
+  const journey=stampJourney(s);
   const earned=stopEarned(s);
-  const words=(s.city+' '+s.state+' '+journey).toLowerCase().replaceAll('.','');
+  const words=(s.city+' '+s.state+' '+journey+' '+stampMode(s)+' '+stampType(s)).toLowerCase().replaceAll('.','');
   if(!words.includes(needle)||(filter.value==='earned'&&!earned)||(filter.value==='upcoming'&&earned))return;
   if(group!==journey){
    group=journey;
@@ -69,7 +78,7 @@ function renderIndex(){
   }
   const row=document.createElement('button');row.type='button';row.dataset.page=i;
   const state=sampleBook?'Sample':!earned?'Upcoming':s.completed||s.finish?'Completed':s.end?'Reached':'Started';
-  row.innerHTML=`<b>${s.city}</b><small>${state} · Page ${i+1}</small><span aria-hidden="true">›</span>`;
+  row.innerHTML=`<b>${s.city}</b><small>${stampMode(s)} · ${stampType(s)} · ${state}</small><span aria-hidden="true">›</span>`;
   results.append(row);count++;
  });
  document.querySelector('#match-count').textContent=count?count+' matching '+(count===1?'stamp':'stamps'):'No matching stamps. Try another place or filter.';
@@ -96,8 +105,9 @@ function newJourneyPage(s,earned){
  const d=extraJourneys[s.journey],number=String(page+1).padStart(2,'0');
  const remaining=Math.max(0,s.mile-stopProgress(s)).toLocaleString('en-US',{maximumFractionDigits:1});
  const label=s.finish?'Journey finish':'Checkpoint';
- const stamp=earned?'<button class="stamp" data-open aria-label="View '+s.city+' route map">'+passportImprint(s.city,'../assets/'+s.image+'.jpg',s.finish?'JOURNEY FINISH':'CHECKPOINT')+'</button>':'<div class="lock"><small>Stamp locked</small><b>'+s.city+'</b></div>';
- return '<div class="folio"><span>'+label+' stamp</span><b>Folio '+number+'</b></div><div class="field-heading"><h2>'+s.city+'</h2>'+inkMark(earned?(s.finish?'Completed':'Reached'):'')+'</div><p class="caption">'+d.name+' · Virtual mile '+s.mile.toLocaleString()+'</p>'+
+ const mode=stampMode(s);
+ const stamp=earned?'<button class="stamp" data-open aria-label="View '+s.city+' route map">'+passportImprint(s.city,'../assets/'+s.image+'.jpg',mode.toUpperCase()+' · '+stampType(s).toUpperCase())+'</button>':'<div class="lock"><small>Stamp locked</small><b>'+s.city+'</b></div>';
+ return '<div class="folio"><span>'+mode+' · '+label+' stamp</span><b>Folio '+number+'</b></div><div class="field-heading"><h2>'+s.city+'</h2>'+inkMark(earned?(s.finish?'Completed':'Reached'):'')+'</div><p class="caption">'+d.name+' · Virtual mile '+s.mile.toLocaleString()+'</p>'+
  (detail?routeMap(s)+'<p class="map-copy">'+d.name+' · '+label+' reached at '+s.mile.toLocaleString()+' mi</p><button class="action" data-close>← Back to stamp</button>':'<div class="plate">'+stamp+'</div><p class="hint">'+(earned?'Earned on '+d.name+'. Tap the stamp to see the route.':remaining+' journey miles to go. '+(activeJourney.split(',').includes(s.journey)?'Your new miles count toward this checkpoint.':pausedJourneys.includes(s.journey)?'This journey is paused. Resume it from Journeys to keep earning stamps.':activeJourney?'Choose this route in Journeys to begin.':'Start this route from Journeys to begin earning stamps.'))+'</p>')+
  (earned&&!sampleBook?'<button class="action" data-share-stamp>Share '+(s.finish?'journey':'checkpoint')+'</button>':'')+(detail?(fieldNote(s.city)||(d.note?journeyFieldNote(d):'')):coverNote(s,d))+
  '<div class="folio-nav"><button data-step="-1" aria-label="Previous passport page">‹</button><span aria-live="polite">Page '+(page+1)+' of '+stops.length+'</span><button data-step="1" aria-label="Next passport page" '+(page===stops.length-1?'disabled':'')+'>›</button></div>';
