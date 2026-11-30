@@ -2,7 +2,6 @@
 <link rel="stylesheet" href="book.css"><link rel="stylesheet" href="field-notes.css"></head><body><section class="book" aria-label="Virtual journey passport"><header class="binding"><b>✥　Journey passport</b><button id="index-toggle" aria-controls="stamp-index" aria-expanded="false">Stamp index</button></header><section class="leaf index-panel" id="stamp-index" hidden aria-label="Stamp index">
 <div class="folio"><span>Journey passport</span><b>Contents</b></div><h2>Stamp index</h2>
 <label for="stamp-search">Find a stamp</label><input id="stamp-search" type="search" placeholder="City, state, or journey">
-<label for="stamp-filter">Show</label><select id="stamp-filter"><option value="all">All stamps</option><option value="earned">Earned</option><option value="upcoming">Upcoming</option></select>
 <p id="match-count" aria-live="polite"></p><div id="stamp-results"></div></section><article class="leaf" id="leaf" tabindex="-1"></article></section><script src="../journeys/freedom-map.js"></script><script src="../journeys/appalachian-map.js"></script><script src="../journeys/coastal-park-maps.js"></script><script src="../journeys/catalog.js"></script><script src="../journeys/national-parks.js"></script><script src="../journeys/landmarks.js"></script><script src="../journeys/guides.js"></script><script src="stops.js"></script><script src="field-notes.js"></script><script src="checkpoint-map.js"></script><script src="completed-map.js"></script><script src="imprint.js"></script><script>
 const sampleBook=new URLSearchParams(location.search).get('demo')==='1';
 if(sampleBook){
@@ -10,7 +9,6 @@ if(sampleBook){
  const samples=sampleCities.map(city=>stops.find(s=>s.city===city)).filter(Boolean);
  stops.splice(0,stops.length,...samples);
  document.querySelector('.binding b').textContent='✥　Sample passport';
- document.querySelector('#stamp-filter').innerHTML='<option value="all">Sample stamps</option>';
 }
 const distance=Math.max(0,Number(new URLSearchParams(location.search).get('mi')??842)||0);
 let progress={};
@@ -23,11 +21,9 @@ try{pausedJourneys=JSON.parse(new URLSearchParams(location.search).get('paused')
 // Keep catalog indices for sharing after sorting the book for this reader.
 const catalogOrder=stops.slice();
 if(!sampleBook){
- for(let i=stops.length-1;i>=0;i--){
-  const stop=stops[i];
-  if(extraJourneys[stop.journey]?.archived && !stopEarned(stop) && !Object.hasOwn(progress,stop.journey))stops.splice(i,1);
- }
- const rank=s=>stopEarned(s)?(s.finish||s.completed?0:1):2;
+ const earned=catalogOrder.filter(stopEarned);
+ stops.splice(0,stops.length,...earned);
+ const rank=s=>s.finish||s.completed?0:1;
  stops.sort((a,b)=>rank(a)-rank(b));
 }
 let page=0, detail=false;
@@ -35,9 +31,7 @@ const leaf=document.querySelector('#leaf');
 const indexPanel=document.querySelector('#stamp-index');
 const toggle=document.querySelector('#index-toggle');
 const search=document.querySelector('#stamp-search');
-const filter=document.querySelector('#stamp-filter');
 const bookmarkKey=sampleBook?'earth-odometer.passport.sample-stamp':'earth-odometer.passport.last-stamp';
-if(!sampleBook && stops.some(stopEarned))filter.value='earned';
 function stampKey(stop){return (stop.journey||(stop.completed?'boston-marathon':'route66'))+'/'+stop.city;}
 try{
  const saved=sessionStorage.getItem(bookmarkKey);
@@ -71,7 +65,7 @@ function renderIndex(){
   const journey=stampJourney(s);
   const earned=stopEarned(s);
   const words=(s.city+' '+s.state+' '+journey+' '+stampMode(s)+' '+stampType(s)).toLowerCase().replaceAll('.','');
-  if(!words.includes(needle)||(filter.value==='earned'&&!earned)||(filter.value==='upcoming'&&earned))return;
+  if(!words.includes(needle))return;
   if(group!==journey){
    group=journey;
    const title=document.createElement('h3');title.textContent=journey;results.append(title);
@@ -81,14 +75,14 @@ function renderIndex(){
   row.innerHTML=`<b>${s.city}</b><small>${stampMode(s)} · ${stampType(s)} · ${state}</small><span aria-hidden="true">›</span>`;
   results.append(row);count++;
  });
- document.querySelector('#match-count').textContent=count?count+' matching '+(count===1?'stamp':'stamps'):'No matching stamps. Try another place or filter.';
+ document.querySelector('#match-count').textContent=count?count+' matching '+(count===1?'stamp':'stamps'):'No matching stamps. Try another place or journey.';
 }
 toggle.onclick=()=>{
  if(!indexPanel.hidden){showPage(page);return;}
  leaf.hidden=true;indexPanel.hidden=false;renderIndex();
  toggle.textContent='Back to page';toggle.setAttribute('aria-expanded','true');search.focus({preventScroll:true});
 };
-search.oninput=renderIndex;filter.onchange=renderIndex;
+search.oninput=renderIndex;
 indexPanel.onclick=e=>{const row=e.target.closest('[data-page]');if(row)showPage(Number(row.dataset.page));};
 
 function routeMap(s){
@@ -113,6 +107,11 @@ function newJourneyPage(s,earned){
  '<div class="folio-nav"><button data-step="-1" aria-label="Previous passport page">‹</button><span aria-live="polite">Page '+(page+1)+' of '+stops.length+'</span><button data-step="1" aria-label="Next passport page" '+(page===stops.length-1?'disabled':'')+'>›</button></div>';
 }
 function draw(direction){
+ if(!stops.length){
+  toggle.hidden=true;
+  leaf.innerHTML='<h2>Your stamp book starts here</h2><p>Choose a journey and reach a stamp milestone to add your first stamp.</p>';
+  return;
+ }
  const s=stops[page],earned=stopEarned(s);
  const number=String(page+1).padStart(2,'0');
  const route=s.completed?'Journey 1 · Marathon finish':'Journey 2 · Route 66';
@@ -122,7 +121,7 @@ function draw(direction){
  leaf.innerHTML=s.journey?newJourneyPage(s,earned):`<div class="folio"><span>${s.completed||s.finish&&earned?'Journey completion stamp':earned?(s.end?'Earned checkpoint stamp':'Journey start stamp'):'Upcoming checkpoint stamp'}</span><b>Folio ${number}</b></div><div class="field-heading"><h2>${s.completed?'Virtual Boston Marathon':s.city}</h2>${inkMark(earned?(s.completed||s.finish?"Completed":s.end?"Reached":"Started"):"")}</div><p class="caption">${s.state} · ${route}</p>`+
  (detail?routeMap(s)+'<p class="map-copy">'+mapLabel+'</p><button class="action" data-close>← Back to stamp</button>':
  '<div class="plate">'+stamp+'</div><p class="hint">'+(earned?(s.completed?'You completed 26.2 virtual miles. Choose your next journey from Journeys.':s.finish?'You finished the 2,448-mile virtual Route 66 journey in Santa Monica.':s.end?'Earned at mile '+s.mile+' of Route 66.':'Mile zero of Route 66. From Chicago, the first destination stamp is St. Louis.'):(s.completed?Math.max(0,s.mile-stopProgress(s)).toLocaleString()+' Boston Marathon miles to go.':!Object.hasOwn(progress,'route66')?'Start Route 66 from Journeys to earn this stamp.':Math.max(0,Math.ceil(s.mile-stopProgress(s)))+' Route 66 miles to go.'))+(earned?' Tap the stamp to see its route.':'')+'</p>')+
- (earned&&!sampleBook?'<button class="action" data-share-stamp>Share '+(s.completed||s.finish?'journey':'checkpoint')+'</button>':'')+(detail?fieldNote(s.city):coverNote(s))+`<div class="registry">${s.completed?(earned?'COMPLETED · VIRTUAL JOURNEY':'LOCKED · MARATHON FINISH'):(s.finish?'ROUTE FINISH':s.mile===0?'ROUTE START':'CHECKPOINT '+String(page-1).padStart(2,'0'))+'　/　MILE '+s.mile}</div>
+ (earned&&!sampleBook?'<button class="action" data-share-stamp>Share '+(s.completed||s.finish?'journey':'checkpoint')+'</button>':'')+(detail?fieldNote(s.city):coverNote(s))+`<div class="registry">${s.completed?(earned?'COMPLETED · VIRTUAL JOURNEY':'LOCKED · MARATHON FINISH'):(s.finish?'ROUTE FINISH':s.mile===0?'ROUTE START':'CHECKPOINT '+String(s.end).padStart(2,'0'))+'　/　MILE '+s.mile}</div>
  <div class="folio-nav"><button data-step="-1" aria-label="Previous passport page" ${!page?'disabled':''}>‹</button><span aria-live="polite">Page ${page+1} of ${stops.length}</span><button data-step="1" aria-label="Next passport page" ${page===stops.length-1?'disabled':''}>›</button></div>`;
  if(detail&&!earned){const caption=leaf.querySelector('.map-copy');if(caption)caption.textContent='Route preview · Virtual mile '+s.mile.toLocaleString();}
  const journeyKey=s.completed?'boston':s.journey||'route66';
