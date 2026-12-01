@@ -150,6 +150,27 @@ function drawTravelCard(canvas, card, art) {
    x.fillStyle='#d9d6c6';x.fillRect(92,h*.901,896,12);
    x.fillStyle=ink;x.fillRect(92,h*.901,896*Math.min(1,Math.max(0,card.progress)),12);
   }
+ }else if(card.layout==='annual'){
+  // A dated cover and a ruled activity ledger frame the globe in both export sizes.
+  x.fillStyle=ink;x.fillRect(33,33,1014,h*.28-33);
+  label('EARTH ODOMETER',.071,32,false,paper);
+  label(card.title,.145,66,true,paper);
+  label(card.value,.239,102,true,paper);
+  rule(.28,33,1047);
+  const rows=card.rows||[];
+  picture(.305,rows.length ? .65 : .84);
+  if(rows.length){
+   const columns=2, lines=Math.ceil(rows.length/columns);
+   const step=Math.min(h*.058,h*.177/lines);
+   rows.forEach(([name,amount],i)=>{
+    const left=i%columns?555:85, y=h*.69+Math.floor(i/columns)*step;
+    x.strokeStyle=gold;x.lineWidth=2;x.beginPath();x.moveTo(left,y);x.lineTo(left+440,y);x.stroke();
+    x.font='32px Georgia';x.textAlign='left';x.fillStyle=ink;
+    x.fillText(name,left,y+step*.73,215);
+    x.font='bold 34px Georgia';x.textAlign='right';x.fillText(amount,left+440,y+step*.73,220);
+   });
+  }
+  rule(.884);label(card.detail,.923,38,true);
  }else{
   masthead();
   label(card.title,.19,48,true);label(card.value,.295,117,true);
@@ -211,12 +232,12 @@ async function share(kind='today',format='story',mode='All modes') {
  }else if(journey||checkpoint){
   const finish=kind.startsWith('finish-'), progress=journey?.miles?(finish?1:journeyMiles(journey)/journey.miles):null;
   Object.assign(card,{layout:'postcard',status:finish?'VIRTUAL JOURNEY  ·  FINISH STAMP':eyebrow,
-   value:journey&&progress!==null?(progress>=1?'Journey completed':value+' of '+distanceText(journey.miles)):value,
+   value:journey&&progress!==null?(progress>=1?distanceText(journey.miles)+' completed':value+' of '+distanceText(journey.miles)):value,
    detail:progress===null?detail:Math.min(100,Math.floor(100*progress))+'% complete  ·  '+detail,progress});
  }else{
-  Object.assign(card,{layout:'globe',title:(year?'This year':'Today')+(selected?'  ·  '+mode:''),
+  Object.assign(card,{layout:year?'annual':'globe',title:(year?new Date().getFullYear()+' in review':'Today')+(selected?'  ·  '+mode:''),
    value:selected?milesText(selected[1]):value+' '+preferences.units,
-   rows:selected?null:rows.map(([name,n])=>[name,milesText(n)]),detail:selected?'Total '+(year?'this year':'today')+'  ·  '+value+' '+preferences.units:year?distanceText(lifetimeMiles())+' lifetime':distanceText(yearMiles())+' this year'});
+   rows:selected?null:(year?rows.filter(([,n])=>n>0):rows).map(([name,n])=>[name,milesText(n)]),detail:selected?'Total '+(year?'this year':'today')+'  ·  '+value+' '+preferences.units:year?distanceText(lifetimeMiles())+' lifetime':distanceText(yearMiles())+' this year'});
  }
  drawTravelCard(c,card,art);
  const cardName=kind.startsWith('medal-')?medal.title+' medal share card':(rows?(year?'This year':'Today'):card.title)+' illustrated share card';
