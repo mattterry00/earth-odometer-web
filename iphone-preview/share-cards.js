@@ -109,44 +109,59 @@ function drawTravelCard(canvas, card, art) {
   x.drawImage(art,(1080-art.width*scale)/2,h*top+(height-art.height*scale)/2,art.width*scale,art.height*scale);
   x.restore();
  }
- label('E A R T H   O D O M E T E R',.092,38,true);
+ function rule(y,left=75,right=1005) {
+  x.strokeStyle=gold;x.lineWidth=3;x.beginPath();x.moveTo(left,h*y);x.lineTo(right,h*y);x.stroke();
+ }
+ function masthead(){
+  label('E A R T H',.075,38,true);label('O D O M E T E R',.111,38,true);
+  rule(.089,75,295);rule(.089,785,1005);
+ }
  if(card.layout==='counter'){
-  label('LIFETIME DISTANCE',.23,34,false,gold);
+  masthead();
   const chars=Array.from(card.value.replace(/,/g,''));
-  const unit=Math.min(142,890/chars.length),width=unit*chars.length,top=h*.33,height=h*.23;
-  x.fillStyle=gold; x.fillRect((1080-width)/2-9,top-9,width+18,height+18);
+  const top=h*.165,height=h*.20,left=64,width=952;
+  const brass=x.createLinearGradient(0,top,0,top+height);
+  for(const [stop,color] of [[0,'#ebcb83'],[.13,'#876127'],[.52,'#573c19'],[.92,'#b2833b'],[1,'#edcd8c']])brass.addColorStop(stop,color);
+  x.fillStyle=brass;x.beginPath();x.roundRect(left,top,width,height,44);x.fill();
+  x.fillStyle='#161a17';x.beginPath();x.roundRect(left+27,top+20,width-54,height-40,25);x.fill();
+  const unit=(width-96)/chars.length;
   chars.forEach((ch,i)=>{
-   const left=(1080-width)/2+i*unit;
-   const drum=x.createLinearGradient(0,top,0,top+height);
-   drum.addColorStop(0,'#0a191a');drum.addColorStop(.46,'#405252');drum.addColorStop(1,'#101d1e');
-   x.fillStyle=drum;x.fillRect(left,top,unit-2,height);
-   x.font='bold '+Math.min(unit*1.32,height*.72)+'px Georgia';x.fillStyle=paper;
-   x.textBaseline='middle';x.fillText(ch,left+unit/2,top+height/2,unit*.9);
+   const start=left+48+i*unit, drum=x.createLinearGradient(0,top,0,top+height);
+   drum.addColorStop(0,'#111611');drum.addColorStop(.35,'#484840');drum.addColorStop(.67,'#252923');drum.addColorStop(1,'#10140f');
+   x.fillStyle=drum;x.fillRect(start,top+25,unit-3,height-50);
+   x.font='bold '+Math.min(unit*1.36,height*.72)+'px Georgia';x.fillStyle=paper;
+   x.textBaseline='middle';x.fillText(ch,start+unit/2,top+height/2,unit*.94);
   });
-  x.textBaseline='alphabetic';label(card.unit,.65,60,true);
-  label(card.detail,.82,43,true);
+  x.textBaseline='alphabetic';label('Lifetime '+card.unit,.444,63,true);
+  picture(.47,.845);rule(.86);label(card.detail,.907,44,true);
  }else if(card.layout==='medal'){
+  label('E A R T H   O D O M E T E R',.092,38,true);
   label(card.status,.175,31,false,gold);picture(.215,.69);
   label(card.title,.78,79,true);label(card.detail,.86,39);
  }else if(card.layout==='postcard'){
-  label(card.status,.162,30);label(card.title,.253,81,true);
-  picture(.295,.675,true);
-  label(card.value,.765,55,true);label(card.detail,.845,33);
+  x.fillStyle=ink;x.fillRect(33,h*.022,1014,h*.167);
+  label('E A R T H   O D O M E T E R',.071,34,true,paper);
+  label(card.value,.153,65,true,paper);
+  const isStamp=card.status.includes('STAMP')||card.status.includes('CHECKPOINT');
+  picture(.197,.715,!isStamp);
+  label(card.status,.757,29);label(card.title,.821,66,true);
+  label(card.detail,.877,35,true);
   if(Number.isFinite(card.progress)){
-   x.fillStyle='#d9d6c6';x.fillRect(155,h*.875,770,12);
-   x.fillStyle=ink;x.fillRect(155,h*.875,770*Math.min(1,Math.max(0,card.progress)),12);
+   x.fillStyle='#d9d6c6';x.fillRect(92,h*.901,896,12);
+   x.fillStyle=ink;x.fillRect(92,h*.901,896*Math.min(1,Math.max(0,card.progress)),12);
   }
  }else{
-  label(card.title,.18,45,true);label(card.value,.29,100,true);
-  picture(.315,card.rows?.length ? .61 : .74);
-  if(card.rows?.length){
-   const step=Math.min(.048,.24/Math.ceil(card.rows.length/2));
-   card.rows.forEach((row,i)=>{
-    const left=i%2?564:92, y=h*(.67+Math.floor(i/2)*step);
-    x.font='32px sans-serif';x.fillStyle=ink;x.textAlign='left';x.fillText(row[0],left,y,195);
-    x.textAlign='right';x.fillText(row[1],left+420,y,209);
-   });
-  }else label(card.detail,.835,42,true);
+  masthead();
+  label(card.title,.19,48,true);label(card.value,.295,117,true);
+  const rows=(card.rows||[]).filter(row=>parseFloat(row[1])>0);
+  picture(.317,rows.length ? .73 : .825);
+  const step=Math.min(.03,.12/Math.max(1,Math.ceil(rows.length/2)));
+  rows.forEach((row,i)=>{
+   const y=h*(.755+Math.floor(i/2)*step),left=i%2?561:93;
+   x.font='30px Georgia';x.fillStyle=ink;x.textAlign='left';x.fillText(row[0],left,y,200);
+   x.textAlign='right';x.fillText(row[1],left+424,y,211);
+  });
+  rule(.889);label(card.detail,.926,36,true);
  }
  label(card.footer,.954,24,false,dark?'#d5c39d':'#526966');
  x.restore();
@@ -170,11 +185,11 @@ async function share(kind='today',format='story',mode='All modes') {
  const journey=kind.startsWith('journey-')||kind.startsWith('finish-')?destinations[kind.split('-')[1]]:null;
  const checkpoint=kind.startsWith('checkpoint-')?stops[Number(kind.slice(11))]:null;
  const routeArt=journey&&(kind.startsWith('finish-')?journey.stamp:journey.art);
- const artPath=medal?medalImagePath(medal):rows?'assets/atlas/globe.jpg':
+ const artPath=medal?medalImagePath(medal):kind==='lifetime'?'assets/share/odometer-map.jpg':rows?'assets/share/globe.jpg':
   'assets/'+(checkpoint?.image||routeArt||'atlas/globe')+'.jpg';
  let art;
  try{
-  if(kind!=='lifetime')art=await loadCardArtwork(artPath);
+  art=await loadCardArtwork(artPath);
  }catch{
   if(!c.isConnected)return;
   const help=document.querySelector('#export-help');
@@ -188,7 +203,7 @@ async function share(kind='today',format='story',mode='All modes') {
  if(!c.isConnected)return;
  const card={title,value,detail,footer:recordedTotals()?'EARTH ODOMETER  ·  RECORDED DISTANCE':'EARTH ODOMETER  ·  SAMPLE DISTANCE'};
  if(kind==='lifetime'){
-  Object.assign(card,{layout:'counter',unit:preferences.units==='km'?'kilometers':'miles',detail:stat});
+  Object.assign(card,{layout:'counter',unit:preferences.units==='km'?'kilometers':'miles',detail:lifetimeMiles()>=24901?stat:distanceText(24901-lifetimeMiles())+' to first Earth lap'});
  }else if(medal){
   const earned=medalMiles()>=medal.target;
   Object.assign(card,{layout:'medal',title:medal.title,status:earned?'EARNED MEDAL':'MILESTONE PROGRESS',
@@ -201,7 +216,7 @@ async function share(kind='today',format='story',mode='All modes') {
  }else{
   Object.assign(card,{layout:'globe',title:(year?'This year':'Today')+(selected?'  ·  '+mode:''),
    value:selected?milesText(selected[1]):value+' '+preferences.units,
-   rows:selected?null:rows.map(([name,n])=>[name,milesText(n)]),detail:'Total '+(year?'this year':'today')+'  ·  '+value+' '+preferences.units});
+   rows:selected?null:rows.map(([name,n])=>[name,milesText(n)]),detail:selected?'Total '+(year?'this year':'today')+'  ·  '+value+' '+preferences.units:year?distanceText(lifetimeMiles())+' lifetime':distanceText(yearMiles())+' this year'});
  }
  drawTravelCard(c,card,art);
  const cardName=kind.startsWith('medal-')?medal.title+' medal share card':(rows?(year?'This year':'Today'):card.title)+' illustrated share card';
