@@ -161,4 +161,3 @@ button.account-chevron {
 .passport-city{fill:#304944;stroke:#faf9f1;paint-order:stroke;font-family:system-ui,sans-serif;font-weight:600}
 .passport-map-key{font-size:12px;line-height:1.45;color:#435a52}
 
-.social-share-menu:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}.social-share-menu p,.social-share-menu button:last-child{grid-column:1/-1}.social-share-menu button{min-height:44px}
