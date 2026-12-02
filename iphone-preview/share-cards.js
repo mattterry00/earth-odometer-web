@@ -260,12 +260,51 @@ async function share(kind='today',format='story',mode='All modes') {
   help.textContent='Use the downloaded PNG, or press and hold the card to save it.';
  };
  const native=window.webkit?.messageHandlers?.share;
- document.querySelector('#save-card').onclick=()=>native?native.postMessage({action:'save',png:url.split(',')[1]}):download();
- document.querySelector('#send-card').onclick=async()=>{
+ const send=document.querySelector('#send-card');
+ const menu=document.createElement('div');
+ menu.className='social-share-menu';
+ menu.hidden=true;
+ menu.setAttribute('aria-label','Share destination');
+ menu.setAttribute('role','group');
+ send.closest('.export-actions').after(menu);
+ send.setAttribute('aria-expanded','false');
+ const makeButton=(label,action)=>{
+  const button=document.createElement('button');
+  button.className='outline';button.type='button';button.textContent=label;
+  button.onclick=action;menu.append(button);
+ };
+ const save=()=>native?native.postMessage({action:'save',png:url.split(',')[1]}):download();
+ document.querySelector('#save-card').onclick=save;
+ const systemShare=async()=>{
   if(native){native.postMessage({action:'share',png:url.split(',')[1]});return}
   if(!navigator.canShare?.({files:[file]})){download();return}
   try{await navigator.share({files:[file]})}catch(error){if(error.name!=='AbortError')help.textContent='Sharing is unavailable here. Select Save image, then open your social app.'}
  };
- document.querySelector('#send-card').disabled=false;
+ const showChoices=()=>{
+  menu.replaceChildren();
+  for(const [name,destination] of [['Instagram','story or post'],['Facebook','story or post'],['TikTok','photo post'],['X','post'],['LinkedIn','post'],['Snapchat','Snap']]){
+   makeButton(name,()=>{
+    menu.replaceChildren();
+    const instructions=document.createElement('p');
+    instructions.textContent='Save the card, then choose it from your photos when creating a '+destination+' in '+name+'.';
+    menu.append(instructions);
+    makeButton(native?'Save & open '+name:'Download card',()=>native?native.postMessage({action:'save',destination:name,png:url.split(',')[1]}):download());
+    if(native||navigator.canShare?.({files:[file]})){
+     makeButton('Choose app in share sheet',systemShare);
+    }
+    makeButton('Back to destinations',showChoices);
+    menu.querySelector('button').focus();
+   });
+  }
+  makeButton('More options',systemShare);
+  menu.querySelector('button').focus();
+ };
+ send.onclick=()=>{
+  menu.hidden=!menu.hidden;
+  send.setAttribute('aria-expanded',String(!menu.hidden));
+  if(!menu.hidden){showChoices();menu.scrollIntoView({block:'nearest'})}
+ };
+ help.textContent='Choose Share image to pick a destination, or save a copy.';
+ send.disabled=false;
  document.querySelector('#save-card').disabled=false;
 }
