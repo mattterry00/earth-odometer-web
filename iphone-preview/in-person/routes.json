@@ -1956,94 +1956,184 @@
     "startNote": "Begin at Kilauea Visitor Center and use the signed Crater Rim and Kilauea Iki trail connection.",
     "source": "National Park Service"
   },
-    {
-      "id": "dinosilence",
-      "title": "Dinosaur Sound of Silence Geology Loop",
-      "place": "Dinosaur National Monument, Utah",
-      "walking": true,
-      "art": "journeys/landmarks/dinosilence",
-      "startNote": "Begin at the signed Sound of Silence trailhead on Cub Creek Road and follow numbered posts around the loop.",
-      "source": "National Park Service"
-    },
-    {
-      "id": "hiawathatrail",
-      "title": "Route of the Hiawatha Tunnel and Trestle Walk",
-      "place": "Idaho–Montana border",
-      "walking": true,
-      "art": "journeys/landmarks/hiawathatrail",
-      "startNote": "Begin at the East Portal after confirming the trail is open and your pass, tunnel light and return plan are ready.",
-      "source": "Visit Idaho / Route of the Hiawatha"
-    },
-    {
-      "id": "austinmurals",
-      "title": "Austin South Congress to Burnet Mural Drive",
-      "place": "Austin, Texas",
-      "walking": false,
-      "art": "journeys/landmarks/austinmurals",
-      "startNote": "Begin on South First Street and use public streets and legal parking while following the mural checkpoints north.",
-      "source": "Visit Austin"
-    },
-    {
-      "id": "hburgfreedom",
-      "title": "Hattiesburg 1964 Freedom Summer Driving Tour",
-      "place": "Hattiesburg, Mississippi",
-      "walking": false,
-      "art": "journeys/landmarks/hburgfreedom",
-      "startNote": "Begin at the official Freedom Summer Trail introduction and follow the public 16-stop audio-tour corridor.",
-      "source": "VisitHBURG"
-    },
-    {
-      "id": "tomaleselk",
-      "title": "Tomales Point Tule Elk Trail",
-      "place": "Point Reyes National Seashore, California",
-      "walking": true,
-      "art": "journeys/landmarks/tomaleselk",
-      "startNote": "Begin at Pierce Point Ranch and follow Tomales Point Trail only as far as current conditions safely allow.",
-      "source": "National Park Service"
-    },
-    {
-      "id": "waimeakalalau",
-      "title": "Waimea Canyon to Kalalau Lookout Drive",
-      "place": "Kauaʻi, Hawaiʻi",
-      "walking": false,
-      "art": "journeys/landmarks/waimeakalalau",
-      "startNote": "Begin in Waimea town and use Waimea Canyon Drive and Kōkeʻe Road to the open Kalalau Lookout.",
-      "source": "Hawaiʻi State Parks / HDOT"
-    },
-    {
-      "id": "newportcliff",
-      "title": "Newport Gilded Age Cliff Walk",
-      "place": "Newport, Rhode Island",
-      "walking": true,
-      "art": "journeys/landmarks/newportcliff",
-      "startNote": "Begin at Easton's Beach and follow the public Cliff Walk plus the signed Narragansett-to-Webster detour.",
-      "source": "City of Newport"
-    },
-    {
-      "id": "shenandoahat",
-      "title": "Shenandoah Appalachian Trail End to End",
-      "place": "Shenandoah National Park, Virginia",
-      "walking": true,
-      "art": "journeys/landmarks/shenandoahat",
-      "startNote": "Begin at the Appalachian Trail's Rockfish Gap boundary after obtaining the required backcountry permit and arranging support.",
-      "source": "National Park Service / Appalachian Trail Conservancy"
-    },
-    {
-      "id": "jawsvineyard",
-      "title": "Jaws Martha's Vineyard Filming Locations Drive",
-      "place": "Martha's Vineyard, Massachusetts",
-      "walking": false,
-      "art": "journeys/landmarks/jawsvineyard",
-      "startNote": "Begin in Edgartown and follow public island roads between the official filming-location communities and beaches.",
-      "source": "Martha's Vineyard Chamber of Commerce"
-    },
-    {
-      "id": "harlemjazz",
-      "title": "Harlem Jazz Museum to Apollo Walk",
-      "place": "Harlem, New York City",
-      "walking": true,
-      "art": "journeys/landmarks/harlemjazz",
-      "startNote": "Begin at the National Jazz Museum in Harlem and follow public sidewalks through the heritage checkpoints to the Apollo area.",
-      "source": "National Jazz Museum in Harlem / Apollo Theater"
-    }
+  {
+    "id": "dinosilence",
+    "title": "Dinosaur Sound of Silence Geology Loop",
+    "place": "Dinosaur National Monument, Utah",
+    "walking": true,
+    "art": "journeys/landmarks/dinosilence",
+    "startNote": "Begin at the signed Sound of Silence trailhead on Cub Creek Road and follow numbered posts around the loop.",
+    "source": "National Park Service"
+  },
+  {
+    "id": "hiawathatrail",
+    "title": "Route of the Hiawatha Tunnel and Trestle Walk",
+    "place": "Idaho–Montana border",
+    "walking": true,
+    "art": "journeys/landmarks/hiawathatrail",
+    "startNote": "Begin at the East Portal after confirming the trail is open and your pass, tunnel light and return plan are ready.",
+    "source": "Visit Idaho / Route of the Hiawatha"
+  },
+  {
+    "id": "austinmurals",
+    "title": "Austin South Congress to Burnet Mural Drive",
+    "place": "Austin, Texas",
+    "walking": false,
+    "art": "journeys/landmarks/austinmurals",
+    "startNote": "Begin on South First Street and use public streets and legal parking while following the mural checkpoints north.",
+    "source": "Visit Austin"
+  },
+  {
+    "id": "hburgfreedom",
+    "title": "Hattiesburg 1964 Freedom Summer Driving Tour",
+    "place": "Hattiesburg, Mississippi",
+    "walking": false,
+    "art": "journeys/landmarks/hburgfreedom",
+    "startNote": "Begin at the official Freedom Summer Trail introduction and follow the public 16-stop audio-tour corridor.",
+    "source": "VisitHBURG"
+  },
+  {
+    "id": "tomaleselk",
+    "title": "Tomales Point Tule Elk Trail",
+    "place": "Point Reyes National Seashore, California",
+    "walking": true,
+    "art": "journeys/landmarks/tomaleselk",
+    "startNote": "Begin at Pierce Point Ranch and follow Tomales Point Trail only as far as current conditions safely allow.",
+    "source": "National Park Service"
+  },
+  {
+    "id": "waimeakalalau",
+    "title": "Waimea Canyon to Kalalau Lookout Drive",
+    "place": "Kauaʻi, Hawaiʻi",
+    "walking": false,
+    "art": "journeys/landmarks/waimeakalalau",
+    "startNote": "Begin in Waimea town and use Waimea Canyon Drive and Kōkeʻe Road to the open Kalalau Lookout.",
+    "source": "Hawaiʻi State Parks / HDOT"
+  },
+  {
+    "id": "newportcliff",
+    "title": "Newport Gilded Age Cliff Walk",
+    "place": "Newport, Rhode Island",
+    "walking": true,
+    "art": "journeys/landmarks/newportcliff",
+    "startNote": "Begin at Easton's Beach and follow the public Cliff Walk plus the signed Narragansett-to-Webster detour.",
+    "source": "City of Newport"
+  },
+  {
+    "id": "shenandoahat",
+    "title": "Shenandoah Appalachian Trail End to End",
+    "place": "Shenandoah National Park, Virginia",
+    "walking": true,
+    "art": "journeys/landmarks/shenandoahat",
+    "startNote": "Begin at the Appalachian Trail's Rockfish Gap boundary after obtaining the required backcountry permit and arranging support.",
+    "source": "National Park Service / Appalachian Trail Conservancy"
+  },
+  {
+    "id": "jawsvineyard",
+    "title": "Jaws Martha's Vineyard Filming Locations Drive",
+    "place": "Martha's Vineyard, Massachusetts",
+    "walking": false,
+    "art": "journeys/landmarks/jawsvineyard",
+    "startNote": "Begin in Edgartown and follow public island roads between the official filming-location communities and beaches.",
+    "source": "Martha's Vineyard Chamber of Commerce"
+  },
+  {
+    "id": "harlemjazz",
+    "title": "Harlem Jazz Museum to Apollo Walk",
+    "place": "Harlem, New York City",
+    "walking": true,
+    "art": "journeys/landmarks/harlemjazz",
+    "startNote": "Begin at the National Jazz Museum in Harlem and follow public sidewalks through the heritage checkpoints to the Apollo area.",
+    "source": "National Jazz Museum in Harlem / Apollo Theater"
+  },
+  {
+    "id": "chicagostadiums",
+    "title": "Chicago Stadiums Lakefront Walk",
+    "place": "Soldier Field to Wrigley Field, Chicago",
+    "walking": true,
+    "art": "journeys/landmarks/chicagostadiums",
+    "startNote": "Begin at Soldier Field's public exterior and follow Museum Campus and the Lakefront Trail north to the Wrigley Field exterior.",
+    "source": "Chicago Park District / MLB"
+  },
+  {
+    "id": "nevadaloneliest",
+    "title": "Nevada Loneliest Road End to End",
+    "place": "Carson City to Baker, Nevada",
+    "walking": false,
+    "art": "journeys/landmarks/nevadaloneliest",
+    "startNote": "Begin in Carson City and follow signed U.S. 50 east through Fallon, Austin, Eureka and Ely to Baker.",
+    "source": "Travel Nevada / Nevada 511"
+  },
+  {
+    "id": "frenchquarterhaunts",
+    "title": "French Quarter Haunted Places Walk",
+    "place": "New Orleans, Louisiana",
+    "walking": true,
+    "art": "journeys/landmarks/frenchquarterhaunts",
+    "startNote": "Begin at Jackson Square and follow public French Quarter sidewalks around the documented haunted-place circuit.",
+    "source": "New Orleans & Company"
+  },
+  {
+    "id": "pittbrewcue",
+    "title": "Pitt County Brew and Cue Barbecue Loop",
+    "place": "Greenville, Ayden, Winterville and Farmville, North Carolina",
+    "walking": false,
+    "art": "journeys/landmarks/pittbrewcue",
+    "startNote": "Begin at the Greenville-Pitt County Visitors Center and follow public roads through the official barbecue-trail towns.",
+    "source": "Visit Greenville-Pitt County"
+  },
+  {
+    "id": "doorlights",
+    "title": "Door County Mainland Lighthouse Loop",
+    "place": "Sturgeon Bay to Baileys Harbor and Fish Creek, Wisconsin",
+    "walking": false,
+    "art": "journeys/landmarks/doorlights",
+    "startNote": "Begin at the Sturgeon Bay Ship Canal public walkway and follow the mainland lighthouse loop through Baileys Harbor and Peninsula State Park.",
+    "source": "Destination Door County / Wisconsin State Parks"
+  },
+  {
+    "id": "chapelmosquito",
+    "title": "Pictured Rocks Chapel and Mosquito Falls Loop",
+    "place": "Pictured Rocks National Lakeshore, Michigan",
+    "walking": true,
+    "art": "journeys/landmarks/chapelmosquito",
+    "startNote": "Begin at the Chapel trailhead and follow the official Chapel–Mosquito loop in the signed direction allowed by current conditions.",
+    "source": "National Park Service"
+  },
+  {
+    "id": "smithsonianair",
+    "title": "Smithsonian Air and Space Two-Museum Drive",
+    "place": "Chantilly, Virginia to Washington, D.C.",
+    "walking": false,
+    "art": "journeys/landmarks/smithsonianair",
+    "startNote": "Begin at the Udvar-Hazy Center visitor approach and use current public-road navigation to the National Air and Space Museum on the Mall.",
+    "source": "Smithsonian National Air and Space Museum"
+  },
+  {
+    "id": "pittsburghrivers",
+    "title": "Pittsburgh Three Rivers Skyline Walk",
+    "place": "Washington's Landing to South Side Riverfront, Pittsburgh",
+    "walking": true,
+    "art": "journeys/landmarks/pittsburghrivers",
+    "startNote": "Begin on Washington's Landing and follow open Three Rivers Heritage Trail segments to the South Side riverfront.",
+    "source": "City of Pittsburgh / Friends of the Riverfront"
+  },
+  {
+    "id": "kancamagusfall",
+    "title": "Kancamagus Highway Fall Color Drive",
+    "place": "Lincoln to Conway, New Hampshire",
+    "walking": false,
+    "art": "journeys/landmarks/kancamagusfall",
+    "startNote": "Begin in Lincoln and follow New Hampshire Route 112 east across the Kancamagus Highway to Conway.",
+    "source": "Visit New Hampshire / U.S. Forest Service"
+  },
+  {
+    "id": "eadsstateline",
+    "title": "Gateway Arch and Eads Bridge Two-State Walk",
+    "place": "St. Louis, Missouri to East St. Louis, Illinois",
+    "walking": true,
+    "art": "journeys/landmarks/eadsstateline",
+    "startNote": "Begin on Gateway Arch grounds and use the open Eads Bridge pedestrian route to Illinois and back.",
+    "source": "Gateway Arch National Park"
+  }
 ]

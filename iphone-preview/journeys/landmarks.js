@@ -9044,7 +9044,573 @@ const landmarkJourneys = [
           "Pass the public streets around Strivers' Row and finish at the Schomburg Center on Malcolm X Boulevard. Library exhibitions and research rooms keep their own schedules and rules. The walk deliberately connects music to Harlem's literary and civic history, using marked crossings and ordinary sidewalks while leaving homes, rehearsals and community life undisturbed."
         ]
       ]
-    }
+    },
+  {
+    "id": "chicagostadiums",
+    "name": "Chicago Stadiums Lakefront Walk",
+    "region": "Soldier Field to Wrigley Field, Chicago",
+    "mode": "foot",
+    "miles": 9.2,
+    "interests": [
+      "Sports Landmarks"
+    ],
+    "art": "journeys/landmarks/chicagostadiums",
+    "closingArt": "journeys/landmarks/chicagostadiums-finish",
+    "intro": "Walk 9.2 public miles from Soldier Field through Museum Campus and the Lakefront Trail to Wrigley Field.",
+    "points": [
+      [
+        "Soldier Field colonnades",
+        0
+      ],
+      [
+        "Museum Campus lakefront",
+        0.8
+      ],
+      [
+        "Navy Pier approach",
+        2.8
+      ],
+      [
+        "North Avenue Beach",
+        4.3
+      ],
+      [
+        "Belmont Harbor",
+        6.8
+      ],
+      [
+        "Wrigley Field exterior",
+        9.2
+      ]
+    ],
+    "location": [
+      -87.617,
+      41.862
+    ],
+    "guide": [
+      [
+        "Start with Chicago's lakefront stadium history",
+        "Begin at Soldier Field's public exterior and colonnades, then follow Museum Campus paths north. Chicago Park District lists the separated pedestrian Lakefront Trail as an 18.5-mile public corridor. Event security, paid attractions and stadium interiors are not required; begin only where public access remains open."
+      ],
+      [
+        "Follow the pedestrian trail, not the bicycle lane",
+        "Continue past Grant Park, Navy Pier's approach, North Avenue Beach and Belmont Harbor. Keep to marked pedestrian sections, use crossings at access roads and expect wind, heat and limited shade. The Park District posted active trail construction zones in late 2026, so obey every temporary detour rather than tracing a closed segment."
+      ],
+      [
+        "Leave the lake for Wrigleyville",
+        "Near Belmont Harbor, turn inland on public sidewalks for the final approach to Wrigley Field. MLB's visitor guide places Wrigley less than a mile from the lakefront trail. Finish from the public plaza or sidewalk; a game ticket or ballpark tour is optional. Check event-day street closures and transit conditions before starting."
+      ]
+    ]
+  },
+  {
+    "id": "nevadaloneliest",
+    "name": "Nevada Loneliest Road End to End",
+    "region": "Carson City to Baker, Nevada",
+    "mode": "road",
+    "miles": 390,
+    "interests": [
+      "Roadside Americana"
+    ],
+    "art": "journeys/landmarks/nevadaloneliest",
+    "closingArt": "journeys/landmarks/nevadaloneliest-finish",
+    "intro": "Drive 390 miles of U.S. 50 from Carson City through Fallon, Austin, Eureka and Ely to Baker at Great Basin's gateway.",
+    "points": [
+      [
+        "Carson City",
+        0
+      ],
+      [
+        "Fallon",
+        63
+      ],
+      [
+        "Austin",
+        173
+      ],
+      [
+        "Eureka",
+        243
+      ],
+      [
+        "Ely",
+        320
+      ],
+      [
+        "Baker",
+        390
+      ]
+    ],
+    "location": [
+      -119.767,
+      39.164
+    ],
+    "guide": [
+      [
+        "Leave Carson City prepared for real distance",
+        "Begin in Carson City and follow signed U.S. 50 east through Dayton toward Fallon. Travel Nevada describes the Loneliest Road corridor as a 375-to-500-mile, two-to-four-day journey depending on stops. Fuel, water, food, lodging and a charged phone belong in the plan before the highway opens into long empty basins."
+      ],
+      [
+        "Cross basin-and-range country town by town",
+        "Continue from Fallon to Austin, Eureka and Ely, staying on U.S. 50. Services can be far apart and cellular coverage unreliable. Never use the app while moving: let a passenger manage checkpoints or stop legally. Historic buildings, mines, ranch roads and unmarked desert tracks may be private, unstable or impassable and are not part of this route."
+      ],
+      [
+        "Finish at Baker without outrunning conditions",
+        "From Ely, remain on U.S. 50 to the Baker turnoff and finish in the community at Great Basin National Park's gateway. Travel Nevada directs drivers to Nevada 511 for current incidents and closures. Snow, wildfire, flooding and road work can change the trip. This is intentionally a long, multi-day drive; fatigue is a reason to stop, not a challenge to beat."
+      ]
+    ]
+  },
+  {
+    "id": "frenchquarterhaunts",
+    "name": "French Quarter Haunted Places Walk",
+    "region": "New Orleans, Louisiana",
+    "mode": "foot",
+    "miles": 4.1,
+    "interests": [
+      "Haunted Places & Local Legends"
+    ],
+    "art": "journeys/landmarks/frenchquarterhaunts",
+    "closingArt": "journeys/landmarks/frenchquarterhaunts-finish",
+    "intro": "Walk a 4.1-mile public-sidewalk circuit among sixteen legendary French Quarter sites documented by New Orleans tourism.",
+    "points": [
+      [
+        "Jackson Square",
+        0
+      ],
+      [
+        "Old Ursuline Convent exterior",
+        0.8
+      ],
+      [
+        "LaLaurie Mansion exterior",
+        1.4
+      ],
+      [
+        "Lafitte's Blacksmith Shop exterior",
+        2.3
+      ],
+      [
+        "Bourbon Orleans exterior",
+        3.1
+      ],
+      [
+        "Jackson Square return",
+        4.1
+      ]
+    ],
+    "location": [
+      -90.063,
+      29.957
+    ],
+    "guide": [
+      [
+        "Begin with stories, not trespassing",
+        "Start at Jackson Square and use public sidewalks for a circuit based on New Orleans & Company's sixteen haunted-place guide. The tourism office notes that the featured sites sit within the roughly one-square-mile French Quarter. Legends are presented as local folklore and cultural history, not proof of paranormal events."
+      ],
+      [
+        "Keep every private doorway private",
+        "Pass the Old Ursuline Convent area, LaLaurie Mansion exterior, Lafitte's Blacksmith Shop and other published stops. Several are homes, hotels, bars, churches or ticketed attractions with their own rules. An exterior view completes each checkpoint. Never enter a courtyard, doorway, balcony or service area without clear public permission."
+      ],
+      [
+        "Return through a working neighborhood",
+        "Complete the loop near the Bourbon Orleans and Jackson Square. Use lit streets, marked crossings and extra care around crowds, deliveries and uneven pavement. New Orleans tourism currently warns that French Quarter construction can close streets or sidewalks; follow posted pedestrian detours. A guided tour is optional and does not replace respecting residents."
+      ]
+    ]
+  },
+  {
+    "id": "pittbrewcue",
+    "name": "Pitt County Brew and Cue Barbecue Loop",
+    "region": "Greenville, Ayden, Winterville and Farmville, North Carolina",
+    "mode": "road",
+    "miles": 58,
+    "interests": [
+      "Food Trails"
+    ],
+    "art": "journeys/landmarks/pittbrewcue",
+    "closingArt": "journeys/landmarks/pittbrewcue-finish",
+    "intro": "Drive a 58-mile public-road loop linking the official Pitt County Brew & ’Cue Trail's historic Eastern North Carolina barbecue towns.",
+    "points": [
+      [
+        "Greenville-Pitt County Visitors Center",
+        0
+      ],
+      [
+        "B's Barbecue area",
+        5
+      ],
+      [
+        "Skylight Inn and Bum's, Ayden",
+        18
+      ],
+      [
+        "Sam Jones and Moore's, Winterville",
+        27
+      ],
+      [
+        "New Contentnea Creek BBQ, Farmville",
+        46
+      ],
+      [
+        "Greenville finish",
+        58
+      ]
+    ],
+    "location": [
+      -77.373,
+      35.613
+    ],
+    "guide": [
+      [
+        "Pick up the official trail in Greenville",
+        "Begin at the Greenville-Pitt County Visitors Center, where the tourism bureau offers the Brew & ’Cue Trail PassPork. The official self-guided trail lists barbecue stops in Greenville, Ayden, Winterville and Farmville. Opening days and sold-out times vary, so verify each business before treating food service as part of the outing."
+      ],
+      [
+        "Follow public roads through barbecue country",
+        "Drive legally among B's and Parker's in Greenville, Skylight Inn and Bum's in Ayden, then Sam Jones and Moore's in Winterville. The 58-mile journey measures the connected public-road circuit, not waiting-room or dining distance. Restaurants are optional checkpoints; dietary needs, lines, cash policies and private parking rules remain the traveler's responsibility."
+      ],
+      [
+        "Close the loop through Farmville",
+        "Continue to the official New Contentnea Creek stop in Farmville and return to Greenville. A completed PassPork may qualify for the tourism bureau's separate prize program, but Earth Odometer does not administer it and never guarantees stamps, merchandise or business hours. Use a designated driver and omit brewery stops if alcohol is involved."
+      ]
+    ]
+  },
+  {
+    "id": "doorlights",
+    "name": "Door County Mainland Lighthouse Loop",
+    "region": "Sturgeon Bay to Baileys Harbor and Fish Creek, Wisconsin",
+    "mode": "road",
+    "miles": 92,
+    "interests": [
+      "Lighthouses & Coastal Towns"
+    ],
+    "art": "journeys/landmarks/doorlights",
+    "closingArt": "journeys/landmarks/doorlights-finish",
+    "intro": "Drive a 92-mile mainland loop among Door County's publicly viewable canal, range, island and state-park lighthouses.",
+    "points": [
+      [
+        "Sturgeon Bay Ship Canal lighthouse walkway",
+        0
+      ],
+      [
+        "Baileys Harbor Range Lights",
+        29
+      ],
+      [
+        "Cana Island causeway viewpoint",
+        39
+      ],
+      [
+        "Eagle Bluff Lighthouse",
+        67
+      ],
+      [
+        "Sturgeon Bay finish",
+        92
+      ]
+    ],
+    "location": [
+      -87.348,
+      44.796
+    ],
+    "guide": [
+      [
+        "Start where the canal reaches Lake Michigan",
+        "Begin at the public walkway near the Sturgeon Bay Ship Canal Station and continue on signed county and state roads. Destination Door County publishes a lighthouse map covering eleven county lights. This route selects mainland-accessible public views; Coast Guard property, working piers and fenced operational areas remain off limits."
+      ],
+      [
+        "Use the legal view that exists that day",
+        "Continue to the Baileys Harbor Range Lights and Cana Island. Cana's causeway, grounds, tower and shuttle have seasonal dates and fees, commonly May through October. If the island is closed or conditions cover the causeway, use the lawful mainland viewpoint and do not wade around a closure. Museum interiors are optional."
+      ],
+      [
+        "Finish through Peninsula State Park",
+        "Drive to Eagle Bluff Lighthouse in Peninsula State Park, then return to Sturgeon Bay. Park admission and lighthouse tours have separate rules and seasonal hours. Destination Door County notes that some county lighthouses are private or festival-only; this loop never requires Sherwood Point grounds or a boat landing. Check park, weather and road notices before departure."
+      ]
+    ]
+  },
+  {
+    "id": "chapelmosquito",
+    "name": "Pictured Rocks Chapel and Mosquito Falls Loop",
+    "region": "Pictured Rocks National Lakeshore, Michigan",
+    "mode": "foot",
+    "miles": 10.5,
+    "interests": [
+      "Caves & Waterfalls"
+    ],
+    "art": "journeys/landmarks/chapelmosquito",
+    "closingArt": "journeys/landmarks/chapelmosquito-finish",
+    "intro": "Hike the official 10.5-mile Chapel Loop past Chapel Falls, Chapel Rock, Lake Superior cliffs, Mosquito Beach and Mosquito Falls.",
+    "points": [
+      [
+        "Chapel trailhead",
+        0
+      ],
+      [
+        "Chapel Falls",
+        1.3
+      ],
+      [
+        "Chapel Rock and Beach",
+        3.2
+      ],
+      [
+        "Grand Portal Point area",
+        5.2
+      ],
+      [
+        "Mosquito Beach",
+        7.4
+      ],
+      [
+        "Mosquito Falls",
+        9.1
+      ],
+      [
+        "Chapel trailhead return",
+        10.5
+      ]
+    ],
+    "location": [
+      -86.459,
+      46.556
+    ],
+    "guide": [
+      [
+        "Reach the trailhead before the loop begins",
+        "Start at the Chapel trailhead after checking Pictured Rocks conditions. The National Park Service measures the complete Chapel–Mosquito loop at 10.5 miles. Chapel Road is a rough, narrow unpaved access road and the small lot often fills; parking outside designated areas can block emergency access and is not an alternate trailhead."
+      ],
+      [
+        "Commit to a long cliff-country walk",
+        "Follow signs to Chapel Falls, Chapel Rock and Chapel Beach, then stay on the North Country Trail above Lake Superior toward Mosquito Beach. Carry water, food, layers and navigation. Cliffs are unstable and unguarded; remain on the trail, keep back from edges and never climb on Chapel Rock. Pets are prohibited on this route."
+      ],
+      [
+        "Return by Mosquito Falls, not a shortcut",
+        "From Mosquito Beach, follow the signed inland trail past Mosquito Falls to the Chapel lot. Mud, roots, insects and rapid lake weather can make ten miles feel longer. The park listed the loop open during the current check, but conditions can change after storms. Turn around only when safe; never invent a cross-country shortcut through fragile terrain."
+      ]
+    ]
+  },
+  {
+    "id": "smithsonianair",
+    "name": "Smithsonian Air and Space Two-Museum Drive",
+    "region": "Chantilly, Virginia to Washington, D.C.",
+    "mode": "road",
+    "miles": 32.7,
+    "interests": [
+      "Space & Aviation"
+    ],
+    "art": "journeys/landmarks/smithsonianair",
+    "closingArt": "journeys/landmarks/smithsonianair-finish",
+    "intro": "Drive 32.7 miles from the Udvar-Hazy Center's hangars to the National Air and Space Museum on the National Mall.",
+    "points": [
+      [
+        "Steven F. Udvar-Hazy Center",
+        0
+      ],
+      [
+        "Dulles corridor",
+        5
+      ],
+      [
+        "Potomac crossing",
+        24
+      ],
+      [
+        "National Mall parking or drop-off area",
+        31.8
+      ],
+      [
+        "National Air and Space Museum",
+        32.7
+      ]
+    ],
+    "location": [
+      -77.444,
+      38.911
+    ],
+    "guide": [
+      [
+        "Begin beside the big aircraft in Chantilly",
+        "Start at the Smithsonian's Steven F. Udvar-Hazy Center. Admission is free and timed passes are not required, while parking normally carries a fee. The museum visit is optional; the journey begins from the public visitor approach. Confirm current hours and do not attempt to enter service roads around Dulles Airport."
+      ],
+      [
+        "Let a navigator handle the city approach",
+        "Use current navigation and public highways toward Washington rather than forcing a fixed freeway trace through traffic or closures. The route crosses a busy metropolitan area and should be completed with a passenger managing the app or with all checkpoint actions done while legally parked. Tolls, construction and special events can change the best public-road path."
+      ],
+      [
+        "Finish on the National Mall under current museum rules",
+        "End at the National Air and Space Museum's public entrance area on the National Mall. Smithsonian currently requires free timed-entry passes for the D.C. museum and continues phased renovation, so not every gallery may be open. Parking is limited; a legal drop-off, garage or transit finish is valid. Entry is optional and never required for the stamp."
+      ]
+    ]
+  },
+  {
+    "id": "pittsburghrivers",
+    "name": "Pittsburgh Three Rivers Skyline Walk",
+    "region": "Washington's Landing to South Side Riverfront, Pittsburgh",
+    "mode": "foot",
+    "miles": 11.2,
+    "interests": [
+      "Bridges & Skylines"
+    ],
+    "art": "journeys/landmarks/pittsburghrivers",
+    "closingArt": "journeys/landmarks/pittsburghrivers-finish",
+    "intro": "Walk 11.2 public riverfront miles from Washington's Landing along the Allegheny and Monongahela to the South Side.",
+    "points": [
+      [
+        "Washington's Landing",
+        0
+      ],
+      [
+        "North Shore riverfront",
+        3.1
+      ],
+      [
+        "Roberto Clemente Bridge area",
+        4.8
+      ],
+      [
+        "Point State Park",
+        6
+      ],
+      [
+        "Smithfield Street Bridge crossing",
+        7.5
+      ],
+      [
+        "South Side Riverfront Park",
+        11.2
+      ]
+    ],
+    "location": [
+      -79.975,
+      40.465
+    ],
+    "guide": [
+      [
+        "Join Pittsburgh's signature trail system",
+        "Begin on Washington's Landing and follow signed Three Rivers Heritage Trail segments toward the North Shore. Pittsburgh describes the connected riverfront system as 33 public miles used for walking, running and cycling. Construction, flood cleanup or event fencing can interrupt individual links, so use the city's current interactive map and posted detours."
+      ],
+      [
+        "Read the skyline from the river level",
+        "Continue past the North Shore stadium exteriors and bridge views to Point State Park. Stay on the pedestrian trail, yield at shared sections and cross streets only where marked. Stadium entry and events are optional. River edges, railroad areas, marina docks and construction zones are not shortcuts, even when a map appears to place the route nearby."
+      ],
+      [
+        "Cross to the South Side for a long finish",
+        "Use the open pedestrian sidewalk on the indicated downtown bridge, then follow the Monongahela riverfront toward South Side Riverfront Park. The exact legal connector may change with bridge work; obey current signs over the stored line. This point-to-point walk needs a transit, rideshare or companion-car return plan arranged before starting."
+      ]
+    ]
+  },
+  {
+    "id": "kancamagusfall",
+    "name": "Kancamagus Highway Fall Color Drive",
+    "region": "Lincoln to Conway, New Hampshire",
+    "mode": "road",
+    "miles": 34.5,
+    "interests": [
+      "Seasonal Journeys"
+    ],
+    "art": "journeys/landmarks/kancamagusfall",
+    "closingArt": "journeys/landmarks/kancamagusfall-finish",
+    "intro": "Drive the 34.5-mile Kancamagus Highway across White Mountain National Forest from Lincoln to Conway.",
+    "points": [
+      [
+        "Lincoln western gateway",
+        0
+      ],
+      [
+        "Otter Rocks area",
+        7
+      ],
+      [
+        "Sabbaday Falls area",
+        15
+      ],
+      [
+        "Kancamagus Pass",
+        19.8
+      ],
+      [
+        "Rocky Gorge area",
+        26
+      ],
+      [
+        "Conway eastern gateway",
+        34.5
+      ]
+    ],
+    "location": [
+      -71.671,
+      44.045
+    ],
+    "guide": [
+      [
+        "Enter the byway from Lincoln",
+        "Begin at the western gateway in Lincoln and follow New Hampshire Route 112 east. Visit New Hampshire identifies the Kancamagus Highway as a 34.5-mile National Scenic Byway through White Mountain National Forest. Peak foliage brings heavy traffic and full lots; the driver's job is the road, not photographing leaves through the windshield."
+      ],
+      [
+        "Stop only in designated recreation areas",
+        "Use signed pullouts such as Otter Rocks, Sabbaday Falls, the pass and Rocky Gorge only when spaces are legally available. Some White Mountain National Forest recreation sites require a day-use fee, while facilities and side roads can be seasonal. The highway has no fuel stations across its central stretch, so start with sufficient fuel and supplies."
+      ],
+      [
+        "Finish in Conway with weather in charge",
+        "Descend toward Conway and complete the route at the eastern gateway. Fall color varies by year and is never guaranteed for a chosen date. Rain, early snow, fallen trees and road work can alter access; check New Hampshire 511 and Forest Service notices. Never stop in a travel lane or walk along an unsafe shoulder for a checkpoint."
+      ]
+    ]
+  },
+  {
+    "id": "eadsstateline",
+    "name": "Gateway Arch and Eads Bridge Two-State Walk",
+    "region": "St. Louis, Missouri to East St. Louis, Illinois",
+    "mode": "foot",
+    "miles": 3.8,
+    "interests": [
+      "State Lines & Borders"
+    ],
+    "art": "journeys/landmarks/eadsstateline",
+    "closingArt": "journeys/landmarks/eadsstateline-finish",
+    "intro": "Walk 3.8 miles from Gateway Arch grounds across the Eads Bridge pedestrian route to Illinois and back.",
+    "points": [
+      [
+        "Gateway Arch grounds",
+        0
+      ],
+      [
+        "Mississippi riverfront",
+        0.6
+      ],
+      [
+        "Eads Bridge west portal",
+        1
+      ],
+      [
+        "Missouri–Illinois state line",
+        1.5
+      ],
+      [
+        "Illinois bridge landing",
+        1.9
+      ],
+      [
+        "Gateway Arch return",
+        3.8
+      ]
+    ],
+    "location": [
+      -90.184,
+      38.625
+    ],
+    "guide": [
+      [
+        "Begin on the national park's public paths",
+        "Start on Gateway Arch National Park grounds and follow paved routes toward the Mississippi riverfront and Eads Bridge. The National Park Service maintains roughly five miles of paved park trails and publishes current pedestrian guidance. Arch admission, tram tickets and the museum are optional; the outdoor walk is the journey."
+      ],
+      [
+        "Cross only on the designated pedestrian route",
+        "Use the open pedestrian facility on Eads Bridge to cross the Mississippi and the Missouri–Illinois line. Stay behind barriers, obey any MetroLink or construction controls and never enter the vehicle deck, rail corridor or maintenance areas. River wind, heat and winter ice can be stronger on the bridge than on the park lawn."
+      ],
+      [
+        "Turn around legally in Illinois",
+        "Reach the public Illinois-side landing, then return over the same authorized bridge route to the Arch grounds. Do not improvise through fenced rail property if a sidewalk is closed. Gateway Arch information includes Eads Bridge pedestrian routing, but closures can supersede it; if the pedestrian way is unavailable, postpone the checkpoint instead of substituting a road shoulder."
+      ]
+    ]
+  }
 ];
 for (const {id, location, ...route} of landmarkJourneys) {
  extraJourneys[id] = {
