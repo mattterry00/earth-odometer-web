@@ -238,12 +238,16 @@ const landmarkJourneys = [
     ],
     "guide": [
       [
-        "A rock above the harbor",
-        "Morro Rock is a remnant of ancient volcanic activity. Low harbor buildings and the sand spit make its rounded outline especially easy to recognize from the waterfront where the route begins."
+        "Start beneath Morro Rock",
+        "Begin at a legal public waterfront or beach access near Morro Rock, the volcanic landmark at the harbor entrance. Follow local signs back to Highway 1 rather than improvising through marina or industrial property. Morro Bay State Park describes the surrounding estuary and volcanic peaks; pause only in designated parking because harbor roads can be busy with pedestrians and working vehicles."
       ],
       [
-        "A coast road to the pier",
-        "North of Morro Bay, the highway draws close to the shore before reaching Cayucos. The pier marks a town whose early wharf gave coastal vessels a place to load local produce."
+        "Follow the only paved coastal connection",
+        "Take Highway 1 north toward Cayucos, passing the open Estero Bay coast and Toro Creek. California coastal planning documents identify Highway 1 as the only paved route between these communities. Check Caltrans conditions first: collisions, bridge work, flooding or a larger Highway 1 closure can affect access. Do not stop on the shoulder for ocean views unless a signed turnout permits it."
+      ],
+      [
+        "End at Cayucos State Beach and pier",
+        "Exit for Cayucos and complete the journey at an authorized public approach to Cayucos State Beach or the pier. California State Parks lists day-use beach access without an entry fee, though parking rules still apply. The pier and compact beach town make a clear contrast with Morro Rock. If the pier or waterfront is closed, finish at the nearest legal public access rather than entering a work zone."
       ]
     ]
   },
@@ -570,12 +574,16 @@ const landmarkJourneys = [
     ],
     "guide": [
       [
-        "From red rock to creek bottom",
-        "North of Sedona the road enters a narrow corridor shared by Oak Creek. Around Slide Rock the creek runs over smooth sandstone, a former orchard setting now recognizable by its red ledges."
+        "Enter Oak Creek Canyon from Sedona",
+        "Begin in Uptown Sedona and follow State Route 89A north into Oak Creek Canyon. The Coconino National Forest calls 89A an outstanding scenic drive, but it is also a busy two-lane highway shared with residents, visitors and emergency traffic. Check forest alerts and Arizona 511, then stay in lane and use only signed pullouts or recreation sites for stops."
       ],
       [
-        "Looking back into the canyon",
-        "The switchbacks lift the highway from the creek bottom to the rim. At the vista the scattered views from the drive resolve into one long, wooded cut in the plateau."
+        "Pass the creek and recreation corridor",
+        "The highway threads between red walls, forest and Oak Creek near Midgley Bridge, Grasshopper Point and the Slide Rock area. Recreation sites can require a pass, fill early or close during flooding and fire danger; none is required to earn this driving journey. Protect water quality, obey no-glass rules near the creek and never walk along an unsafe shoulder for a checkpoint."
+      ],
+      [
+        "Climb the switchbacks to Oak Creek Vista",
+        "Continue through the narrowing canyon and climb the signed switchbacks to the public Oak Creek Vista area. The overlook reveals the wooded cut that the road has followed from Sedona. Large vehicles, winter ice, rockfall, road work or wildfire response can restrict this final climb. If authorities close 89A or the vista, postpone the route rather than using an unverified forest-road detour."
       ]
     ]
   },
@@ -650,12 +658,16 @@ const landmarkJourneys = [
     ],
     "guide": [
       [
-        "A town on the desert floor",
-        "Central Palm Springs spreads across level desert ground at the foot of the San Jacinto Mountains. The mountains grow larger in the windshield as the drive turns onto Tramway Road."
+        "Leave downtown for Tramway Road",
+        "Begin in central Palm Springs and follow public streets north toward the signed Tramway Road junction. The desert floor is level, but the San Jacinto Mountains quickly fill the windshield. Set directions before moving and watch for cyclists, event traffic and strong crosswinds. The journey uses the public approach road only; a tram ticket is not required."
       ],
       [
-        "Where the road ends",
-        "Tramway Road climbs into a narrow canyon to the lower tram station. From here the aerial tram continues up the mountain, while the driving journey ends on the valley side."
+        "Climb the steep public approach",
+        "Turn onto Tramway Road and climb toward Chino Canyon. The Palm Springs Aerial Tramway identifies the Valley Station at 1 Tram Way, about 6.5 miles from its signed directions point. The road gains substantial elevation through tight desert terrain, so use a safe gear, keep distance and do not stop in the travel lane for photographs or checkpoints."
+      ],
+      [
+        "Finish at Valley Station arrival",
+        "Complete the drive in the authorized Valley Station arrival or parking area. The aerial tram continues from roughly 2,643 feet to the Mountain Station at 8,516 feet, but that ticketed ride is optional and outside this route. Check the tramway's current operating, parking and road notices first; special events, high winds, maintenance or full lots may limit access to the finish."
       ]
     ]
   },
@@ -688,12 +700,16 @@ const landmarkJourneys = [
     ],
     "guide": [
       [
-        "Following the Colorado",
-        "From Moab the drive turns onto the river road, where the Colorado cuts between sandstone walls. The bends follow the river’s path through the rock rather than a straight line across the plateau."
+        "Join Utah 128 at the Colorado River",
+        "Begin in Moab and take U.S. 191 north to the signed Utah 128 junction by the Colorado River bridge. Discover Moab describes the paved byway as the River Road and starts its mile-by-mile tour at this intersection. Fuel up, carry water and download directions before leaving town because cell service and services diminish quickly in the canyon."
       ],
       [
-        "The towers ahead",
-        "Near Fisher Towers the rock breaks into isolated pinnacles and fins. The finish is at the trailhead parking area, where the red formations can be seen beyond the road approach."
+        "Follow the river through red-rock walls",
+        "Stay on Utah 128 as it parallels the Colorado through a narrow sandstone gorge. Public campgrounds, Grandstaff Canyon and river viewpoints appear along the first miles, but stop only in designated pullouts. Rockfall, flash flooding, summer heat and winter ice can affect the corridor. Never park in a lane or enter a closed recreation site to collect a checkpoint."
+      ],
+      [
+        "Turn legally for Fisher Towers",
+        "Near Castle Valley, continue to the signed Fisher Towers Road and use the public trailhead approach only when conditions permit. The formations rise beyond the Colorado corridor with the La Sal Mountains behind them. The final unpaved access can be rough after storms; check BLM or county notices and finish at the nearest authorized parking if the trailhead road is closed or unsafe."
       ]
     ]
   },
@@ -726,12 +742,16 @@ const landmarkJourneys = [
     ],
     "guide": [
       [
-        "Sea stacks off Bandon",
-        "At Face Rock the surf breaks around isolated masses of stone. The road leaves that open ocean frontage and heads inland to reach the opposite bank of the Coquille River."
+        "Begin at Face Rock's public viewpoint",
+        "Start at Face Rock State Scenic Viewpoint on Bandon's oceanfront, where public access looks across surf and sea stacks. Use the signed viewpoint and local streets, then follow current navigation north toward U.S. 101. Weather can turn quickly on the southern Oregon coast, so check road conditions and never pause in an active lane for the opening checkpoint."
       ],
       [
-        "A light at the river mouth",
-        "The Coquille River Lighthouse stands on the north side of the entrance. Its short white tower and attached building once helped mariners identify the river mouth along this exposed stretch of coast."
+        "Cross toward Bullards Beach",
+        "Follow public roads around the Coquille River to Bullards Beach State Park. This is a road connection rather than a beach shortcut: remain on signed vehicle routes and respect campground controls. Oregon State Parks lists year-round day use, but seasonal services, reservations and parking fees can vary. Watch for cyclists, wildlife and fog along the park approach."
+      ],
+      [
+        "Arrive at the lighthouse access road",
+        "Continue to the authorized day-use parking near Coquille River Lighthouse. The historic light stands at the end of Bullards Beach Road; its signal room has seasonal volunteer hours, while the tower remains closed for safety. Complete the checkpoint from public grounds and shoreline access. Check park alerts before travel because storms, river conditions or maintenance can restrict the final area."
       ]
     ]
   },
@@ -764,12 +784,16 @@ const landmarkJourneys = [
     ],
     "guide": [
       [
-        "At Portland Head",
-        "The tower at Portland Head rises above a rocky promontory near the entrance to Portland Harbor. The keeper’s quarters and white tower form a single recognizable silhouette from the surrounding paths."
+        "Start at Maine's oldest lighthouse",
+        "Begin inside Fort Williams Park at the public Portland Head Light area. The municipal park is normally open year-round from sunrise to sunset, with metered lots and a free overflow option subject to current rules. The tower itself is generally closed, so use the public grounds and cliff views; no interior visit is required for this drive."
       ],
       [
-        "A different stretch of ledge",
-        "Two Lights State Park brings the route back to the open Atlantic. The finish is at the state park, where the rocky headlands and breaking water are the main view."
+        "Follow Cape Elizabeth's public roads",
+        "Leave Fort Williams by Shore Road and follow legal town roads through Cape Elizabeth toward the Two Lights area. Portland Head Light was first lit in 1791, while the coast ahead shifts from Casco Bay toward the open Atlantic. Drive slowly through residential sections and do not enter private lighthouse lanes or stop on narrow shoulders."
+      ],
+      [
+        "Finish at the state park, not the private lights",
+        "Complete the journey at public Two Lights State Park parking. The nearby Cape Elizabeth lights gave the park its name, but the lighthouse property is not public access. Enjoy the park's rocky headland from authorized paths and overlooks only. Confirm Maine State Parks hours, seasonal services and any parking or weather advisories before starting."
       ]
     ]
   },
@@ -802,12 +826,16 @@ const landmarkJourneys = [
     ],
     "guide": [
       [
-        "Across the Matanzas",
-        "The Bridge of Lions connects the old city with Anastasia Island. Looking back across the water reveals how tightly the historic waterfront fits between the downtown streets and the bay."
+        "Leave the plaza for the Bridge of Lions",
+        "Begin on Cathedral Place beside St. Augustine's Plaza de la Constitución, then follow signed public streets toward the Bridge of Lions. The bridge carries A1A across Matanzas Bay and links the historic city to Anastasia Island. Expect slow tourist traffic, pedestrians and a movable span; obey bridge signals and never stop in a travel lane for a checkpoint."
       ],
       [
-        "Finding the light",
-        "On the island the lighthouse rises in contrasting black and white stripes beneath a red lantern. The drive finishes near its base, away from the busier waterfront at the start."
+        "Cross to Anastasia Island",
+        "The crossing opens a clear look back toward the old waterfront, where the Castillo, marina and compact street grid meet the bay. Continue east on A1A using current navigation and lane controls. Florida's Historic Coast identifies this bridge as the scenic connection to the island and the lighthouse corridor beyond it."
+      ],
+      [
+        "Finish on the public lighthouse approach",
+        "Turn toward the St. Augustine Lighthouse and complete the drive at the public approach rather than inside any ticketed or restricted area. The black-and-white spiral tower and red lantern are visible from legal public access. Admission, parking rules and operating hours can change, so check the lighthouse and local traffic notices before leaving."
       ]
     ]
   },
@@ -840,12 +868,16 @@ const landmarkJourneys = [
     ],
     "guide": [
       [
-        "A town facing the bay",
-        "Bay St Louis begins this drive with a waterfront lined by small buildings and piers. Crossing the bay opens a longer view along the Mississippi Sound toward the beach towns ahead."
+        "Leave Bay St. Louis on Highway 90",
+        "Begin on the public Bay St. Louis waterfront and join U.S. Highway 90 east. The route follows Mississippi Sound through communities rebuilt repeatedly after Gulf hurricanes. Stay on the marked highway and use designated pullouts for any stop; sand, standing water, construction and storm closures can change the coastal roadway faster than an ordinary inland drive."
       ],
       [
-        "A lighthouse beside the road",
-        "The white Biloxi Lighthouse stands beside the coast highway, surrounded today by beach traffic. Its position makes the relationship between the old maritime landmark and the modern shore road especially clear."
+        "Trace the beach through Gulfport",
+        "Continue through Pass Christian, Long Beach and Gulfport with the water generally to the south. Visit Mississippi highlights the Bay St. Louis-to-Biloxi stretch for its shoreline scenery and carved Katrina trees. Those sculptures and beaches should be viewed only from legal parking or while a passenger; the driver must keep attention on frequent signals, crossings and beach traffic."
+      ],
+      [
+        "Finish beside the Biloxi Lighthouse district",
+        "Complete the journey in the public Biloxi Lighthouse and visitors-center district. The 1848 cast-iron lighthouse now stands beside the modern coastal highway, a visible marker of the city's maritime and storm history. Parking, tours and beach access are optional and may have separate hours. Check Mississippi Department of Transportation and local emergency guidance whenever severe weather threatens the coast."
       ]
     ]
   },
@@ -878,12 +910,16 @@ const landmarkJourneys = [
     ],
     "guide": [
       [
-        "Under the lift span",
-        "Duluth’s Aerial Lift Bridge raises its roadway to let ships through the canal. From the nearby streets you can see how closely the working port and the city meet."
+        "Depart Duluth's working harbor",
+        "Begin near Canal Park and the Aerial Lift Bridge, then use public streets to reach the old North Shore Scenic Drive. The bridge still serves ship traffic, so expect raised-span delays and crowded waterfront crossings. Set navigation before moving and complete the opening checkpoint only from legal parking; do not block canal operations or stop on the bridge approach."
       ],
       [
-        "Freight on Lake Superior",
-        "The rail and harbor facilities at Two Harbors grew around ore shipping. Beside the waterfront the red lighthouse provides a human-scale landmark against the much larger structures serving the lake trade."
+        "Stay with Lake Superior on Scenic 61",
+        "Follow signed Scenic Highway 61 northeast through wooded shoreline communities toward Knife River. Visit Duluth describes the broader North Shore drive as a corridor of pine forests, waterfalls, lighthouses, small towns and Lake Superior views. Weather off the lake can create fog, ice, snow or powerful winds. Use established waysides and never treat a narrow shoulder as a scenic turnout."
+      ],
+      [
+        "Finish at the Two Harbors waterfront",
+        "Continue into Two Harbors and complete the route at public harbor or lighthouse parking. Ore docks and rail lines reveal why the town grew around Lake Superior shipping, while the red lighthouse provides the closing landmark. Working port property and tracks are not public shortcuts. Verify Minnesota 511 conditions, winter maintenance and local parking rules before starting, especially outside the summer season."
       ]
     ]
   },
