@@ -70,3 +70,18 @@ The twenty longer routes use walking or driving geometry from the OpenStreetMap 
 - Minuteman Bikeway uses the MassGIS bike trail centerline with OpenStreetMap pedestrian geometry at the Arlington crossing. The official bikeway brochure lists the end-to-end distance at about 10.1 miles. https://minutemanbikeway.org/wp-content/uploads/2025/04/BikewayBrochure2.pdf
 - San Francisco Crosstown Trail follows the walking line in the trail organization’s map from Candlestick Point to Lands End. The mapped line measures 18.7 miles. https://crosstowntrail.org/crosstown-trail/
 - Trail of the Coeur d’Alenes uses Idaho’s trail GIS from Plummer to Mullan and the state park’s published 73-mile goal. https://parksandrecreation.idaho.gov/state-park/trail-of-the-coeur-dalenes/
+
+## Journeys 184–193
+
+The ten routes below use ordered checkpoint geometry along the cited public roads, sidewalks and trails. Distances were checked against official route descriptions and mapped public access; conditions, closures and venue hours can change.
+
+- **Cape Cod Lighthouse Coast Drive** — Cape Cod National Seashore lighthouse access and visitor planning · https://home.nps.gov/caco/planyourvisit/guiding-lights.htm · https://www.nps.gov/caco/planyourvisit/index.htm
+- **Hocking Hills Gorge and Cave Traverse** — Ohio Department of Natural Resources Hocking Hills trail and access guidance · https://ohiodnr.gov/go-and-do/plan-a-visit/find-a-property/hocking-hills-state-park
+- **Seattle to Paine Field Aviation Drive** — Museum of Flight directions and Boeing Future of Flight visitor guidance · https://www.museumofflight.org/directions · https://www.boeingfutureofflight.com/visit
+- **Portland Willamette Bridges Grand Loop** — Portland city suggested walks and Travel Oregon Willamette bridge loops · https://www.portland.gov/transportation/walking-biking-transit-safety/suggested-walks · https://traveloregon.com/things-to-do/trip-ideas/favorite-trips/6-favorite-walks-in-portland/
+- **Skagit Valley Tulip Fields Drive** — Skagit Valley Tulip Festival official driving map and visitor guidance · https://tulipfestival.org/interactive-map/ · https://tulipfestival.org/plan-your-visit/
+- **Texarkana Two-State Downtown Walk** — Experience Texarkana Arkansas State Line visitor and downtown access guidance · https://experiencetexarkana.com/texarkana-state-line/ · https://downtowntexarkana.org/
+- **Oklahoma Chisholm Trail Drive** — Travel Oklahoma official Chisholm Trail road trip and Enid visitor guidance · https://www.travelok.com/article_page/road-trip-the-chisholm-trail · https://www.visitenid.org/Chisholm-Trail
+- **Newberry Volcano Lava Lands to Caldera Drive** — U.S. Forest Service Newberry National Volcanic Monument map and access guidance · https://www.fs.usda.gov/sites/nfs/files/r06/deschutes/publication/Volcanic%20Vistas%202025.pdf · https://www.fs.usda.gov/r06/deschutes/recreation/newberry-national-volcanic-monument
+- **Fossil Freeway: Scotts Bluff to Hot Springs** — Discover Northwest Nebraska Fossil Freeway and NPS Agate directions · https://discovernwnebraska.com/transportation/ · https://www.nps.gov/agfo/planyourvisit/directions.htm
+- **Great Allegheny Passage End to End** — Maryland DNR Great Allegheny Passage and GAP trail rules · https://dnr.maryland.gov/mdtrails/Pages/Greater-Allegheny-Passage.aspx · https://gaptrail.org/plan-a-visit/trail-rules/

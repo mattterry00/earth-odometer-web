@@ -1685,5 +1685,95 @@
     "art": "journeys/landmarks/newhavenpizza",
     "startNote": "Walk public sidewalks from Chapel Street to Wooster Square. Food purchases are optional and restaurant queues must not block homes or entrances.",
     "source": "Discover New Haven and Visit New Haven Wooster Square guidance · https://discovernewhaven.org/day.html · https://visitnewhaven.com/places/wooster-square/"
+  },
+  {
+    "id": "capecodlights",
+    "title": "Cape Cod Lighthouse Coast Drive",
+    "place": "Cape Cod, Massachusetts",
+    "walking": false,
+    "art": "journeys/landmarks/capecodlights",
+    "startNote": "Use signed public roads and legal lighthouse parking. Race Point, Wood End and Long Point lights require walking and are not drive checkpoints.",
+    "source": "Cape Cod National Seashore lighthouse access and visitor planning · https://home.nps.gov/caco/planyourvisit/guiding-lights.htm · https://www.nps.gov/caco/planyourvisit/index.htm"
+  },
+  {
+    "id": "hockingcaves",
+    "title": "Hocking Hills Gorge and Cave Traverse",
+    "place": "Hocking Hills, Ohio",
+    "walking": true,
+    "art": "journeys/landmarks/hockingcaves",
+    "startNote": "Plan a point-to-point pickup or shuttle, stay on marked one-way trails and check for ice or gorge closures before starting.",
+    "source": "Ohio Department of Natural Resources Hocking Hills trail and access guidance · https://ohiodnr.gov/go-and-do/plan-a-visit/find-a-property/hocking-hills-state-park"
+  },
+  {
+    "id": "seattleaviation",
+    "title": "Seattle to Paine Field Aviation Drive",
+    "place": "Seattle and Everett, Washington",
+    "walking": false,
+    "art": "journeys/landmarks/seattleaviation",
+    "startNote": "Start at the Museum of Flight visitor entrance and finish at Future of Flight public parking. Do not stop on airport shoulders or enter secured areas.",
+    "source": "Museum of Flight directions and Boeing Future of Flight visitor guidance · https://www.museumofflight.org/directions · https://www.boeingfutureofflight.com/visit"
+  },
+  {
+    "id": "portlandbridges",
+    "title": "Portland Willamette Bridges Grand Loop",
+    "place": "Portland, Oregon",
+    "walking": true,
+    "art": "journeys/landmarks/portlandbridges",
+    "startNote": "Use signed shared paths, keep right and follow current bridge or construction detours. Expect bicycle traffic throughout the loop.",
+    "source": "Portland city suggested walks and Travel Oregon Willamette bridge loops · https://www.portland.gov/transportation/walking-biking-transit-safety/suggested-walks · https://traveloregon.com/things-to-do/trip-ideas/favorite-trips/6-favorite-walks-in-portland/"
+  },
+  {
+    "id": "skagittulips",
+    "title": "Skagit Valley Tulip Fields Drive",
+    "place": "Mount Vernon and La Conner, Washington",
+    "walking": false,
+    "art": "journeys/landmarks/skagittulips",
+    "startNote": "Download the current festival map. Never park on farm-road shoulders, block equipment or enter fields outside a designated open garden.",
+    "source": "Skagit Valley Tulip Festival official driving map and visitor guidance · https://tulipfestival.org/interactive-map/ · https://tulipfestival.org/plan-your-visit/"
+  },
+  {
+    "id": "texarkanastateline",
+    "title": "Texarkana Two-State Downtown Walk",
+    "place": "Texarkana, Texas and Arkansas",
+    "walking": true,
+    "art": "journeys/landmarks/texarkanastateline",
+    "startNote": "Remain on downtown public sidewalks and use marked crossings. The outdoor state-line photo area is open 24/7; buildings keep separate hours.",
+    "source": "Experience Texarkana Arkansas State Line visitor and downtown access guidance · https://experiencetexarkana.com/texarkana-state-line/ · https://downtowntexarkana.org/"
+  },
+  {
+    "id": "chisholmtrail",
+    "title": "Oklahoma Chisholm Trail Drive",
+    "place": "Duncan to Enid, Oklahoma",
+    "walking": false,
+    "art": "journeys/landmarks/chisholmtrail",
+    "startNote": "Follow public highways and enter only signed heritage sites. Historic trail ruts and surrounding ranchland may be private property.",
+    "source": "Travel Oklahoma official Chisholm Trail road trip and Enid visitor guidance · https://www.travelok.com/article_page/road-trip-the-chisholm-trail · https://www.visitenid.org/Chisholm-Trail"
+  },
+  {
+    "id": "newberryvolcano",
+    "title": "Newberry Volcano Lava Lands to Caldera Drive",
+    "place": "Newberry National Volcanic Monument, Oregon",
+    "walking": false,
+    "art": "journeys/landmarks/newberryvolcano",
+    "startNote": "Check current Forest Service road, fire and snow status the day you travel. Caldera facilities and roads are seasonal; never bypass a gate.",
+    "source": "U.S. Forest Service Newberry National Volcanic Monument map and access guidance · https://www.fs.usda.gov/sites/nfs/files/r06/deschutes/publication/Volcanic%20Vistas%202025.pdf · https://www.fs.usda.gov/r06/deschutes/recreation/newberry-national-volcanic-monument"
+  },
+  {
+    "id": "fossilfreeway",
+    "title": "Fossil Freeway: Scotts Bluff to Hot Springs",
+    "place": "Western Nebraska to Hot Springs, South Dakota",
+    "walking": false,
+    "art": "journeys/landmarks/fossilfreeway",
+    "startNote": "Use the paved Highway 29 approach to Agate and public highways throughout. Do not accept an unpaved River Road shortcut or enter ranch tracks.",
+    "source": "Discover Northwest Nebraska Fossil Freeway and NPS Agate directions · https://discovernwnebraska.com/transportation/ · https://www.nps.gov/agfo/planyourvisit/directions.htm"
+  },
+  {
+    "id": "gaprailtrail",
+    "title": "Great Allegheny Passage End to End",
+    "place": "Pittsburgh, Pennsylvania to Cumberland, Maryland",
+    "walking": true,
+    "art": "journeys/landmarks/gaprailtrail",
+    "startNote": "Treat this as a multi-day walk and verify Big Savage Tunnel status before departure. The tunnel's winter closure has no easy trail detour.",
+    "source": "Maryland DNR Great Allegheny Passage and GAP trail rules · https://dnr.maryland.gov/mdtrails/Pages/Greater-Allegheny-Passage.aspx · https://gaptrail.org/plan-a-visit/trail-rules/"
   }
 ]

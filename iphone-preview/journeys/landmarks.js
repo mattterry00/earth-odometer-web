@@ -6691,6 +6691,580 @@ const landmarkJourneys = [
         "Loop through Wooster Square Park and finish near the public green space. Local visitor resources describe the district's Italian roots, historic row houses and world-famous restaurants, but it remains a residential neighborhood. Carry out trash, avoid loud late-night groups and photograph homes only from public space."
       ]
     ]
+  },
+{
+    "id": "capecodlights",
+    "name": "Cape Cod Lighthouse Coast Drive",
+    "region": "Cape Cod, Massachusetts",
+    "mode": "road",
+    "miles": 58,
+    "interests": [
+      "Lighthouses & Coastal Towns"
+    ],
+    "art": "journeys/landmarks/capecodlights",
+    "closingArt": "journeys/landmarks/capecodlights-finish",
+    "intro": "Drive 58 public-road miles from Chatham Light to Nauset Light, Highland Light and the legal Race Point Beach approach.",
+    "points": [
+      [
+        "Chatham Light public overlook",
+        0
+      ],
+      [
+        "Nauset Light",
+        22
+      ],
+      [
+        "Three Sisters of Nauset",
+        23
+      ],
+      [
+        "Highland Light",
+        40
+      ],
+      [
+        "Province Lands Visitor Center",
+        53
+      ],
+      [
+        "Race Point Beach",
+        58
+      ]
+    ],
+    "location": [
+      -69.95,
+      41.671
+    ],
+    "guide": [
+      [
+        "Begin at Chatham's working coast",
+        "Start from the public overlook across from Chatham Light, then follow signed town roads toward Orleans. The National Park Service identifies Chatham as an active Coast Guard light; obey curb signs and never block station access. Shore roads flood and shift, so check local conditions before leaving."
+      ],
+      [
+        "Link Nauset and Highland legally",
+        "Continue to the public parking areas for Nauset Light, the Three Sisters and Highland Light. Cape Cod National Seashore notes that lighthouse grounds, tours and parking have seasonal hours. Complete each checkpoint from an open public approach when a tower or lot is closed, and never use private lanes as shortcuts."
+      ],
+      [
+        "Finish at the permitted Race Point approach",
+        "Use Province Lands Road to the visitor center and Race Point Beach parking. Race Point, Wood End and Long Point lights are not road-accessible, so this journey deliberately finishes at the legal beach approach rather than claiming a drive to a remote tower. Beach fees and seasonal restrictions may apply."
+      ]
+    ]
+  },
+  {
+    "id": "hockingcaves",
+    "name": "Hocking Hills Gorge and Cave Traverse",
+    "region": "Hocking Hills, Ohio",
+    "mode": "foot",
+    "miles": 6,
+    "interests": [
+      "Caves & Waterfalls"
+    ],
+    "art": "journeys/landmarks/hockingcaves",
+    "closingArt": "journeys/landmarks/hockingcaves-finish",
+    "intro": "Hike six marked trail miles through Old Man's Cave, Cedar Falls and Ash Cave on the Grandma Gatewood Trail.",
+    "points": [
+      [
+        "Old Man's Cave Visitor Center",
+        0
+      ],
+      [
+        "Old Man's Cave gorge",
+        1
+      ],
+      [
+        "Cedar Falls",
+        3
+      ],
+      [
+        "Ash Cave",
+        6
+      ]
+    ],
+    "location": [
+      -82.524,
+      39.43
+    ],
+    "guide": [
+      [
+        "Descend into Old Man's Cave",
+        "Begin at the state park visitor center and enter the signed one-way gorge system. Ohio State Parks describes Old Man's Cave as roughly a one-mile trail area. Stay on marked stairs and bridges; sandstone ledges are fragile, wet rock is slick and winter ice can make this section hazardous."
+      ],
+      [
+        "Follow the Grandma Gatewood corridor",
+        "Continue on the Grandma Gatewood/Buckeye/American Discovery Trail toward Cedar Falls. Ohio's official trail information places Cedar Falls about midway on the six-mile park traverse. Carry water, allow extra time for elevation changes and use only marked crossings—cliff edges and closed social trails are not checkpoints."
+      ],
+      [
+        "Finish beneath Ash Cave",
+        "Reach the paved approach into Ash Cave after about six miles. The waterfall is seasonal, but the enormous recess is the finish in every season. Arrange a legal pickup or shuttle because this is a point-to-point hike, check current park alerts, and leave the gorge before trail-closing time."
+      ]
+    ]
+  },
+  {
+    "id": "seattleaviation",
+    "name": "Seattle to Paine Field Aviation Drive",
+    "region": "Seattle and Everett, Washington",
+    "mode": "road",
+    "miles": 35,
+    "interests": [
+      "Space & Aviation"
+    ],
+    "art": "journeys/landmarks/seattleaviation",
+    "closingArt": "journeys/landmarks/seattleaviation-finish",
+    "intro": "Drive 35 miles from the Museum of Flight to Paine Field's public Future of Flight visitor complex.",
+    "points": [
+      [
+        "Museum of Flight",
+        0
+      ],
+      [
+        "Seattle skyline viewpoint",
+        11
+      ],
+      [
+        "Interstate 5 north",
+        18
+      ],
+      [
+        "Paine Field aviation district",
+        33
+      ],
+      [
+        "Future of Flight",
+        35
+      ]
+    ],
+    "location": [
+      -122.301,
+      47.519
+    ],
+    "guide": [
+      [
+        "Start where Seattle aviation took off",
+        "Begin at the Museum of Flight beside Boeing Field. The museum is open to ticketed visitors and has public parking, but its hours and exhibits change. The journey starts at the visitor entrance, so admission is optional and secured airport areas are never part of the route."
+      ],
+      [
+        "Travel the public corridor north",
+        "Follow public roads and I-5 toward Everett, using a hands-free navigation setup and stopping only at legal viewpoints. This is a driving journey, not an airport perimeter tour: remain on public streets, respect all security signs and never stop on shoulders to photograph aircraft."
+      ],
+      [
+        "Finish at Paine Field's visitor side",
+        "Arrive at the Future of Flight public complex, about 25 miles north of downtown Seattle and roughly 35 miles from the starting museum. Tickets, tours and the Sky Deck have separate schedules. Finish at the public visitor entrance even if the building is closed; this app is not affiliated with either museum."
+      ]
+    ]
+  },
+  {
+    "id": "portlandbridges",
+    "name": "Portland Willamette Bridges Grand Loop",
+    "region": "Portland, Oregon",
+    "mode": "foot",
+    "miles": 10.6,
+    "interests": [
+      "Bridges & Skylines"
+    ],
+    "art": "journeys/landmarks/portlandbridges",
+    "closingArt": "journeys/landmarks/portlandbridges-finish",
+    "intro": "Walk 10.6 riverfront miles by combining Portland's downtown waterfront loop with the Sellwood-to-Tilikum bridge route.",
+    "points": [
+      [
+        "Salmon Street Springs",
+        0
+      ],
+      [
+        "Steel Bridge",
+        1.3
+      ],
+      [
+        "Hawthorne Bridge",
+        2.6
+      ],
+      [
+        "Tilikum Crossing",
+        4.5
+      ],
+      [
+        "Sellwood Bridge",
+        8
+      ],
+      [
+        "West bank return",
+        10.6
+      ]
+    ],
+    "location": [
+      -122.67,
+      45.515
+    ],
+    "guide": [
+      [
+        "Warm up on the downtown loop",
+        "Start at Salmon Street Springs and follow Portland's public waterfront paths past the Hawthorne and Steel bridges. The city describes the central waterfront loop as about 2.6 miles. Obey bridge path markings, keep right and expect cyclists, runners and temporary event closures."
+      ],
+      [
+        "Extend south along the Willamette",
+        "Continue onto the shared paths linking downtown, Tilikum Crossing and the Sellwood riverfront. Travel Oregon describes the Sellwood-to-Tilikum circuit as an eight-mile route with views of many city bridges. The combined 10.6-mile journey uses established public paths rather than adding street detours merely to inflate distance."
+      ],
+      [
+        "Cross, look back and close the loop",
+        "Use marked bridge approaches and complete the west-bank return. Tilikum Crossing excludes private cars but welcomes pedestrians and bicycles; other crossings separate users differently. Bring lights after dusk, yield at blind corners and follow any posted detour around construction or high water."
+      ]
+    ]
+  },
+  {
+    "id": "skagittulips",
+    "name": "Skagit Valley Tulip Fields Drive",
+    "region": "Mount Vernon and La Conner, Washington",
+    "mode": "road",
+    "miles": 28,
+    "interests": [
+      "Seasonal Journeys"
+    ],
+    "art": "journeys/landmarks/skagittulips",
+    "closingArt": "journeys/landmarks/skagittulips-finish",
+    "intro": "Drive a 28-mile public-road loop through Skagit Valley's seasonal tulip district and La Conner waterfront.",
+    "points": [
+      [
+        "Mount Vernon visitor area",
+        0
+      ],
+      [
+        "McLean and Beaver Marsh roads",
+        6
+      ],
+      [
+        "RoozenGaarde area",
+        9
+      ],
+      [
+        "Tulip Town area",
+        14
+      ],
+      [
+        "La Conner waterfront",
+        21
+      ],
+      [
+        "Mount Vernon return",
+        28
+      ]
+    ],
+    "location": [
+      -122.34,
+      48.42
+    ],
+    "guide": [
+      [
+        "Enter the farm district prepared",
+        "Begin in Mount Vernon and consult the current Skagit Valley Tulip Festival map before driving west. The festival is a seasonal driving tour rather than one fixed field; bloom locations, traffic controls and garden hours change each year. Use public roads and legal lots only."
+      ],
+      [
+        "Tour fields without trespassing",
+        "Follow the signed farm-road triangle and stop only at open, designated gardens or businesses. The official festival warns visitors never to park on road shoulders, block farm equipment or enter private fields. Mud, queues and slow traffic are normal in bloom season, so allow far more time than the mileage suggests."
+      ],
+      [
+        "Finish through La Conner",
+        "Continue to La Conner's public waterfront before returning to Mount Vernon. Gardens are several miles apart and may charge admission, while roadside color depends on crop rotation and bloom timing. Complete the route even outside peak bloom by using the named public checkpoints, not by seeking unauthorized fields."
+      ]
+    ]
+  },
+  {
+    "id": "texarkanastateline",
+    "name": "Texarkana Two-State Downtown Walk",
+    "region": "Texarkana, Texas and Arkansas",
+    "mode": "foot",
+    "miles": 3.2,
+    "interests": [
+      "State Lines & Borders"
+    ],
+    "art": "journeys/landmarks/texarkanastateline",
+    "closingArt": "journeys/landmarks/texarkanastateline-finish",
+    "intro": "Walk 3.2 public-sidewalk miles across the Texas-Arkansas line through both halves of downtown Texarkana.",
+    "points": [
+      [
+        "Federal Courthouse and Post Office",
+        0
+      ],
+      [
+        "State Line photo stand",
+        0.2
+      ],
+      [
+        "Front Street Plaza",
+        1
+      ],
+      [
+        "Perot Theatre exterior",
+        1.6
+      ],
+      [
+        "Arkansas downtown",
+        2.4
+      ],
+      [
+        "Courthouse return",
+        3.2
+      ]
+    ],
+    "location": [
+      -94.043,
+      33.425
+    ],
+    "guide": [
+      [
+        "Start in two states at once",
+        "Begin outside the U.S. Post Office and Courthouse, positioned on the state line. Texarkana's official visitor information lists the outdoor photo spot as continuously accessible, while postal and courthouse interiors keep business and security hours. Photograph from the public plaza without blocking entrances."
+      ],
+      [
+        "Read both downtowns as one place",
+        "Use marked sidewalks and crossings to reach Front Street Plaza and the Perot Theatre exterior, then cross into Arkansas. The state line is a civic boundary, not an international border; normal city traffic rules apply. Treat active offices, rail property and private storefronts as such."
+      ],
+      [
+        "Loop back along State Line Avenue",
+        "Return through the Arkansas side and finish at the courthouse plaza after 3.2 miles. Downtown revitalization can shift pedestrian access, so follow posted detours and avoid active tracks. Every checkpoint is completable outdoors; theater or museum admission is not required."
+      ]
+    ]
+  },
+  {
+    "id": "chisholmtrail",
+    "name": "Oklahoma Chisholm Trail Drive",
+    "region": "Duncan to Enid, Oklahoma",
+    "mode": "road",
+    "miles": 155,
+    "interests": [
+      "Wild West & Gold Rush"
+    ],
+    "art": "journeys/landmarks/chisholmtrail",
+    "closingArt": "journeys/landmarks/chisholmtrail-finish",
+    "intro": "Follow 155 public-highway miles from Duncan through Chickasha, Yukon, Kingfisher and Hennessey to Enid.",
+    "points": [
+      [
+        "Duncan Chisholm Trail center",
+        0
+      ],
+      [
+        "Monument Hill area",
+        10
+      ],
+      [
+        "Chickasha",
+        38
+      ],
+      [
+        "Yukon",
+        82
+      ],
+      [
+        "Kingfisher",
+        105
+      ],
+      [
+        "Hennessey",
+        130
+      ],
+      [
+        "Enid",
+        155
+      ]
+    ],
+    "location": [
+      -97.958,
+      34.502
+    ],
+    "guide": [
+      [
+        "Begin in the southern trail country",
+        "Start at Duncan's public Chisholm Trail visitor area and head north on public highways. Oklahoma Tourism's road-trip itinerary traces the cattle-drive story through Duncan and Chickasha. Historic ruts and ranchland can be on private property; view only from signed public sites and never cross fences."
+      ],
+      [
+        "Use U.S. 81 as the modern spine",
+        "Continue north through Yukon, Kingfisher and Hennessey, towns aligned with the trail corridor. The historic cattle route was broad and changed with water and conditions, so today's journey follows the accessible highway and public heritage stops rather than pretending to reproduce one exact wagon track."
+      ],
+      [
+        "Finish in Enid's trail landscape",
+        "Reach Enid after about 155 miles and finish at an open public heritage location. Enid's visitor bureau documents trail monuments, public art and preservation sites across the area. Check museum hours separately, stop only in legal pullouts and complete exterior checkpoints when a venue is closed."
+      ]
+    ]
+  },
+  {
+    "id": "newberryvolcano",
+    "name": "Newberry Volcano Lava Lands to Caldera Drive",
+    "region": "Newberry National Volcanic Monument, Oregon",
+    "mode": "road",
+    "miles": 43,
+    "interests": [
+      "Volcanoes & Hot Springs"
+    ],
+    "art": "journeys/landmarks/newberryvolcano",
+    "closingArt": "journeys/landmarks/newberryvolcano-finish",
+    "intro": "Drive 43 seasonal public-road miles from Lava Lands through the Newberry caldera to Big Obsidian Flow.",
+    "points": [
+      [
+        "Lava Lands Visitor Center",
+        0
+      ],
+      [
+        "Lava River Cave junction",
+        3
+      ],
+      [
+        "U.S. 97 and La Pine corridor",
+        20
+      ],
+      [
+        "Paulina Falls",
+        35
+      ],
+      [
+        "Paulina Lake",
+        39
+      ],
+      [
+        "Big Obsidian Flow",
+        43
+      ]
+    ],
+    "location": [
+      -121.356,
+      43.91
+    ],
+    "guide": [
+      [
+        "Start among young lava flows",
+        "Begin at Lava Lands Visitor Center, then use the monument's paved public roads. U.S. Forest Service maps show Lava Lands and Lava River Cave on the north side of the monument. Visitor facilities, cave entry and some roads are seasonal; a forest pass or day-use fee may be required."
+      ],
+      [
+        "Climb into the caldera",
+        "Travel south and east toward Paulina Falls and Paulina Lake. The caldera road system is commonly accessible from roughly June into October, but snow, fire and maintenance can change that window immediately. Check the Forest Service conditions page the day of travel and do not bypass gates."
+      ],
+      [
+        "Finish beside obsidian, not on it",
+        "End at the legal Big Obsidian Flow trailhead after about 43 road miles. Use only open paved or designated roads; Paulina Peak's higher road can close independently and is not required. Hot springs and lakeshore areas have fragile ground, so remain on signed access and respect all closures."
+      ]
+    ]
+  },
+  {
+    "id": "fossilfreeway",
+    "name": "Fossil Freeway: Scotts Bluff to Hot Springs",
+    "region": "Western Nebraska to Hot Springs, South Dakota",
+    "mode": "road",
+    "miles": 165,
+    "interests": [
+      "Dinosaurs & Fossils"
+    ],
+    "art": "journeys/landmarks/fossilfreeway",
+    "closingArt": "journeys/landmarks/fossilfreeway-finish",
+    "intro": "Drive 165 public-road miles from Scotts Bluff through Agate and Toadstool country to Hot Springs, South Dakota.",
+    "points": [
+      [
+        "Scotts Bluff National Monument",
+        0
+      ],
+      [
+        "Wildcat Hills",
+        20
+      ],
+      [
+        "Agate Fossil Beds",
+        70
+      ],
+      [
+        "Fort Robinson",
+        110
+      ],
+      [
+        "Toadstool Geologic Park junction",
+        130
+      ],
+      [
+        "Hot Springs Mammoth Site area",
+        165
+      ]
+    ],
+    "location": [
+      -103.707,
+      41.836
+    ],
+    "guide": [
+      [
+        "Begin where geology frames migration",
+        "Start at Scotts Bluff National Monument and head toward the Wildcat Hills on public highways. The regional Fossil Freeway connects fossil and geologic destinations across western Nebraska and South Dakota. Park only in designated lots and never collect fossils or disturb exposed beds on protected land."
+      ],
+      [
+        "Reach Agate on the paved approach",
+        "Use the signed paved Highway 29 approach to Agate Fossil Beds National Monument. The National Park Service warns that some map apps suggest unpaved River Road; this journey does not. Continue through public routes near Fort Robinson and follow current park, weather and road notices."
+      ],
+      [
+        "Finish in the Black Hills fossil story",
+        "Travel north via legal highways, using Toadstool only if its access road and weather permit, and finish in Hot Springs near the public Mammoth Site visitor area. Admissions and hours vary. The 165-mile manifest is a conservative drivable corridor; do not use ranch tracks or closed shortcuts to match it."
+      ]
+    ]
+  },
+  {
+    "id": "gaprailtrail",
+    "name": "Great Allegheny Passage End to End",
+    "region": "Pittsburgh, Pennsylvania to Cumberland, Maryland",
+    "mode": "foot",
+    "miles": 150,
+    "interests": [
+      "Railroads & Old Depots"
+    ],
+    "art": "journeys/landmarks/gaprailtrail",
+    "closingArt": "journeys/landmarks/gaprailtrail-finish",
+    "intro": "Walk the 150-mile Great Allegheny Passage from Pittsburgh's Point to Cumberland as a multi-day rail-trail journey.",
+    "points": [
+      [
+        "Point State Park",
+        0
+      ],
+      [
+        "McKeesport",
+        18
+      ],
+      [
+        "West Newton",
+        35
+      ],
+      [
+        "Connellsville",
+        58
+      ],
+      [
+        "Ohiopyle",
+        77
+      ],
+      [
+        "Meyersdale",
+        119
+      ],
+      [
+        "Eastern Continental Divide",
+        126
+      ],
+      [
+        "Frostburg",
+        135
+      ],
+      [
+        "Cumberland Canal Place",
+        150
+      ]
+    ],
+    "location": [
+      -80.01,
+      40.441
+    ],
+    "guide": [
+      [
+        "Leave Pittsburgh on the old rail corridor",
+        "Start at Point State Park and follow signed riverfront connections onto the Great Allegheny Passage. Official GAP guidance measures the route at 150 miles to Cumberland and permits walkers. Treat this as a multi-day expedition: plan lodging or legal camping, carry navigation and keep right around bicycles."
+      ],
+      [
+        "Cross trail towns and the Laurel Highlands",
+        "Progress through West Newton, Connellsville and Ohiopyle. GAP planning guidance notes regular trail towns, generally no more than about nine miles apart, but services and water can be seasonal. The trail is normally dawn to dusk; camp only where permitted and never walk active rail lines."
+      ],
+      [
+        "Check the tunnel before the final miles",
+        "Climb toward Meyersdale and the Eastern Continental Divide, then descend through Frostburg to Cumberland. Big Savage Tunnel typically closes from late November into early April and has no easy trail detour, so verify its official status before committing. Finish at Canal Place without automatically continuing onto the C&O Canal towpath."
+      ]
+    ]
   }
 ];
 for (const {id, location, ...route} of landmarkJourneys) {
