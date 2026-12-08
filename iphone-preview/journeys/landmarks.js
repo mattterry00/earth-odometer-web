@@ -5543,6 +5543,564 @@ const landmarkJourneys = [
         "Drive south toward San Antonio, New Mexico, for the final checkpoint near long-running green-chile cheeseburger institutions. The route is long enough for a full day once meals and stops are included. Do not drive impaired or distracted, take breaks after heavy meals, and use New Mexico road-condition information during winter storms or monsoon flooding. The journey celebrates the regional dish without ranking one business above another."
       ]
     ]
+  },
+  {
+    "id": "mammothsprings",
+    "name": "Mammoth Cave Springs and Bluffs Loop",
+    "region": "Mammoth Cave National Park, Kentucky",
+    "mode": "foot",
+    "miles": 3.4,
+    "interests": [
+      "Caves & Waterfalls"
+    ],
+    "art": "journeys/landmarks/mammothsprings",
+    "closingArt": "journeys/landmarks/mammothsprings-finish",
+    "intro": "Link Mammoth Cave's Historic Entrance, cave-fed springs and Green River bluffs on a 3.4-mile surface loop that avoids the currently closed Heritage, Old Guides and Sunset Point trails.",
+    "points": [
+      [
+        "Mammoth Cave Visitor Center",
+        0
+      ],
+      [
+        "Historic Entrance",
+        0.2
+      ],
+      [
+        "River Styx Spring",
+        0.8
+      ],
+      [
+        "Echo River Springs",
+        1.7
+      ],
+      [
+        "Green River Bluffs Trail",
+        2.5
+      ],
+      [
+        "Visitor Center return",
+        3.4
+      ]
+    ],
+    "location": [
+      -86.1003,
+      37.187
+    ],
+    "guide": [
+      [
+        "A cave journey above and below ground",
+        "Begin at the visitor center and follow the signed path to the Historic Entrance. The playable route stays on public surface trails; a cave tour requires a separate ticket and scheduled entry. The National Park Service currently lists Heritage Trail, Old Guides Trail, Sunset Point Trail and areas of Sinkhole Trail as closed, so use the current park map rather than an older loop description."
+      ],
+      [
+        "Water reveals the hidden system",
+        "River Styx and Echo River Springs show where underground water returns to daylight before meeting the Green River. Connect only open signed trails and respect railings around steep limestone. The individual NPS trail lengths combine into roughly 3.4 miles for this route, but construction detours, ferry work and high water can change the safe connection between checkpoints."
+      ],
+      [
+        "Finish along the bluffs",
+        "Climb through forest toward the Green River Bluffs segment and return to the visitor-center area. Wet leaves, roots and limestone can be slick, and daylight disappears quickly beneath the canopy. Check the NPS conditions page on the day of the walk; the app path is a guide and never overrides a closure, barricade or ranger instruction."
+      ]
+    ]
+  },
+  {
+    "id": "houstonspace",
+    "name": "Houston Moon Speech to Mission Control Drive",
+    "region": "Houston, Texas",
+    "mode": "road",
+    "miles": 26,
+    "interests": [
+      "Space & Aviation"
+    ],
+    "art": "journeys/landmarks/houstonspace",
+    "closingArt": "journeys/landmarks/houstonspace-finish",
+    "intro": "Drive 26 public-road miles from Rice Stadium, where President Kennedy delivered the 1962 moon speech, to NASA's official visitor center at Johnson Space Center.",
+    "points": [
+      [
+        "Rice Stadium moon-speech marker",
+        0
+      ],
+      [
+        "Texas Medical Center",
+        3.2
+      ],
+      [
+        "Interstate 45 south",
+        11
+      ],
+      [
+        "NASA Parkway",
+        22
+      ],
+      [
+        "Space Center Houston",
+        26
+      ]
+    ],
+    "location": [
+      -95.4083,
+      29.7163
+    ],
+    "guide": [
+      [
+        "Start where the moon challenge became public",
+        "At Rice Stadium, view the commemorative marker from an area that is publicly accessible for current campus and event conditions. NASA and Rice both identify the stadium as the site of Kennedy's September 12, 1962 moon speech. Do not enter restricted stadium areas or block campus traffic; the checkpoint recognizes the historic location, not admission to a game or private event."
+      ],
+      [
+        "From a promise to a working space center",
+        "Follow current navigation south through Houston toward NASA Parkway. The drive is about 26 miles in normal routing, but construction and congestion can change both distance and time. Space Center Houston is NASA Johnson's official year-round visitor center; the secure federal campus beyond it is not open for independent driving, so never follow an app marker through a restricted gate."
+      ],
+      [
+        "Mission Control requires a planned visit",
+        "Finish at Space Center Houston's public entrance and paid parking area. General admission and selected tram tours require tickets, boarding passes and security screening, and tours can sell out or change with weather and operations. The route completes from the legal visitor arrival point even if you do not enter. Confirm that day's published hours before leaving Rice."
+      ]
+    ]
+  },
+  {
+    "id": "cincinnatibridges",
+    "name": "Cincinnati Two-State River Bridges Loop",
+    "region": "Cincinnati, Ohio and Northern Kentucky",
+    "mode": "foot",
+    "miles": 3.1,
+    "interests": [
+      "Bridges & Skylines"
+    ],
+    "art": "journeys/landmarks/cincinnatibridges",
+    "closingArt": "journeys/landmarks/cincinnatibridges-finish",
+    "intro": "Walk a 3.1-mile public riverfront loop from Smale Park across the Roebling Suspension Bridge and back over the pedestrian-only Purple People Bridge.",
+    "points": [
+      [
+        "Smale Riverfront Park",
+        0
+      ],
+      [
+        "Roebling Suspension Bridge",
+        0.5
+      ],
+      [
+        "Covington riverfront",
+        1.1
+      ],
+      [
+        "Newport on the Levee area",
+        2
+      ],
+      [
+        "Purple People Bridge",
+        2.4
+      ],
+      [
+        "Smale Park return",
+        3.1
+      ]
+    ],
+    "location": [
+      -84.51,
+      39.0965
+    ],
+    "guide": [
+      [
+        "Begin beneath the Cincinnati skyline",
+        "Start on Smale Riverfront Park's public paths beside the Ohio River, then use the marked pedestrian walkway across the Roebling Suspension Bridge. Cincinnati Parks describes Smale as part of the Ohio River Trail, and regional visitor guidance identifies multiple pedestrian-friendly crossings. Stay inside bridge railings and obey any temporary closure or event routing."
+      ],
+      [
+        "A walk through two states",
+        "Continue along legal riverfront sidewalks in Covington and Newport, Kentucky. River levels, construction and stadium events can close individual paths, so follow posted detours instead of stepping into a roadway or flood-prone area. The route distance is measured along this mapped public loop and may vary slightly when bridge approaches or park gates redirect pedestrians."
+      ],
+      [
+        "Return on a bridge made for people",
+        "Cross the Purple People Bridge, a pedestrian and bicycle connection between Newport and Cincinnati, then follow the Ohio-side riverwalk back toward Smale Park. Cyclists and scooters share parts of the crossing. Complete the loop in daylight during high water or winter ice, and check city bridge notices before relying on either crossing."
+      ]
+    ]
+  },
+  {
+    "id": "vermont100fall",
+    "name": "Vermont Route 100 Fall Color Drive",
+    "region": "Wilmington to Killington, Vermont",
+    "mode": "road",
+    "miles": 83.5,
+    "interests": [
+      "Seasonal Journeys"
+    ],
+    "art": "journeys/landmarks/vermont100fall",
+    "closingArt": "journeys/landmarks/vermont100fall-finish",
+    "intro": "Follow 83.5 miles of Vermont Route 100 from Wilmington to Killington, an official tourism favorite for fall color, mountain towns and roadside ponds.",
+    "points": [
+      [
+        "Wilmington",
+        0
+      ],
+      [
+        "Jamaica village",
+        24
+      ],
+      [
+        "Weston",
+        37
+      ],
+      [
+        "Ludlow",
+        51
+      ],
+      [
+        "Plymouth Notch area",
+        68
+      ],
+      [
+        "Killington",
+        83.5
+      ]
+    ],
+    "location": [
+      -72.871,
+      42.868
+    ],
+    "guide": [
+      [
+        "A seasonal road rather than a single viewpoint",
+        "Begin in Wilmington and stay on signed Route 100 north. Vermont Tourism repeatedly recommends the Route 100 corridor for fall foliage, including Wilmington toward Killington, but color moves week by week and is never guaranteed on a particular date. Check the state's current foliage tracker, weather and road reports before committing to the full 83.5 miles."
+      ],
+      [
+        "Share working village roads",
+        "The route passes small towns, farms, ponds and mountain approaches where local traffic continues through leaf-peeping season. Stop only in marked pullouts or public parking, never on a travel lane or private driveway. Expect pedestrians and cyclists near village centers, slow farm vehicles, limited cell coverage and congestion on peak October weekends."
+      ],
+      [
+        "Finish safely in mountain weather",
+        "Continue through Ludlow and Plymouth toward Killington. Early snow, wet leaves and freezing temperatures can arrive while valleys still look like autumn. Build daylight and rest stops into the plan, keep fuel above half a tank and let a passenger handle photographs. Outside foliage season the road remains a real journey, but the seasonal category describes its most celebrated experience."
+      ]
+    ]
+  },
+  {
+    "id": "bristolstateline",
+    "name": "Bristol Two States, One Street Walk",
+    "region": "Bristol, Virginia and Bristol, Tennessee",
+    "mode": "foot",
+    "miles": 1,
+    "interests": [
+      "State Lines & Borders"
+    ],
+    "art": "journeys/landmarks/bristolstateline",
+    "closingArt": "journeys/landmarks/bristolstateline-finish",
+    "intro": "Follow Bristol's official one-mile downtown walking tour along the Virginia–Tennessee line, the landmark sign and country-music heritage stops.",
+    "points": [
+      [
+        "Bristol Chamber and visitor center",
+        0
+      ],
+      [
+        "State Street brass line markers",
+        0.25
+      ],
+      [
+        "Bristol slogan sign",
+        0.4
+      ],
+      [
+        "Country Music mural",
+        0.7
+      ],
+      [
+        "Birthplace of Country Music Museum",
+        1
+      ]
+    ],
+    "location": [
+      -82.187,
+      36.595
+    ],
+    "guide": [
+      [
+        "A border in the middle of Main Street",
+        "Begin with the current self-guided walking-tour brochure and head toward State Street. Virginia tourism explains that the center of the street has served as the Tennessee–Virginia line since 1881. Look for brass markers from the sidewalk and use crosswalks; standing on the centerline for a photograph is not worth stepping into moving traffic."
+      ],
+      [
+        "The sign belongs to both Bristols",
+        "The large slogan sign spans the state line and has marked the twin-city identity for more than a century. Continue past public downtown landmarks and the country-music mural. Businesses, museums and rooftop viewpoints have separate hours or admission, while the journey itself remains playable from pedestrian sidewalks and public gathering spaces."
+      ],
+      [
+        "Finish where recorded country music changed",
+        "End near the Birthplace of Country Music Museum after roughly one mile. The official tour ties the 1927 Bristol Sessions to the broader downtown story, but museum entry is optional. Event closures can alter State Street crossings, so check the city calendar, stay on the signed pedestrian route and respect storefronts and private interiors."
+      ]
+    ]
+  },
+  {
+    "id": "sacramentogold",
+    "name": "Sacramento Gold Rush River-to-Fort Walk",
+    "region": "Sacramento, California",
+    "mode": "foot",
+    "miles": 3.2,
+    "interests": [
+      "Wild West & Gold Rush"
+    ],
+    "art": "journeys/landmarks/sacramentogold",
+    "closingArt": "journeys/landmarks/sacramentogold-finish",
+    "intro": "Walk 3.2 miles from Old Sacramento's Gold Rush-era riverfront through the state-capital district to Sutter's Fort on public streets and park paths.",
+    "points": [
+      [
+        "Old Sacramento waterfront",
+        0
+      ],
+      [
+        "California State Railroad Museum exterior",
+        0.35
+      ],
+      [
+        "Pony Express terminus area",
+        0.65
+      ],
+      [
+        "California State Capitol grounds",
+        1.6
+      ],
+      [
+        "Sutter's Fort exterior grounds",
+        3.2
+      ]
+    ],
+    "location": [
+      -121.5065,
+      38.5847
+    ],
+    "guide": [
+      [
+        "Begin where river, rail and commerce met",
+        "Old Sacramento State Historic Park preserves more than 50 historic buildings associated with the Gold Rush, Pony Express, telegraph and transcontinental railroad. Exterior park entry is free and the grounds are generally open sunrise to sunset, while museums keep separate hours and fees. Wooden walks can be uneven or slick, so use accessible routes where marked."
+      ],
+      [
+        "Cross a capital shaped by migration",
+        "Walk east on public sidewalks and park paths toward the Capitol grounds. The Gold Rush brought rapid wealth and statehood, but it also intensified displacement, violence and exploitation affecting Native peoples and other communities. The route guide treats preserved commercial buildings as evidence of a complicated transformation, not a nostalgic theme park."
+      ],
+      [
+        "Finish at Sutter's Fort with context",
+        "Reach the exterior grounds of Sutter's Fort after about 3.2 miles. California State Parks currently opens the surrounding grounds sunrise to sunset; the interior has shorter hours and an admission fee. The park's updated interpretation centers the Nisenan homeland and the exploited labor that sustained the settlement. Complete the checkpoint outside if the gates are closed."
+      ]
+    ]
+  },
+  {
+    "id": "sunsetwupatki",
+    "name": "Sunset Crater to Wupatki Volcano Loop",
+    "region": "Flagstaff, Arizona",
+    "mode": "road",
+    "miles": 35,
+    "interests": [
+      "Volcanoes & Hot Springs"
+    ],
+    "art": "journeys/landmarks/sunsetwupatki",
+    "closingArt": "journeys/landmarks/sunsetwupatki-finish",
+    "intro": "Drive the National Park Service's 35-mile paved scenic loop from Sunset Crater's lava fields through high desert to Wupatki's ancestral Puebloan sites.",
+    "points": [
+      [
+        "South Loop Road junction",
+        0
+      ],
+      [
+        "Sunset Crater visitor area",
+        2
+      ],
+      [
+        "Bonito Lava Flow",
+        5
+      ],
+      [
+        "Cinder Hills overlook",
+        13
+      ],
+      [
+        "Wupatki Visitor Center",
+        27
+      ],
+      [
+        "North Highway 89 junction",
+        35
+      ]
+    ],
+    "location": [
+      -111.5435,
+      35.3692
+    ],
+    "guide": [
+      [
+        "From ponderosa forest to young lava",
+        "Enter the paved FR-545 loop from U.S. 89 and follow current monument signs. The National Park Service describes a 34- to 35-mile scenic drive through Sunset Crater and Wupatki. Roads and trails are normally open year-round, but winter storms, wildfire or emergency work can close them, so check both monuments' alerts before leaving Flagstaff."
+      ],
+      [
+        "A landscape connected to living communities",
+        "The road descends nearly 2,000 feet from pine forest and dark cinders toward grassland and painted-desert views. Stay on pavement unless a signed passenger-vehicle road says otherwise; GPS may suggest rough forest tracks. Do not climb Sunset Crater or remove cinders. The volcanic landscape and Pueblo sites remain culturally significant to affiliated Native nations."
+      ],
+      [
+        "Finish among ancestral places",
+        "Stop only at open overlooks and marked parking areas before reaching Wupatki. Trails to the pueblos operate sunrise to sunset even when visitor-center schedules are shorter. Never enter closed rooms, sit on walls or treat masonry as a photo prop. Finish at the north U.S. 89 junction after 35 miles, allowing much longer than the one-hour drive if you walk any site trails."
+      ]
+    ]
+  },
+  {
+    "id": "johndayfossils",
+    "name": "John Day Sheep Rock to Painted Hills Drive",
+    "region": "John Day Fossil Beds National Monument, Oregon",
+    "mode": "road",
+    "miles": 45,
+    "interests": [
+      "Dinosaurs & Fossils"
+    ],
+    "art": "journeys/landmarks/johndayfossils",
+    "closingArt": "journeys/landmarks/johndayfossils-finish",
+    "intro": "Drive the official 45-mile connection from the Sheep Rock Unit to the Painted Hills Unit through Oregon's fossil-rich high desert.",
+    "points": [
+      [
+        "Thomas Condon Paleontology Center",
+        0
+      ],
+      [
+        "Sheep Rock overlook",
+        2
+      ],
+      [
+        "Dayville",
+        10
+      ],
+      [
+        "Picture Gorge",
+        16
+      ],
+      [
+        "Mitchell",
+        36
+      ],
+      [
+        "Painted Hills overlook",
+        45
+      ]
+    ],
+    "location": [
+      -119.638,
+      44.553
+    ],
+    "guide": [
+      [
+        "Begin with the fossils, not with collecting",
+        "Start at the Sheep Rock Unit near the Thomas Condon Paleontology Center. John Day's rocks preserve evidence of changing ecosystems rather than classic dinosaur skeletons, and collecting or digging is prohibited throughout the monument. Outdoor areas are open daily; visitor facilities keep their own hours. Download maps before departure because cell service is extremely limited."
+      ],
+      [
+        "Forty-five rural miles take time",
+        "The National Park Service lists Sheep Rock to Painted Hills as 45 miles and about one hour, but winding roads, wildlife and scenic stops can make it longer. Fuel in an open community before relying on rural pumps, stay below posted speeds and expect no food or lodging inside the monument. Large trailers are not recommended beyond the Painted Hills Overlook Trail."
+      ],
+      [
+        "Finish among fossil soils",
+        "Enter the Painted Hills Unit on the signed approach west of Mitchell and use designated parking. The colored bands are ancient soils shaped by changing climate and later erosion. Stay on trails, keep pets under current rules and do not cross barriers for a photograph. Winter ice and summer heat both require extra water, layers and a conservative turnaround plan."
+      ]
+    ]
+  },
+  {
+    "id": "creeperwestern",
+    "name": "Virginia Creeper Western Rail-Trail",
+    "region": "Abingdon to Damascus, Virginia",
+    "mode": "foot",
+    "miles": 17,
+    "interests": [
+      "Railroads & Old Depots"
+    ],
+    "art": "journeys/landmarks/creeperwestern",
+    "closingArt": "journeys/landmarks/creeperwestern-finish",
+    "intro": "Walk the currently open 17-mile western Virginia Creeper rail-trail from Abingdon to Damascus while the damaged Whitetop section remains closed until spring 2027.",
+    "points": [
+      [
+        "Abingdon trailhead",
+        0
+      ],
+      [
+        "Watauga Road crossing",
+        4.8
+      ],
+      [
+        "South Holston River trestles",
+        8.5
+      ],
+      [
+        "Alvarado Station area",
+        9.5
+      ],
+      [
+        "Damascus town limit",
+        15.8
+      ],
+      [
+        "Damascus trail center",
+        17
+      ]
+    ],
+    "location": [
+      -81.982,
+      36.709
+    ],
+    "guide": [
+      [
+        "Use the half that is actually open",
+        "Begin at Abingdon on the public rail-trail toward Damascus. Current trail advisories confirm that this approximately 17-mile western section is open, while the Damascus-to-Whitetop half remains closed for Hurricane Helene reconstruction until March 31 or April 1, 2027. Do not pass barricades even if an older map shows a continuous 34-mile trail."
+      ],
+      [
+        "A railroad grade still feels long on foot",
+        "The crushed-limestone corridor follows former Virginia–Carolina Railway terrain through farms, woods, bridges and creek crossings. It is shared by walkers, cyclists and equestrians. Keep right, announce passes, yield appropriately and carry enough water and food for a full-day walk. Arrange a legal shuttle or pickup in advance; this journey is one-way, not a casual out-and-back."
+      ],
+      [
+        "Finish in a trail town",
+        "Continue only on signed open trail into Damascus. Storm damage elsewhere remains an active work zone, and early construction access never means public access. Weather, fallen trees or maintenance can also change the western section. Check the current advisory immediately before departure and record the in-person finish at the Damascus checkpoint without continuing toward Whitetop."
+      ]
+    ]
+  },
+  {
+    "id": "detroitmurals",
+    "name": "Detroit Eastern Market to Riverfront Mural Walk",
+    "region": "Detroit, Michigan",
+    "mode": "foot",
+    "miles": 4.3,
+    "interests": [
+      "Street Art & Murals"
+    ],
+    "art": "journeys/landmarks/detroitmurals",
+    "closingArt": "journeys/landmarks/detroitmurals-finish",
+    "intro": "Walk 4.3 miles through Eastern Market's outdoor mural district and down the art-lined Dequindre Cut Greenway to the Detroit Riverfront.",
+    "points": [
+      [
+        "Eastern Market Shed 2",
+        0
+      ],
+      [
+        "Riopelle Street murals",
+        0.8
+      ],
+      [
+        "Gratiot mural cluster",
+        1.7
+      ],
+      [
+        "Dequindre Cut entrance",
+        2.2
+      ],
+      [
+        "Lafayette Street access",
+        3
+      ],
+      [
+        "Detroit Riverfront",
+        4.3
+      ]
+    ],
+    "location": [
+      -83.041,
+      42.348
+    ],
+    "guide": [
+      [
+        "An outdoor gallery that keeps changing",
+        "Begin near Eastern Market and use the current Murals in the Market map to choose public-street facades. Detroit planning documents describe more than 100 murals between Gratiot and Mack, and newer works can replace older ones. View art from sidewalks and shared streets, keep loading doors clear and never enter a warehouse lot simply because a wall is visible."
+      ],
+      [
+        "Connect the market to the greenway",
+        "Walk toward the Gratiot access for the Dequindre Cut, a paved pedestrian and bicycle path running nearly two miles toward the riverfront. Riopelle and nearby streets carry market traffic, trucks and event closures, so use crossings and current detours. On the Cut, keep right and expect cyclists, runners and seasonal programming."
+      ],
+      [
+        "Finish where the path reaches the river",
+        "Continue south through the sunken corridor, noticing how legal murals, older graffiti layers and railroad infrastructure share the walls. The mapped 4.3 miles include an Eastern Market mural circuit plus the greenway connection. Art is protected creative work: enjoy and photograph it without touching, tagging or presenting it as your own. Finish on the public Detroit RiverWalk."
+      ]
+    ]
   }
 ];
 for (const {id, location, ...route} of landmarkJourneys) {
