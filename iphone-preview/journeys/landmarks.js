@@ -1,5 +1,4 @@
 const landmarkJourneys = [
-
   {
     "id": "brooklyn",
     "name": "Brooklyn Bridge Promenade",
@@ -28,10 +27,19 @@ const landmarkJourneys = [
       40.695722
     ],
     "guide": [
-    ["A crossing above the traffic", "When the bridge opened in 1883, the East River still separated two independent cities. Walk between the stone towers and look along the diagonal stays toward Brooklyn, which joined New York City in 1898."],
-    ["Why the towers are so tall", "Stand the shape of a cable in your imagination against the Manhattan skyline. Its lowest point is out over the water, and its ends rise to the towers before descending toward anchorages on land. A footstep on the deck adds weight to a system that reaches all the way back to shore. The stone arches frame a view, but they also carry a load."],
-    ["Reading the cables", "The thick main cables dip between the towers. The slender vertical suspenders hang from them to carry the deck. The raised promenade lets you see both systems from the middle of the bridge."]
-  ]
+      [
+        "A crossing above the traffic",
+        "When the bridge opened in 1883, the East River still separated two independent cities. Walk between the stone towers and look along the diagonal stays toward Brooklyn, which joined New York City in 1898."
+      ],
+      [
+        "Why the towers are so tall",
+        "Stand the shape of a cable in your imagination against the Manhattan skyline. Its lowest point is out over the water, and its ends rise to the towers before descending toward anchorages on land. A footstep on the deck adds weight to a system that reaches all the way back to shore. The stone arches frame a view, but they also carry a load."
+      ],
+      [
+        "Reading the cables",
+        "The thick main cables dip between the towers. The slender vertical suspenders hang from them to carry the deck. The raised promenade lets you see both systems from the middle of the bridge."
+      ]
+    ]
   },
   {
     "id": "sanantonio",
@@ -61,10 +69,19 @@ const landmarkJourneys = [
       29.423987
     ],
     "guide": [
-    ["A theater split by a river", "At the Arneson River Theatre the audience sits on grassy steps and the performers occupy the opposite bank. The water between them doubles as a very unusual orchestra pit."],
-    ["A city built on two levels", "Follow the underside of a street bridge with your eye, then look for a staircase climbing beside it. A person crossing downtown above can pass right over someone traveling along the river below. At the theater the water even separates the stage from the seats. A very short walk reveals three uses for the same bend: a channel, a walkway and a performance space."],
-    ["Below street level", "Stairs bring the bustle of downtown within earshot, then drop you back beside cypress trunks and low bridges. This winding bend survived plans to straighten the river after a devastating flood."]
-  ]
+      [
+        "A theater split by a river",
+        "At the Arneson River Theatre the audience sits on grassy steps and the performers occupy the opposite bank. The water between them doubles as a very unusual orchestra pit."
+      ],
+      [
+        "A city built on two levels",
+        "Follow the underside of a street bridge with your eye, then look for a staircase climbing beside it. A person crossing downtown above can pass right over someone traveling along the river below. At the theater the water even separates the stage from the seats. A very short walk reveals three uses for the same bend: a channel, a walkway and a performance space."
+      ],
+      [
+        "Below street level",
+        "Stairs bring the bustle of downtown within earshot, then drop you back beside cypress trunks and low bridges. This winding bend survived plans to straighten the river after a devastating flood."
+      ]
+    ]
   },
   {
     "id": "chicagoriver",
@@ -94,10 +111,19 @@ const landmarkJourneys = [
       41.888375
     ],
     "guide": [
-    ["The city beneath the streets", "Chicago’s river was a working freight corridor before the downtown banks became a continuous public walk. From below Wacker Drive you can still see the layers of roads that serve the buildings above."],
-    ["A bridge needs space to swing", "At the end of a bridge, look for the heavy structure beside the riverbank. A bascule bridge works like a balanced lever. A counterweight helps the roadway leaf rotate upward, opening a passage for vessels. On the Riverwalk you stand close to the pivot, an altogether different view of the crossing from the one a pedestrian gets on the deck."],
-    ["Bridges that open", "Look for the little houses at the ends of the bridges. They sheltered the operators who raised the steel leaves to let vessels pass between Lake Michigan and the river."]
-  ]
+      [
+        "The city beneath the streets",
+        "Chicago’s river was a working freight corridor before the downtown banks became a continuous public walk. From below Wacker Drive you can still see the layers of roads that serve the buildings above."
+      ],
+      [
+        "A bridge needs space to swing",
+        "At the end of a bridge, look for the heavy structure beside the riverbank. A bascule bridge works like a balanced lever. A counterweight helps the roadway leaf rotate upward, opening a passage for vessels. On the Riverwalk you stand close to the pivot, an altogether different view of the crossing from the one a pedestrian gets on the deck."
+      ],
+      [
+        "Bridges that open",
+        "Look for the little houses at the ends of the bridges. They sheltered the operators who raised the steel leaves to let vessels pass between Lake Michigan and the river."
+      ]
+    ]
   },
   {
     "id": "oldcity",
@@ -127,10 +153,19 @@ const landmarkJourneys = [
       39.952748
     ],
     "guide": [
-    ["A city argues for independence", "The Pennsylvania State House became known as Independence Hall after delegates met here to debate the country’s future. From its broad brick façade, the walk heads toward the smaller scale of the riverfront streets."],
-    ["What the scale of an alley tells you", "On Elfreth’s Alley, compare the width of a front door with the width of its whole house. Rooms, workspaces and neighbors fit remarkably close together. It is a useful change of scale after the civic buildings of Independence Square. The people who made, repaired and sold things in houses like these occupied a different kind of Philadelphia landmark."],
-    ["An alley of working homes", "On Elfreth’s Alley, narrow lots and street-facing doors preserve the feel of a neighborhood built for tradespeople. The houses are still homes, and their steps put everyday life close to the pavement."]
-  ]
+      [
+        "A city argues for independence",
+        "The Pennsylvania State House became known as Independence Hall after delegates met here to debate the country’s future. From its broad brick façade, the walk heads toward the smaller scale of the riverfront streets."
+      ],
+      [
+        "What the scale of an alley tells you",
+        "On Elfreth’s Alley, compare the width of a front door with the width of its whole house. Rooms, workspaces and neighbors fit remarkably close together. It is a useful change of scale after the civic buildings of Independence Square. The people who made, repaired and sold things in houses like these occupied a different kind of Philadelphia landmark."
+      ],
+      [
+        "An alley of working homes",
+        "On Elfreth’s Alley, narrow lots and street-facing doors preserve the feel of a neighborhood built for tradespeople. The houses are still homes, and their steps put everyday life close to the pavement."
+      ]
+    ]
   },
   {
     "id": "floridakeys",
@@ -160,10 +195,19 @@ const landmarkJourneys = [
       24.679801
     ],
     "guide": [
-    ["A railway across the water", "The original Seven Mile Bridge carried trains on the Overseas Railroad. Near Pigeon Key you can see how little dry ground was available for the workers who built this crossing."],
-    ["Reading the gap between the bridges", "Look sideways and the parallel spans seem surprisingly close. Now look along them and notice how often supports must repeat before reaching land. For the railway builders, every one of those supports meant carrying materials and people into open water. The older bridge makes the scale of that undertaking legible in a way a mileage sign never could."],
-    ["Two generations of bridges", "Today’s highway runs alongside portions of the older structure. Watch the two lines separate across open water on the way from the Marathon side toward Little Duck Key."]
-  ]
+      [
+        "A railway across the water",
+        "The original Seven Mile Bridge carried trains on the Overseas Railroad. Near Pigeon Key you can see how little dry ground was available for the workers who built this crossing."
+      ],
+      [
+        "Reading the gap between the bridges",
+        "Look sideways and the parallel spans seem surprisingly close. Now look along them and notice how often supports must repeat before reaching land. For the railway builders, every one of those supports meant carrying materials and people into open water. The older bridge makes the scale of that undertaking legible in a way a mileage sign never could."
+      ],
+      [
+        "Two generations of bridges",
+        "Today’s highway runs alongside portions of the older structure. Watch the two lines separate across open water on the way from the Marathon side toward Little Duck Key."
+      ]
+    ]
   },
   {
     "id": "morrobay",
@@ -231,10 +275,19 @@ const landmarkJourneys = [
       45.555189
     ],
     "guide": [
-    ["A road built for the view", "Vista House stands high above the Columbia River at Crown Point. The historic highway was designed to bring early motorists to perspectives like this while negotiating the steep walls of the gorge."],
-    ["Why the falls face the highway", "Small streams descend from the high ground beside the gorge and suddenly meet a much deeper river valley. Where a lip of resistant rock survives, the stream drops away from it in a waterfall. Notice how the highway can link several falls without climbing to their sources. It follows the low side of the same dramatic change in elevation."],
-    ["Into the waterfall country", "West of Bridal Veil the highway winds between forested slopes and basalt cliffs. Near Latourell Creek the landscape that looked broad and distant from Crown Point closes in around the road."]
-  ]
+      [
+        "A road built for the view",
+        "Vista House stands high above the Columbia River at Crown Point. The historic highway was designed to bring early motorists to perspectives like this while negotiating the steep walls of the gorge."
+      ],
+      [
+        "Why the falls face the highway",
+        "Small streams descend from the high ground beside the gorge and suddenly meet a much deeper river valley. Where a lip of resistant rock survives, the stream drops away from it in a waterfall. Notice how the highway can link several falls without climbing to their sources. It follows the low side of the same dramatic change in elevation."
+      ],
+      [
+        "Into the waterfall country",
+        "West of Bridal Veil the highway winds between forested slopes and basalt cliffs. Near Latourell Creek the landscape that looked broad and distant from Crown Point closes in around the road."
+      ]
+    ]
   },
   {
     "id": "monterey",
@@ -264,10 +317,19 @@ const landmarkJourneys = [
       36.620065
     ],
     "guide": [
-    ["The working bay", "Cannery Row once packed sardines landed by Monterey’s fishing fleet. The old industrial buildings hug the shoreline because the water connected the boats, the canneries and their markets."],
-    ["Where the shore turns a corner", "Trace the waterline around the tip of the peninsula. On the more sheltered bay side, wharves and cannery buildings could sit close to the water they depended on. Farther around, rock shelves take the full force of Pacific swell. A modest change in direction goes a long way toward explaining why people built such different things along neighboring stretches of shore."],
-    ["The edge of the peninsula", "Beyond Lovers Point the waterfront grows more exposed. The road rounds the peninsula toward Asilomar, trading the shelter of Monterey Bay for rock shelves and the open Pacific."]
-  ]
+      [
+        "The working bay",
+        "Cannery Row once packed sardines landed by Monterey’s fishing fleet. The old industrial buildings hug the shoreline because the water connected the boats, the canneries and their markets."
+      ],
+      [
+        "Where the shore turns a corner",
+        "Trace the waterline around the tip of the peninsula. On the more sheltered bay side, wharves and cannery buildings could sit close to the water they depended on. Farther around, rock shelves take the full force of Pacific swell. A modest change in direction goes a long way toward explaining why people built such different things along neighboring stretches of shore."
+      ],
+      [
+        "The edge of the peninsula",
+        "Beyond Lovers Point the waterfront grows more exposed. The road rounds the peninsula toward Asilomar, trading the shelter of Monterey Bay for rock shelves and the open Pacific."
+      ]
+    ]
   },
   {
     "id": "tahoe",
@@ -297,10 +359,19 @@ const landmarkJourneys = [
       39.043749
     ],
     "guide": [
-    ["The basin and the shore", "Lake Tahoe lies high in the Sierra Nevada, ringed by mountain ridges. On the Nevada shore the highway alternates between wooded slopes and openings above the clear water."],
-    ["What makes the shallows look turquoise", "Beside the east shore, pale boulders remain visible through shallow water. Light returning from the bottom gives the water a much lighter appearance than the deep blue farther offshore. Pick a rock whose outline fades as it slopes down into the lake. That one edge shows why a single stretch of Tahoe can look like several different colors."],
-    ["Rock on the east shore", "Sand Harbor is known for pale granite boulders along the water. Farther south, the road meets the much darker volcanic formation at Cave Rock, a place of significance to the Washoe people."]
-  ]
+      [
+        "The basin and the shore",
+        "Lake Tahoe lies high in the Sierra Nevada, ringed by mountain ridges. On the Nevada shore the highway alternates between wooded slopes and openings above the clear water."
+      ],
+      [
+        "What makes the shallows look turquoise",
+        "Beside the east shore, pale boulders remain visible through shallow water. Light returning from the bottom gives the water a much lighter appearance than the deep blue farther offshore. Pick a rock whose outline fades as it slopes down into the lake. That one edge shows why a single stretch of Tahoe can look like several different colors."
+      ],
+      [
+        "Rock on the east shore",
+        "Sand Harbor is known for pale granite boulders along the water. Farther south, the road meets the much darker volcanic formation at Cave Rock, a place of significance to the Washoe people."
+      ]
+    ]
   },
   {
     "id": "natchez",
@@ -368,10 +439,19 @@ const landmarkJourneys = [
       34.101663
     ],
     "guide": [
-    ["Reading the stars", "Look below each honoree’s name for the emblem that identifies their field of entertainment. Two stars a few steps apart can tell very different stories about how their recipients reached an audience."],
-    ["Two ways to leave a mark", "A Walk of Fame star gives performers and other honorees a shared format: a name, a star and a symbol for their field. At the Chinese Theatre forecourt, hands and shoes leave marks of quite different sizes. Compare the two side by side. One turns a career into a sign you can read, while the other records a physical encounter with wet cement."],
-    ["The forecourt at the finish", "The Chinese Theatre adds another Hollywood tradition. The named stars run along the public sidewalk. In the forecourt, performers pressed hands and shoes into wet cement, leaving impressions with very different shapes and sizes."]
-  ]
+      [
+        "Reading the stars",
+        "Look below each honoree’s name for the emblem that identifies their field of entertainment. Two stars a few steps apart can tell very different stories about how their recipients reached an audience."
+      ],
+      [
+        "Two ways to leave a mark",
+        "A Walk of Fame star gives performers and other honorees a shared format: a name, a star and a symbol for their field. At the Chinese Theatre forecourt, hands and shoes leave marks of quite different sizes. Compare the two side by side. One turns a career into a sign you can read, while the other records a physical encounter with wet cement."
+      ],
+      [
+        "The forecourt at the finish",
+        "The Chinese Theatre adds another Hollywood tradition. The named stars run along the public sidewalk. In the forecourt, performers pressed hands and shoes into wet cement, leaving impressions with very different shapes and sizes."
+      ]
+    ]
   },
   {
     "id": "highline",
@@ -401,10 +481,19 @@ const landmarkJourneys = [
       40.753051
     ],
     "guide": [
-    ["A freight line above the streets", "The High Line carried freight into Manhattan warehouses. Walking above the intersections makes the old railway’s purpose easy to see, especially where its deck passes straight through the Chelsea Market building."],
-    ["Why the tracks meet the buildings", "Watch for the way the elevated line draws close to the walls of old industrial buildings. Freight trains once delivered goods at this height, above the street traffic below. A window that seems unusually close to a garden path makes more sense if you imagine a loading floor and a railcar alongside one another. The park preserves that unusual working height."],
-    ["At the rail yards", "Farther north the park bends around the rail yards. Track and garden share the same narrow strip, with the open view across the yards giving the path a different scale."]
-  ]
+      [
+        "A freight line above the streets",
+        "The High Line carried freight into Manhattan warehouses. Walking above the intersections makes the old railway’s purpose easy to see, especially where its deck passes straight through the Chelsea Market building."
+      ],
+      [
+        "Why the tracks meet the buildings",
+        "Watch for the way the elevated line draws close to the walls of old industrial buildings. Freight trains once delivered goods at this height, above the street traffic below. A window that seems unusually close to a garden path makes more sense if you imagine a loading floor and a railcar alongside one another. The park preserves that unusual working height."
+      ],
+      [
+        "At the rail yards",
+        "Farther north the park bends around the rail yards. Track and garden share the same narrow strip, with the open view across the yards giving the path a different scale."
+      ]
+    ]
   },
   {
     "id": "reflectingpool",
@@ -586,10 +675,19 @@ const landmarkJourneys = [
       32.08168
     ],
     "guide": [
-    ["A park on the city’s axis", "Forsyth Park’s fountain stands on a path framed by live oaks. Heading north from here, the succession of small shaded squares gives Savannah’s street plan its distinctive walking rhythm."],
-    ["The drop to River Street", "Near the river, the ground gives up its level grid of squares and drops toward the wharves. Ramps and stairs connect the upper city with streets at water level. Picture moving a heavy load between them. Savannah’s bluff offered higher ground for a town, but doing business with ships meant finding practical ways down the face of it."],
-    ["A city above its wharves", "Street level drops toward River Street, where brick warehouses face the Savannah River. Their height against the bluff tells you how cargo could meet one street below and another above."]
-  ]
+      [
+        "A park on the city’s axis",
+        "Forsyth Park’s fountain stands on a path framed by live oaks. Heading north from here, the succession of small shaded squares gives Savannah’s street plan its distinctive walking rhythm."
+      ],
+      [
+        "The drop to River Street",
+        "Near the river, the ground gives up its level grid of squares and drops toward the wharves. Ramps and stairs connect the upper city with streets at water level. Picture moving a heavy load between them. Savannah’s bluff offered higher ground for a town, but doing business with ships meant finding practical ways down the face of it."
+      ],
+      [
+        "A city above its wharves",
+        "Street level drops toward River Street, where brick warehouses face the Savannah River. Their height against the bluff tells you how cargo could meet one street below and another above."
+      ]
+    ]
   },
   {
     "id": "embarcadero",
@@ -809,10 +907,19 @@ const landmarkJourneys = [
       36.018767
     ],
     "guide": [
-    ["A town for the builders", "Boulder City grew up to house the people building Hoover Dam. Its low streets give little hint of the scale of the concrete structure waiting a short drive away in Black Canyon."],
-    ["An arch turned on its side", "From the crest, look at the curve of the dam from one canyon wall to the other. Water pressing against the upstream face transfers part of its force outward into the rock at the sides. The mass of concrete helps resist the load too. Black Canyon supplied more than a narrow place to build: its walls are part of how the structure works."],
-    ["Crossing the crest", "The roadway crosses the top of an arch-gravity dam. On one side lies Lake Mead. On the other the concrete face drops toward the Colorado River and the powerhouses below."]
-  ]
+      [
+        "A town for the builders",
+        "Boulder City grew up to house the people building Hoover Dam. Its low streets give little hint of the scale of the concrete structure waiting a short drive away in Black Canyon."
+      ],
+      [
+        "An arch turned on its side",
+        "From the crest, look at the curve of the dam from one canyon wall to the other. Water pressing against the upstream face transfers part of its force outward into the rock at the sides. The mass of concrete helps resist the load too. Black Canyon supplied more than a narrow place to build: its walls are part of how the structure works."
+      ],
+      [
+        "Crossing the crest",
+        "The roadway crosses the top of an arch-gravity dam. On one side lies Lake Mead. On the other the concrete face drops toward the Colorado River and the powerhouses below."
+      ]
+    ]
   },
   {
     "id": "oakcreekdrive",
@@ -880,10 +987,19 @@ const landmarkJourneys = [
       20.859701
     ],
     "guide": [
-    ["From town to ravines", "Leaving Pāʻia changes the rhythm of the drive. The highway turns inland and folds around stream valleys, where short bridges connect bends that look surprisingly close together on a map."],
-    ["Why the road keeps turning inland", "Watch the way each stream cuts across the mountain’s seaward slope. To continue along the coast, the highway must bend into those cuts and back out again, often with a bridge at the narrow crossing. Down on Keʻanae the land projects out toward the ocean instead. A glance back uphill makes the winding shape of the drive much easier to understand."],
-    ["A peninsula below the highway", "The side road descends toward a low shelf of land beside the ocean. At Keʻanae, cultivated ground and palms sit just inland from the rough black lava at the water’s edge."]
-  ]
+      [
+        "From town to ravines",
+        "Leaving Pāʻia changes the rhythm of the drive. The highway turns inland and folds around stream valleys, where short bridges connect bends that look surprisingly close together on a map."
+      ],
+      [
+        "Why the road keeps turning inland",
+        "Watch the way each stream cuts across the mountain’s seaward slope. To continue along the coast, the highway must bend into those cuts and back out again, often with a bridge at the narrow crossing. Down on Keʻanae the land projects out toward the ocean instead. A glance back uphill makes the winding shape of the drive much easier to understand."
+      ],
+      [
+        "A peninsula below the highway",
+        "The side road descends toward a low shelf of land beside the ocean. At Keʻanae, cultivated ground and palms sit just inland from the rough black lava at the water’s edge."
+      ]
+    ]
   },
   {
     "id": "palmsdrive",
@@ -1118,7 +1234,7 @@ const landmarkJourneys = [
     "name": "Duluth to Two Harbors",
     "region": "Minnesota",
     "mode": "road",
-    "miles": 29.0,
+    "miles": 29,
     "art": "journeys/landmarks/northshore",
     "closingArt": "journeys/landmarks/northshore-finish",
     "intro": "Drive from Duluth Aerial Lift Bridge to Two Harbors lighthouse parking.",
@@ -1133,7 +1249,7 @@ const landmarkJourneys = [
       ],
       [
         "Two Harbors lighthouse parking",
-        29.0
+        29
       ]
     ],
     "location": [
@@ -1179,10 +1295,19 @@ const landmarkJourneys = [
       45.64243
     ],
     "guide": [
-    ["Leaving Little Traverse Bay", "Harbor Springs opens onto the broad water of Little Traverse Bay. Heading north, the road leaves the marina and enters a shoreline landscape of woods, bluffs and occasional lake views."],
-    ["How trees make a ceiling", "Along M-119 the trunks stand on separate sides of the road, but the crowns spread toward the gap where they can reach light. Overlapping branches turn a road with no roof into a series of shaded rooms. An opening toward Lake Michigan feels especially bright after one of these stretches because your view has been framed so tightly by the trees."],
-    ["The tunnel near Good Hart", "The nickname comes from the canopy that closes over stretches of M-119. The route follows its bends through Good Hart before reaching the more open streets of Cross Village."]
-  ]
+      [
+        "Leaving Little Traverse Bay",
+        "Harbor Springs opens onto the broad water of Little Traverse Bay. Heading north, the road leaves the marina and enters a shoreline landscape of woods, bluffs and occasional lake views."
+      ],
+      [
+        "How trees make a ceiling",
+        "Along M-119 the trunks stand on separate sides of the road, but the crowns spread toward the gap where they can reach light. Overlapping branches turn a road with no roof into a series of shaded rooms. An opening toward Lake Michigan feels especially bright after one of these stretches because your view has been framed so tightly by the trees."
+      ],
+      [
+        "The tunnel near Good Hart",
+        "The nickname comes from the canopy that closes over stretches of M-119. The route follows its bends through Good Hart before reaching the more open streets of Cross Village."
+      ]
+    ]
   },
   {
     "id": "walkcontinent",
@@ -1266,11 +1391,23 @@ const landmarkJourneys = [
       37.793699
     ],
     "guide": [
-    ["From harbor to prairie", "Castle Island faces Boston Harbor. Follow your westbound progress through Albany and Pittsburgh, then watch the distance between major cities grow after the Mississippi River crossing at St. Louis."],
-    ["Why river cities keep appearing", "At Pittsburgh the Allegheny and Monongahela meet to form the Ohio. Farther west the Mississippi at St. Louis and the Missouri at Kansas City mark other places where river traffic brought people and goods together. Walking between these cities gives their names a different meaning. Each is a point where many water journeys could connect, even before highways linked the dots."],
-    ["Two western crossings", "Beyond Denver the itinerary bends north through Cheyenne, then west to Salt Lake City and Reno. The California approach passes through Sacramento and San Jose before reaching the Pacific at Baker Beach."],
-    ["Harbor water and ocean surf", "The Boston start looks onto harbor water with land and islands breaking up the horizon. At Baker Beach the view opens directly toward the Pacific, with the Golden Gate headlands off to one side. Think back through the intervening miles of rivers, dry basins and mountains. Even the two saltwater bookends have quite different shapes."]
-  ]
+      [
+        "From harbor to prairie",
+        "Castle Island faces Boston Harbor. Follow your westbound progress through Albany and Pittsburgh, then watch the distance between major cities grow after the Mississippi River crossing at St. Louis."
+      ],
+      [
+        "Why river cities keep appearing",
+        "At Pittsburgh the Allegheny and Monongahela meet to form the Ohio. Farther west the Mississippi at St. Louis and the Missouri at Kansas City mark other places where river traffic brought people and goods together. Walking between these cities gives their names a different meaning. Each is a point where many water journeys could connect, even before highways linked the dots."
+      ],
+      [
+        "Two western crossings",
+        "Beyond Denver the itinerary bends north through Cheyenne, then west to Salt Lake City and Reno. The California approach passes through Sacramento and San Jose before reaching the Pacific at Baker Beach."
+      ],
+      [
+        "Harbor water and ocean surf",
+        "The Boston start looks onto harbor water with land and islands breaking up the horizon. At Baker Beach the view opens directly toward the Pacific, with the Golden Gate headlands off to one side. Think back through the intervening miles of rivers, dry basins and mountains. Even the two saltwater bookends have quite different shapes."
+      ]
+    ]
   },
   {
     "id": "walkmanhattan",
@@ -1309,10 +1446,19 @@ const landmarkJourneys = [
       40.872845
     ],
     "guide": [
-    ["At the southern tip", "The Battery faces the harbor where ferries fan out from lower Manhattan. From sea level the island stretches north through narrow downtown streets and the wider avenues of Midtown."],
-    ["A circle interrupts the grid", "At Columbus Circle, broad avenues converge near a corner of Central Park. Broadway runs diagonally through much of Manhattan’s more regular street grid, creating intersections that open up in unexpected ways. The circle gives you a moment to read the island in plan view before heading north, where the slopes around Inwood make the terrain itself much harder to overlook."],
-    ["The island turns green", "Above Columbus Circle the route continues toward Inwood Hill Park. Its wooded slopes and tidal shoreline give the northern end of Manhattan a very different finish from the Battery."]
-  ]
+      [
+        "At the southern tip",
+        "The Battery faces the harbor where ferries fan out from lower Manhattan. From sea level the island stretches north through narrow downtown streets and the wider avenues of Midtown."
+      ],
+      [
+        "A circle interrupts the grid",
+        "At Columbus Circle, broad avenues converge near a corner of Central Park. Broadway runs diagonally through much of Manhattan’s more regular street grid, creating intersections that open up in unexpected ways. The circle gives you a moment to read the island in plan view before heading north, where the slopes around Inwood make the terrain itself much harder to overlook."
+      ],
+      [
+        "The island turns green",
+        "Above Columbus Circle the route continues toward Inwood Hill Park. Its wooded slopes and tidal shoreline give the northern end of Manhattan a very different finish from the Battery."
+      ]
+    ]
   },
   {
     "id": "walkchicago",
@@ -1356,10 +1502,19 @@ const landmarkJourneys = [
       41.985398
     ],
     "guide": [
-    ["A city facing the water", "Start by the South Shore Cultural Center and trace the lake north toward Promontory Point. The skyline shifts from a distant silhouette to the backdrop of the harbor."],
-    ["Harbors inside a freshwater lake", "Near DuSable or Montrose Harbor, compare the water inside the breakwater with the open lake beyond it. A long sweep of wind across Lake Michigan can build substantial waves. The harbor wall interrupts those waves and gives small boats a quieter place to tie up. A few steps of lakefront path can put a sheltered basin and an inland sea in the same view."],
-    ["Beyond downtown", "North of the Chicago River the shore opens into parkland and harbors. Montrose Harbor makes a final landmark before the sand at Hollywood Avenue Beach."]
-  ]
+      [
+        "A city facing the water",
+        "Start by the South Shore Cultural Center and trace the lake north toward Promontory Point. The skyline shifts from a distant silhouette to the backdrop of the harbor."
+      ],
+      [
+        "Harbors inside a freshwater lake",
+        "Near DuSable or Montrose Harbor, compare the water inside the breakwater with the open lake beyond it. A long sweep of wind across Lake Michigan can build substantial waves. The harbor wall interrupts those waves and gives small boats a quieter place to tie up. A few steps of lakefront path can put a sheltered basin and an inland sea in the same view."
+      ],
+      [
+        "Beyond downtown",
+        "North of the Chicago River the shore opens into parkland and harbors. Montrose Harbor makes a final landmark before the sand at Hollywood Avenue Beach."
+      ]
+    ]
   },
   {
     "id": "walksf",
@@ -1387,7 +1542,7 @@ const landmarkJourneys = [
       ],
       [
         "Fort Point",
-        6.0
+        6
       ],
       [
         "Baker Beach",
@@ -1403,10 +1558,19 @@ const landmarkJourneys = [
       37.760791
     ],
     "guide": [
-    ["From the bay side", "Start beneath the Ferry Building clock and follow the northern waterfront past Pier 39. The piers turn toward the Golden Gate as the sheltered bay narrows."],
-    ["A fort built for a narrow passage", "Fort Point sits low beneath the southern end of the Golden Gate Bridge. From there the waterway narrows enough that ships entering the bay must pass close to land. That made the site valuable for harbor defense before the bridge existed. The tower above and the fort below use the same geographic pinch point for two entirely different purposes."],
-    ["Facing the open Pacific", "At Fort Point the bridge spans the entrance to the bay. The route then turns down the ocean side of the peninsula, past Baker Beach to Ocean Beach at Judah Street."]
-  ]
+      [
+        "From the bay side",
+        "Start beneath the Ferry Building clock and follow the northern waterfront past Pier 39. The piers turn toward the Golden Gate as the sheltered bay narrows."
+      ],
+      [
+        "A fort built for a narrow passage",
+        "Fort Point sits low beneath the southern end of the Golden Gate Bridge. From there the waterway narrows enough that ships entering the bay must pass close to land. That made the site valuable for harbor defense before the bridge existed. The tower above and the fort below use the same geographic pinch point for two entirely different purposes."
+      ],
+      [
+        "Facing the open Pacific",
+        "At Fort Point the bridge spans the entrance to the bay. The route then turns down the ocean side of the peninsula, past Baker Beach to Ocean Beach at Judah Street."
+      ]
+    ]
   },
   {
     "id": "walkcapital",
@@ -1445,10 +1609,19 @@ const landmarkJourneys = [
       38.889279
     ],
     "guide": [
-    ["Following the Potomac", "From the Mount Vernon trailhead the river leads toward Alexandria. The waterfront there opens onto a broad reach of the Potomac, once the working approach to the port."],
-    ["Where a flight path meets the river", "At Gravelly Point the approach to Reagan National Airport passes close to the riverfront. The broad, low ground that lets you see an aircraft against the sky also opens a long sightline toward Washington. Compare that open space with the built-up waterfront at Alexandria. In one stretch of the Potomac, the traveler’s point of arrival has shifted from wharf to runway."],
-    ["Crossing into the capital", "Beyond Alexandria, Gravelly Point offers a low riverfront perspective on the capital. The last section crosses into Washington and ends at the steps of the Lincoln Memorial."]
-  ]
+      [
+        "Following the Potomac",
+        "From the Mount Vernon trailhead the river leads toward Alexandria. The waterfront there opens onto a broad reach of the Potomac, once the working approach to the port."
+      ],
+      [
+        "Where a flight path meets the river",
+        "At Gravelly Point the approach to Reagan National Airport passes close to the riverfront. The broad, low ground that lets you see an aircraft against the sky also opens a long sightline toward Washington. Compare that open space with the built-up waterfront at Alexandria. In one stretch of the Potomac, the traveler’s point of arrival has shifted from wharf to runway."
+      ],
+      [
+        "Crossing into the capital",
+        "Beyond Alexandria, Gravelly Point offers a low riverfront perspective on the capital. The last section crosses into Washington and ends at the steps of the Lincoln Memorial."
+      ]
+    ]
   },
   {
     "id": "walkmaine",
@@ -1487,10 +1660,19 @@ const landmarkJourneys = [
       43.361786
     ],
     "guide": [
-    ["Starting on Casco Bay", "Portland’s ferry terminal faces the islands of Casco Bay. Traveling south brings a different stretch of Atlantic shore into view at the pier in Old Orchard Beach."],
-    ["A pier and a mill town", "Old Orchard Beach sends a pier out over the surf, while Biddeford grew around the Saco River. Consider what each place wanted from the water. At the beach the waves themselves draw people to the shore. At the falls, moving water could power machinery. The relatively short inland turn at Biddeford takes this coastal journey into a very different economy."],
-    ["A river town finish", "The itinerary links Biddeford with Dock Square in Kennebunkport. The marshes and tidal river near the finish mark a change from the open beach earlier in the journey."]
-  ]
+      [
+        "Starting on Casco Bay",
+        "Portland’s ferry terminal faces the islands of Casco Bay. Traveling south brings a different stretch of Atlantic shore into view at the pier in Old Orchard Beach."
+      ],
+      [
+        "A pier and a mill town",
+        "Old Orchard Beach sends a pier out over the surf, while Biddeford grew around the Saco River. Consider what each place wanted from the water. At the beach the waves themselves draw people to the shore. At the falls, moving water could power machinery. The relatively short inland turn at Biddeford takes this coastal journey into a very different economy."
+      ],
+      [
+        "A river town finish",
+        "The itinerary links Biddeford with Dock Square in Kennebunkport. The marshes and tidal river near the finish mark a change from the open beach earlier in the journey."
+      ]
+    ]
   },
   {
     "id": "walkchesapeake",
@@ -1534,10 +1716,19 @@ const landmarkJourneys = [
       38.889279
     ],
     "guide": [
-    ["Along the river corridor", "Brunswick and Point of Rocks sit where railways and canals followed the Potomac through Maryland. The first two checkpoints trace the same river that eventually reaches the capital."],
-    ["How a lock gets around a waterfall", "Near Great Falls, the Potomac drops through a rocky gorge. A canal boat needed a gentler way past. Lock gates could close around a boat while water raised or lowered it to the next level. Imagine dividing one unruly river drop into a staircase of quiet compartments. The tavern stood beside a piece of transportation engineering as well as a scenic river."],
-    ["From falls to tidewater", "Great Falls Tavern marks a chapter in the history of canal travel. Downstream the itinerary reaches Georgetown’s waterfront before its final approach to the Lincoln Memorial."]
-  ]
+      [
+        "Along the river corridor",
+        "Brunswick and Point of Rocks sit where railways and canals followed the Potomac through Maryland. The first two checkpoints trace the same river that eventually reaches the capital."
+      ],
+      [
+        "How a lock gets around a waterfall",
+        "Near Great Falls, the Potomac drops through a rocky gorge. A canal boat needed a gentler way past. Lock gates could close around a boat while water raised or lowered it to the next level. Imagine dividing one unruly river drop into a staircase of quiet compartments. The tavern stood beside a piece of transportation engineering as well as a scenic river."
+      ],
+      [
+        "From falls to tidewater",
+        "Great Falls Tavern marks a chapter in the history of canal travel. Downstream the itinerary reaches Georgetown’s waterfront before its final approach to the Lincoln Memorial."
+      ]
+    ]
   },
   {
     "id": "walkjersey",
@@ -1576,10 +1767,19 @@ const landmarkJourneys = [
       40.221006
     ],
     "guide": [
-    ["Looking across the Hudson", "Liberty State Park looks across the Hudson toward lower Manhattan. This route turns inland through Newark before heading south to meet the water again at Perth Amboy."],
-    ["Which way is the water moving?", "At Perth Amboy the Arthur Kill meets Raritan Bay. Across the water is Staten Island, and the enclosed shoreline still belongs to the larger harbor system. At Asbury Park the ocean breaks against a beach that faces the open Atlantic. Following this route makes clear how much coast a traveler can pass before actually reaching an oceanfront boardwalk."],
-    ["An Atlantic boardwalk", "From the Raritan Bay area the journey turns toward the Atlantic coast. The finish on the Asbury Park boardwalk trades the harbor skyline for an open ocean horizon."]
-  ]
+      [
+        "Looking across the Hudson",
+        "Liberty State Park looks across the Hudson toward lower Manhattan. This route turns inland through Newark before heading south to meet the water again at Perth Amboy."
+      ],
+      [
+        "Which way is the water moving?",
+        "At Perth Amboy the Arthur Kill meets Raritan Bay. Across the water is Staten Island, and the enclosed shoreline still belongs to the larger harbor system. At Asbury Park the ocean breaks against a beach that faces the open Atlantic. Following this route makes clear how much coast a traveler can pass before actually reaching an oceanfront boardwalk."
+      ],
+      [
+        "An Atlantic boardwalk",
+        "From the Raritan Bay area the journey turns toward the Atlantic coast. The finish on the Asbury Park boardwalk trades the harbor skyline for an open ocean horizon."
+      ]
+    ]
   },
   {
     "id": "walkpa",
@@ -1623,10 +1823,19 @@ const landmarkJourneys = [
       38.889279
     ],
     "guide": [
-    ["Leaving Independence Hall", "The journey begins on Philadelphia’s Independence Square and heads southwest toward the Christina River in Wilmington. This first leg connects two river cities in the Delaware Valley."],
-    ["A river wide enough to divide a journey", "At Conowingo the route crosses the Susquehanna, whose water soon reaches the head of Chesapeake Bay. The dam concentrates an enormous river crossing into a single recognizable checkpoint. Farther south, ships can reach Baltimore’s Inner Harbor from the same bay. Two very different sights along this walk belong to one connected body of water."],
-    ["Two capitals", "After the Susquehanna crossing and Baltimore’s Inner Harbor, the route reaches Washington. The walk ends at the Lincoln Memorial, connecting Philadelphia’s independence landmarks with the National Mall."]
-  ]
+      [
+        "Leaving Independence Hall",
+        "The journey begins on Philadelphia’s Independence Square and heads southwest toward the Christina River in Wilmington. This first leg connects two river cities in the Delaware Valley."
+      ],
+      [
+        "A river wide enough to divide a journey",
+        "At Conowingo the route crosses the Susquehanna, whose water soon reaches the head of Chesapeake Bay. The dam concentrates an enormous river crossing into a single recognizable checkpoint. Farther south, ships can reach Baltimore’s Inner Harbor from the same bay. Two very different sights along this walk belong to one connected body of water."
+      ],
+      [
+        "Two capitals",
+        "After the Susquehanna crossing and Baltimore’s Inner Harbor, the route reaches Washington. The walk ends at the Lincoln Memorial, connecting Philadelphia’s independence landmarks with the National Mall."
+      ]
+    ]
   },
   {
     "id": "walkhudson",
@@ -1670,10 +1879,19 @@ const landmarkJourneys = [
       40.73947
     ],
     "guide": [
-    ["From the state capital", "The river gives this journey its direction. From Albany the itinerary links Hudson and Poughkeepsie, where the broad tidal river cuts between the hills of the Hudson Valley."],
-    ["A tide far from the sea", "Even far upriver, the Hudson rises and falls with the ocean tide. The term estuary describes that long tidal reach, although the water near Albany is fresh. A floating dock can tell you something a map cannot: the level beside the shore changes over the course of a day, long before a southbound traveler sees New York Harbor."],
-    ["Into Manhattan", "Peekskill marks the final valley checkpoint before the city. The walk ends at the High Line entrance in Chelsea, where a former elevated freight railway has become a public park."]
-  ]
+      [
+        "From the state capital",
+        "The river gives this journey its direction. From Albany the itinerary links Hudson and Poughkeepsie, where the broad tidal river cuts between the hills of the Hudson Valley."
+      ],
+      [
+        "A tide far from the sea",
+        "Even far upriver, the Hudson rises and falls with the ocean tide. The term estuary describes that long tidal reach, although the water near Albany is fresh. A floating dock can tell you something a map cannot: the level beside the shore changes over the course of a day, long before a southbound traveler sees New York Harbor."
+      ],
+      [
+        "Into Manhattan",
+        "Peekskill marks the final valley checkpoint before the city. The walk ends at the High Line entrance in Chelsea, where a former elevated freight railway has become a public park."
+      ]
+    ]
   },
   {
     "id": "drivecontinent",
@@ -1732,11 +1950,23 @@ const landmarkJourneys = [
       37.760014
     ],
     "guide": [
-    ["Leaving the Atlantic", "Begin beside the Maryland shore and head toward Washington. St. Louis marks the Mississippi crossing, and Kansas City leads into the long plains approach to Denver."],
-    ["Where the plains meet a wall", "Kansas City and Denver lie far apart on the map, but the broad plains between them share a long horizon. Approaching the Front Range, distant peaks begin to hold their shape even as the nearest fields slip past. Denver sits at the foot of that rise. Reaching the city marks the beginning of the mountain crossing, rather than its summit."],
-    ["Across the West", "The drive links Denver, Salt Lake City and Reno before the Sierra crossing. On the far side of California’s Central Valley, San Francisco’s Ocean Beach brings the journey back to sea level."],
-    ["The other side of a rain shadow", "Around Reno, dry slopes sit on the eastern side of the Sierra Nevada. Moist Pacific air rising over the range loses much of its water on the western side. Crossing toward California carries the road back across that divide. After thousands of westbound miles, the Pacific has already helped shape the climate around you before you can see the ocean."]
-  ]
+      [
+        "Leaving the Atlantic",
+        "Begin beside the Maryland shore and head toward Washington. St. Louis marks the Mississippi crossing, and Kansas City leads into the long plains approach to Denver."
+      ],
+      [
+        "Where the plains meet a wall",
+        "Kansas City and Denver lie far apart on the map, but the broad plains between them share a long horizon. Approaching the Front Range, distant peaks begin to hold their shape even as the nearest fields slip past. Denver sits at the foot of that rise. Reaching the city marks the beginning of the mountain crossing, rather than its summit."
+      ],
+      [
+        "Across the West",
+        "The drive links Denver, Salt Lake City and Reno before the Sierra crossing. On the far side of California’s Central Valley, San Francisco’s Ocean Beach brings the journey back to sea level."
+      ],
+      [
+        "The other side of a rain shadow",
+        "Around Reno, dry slopes sit on the eastern side of the Sierra Nevada. Moist Pacific air rising over the range loses much of its water on the western side. Crossing toward California carries the road back across that divide. After thousands of westbound miles, the Pacific has already helped shape the climate around you before you can see the ocean."
+      ]
+    ]
   },
   {
     "id": "drivemiss",
@@ -1770,10 +2000,19 @@ const landmarkJourneys = [
       29.9585
     ],
     "guide": [
-    ["The Mississippi Sound", "Biloxi’s lighthouse stands near the shore of Mississippi Sound. The coast leads west to Bay St Louis, where water, road and rail crossings converge near the old town."],
-    ["The islands beyond the beach", "Biloxi and Bay St. Louis face Mississippi Sound, with a chain of barrier islands farther offshore. Those islands interrupt waves arriving from the open Gulf. In New Orleans the famous waterfront is shaped by something else entirely: the curve of a great river. Compare the long, low shoreline at the start with the bend in the Mississippi beside the French Quarter."],
-    ["Into New Orleans", "The road continues into Louisiana and ends near Jackson Square. After the open waters of the Sound, the French Quarter brings the Mississippi River and the city’s streets together."]
-  ]
+      [
+        "The Mississippi Sound",
+        "Biloxi’s lighthouse stands near the shore of Mississippi Sound. The coast leads west to Bay St Louis, where water, road and rail crossings converge near the old town."
+      ],
+      [
+        "The islands beyond the beach",
+        "Biloxi and Bay St. Louis face Mississippi Sound, with a chain of barrier islands farther offshore. Those islands interrupt waves arriving from the open Gulf. In New Orleans the famous waterfront is shaped by something else entirely: the curve of a great river. Compare the long, low shoreline at the start with the bend in the Mississippi beside the French Quarter."
+      ],
+      [
+        "Into New Orleans",
+        "The road continues into Louisiana and ends near Jackson Square. After the open waters of the Sound, the French Quarter brings the Mississippi River and the city’s streets together."
+      ]
+    ]
   },
   {
     "id": "driveutah",
@@ -1812,10 +2051,19 @@ const landmarkJourneys = [
       38.287652
     ],
     "guide": [
-    ["Out of canyon country", "The drive starts in Moab and bends toward Green River. The town takes its name from the waterway that crosses this dry country before joining the Colorado River."],
-    ["Why settlements gather near water", "Between Green River and Hanksville, broad stretches of bare ground make even a narrow band of trees easy to pick out. In dry country, a line of green can identify a stream well before you can see its channel. At Fruita the pattern becomes more regular. Rows of fruit trees show where people deliberately brought water to the land."],
-    ["Orchards below the cliffs", "West of Hanksville the journey reaches Fruita in Capitol Reef. Irrigated orchards occupy a sheltered valley below cliffs that reveal layer after layer of ancient sediment."]
-  ]
+      [
+        "Out of canyon country",
+        "The drive starts in Moab and bends toward Green River. The town takes its name from the waterway that crosses this dry country before joining the Colorado River."
+      ],
+      [
+        "Why settlements gather near water",
+        "Between Green River and Hanksville, broad stretches of bare ground make even a narrow band of trees easy to pick out. In dry country, a line of green can identify a stream well before you can see its channel. At Fruita the pattern becomes more regular. Rows of fruit trees show where people deliberately brought water to the land."
+      ],
+      [
+        "Orchards below the cliffs",
+        "West of Hanksville the journey reaches Fruita in Capitol Reef. Irrigated orchards occupy a sheltered valley below cliffs that reveal layer after layer of ancient sediment."
+      ]
+    ]
   },
   {
     "id": "drivemaine",
@@ -1849,10 +2097,19 @@ const landmarkJourneys = [
       44.10394
     ],
     "guide": [
-    ["Along the Maine coast", "Portland’s working waterfront gives way to the route toward Bath. The Kennebec River opens wide there, linking the city’s shipbuilding waterfront with the Gulf of Maine."],
-    ["Why build a ship inland?", "At Bath the Kennebec is wide enough for a large vessel, yet the shipyard is upstream from the open sea. A sheltered working shore and a navigable route out to sea can be more useful for construction than an exposed ocean beach. In Rockland, look at the great length of breakwater needed to give boats that protection on an open bay."],
-    ["Rockland Harbor", "The final approach reaches Penobscot Bay at Rockland. Its long breakwater shelters the harbor, a different kind of waterfront from the tidal river crossing in Bath."]
-  ]
+      [
+        "Along the Maine coast",
+        "Portland’s working waterfront gives way to the route toward Bath. The Kennebec River opens wide there, linking the city’s shipbuilding waterfront with the Gulf of Maine."
+      ],
+      [
+        "Why build a ship inland?",
+        "At Bath the Kennebec is wide enough for a large vessel, yet the shipyard is upstream from the open sea. A sheltered working shore and a navigable route out to sea can be more useful for construction than an exposed ocean beach. In Rockland, look at the great length of breakwater needed to give boats that protection on an open bay."
+      ],
+      [
+        "Rockland Harbor",
+        "The final approach reaches Penobscot Bay at Rockland. Its long breakwater shelters the harbor, a different kind of waterfront from the tidal river crossing in Bath."
+      ]
+    ]
   },
   {
     "id": "drivearizona",
@@ -1891,10 +2148,19 @@ const landmarkJourneys = [
       36.040803
     ],
     "guide": [
-    ["Out of the red rocks", "The route climbs from Sedona toward Flagstaff, exchanging red sandstone scenery for the high country. From Flagstaff it turns north toward Cameron and the Little Colorado River."],
-    ["Finding a second river in the story", "Near Cameron the route crosses the Little Colorado River. Its channel eventually joins the Colorado inside the Grand Canyon, downstream from where you cross it on the road. By Desert View, the deep sweep of canyon lets you picture how the drainage fits together. Two roadside encounters miles apart are parts of the same river system."],
-    ["An eastern canyon view", "The final approach comes from the east to Desert View. The watchtower stands near the canyon rim, where the Colorado River bends through the broad eastern reach of the Grand Canyon."]
-  ]
+      [
+        "Out of the red rocks",
+        "The route climbs from Sedona toward Flagstaff, exchanging red sandstone scenery for the high country. From Flagstaff it turns north toward Cameron and the Little Colorado River."
+      ],
+      [
+        "Finding a second river in the story",
+        "Near Cameron the route crosses the Little Colorado River. Its channel eventually joins the Colorado inside the Grand Canyon, downstream from where you cross it on the road. By Desert View, the deep sweep of canyon lets you picture how the drainage fits together. Two roadside encounters miles apart are parts of the same river system."
+      ],
+      [
+        "An eastern canyon view",
+        "The final approach comes from the east to Desert View. The watchtower stands near the canyon rim, where the Colorado River bends through the broad eastern reach of the Grand Canyon."
+      ]
+    ]
   },
   {
     "id": "driveminn",
@@ -1933,10 +2199,19 @@ const landmarkJourneys = [
       47.960935
     ],
     "guide": [
-    ["From the lift bridge", "Duluth’s Aerial Lift Bridge stands over the ship canal at the western end of Lake Superior. From here the North Shore road leads toward Two Harbors and Grand Marais."],
-    ["A portage is a land link in a water route", "Trading canoes could cover great distances on connected lakes and rivers, but rapids and waterfalls could break the chain. At Grand Portage an overland trail bypassed difficult water on the Pigeon River. Imagine carrying the boat as well as its cargo. That labor helps explain why a stretch of dry ground became one of the most important links on a water journey."],
-    ["At Grand Portage", "The finish reaches Grand Portage near the Canadian border while remaining in Minnesota. The name recalls the overland carrying route connecting Lake Superior with waterways farther inland."]
-  ]
+      [
+        "From the lift bridge",
+        "Duluth’s Aerial Lift Bridge stands over the ship canal at the western end of Lake Superior. From here the North Shore road leads toward Two Harbors and Grand Marais."
+      ],
+      [
+        "A portage is a land link in a water route",
+        "Trading canoes could cover great distances on connected lakes and rivers, but rapids and waterfalls could break the chain. At Grand Portage an overland trail bypassed difficult water on the Pigeon River. Imagine carrying the boat as well as its cargo. That labor helps explain why a stretch of dry ground became one of the most important links on a water journey."
+      ],
+      [
+        "At Grand Portage",
+        "The finish reaches Grand Portage near the Canadian border while remaining in Minnesota. The name recalls the overland carrying route connecting Lake Superior with waterways farther inland."
+      ]
+    ]
   },
   {
     "id": "driveoregon",
@@ -1975,10 +2250,19 @@ const landmarkJourneys = [
       45.485692
     ],
     "guide": [
-    ["From Cape Arago", "The starting headland looks out over the Pacific near Coos Bay. Heading north through Florence brings the Siuslaw River crossing and the central Oregon coast into the journey."],
-    ["Why towns sit behind the headlands", "From a cape the strongest impression is often the open Pacific, but both Florence and Newport face sheltered river mouths. Boats need access to the sea and somewhere calmer to unload. Follow the water inland at either crossing and the pattern makes sense. The most useful waterfront for a coastal town can be around a bend from its most dramatic ocean view."],
-    ["The northern headland", "Newport’s bayfront faces a sheltered estuary rather than the open ocean. The final leg returns to the exposed coast and the lighthouse headland at Cape Meares."]
-  ]
+      [
+        "From Cape Arago",
+        "The starting headland looks out over the Pacific near Coos Bay. Heading north through Florence brings the Siuslaw River crossing and the central Oregon coast into the journey."
+      ],
+      [
+        "Why towns sit behind the headlands",
+        "From a cape the strongest impression is often the open Pacific, but both Florence and Newport face sheltered river mouths. Boats need access to the sea and somewhere calmer to unload. Follow the water inland at either crossing and the pattern makes sense. The most useful waterfront for a coastal town can be around a bend from its most dramatic ocean view."
+      ],
+      [
+        "The northern headland",
+        "Newport’s bayfront faces a sheltered estuary rather than the open ocean. The final leg returns to the exposed coast and the lighthouse headland at Cape Meares."
+      ]
+    ]
   },
   {
     "id": "drivecoastca",
@@ -2017,10 +2301,19 @@ const landmarkJourneys = [
       36.615775
     ],
     "guide": [
-    ["Down the peninsula", "From the San Francisco waterfront the itinerary crosses to Half Moon Bay. South of town the Pacific shoreline replaces the sheltered views of the bay at the start."],
-    ["A bay with two working edges", "At Santa Cruz the wharf runs out from shore to reach deeper water. At Monterey the canneries lined the edge of the bay where boats brought in sardines. Look at the different shapes those activities left behind: a long finger reaching into the water at one end and a close row of shore buildings at the other."],
-    ["Around Monterey Bay", "Santa Cruz Wharf marks the northern side of Monterey Bay. The final leg curves around the bay to Cannery Row, where former sardine canneries line the waterfront."]
-  ]
+      [
+        "Down the peninsula",
+        "From the San Francisco waterfront the itinerary crosses to Half Moon Bay. South of town the Pacific shoreline replaces the sheltered views of the bay at the start."
+      ],
+      [
+        "A bay with two working edges",
+        "At Santa Cruz the wharf runs out from shore to reach deeper water. At Monterey the canneries lined the edge of the bay where boats brought in sardines. Look at the different shapes those activities left behind: a long finger reaching into the water at one end and a close row of shore buildings at the other."
+      ],
+      [
+        "Around Monterey Bay",
+        "Santa Cruz Wharf marks the northern side of Monterey Bay. The final leg curves around the bay to Cannery Row, where former sardine canneries line the waterfront."
+      ]
+    ]
   },
   {
     "id": "driveflorida",
@@ -2064,10 +2357,19 @@ const landmarkJourneys = [
       25.780045
     ],
     "guide": [
-    ["Following Florida south", "Leave St Augustine by the Bridge of Lions and head toward Daytona Beach and Cocoa Beach. The checkpoints follow Florida’s Atlantic side across a long sequence of barrier-island communities."],
-    ["Water on both sides of town", "Along much of this coast, barrier islands separate the ocean from lagoons or sheltered waterways. A bridge can take you from the mainland to an island well before the beach comes into view. At Miami Beach the contrast is especially clear: Biscayne Bay lies on one side of the city while the Atlantic surf faces the other."],
-    ["Ocean Drive finish", "Palm Beach marks the last major checkpoint before Miami Beach. The route ends on Ocean Drive, where pastel buildings face the palms and sand of the Atlantic shore."]
-  ]
+      [
+        "Following Florida south",
+        "Leave St Augustine by the Bridge of Lions and head toward Daytona Beach and Cocoa Beach. The checkpoints follow Florida’s Atlantic side across a long sequence of barrier-island communities."
+      ],
+      [
+        "Water on both sides of town",
+        "Along much of this coast, barrier islands separate the ocean from lagoons or sheltered waterways. A bridge can take you from the mainland to an island well before the beach comes into view. At Miami Beach the contrast is especially clear: Biscayne Bay lies on one side of the city while the Atlantic surf faces the other."
+      ],
+      [
+        "Ocean Drive finish",
+        "Palm Beach marks the last major checkpoint before Miami Beach. The route ends on Ocean Drive, where pastel buildings face the palms and sand of the Atlantic shore."
+      ]
+    ]
   },
   {
     "id": "drivecarolina",
@@ -2106,2599 +2408,3142 @@ const landmarkJourneys = [
       35.952948
     ],
     "guide": [
-    ["Three coastal cities", "Savannah, Charleston and Wilmington all face waterways that connected their ports to the Atlantic. The route links their waterfronts before heading toward the North Carolina barrier islands."],
-    ["Ports facing inland", "At Wilmington, ships reach the city by traveling up the Cape Fear River. Savannah and Charleston also owe their waterfronts to sheltered approaches from the sea. Nags Head puts the Atlantic itself in front of you. That final shift explains a distinction easy to miss on a road map: being a coastal city and having an ocean beach at your front door are different things."],
-    ["Onto the Outer Banks", "Beyond Wilmington the final leg reaches Nags Head. Sand, dunes and the open Atlantic give the journey a distinctly different finish from the riverfront streets of Savannah."]
-  ]
+      [
+        "Three coastal cities",
+        "Savannah, Charleston and Wilmington all face waterways that connected their ports to the Atlantic. The route links their waterfronts before heading toward the North Carolina barrier islands."
+      ],
+      [
+        "Ports facing inland",
+        "At Wilmington, ships reach the city by traveling up the Cape Fear River. Savannah and Charleston also owe their waterfronts to sheltered approaches from the sea. Nags Head puts the Atlantic itself in front of you. That final shift explains a distinction easy to miss on a road map: being a coastal city and having an ocean beach at your front door are different things."
+      ],
+      [
+        "Onto the Outer Banks",
+        "Beyond Wilmington the final leg reaches Nags Head. Sand, dunes and the open Atlantic give the journey a distinctly different finish from the riverfront streets of Savannah."
+      ]
+    ]
   },
-{
-  "id": "hooverwalk",
-  "name": "Hoover Dam State Line Walk",
-  "region": "Nevada to Arizona",
-  "mode": "foot",
-  "miles": 0.2,
-  "art": "journeys/landmarks/hooverdrive-finish",
-  "closingArt": "journeys/landmarks/hooverdrive",
-  "intro": "Daylight only · One way. From the Nevada end of the crest, follow the open public sidewalk across to Arizona. The map follows the center of the dam. Start on foot after reaching the crest from visitor parking. Check posted access hours and closures.",
-  "location": [
-    -114.737204,
-    36.016176
-  ],
-  "points": [
-    [
-      "Nevada approach",
-      0
-    ],
-    [
-      "Center of the crest",
-      0.12
-    ],
-    [
-      "Arizona approach",
-      0.2
-    ]
-  ],
-  "guide": [
-    [
-      "Nevada approach",
-      "From the Nevada end, trace the curve of the crest with your eye. The dam bows toward Lake Mead. Water presses on that curved wall, and part of the force travels sideways into the rock walls of Black Canyon."
-    ],
-    [
-      "Two states on one sidewalk",
-      "The Colorado River marks the state boundary here. Near the middle of the crossing, look for the state markers and the intake towers rising from the reservoir. Water entering those towers can travel down to the turbines in the power plant below."
-    ],
-    [
-      "Arizona approach",
-      "Look back from the Arizona end to see how closely the concrete fits the canyon walls. Downstream, the high arch of the bypass bridge carries through traffic. This walk ends on the dam itself. Allow time to retrace your steps if you parked in Nevada."
-    ]
-  ]
-},
-{
-  "id": "ferncanyon",
-  "name": "The Lost World · Fern Canyon Loop",
-  "region": "Prairie Creek Redwoods State Park, California",
-  "mode": "foot",
-  "miles": 1.15,
-  "points": [
-    [
-      "Fern Canyon trailhead",
-      0
-    ],
-    [
-      "Upper trail junction",
-      0.62
-    ],
-    [
-      "Return to the trailhead",
-      1.15
-    ]
-  ],
-  "guide": [
-    [
-      "Enter the film location",
-      "From the Gold Bluffs Beach side of the park, the approach begins on an ordinary woodland path. The view changes where Home Creek turns between two nearly vertical green walls. This stretch of Fern Canyon appears in The Lost World: Jurassic Park."
-    ],
-    [
-      "Follow Home Creek",
-      "Look at the walls as well as the creek. Water seeps through the sediment and keeps the banks damp enough for ferns to grow in dense mats. Seasonal footbridges can make creek crossings easier. When they are out, conditions can change the route through the canyon."
-    ],
-    [
-      "Take the upper trail",
-      "At the upper junction, follow the signed return above the canyon. From higher ground you can see the forest that was hidden when the walls filled your view. The approach path leads back to the same trailhead where your walk began."
-    ]
-  ],
-  "art": "journeys/landmarks/ferncanyon",
-  "closingArt": "journeys/landmarks/ferncanyon-finish",
-  "intro": "Begin at the signed Fern Canyon trailhead near Gold Bluffs Beach. Follow the canyon loop along Home Creek and return by the upper trail. Check current road and creek conditions and seasonal reservation requirements with Redwood National and State Parks.",
-  "location": [
-    -124.0655516,
-    41.4006371
-  ],
-  "interests": [
-    "Movie Locations"
-  ]
-},
-{
-  "id": "topgunsd",
-  "name": "Top Gun · San Diego Filming Locations",
-  "region": "San Diego, California",
-  "mode": "road",
-  "miles": 4.59,
-  "points": [
-    [
-      "Kansas City Barbeque",
-      0
-    ],
-    [
-      "Barnett Avenue approach",
-      3.24
-    ],
-    [
-      "Liberty Station",
-      4.59
-    ]
-  ],
-  "guide": [
-    [
-      "The piano scene",
-      "Begin near Kansas City Barbeque on West Harbor Drive. In the original Top Gun, this is where Goose sits down at the piano and plays Great Balls of Fire with Maverick joining in. The present restaurant occupies the same downtown location."
-    ],
-    [
-      "From downtown to the training center",
-      "Leave the waterfront and follow the mapped drive north along Pacific Highway before turning toward Point Loma. This stretch connects the two filming locations. The street layout around Liberty Station still reflects its years as a naval training center."
-    ],
-    [
-      "Charlie and Maverick",
-      "At Liberty Station, park and walk to Roosevelt Road near Solare. Look down the street toward the entrance sign. The area appears in the original film when Charlie follows Maverick after class and again when she drops him off after Goose’s death."
-    ]
-  ],
-  "art": "journeys/landmarks/topgunsd",
-  "closingArt": "journeys/landmarks/topgunsd-finish",
-  "intro": "Begin on West Harbor Drive by Kansas City Barbeque. The mapped drive follows Pacific Highway and Barnett Avenue to Liberty Station. Finish on Historic Decatur Road near Roosevelt Road. Use legal visitor parking to explore the filming locations on foot.",
-  "location": [
-    -117.213775,
-    32.737216
-  ],
-  "interests": [
-    "Movie Locations"
-  ]
-},
-{
-  "id": "district12",
-  "name": "The Hunger Games · Shelby to District 12",
-  "region": "North Carolina",
-  "mode": "road",
-  "miles": 32.58,
-  "art": "journeys/landmarks/district12",
-  "closingArt": "journeys/landmarks/district12-finish",
-  "interests": [
-    "Movie Locations"
-  ],
-  "intro": "Start on the public street at Shelby’s historic courthouse square. Drive to the village visitor entrance. The Shelby warehouse sets are private. Check village admission and hours before visiting.",
-  "points": [
-    [
-      "Uptown Shelby courthouse square",
-      0
-    ],
-    [
-      "Old Shelby Road",
-      21.71
-    ],
-    [
-      "Henry River Mill Village",
-      32.58
-    ]
-  ],
-  "location": [
-    -81.428958,
-    35.695811
-  ],
-  "guide": [
-    [
-      "A real town behind the reaping",
-      "Shelby gave the first Hunger Games film some of its most unsettling public spaces. The reaping and Hob sequences used warehouse spaces near downtown. The courthouse square makes a recognizable public starting point for this drive. The warehouses themselves are private."
-    ],
-    [
-      "The road to District 12",
-      "The journey links two places that editing made into a single fictional district. As you leave Shelby, picture how the filmmakers pieced together the crowd scenes in one town and the homes and shopfront in another. The road between them belongs to present-day North Carolina."
-    ],
-    [
-      "A company town on camera",
-      "At Henry River Mill Village, the houses were already here long before the cameras arrived. Families lived here while the mill produced cotton yarn. The company store and rows of workers’ homes helped establish District 12 on screen. Use the visitor entrance for access to the historic property."
-    ]
-  ]
-},
-{
-  "id": "rockysteps",
-  "name": "Rocky · City Hall to the Museum Steps",
-  "region": "Philadelphia, Pennsylvania",
-  "mode": "foot",
-  "miles": 1.32,
-  "art": "journeys/landmarks/rockysteps",
-  "closingArt": "journeys/landmarks/rockysteps-finish",
-  "interests": [
-    "Movie Locations",
-    "Sports Landmarks"
-  ],
-  "intro": "Start on the northwest side of City Hall and follow the mapped sidewalks to the foot of the Philadelphia Museum of Art steps. The optional climb is beyond the mapped finish.",
-  "points": [
-    [
-      "Philadelphia City Hall",
-      0
-    ],
-    [
-      "Benjamin Franklin Parkway",
-      0.75
-    ],
-    [
-      "Rocky Steps approach",
-      1.32
-    ]
-  ],
-  "location": [
-    -75.180311,
-    39.965117
-  ],
-  "guide": [
-    [
-      "City Hall at street level",
-      "Start near the northwest side of City Hall. The tall central tower makes a useful reference point on this walk. When you approach the art museum later, turn around and look for that same tower framed by the long view down the boulevard."
-    ],
-    [
-      "A walk to a movie finish",
-      "Rocky’s training sequence brought far-flung Philadelphia streets together through editing. This walk gives you a continuous route between two landmarks in the real city. Watch how the street grid opens as the diagonal Benjamin Franklin Parkway brings the museum into view."
-    ],
-    [
-      "The famous staircase",
-      "The route finishes at the base of the museum’s broad east steps. If you choose to climb the seventy-two steps, turn to face the skyline at the top. That change of direction gives the famous moment its view back over Philadelphia."
-    ]
-  ]
-},
-{
-  "id": "memphissound",
-  "name": "Memphis Music · Sun Studio to Stax",
-  "region": "Memphis, Tennessee",
-  "mode": "road",
-  "miles": 3.05,
-  "art": "journeys/landmarks/memphissound",
-  "closingArt": "journeys/landmarks/memphissound-finish",
-  "interests": [
-    "Music Landmarks"
-  ],
-  "intro": "Begin by Sun Studio on Union Avenue and finish by the Stax Museum on East McLemore Avenue. Museum visits and studio tours are separate from the drive.",
-  "points": [
-    [
-      "Sun Studio",
-      0
-    ],
-    [
-      "South Bellevue Boulevard",
-      0.99
-    ],
-    [
-      "Stax Museum",
-      3.05
-    ]
-  ],
-  "location": [
-    -90.031184,
-    35.115512
-  ],
-  "guide": [
-    [
-      "A small room on Union Avenue",
-      "Sun Studio sits close to the street in a modest brick building. Think of a group of musicians playing within earshot of one another in a compact recording room. That working scale is part of the story behind the records that came out of Memphis."
-    ],
-    [
-      "Across the city",
-      "This drive takes you from the edge of downtown into South Memphis. The distance between the studios is short enough to hear a few songs along the way. Each address anchors a different part of the city’s recording history."
-    ],
-    [
-      "Soulsville at the finish",
-      "The Stax Museum occupies the site of the studio where musicians shaped the Memphis soul sound. The marquee recalls the movie theater that once housed the recording operation. Look for the change in neighborhood and building scale around this second landmark."
-    ]
-  ]
-},
-{
-  "id": "detroitmusic",
-  "name": "Detroit Music · Hitsville to Baker’s",
-  "region": "Detroit, Michigan",
-  "mode": "road",
-  "miles": 7.63,
-  "art": "journeys/landmarks/detroitmusic",
-  "closingArt": "journeys/landmarks/detroitmusic-finish",
-  "interests": [
-    "Music Landmarks"
-  ],
-  "intro": "Begin near Hitsville U.S.A. on West Grand Boulevard. Finish on Livernois Avenue at Baker’s Keyboard Lounge. Check each venue separately for tours, performances, and admission.",
-  "points": [
-    [
-      "Motown Museum",
-      0
-    ],
-    [
-      "Livernois Avenue",
-      4.84
-    ],
-    [
-      "Baker’s Keyboard Lounge",
-      7.63
-    ]
-  ],
-  "location": [
-    -83.141628,
-    42.445486
-  ],
-  "guide": [
-    [
-      "The house on West Grand Boulevard",
-      "Hitsville U.S.A. looks strikingly domestic from the street. That scale is part of what makes the Motown story memorable. Records heard around the world started with people working close together in a building that still fits into its neighborhood."
-    ],
-    [
-      "Two kinds of musical work",
-      "The drive connects a recording landmark with a place built around live performance. A studio preserves a particular take that listeners can play again. In a club, the room, the audience and the musicians all contribute to an evening that happens only once."
-    ],
-    [
-      "A jazz address on Livernois",
-      "Baker’s Keyboard Lounge is the destination on Livernois Avenue. Picture the difference between hearing a band from the back of a small club and hearing the same music through speakers at home. Check the performance calendar if you want to hear that difference firsthand."
-    ]
-  ]
-},
-{
-  "id": "cooperstownball",
-  "name": "Cooperstown · Hall of Fame to Doubleday Field",
-  "region": "Cooperstown, New York",
-  "mode": "foot",
-  "miles": 0.16,
-  "art": "journeys/landmarks/cooperstownball",
-  "closingArt": "journeys/landmarks/cooperstownball-finish",
-  "interests": [
-    "Sports Landmarks"
-  ],
-  "intro": "Begin outside the Baseball Hall of Fame on Main Street and follow the mapped walking route to the ballpark approach on Doubleday Court. Check the field schedule for access to the stands.",
-  "points": [
-    [
-      "National Baseball Hall of Fame",
-      0
-    ],
-    [
-      "Main Street at Doubleday Court",
-      0.14
-    ],
-    [
-      "Doubleday Court ballpark approach",
-      0.16
-    ]
-  ],
-  "location": [
-    -74.925733,
-    42.700449
-  ],
-  "guide": [
-    [
-      "Start on Main Street",
-      "The National Baseball Hall of Fame fronts the main street of a small lakeside village. Even from outside, the contrast is striking. Players spent careers traveling between major cities, yet the place that honors them stands among shops and everyday village traffic."
-    ],
-    [
-      "A short village walk",
-      "Follow the streets toward Doubleday Field and watch for the turn away from the storefronts. Part of the charm is how quickly the scene changes. A full baseball diamond sits behind the buildings you pass on this short walk."
-    ],
-    [
-      "A working ballpark",
-      "From the end of Doubleday Court, look for the grandstand and the shape of the grounds beyond it. The museum preserves baseball through objects and stories. Here the dimensions of the playing field let visitors picture a game taking place in front of them."
-    ]
-  ]
-},
-{
-  "id": "iowafield",
-  "name": "Field of Dreams · Dyersville to the Diamond",
-  "region": "Dyersville, Iowa",
-  "mode": "road",
-  "miles": 4.38,
-  "art": "journeys/landmarks/iowafield",
-  "closingArt": "journeys/landmarks/iowafield-finish",
-  "interests": [
-    "Movie Locations",
-    "Sports Landmarks"
-  ],
-  "intro": "Leave downtown Dyersville and follow the mapped roads to the movie site on Lansing Road. Check the site calendar for weather closures, events and visitor access.",
-  "points": [
-    [
-      "Downtown Dyersville",
-      0
-    ],
-    [
-      "Lansing Road",
-      3.7
-    ],
-    [
-      "Field of Dreams Movie Site approach",
-      4.38
-    ]
-  ],
-  "location": [
-    -91.054944,
-    42.497423
-  ],
-  "guide": [
-    [
-      "Leave town for the farm",
-      "Begin in downtown Dyersville, then follow the road out into the surrounding farm country. The change from storefronts to open fields makes a fitting introduction to a movie in which the setting is as recognizable as any individual character."
-    ],
-    [
-      "The approach on Lansing Road",
-      "The final approach leads toward the property where the movie’s baseball diamond and farmhouse became a familiar pair. The look of the landscape changes with the farming season. A winter visit offers a very different view from the tall summer corn seen on screen."
-    ],
-    [
-      "The original movie site",
-      "Finish at the visitor approach and use the designated parking area if you plan to explore. The original movie field and farmhouse belong to the same site. Events, private bookings and weather can affect access, so check the visitor calendar before making the drive."
-    ]
-  ]
-},
-{
-  "id": "fourcorners",
-  "name": "Four Corners · Bluff to the Monument",
-  "region": "Utah, Colorado, New Mexico and Arizona",
-  "mode": "road",
-  "miles": 127.2,
-  "interests": [
-    "State Lines & Borders"
-  ],
-  "art": "journeys/landmarks/fourcorners",
-  "closingArt": "journeys/landmarks/fourcorners-finish",
-  "intro": "Start in Bluff, Utah. Drive through Cortez, Colorado, continue across northwestern New Mexico to Teec Nos Pos, Arizona, then return to the Four Corners Monument visitor area. The monument is a Navajo tribal park with admission and seasonal hours. Check access before setting out.",
-  "location": [
-    -109.04548,
-    36.998639
-  ],
-  "points": [
-    [
-      "Bluff, Utah",
-      0
-    ],
-    [
-      "Cortez, Colorado",
-      75.49
-    ],
-    [
-      "Four Corners Monument visitor area",
-      127.2
-    ]
-  ],
-  "guide": [
-    [
-      "The bluffs above town",
-      "Start among the sandstone cliffs that give Bluff its name. From the road, look for the low corridor traced by the San Juan River. The visible landmarks here are rock, water and long ridgelines. The state boundaries that define this journey are much harder to see."
-    ],
-    [
-      "Through Cortez",
-      "Cortez is the turning point of this drive. The next stretch takes you southwest toward the Four Corners area. On a map the state lines look simple, but the roads cross them at different points. This route continues to Teec Nos Pos in Arizona before doubling back to the monument."
-    ],
-    [
-      "Four states on foot",
-      "The drive ends in the visitor area. Park and continue on foot to the plaza if the tribal park is open. The lines in the paving meet at a single marker. A few steps here take you across the same state boundaries you spent much of the drive approaching."
-    ]
-  ]
-},
-{
-  "id": "cadillacmid",
-  "name": "Cadillac Ranch to the Route 66 Midpoint",
-  "region": "Texas Panhandle",
-  "mode": "road",
-  "miles": 39.75,
-  "interests": [
-    "Roadside Americana"
-  ],
-  "art": "journeys/landmarks/cadillacmid",
-  "closingArt": "journeys/landmarks/cadillacmid-finish",
-  "intro": "Start at the public roadside approach. The drive connects two Route 66 landmarks using modern roads, including I-40. The buried cars are reached on foot.",
-  "points": [
-    [
-      "Cadillac Ranch roadside entrance",
-      0
-    ],
-    [
-      "Westbound highway approach",
-      1.68
-    ],
-    [
-      "Midpoint Café in Adrian",
-      39.75
-    ]
-  ],
-  "location": [
-    -102.672659,
-    35.270747
-  ],
-  "guide": [
-    [
-      "Tailfins in a field",
-      "At Cadillac Ranch, the most recognizable parts of the cars are the ends that would normally trail behind you on the highway. The installation lines them up in a field, where you can see how the shape of a Cadillac tailfin changed across model years."
-    ],
-    [
-      "Across the Panhandle",
-      "The horizon is unusually prominent on this stretch of the Texas plains. Compare the interstate with the frontage roads beside it. They run in the same general direction but give towns along the way very different entrances."
-    ],
-    [
-      "The halfway stop",
-      "Adrian celebrates its place near the midpoint of the historic Chicago to Los Angeles trip. The low café building and its broad roadside frontage make sense from a driver’s point of view. Check opening hours if you want to stop for a meal."
-    ]
-  ]
-},
-{
-  "id": "chicagogiant",
-  "name": "Chicago to the Gemini Giant",
-  "region": "Chicago to Wilmington, Illinois",
-  "mode": "road",
-  "miles": 60.55,
-  "interests": [
-    "Roadside Americana"
-  ],
-  "art": "journeys/landmarks/chicagogiant",
-  "closingArt": "journeys/landmarks/chicagogiant-finish",
-  "intro": "Start near the historic Route 66 beginning sign and drive to South Island Park. The mapped connection uses the expressway for part of the trip.",
-  "points": [
-    [
-      "Adams Street at Michigan Avenue",
-      0
-    ],
-    [
-      "North River Road approach",
-      54.78
-    ],
-    [
-      "South Island Park",
-      60.55
-    ]
-  ],
-  "location": [
-    -88.149915,
-    41.306137
-  ],
-  "guide": [
-    [
-      "A start in the city",
-      "The intersection at Adams and Michigan marks a familiar starting point for Route 66 travelers in Chicago. Look up from the small road signs and the setting is unmistakably urban. Tall building fronts come right down to the sidewalks on both sides."
-    ],
-    [
-      "Built to catch the eye",
-      "Roadside giants worked as advertising long before a driver could look up a restaurant on a phone. Their size mattered because the audience was moving. An oversized figure was easier to spot and remember than another small sign at the edge of a parking lot."
-    ],
-    [
-      "The astronaut in Wilmington",
-      "The Gemini Giant carries a rocket and wears a space helmet. After years at a roadside restaurant, the restored figure moved to South Island Park in Wilmington. Stop at the park entrance to see how a piece of commercial advertising became a town landmark."
-    ]
-  ]
-},
-{
-  "id": "salemwharf",
-  "name": "Salem · Market Square to Derby Wharf",
-  "region": "Salem, Massachusetts",
-  "mode": "foot",
-  "miles": 0.51,
-  "interests": [
-    "Islands & Harbors"
-  ],
-  "art": "journeys/landmarks/salemwharf",
-  "closingArt": "journeys/landmarks/salemwharf-finish",
-  "intro": "Begin by Old Town Hall and walk to the Salem Maritime waterfront. Park buildings and vessel access have separate opening schedules.",
-  "points": [
-    [
-      "Old Town Hall approach",
-      0
-    ],
-    [
-      "Charter Street",
-      0.08
-    ],
-    [
-      "Derby Wharf waterfront",
-      0.51
-    ]
-  ],
-  "location": [
-    -70.886605,
-    42.520732
-  ],
-  "guide": [
-    [
-      "Market Square",
-      "Old Town Hall stands among the passages and small public spaces of downtown Salem. Look at how closely the buildings face one another here. A short trip on foot was enough to carry news or goods between the market district and the working waterfront."
-    ],
-    [
-      "From town to harbor",
-      "Follow the mapped streets toward Derby Street. The important change along this route is the opening of the view. A few blocks inland, a building usually fills the end of each sight line. Near the harbor, water and sky take its place."
-    ],
-    [
-      "At Derby Wharf",
-      "The long, narrow wharves let merchants reach deeper water without moving their warehouses away from land. At Salem Maritime you can see that relationship in the shape of the shoreline. Check the park’s visitor information for access to buildings and the Friendship of Salem."
-    ]
-  ]
-},
-{
-  "id": "congosquare",
-  "name": "New Orleans · Jackson Square to Congo Square",
-  "region": "New Orleans, Louisiana",
-  "mode": "foot",
-  "miles": 0.52,
-  "interests": [
-    "Music Landmarks"
-  ],
-  "art": "journeys/landmarks/congosquare",
-  "closingArt": "journeys/landmarks/congosquare-finish",
-  "intro": "Follow the French Quarter sidewalks to Louis Armstrong Park. Check posted park hours before starting.",
-  "points": [
-    [
-      "Jackson Square",
-      0
-    ],
-    [
-      "Saint Ann Street",
-      0.15
-    ],
-    [
-      "Louis Armstrong Park near Congo Square",
-      0.52
-    ]
-  ],
-  "location": [
-    -90.068768,
-    29.96171
-  ],
-  "guide": [
-    [
-      "The square by the river",
-      "Jackson Square faces the Mississippi side of the French Quarter. Its fence, paths and cathedral frontage make it easy to find your bearings. Before you leave, listen for the way music carries across the open square and then changes as you turn into a narrow street."
-    ],
-    [
-      "Through the Quarter",
-      "The short walk follows a street grid where doorways, balconies and courtyards sit close to the sidewalk. It takes only a few blocks to get from one kind of public gathering space to another, even though their histories are quite different."
-    ],
-    [
-      "Congo Square",
-      "Congo Square is associated with gatherings of enslaved Africans and free people of color who danced, played music and traded here. Its history is central to the story of New Orleans music. Allow time to read the interpretation on site after you reach the park."
-    ]
-  ]
-},
-{
-  "id": "seattlemarkets",
-  "name": "Pike Place to the Chinatown Gate",
-  "region": "Seattle, Washington",
-  "mode": "foot",
-  "miles": 1.15,
-  "interests": [
-    "Food Trails"
-  ],
-  "art": "journeys/landmarks/seattlemarkets",
-  "closingArt": "journeys/landmarks/seattlemarkets-finish",
-  "intro": "Walk south from Pike Place Market through downtown to Fifth Avenue South and South King Street. Allow extra time for market or neighborhood stops.",
-  "points": [
-    [
-      "Pike Place and Pine Street",
-      0
-    ],
-    [
-      "Pioneer Square",
-      0.64
-    ],
-    [
-      "Historic Chinatown Gate",
-      1.15
-    ]
-  ],
-  "location": [
-    -122.32735,
-    47.598372
-  ],
-  "guide": [
-    [
-      "At the market",
-      "Pike Place begins the walk where food stalls, delivery vehicles and shoppers share a compact street above the waterfront. Look across the slope toward Elliott Bay before heading south. The market’s relationship to the water is easier to see from here than it is a few blocks inland."
-    ],
-    [
-      "Past Pioneer Square",
-      "Downtown changes in scale as you approach Pioneer Square. Keep an eye on the street names and the building materials around you. This stretch links neighborhoods that are often visited separately even though their entrances are within a comfortable walking distance."
-    ],
-    [
-      "The gate on King Street",
-      "The Chinatown Gate spans South King Street near Fifth Avenue South. It provides a visible entrance to the Chinatown–International District, where shops and places to eat continue well beyond the gate. Stop on the sidewalk to look at the roofline above the street."
-    ]
-  ]
-},
-{
-  "id": "phillymarkets",
-  "name": "Philadelphia · Reading Terminal to the Italian Market",
-  "region": "Philadelphia, Pennsylvania",
-  "mode": "foot",
-  "miles": 1.31,
-  "interests": [
-    "Food Trails"
-  ],
-  "art": "journeys/landmarks/phillymarkets",
-  "closingArt": "journeys/landmarks/phillymarkets-finish",
-  "intro": "Start at Reading Terminal Market and walk south to Ninth and Kimball. Vendors keep individual hours. The mapped walk is available from the public streets.",
-  "points": [
-    [
-      "Reading Terminal Market",
-      0
-    ],
-    [
-      "Kimball Street approach",
-      1.12
-    ],
-    [
-      "South Ninth Street market district",
-      1.31
-    ]
-  ],
-  "location": [
-    -75.157909,
-    39.93698
-  ],
-  "guide": [
-    [
-      "Under one roof",
-      "Reading Terminal Market takes its name from the railroad terminal above it. The enclosed aisles make it easy to move between bakers, produce sellers and lunch counters in any weather. For the walk south, step outside and notice how the street grid replaces those interior aisles."
-    ],
-    [
-      "Toward South Philadelphia",
-      "The route passes through city blocks where deliveries and daily shopping take place at street level. Think about how a vendor handles a busy morning in an indoor stall compared with a stand that opens directly onto a narrow sidewalk."
-    ],
-    [
-      "South Ninth Street",
-      "At the Italian Market, the awnings and produce displays give individual storefronts a presence out on the street. The market district continues beyond this endpoint. Take a look along Ninth Street before deciding which block or food shop to explore next."
-    ]
-  ]
-},
-{
-  "id": "mainetwolights",
-  "name": "Maine Light Stations · Portland Head to Pemaquid Point",
-  "region": "Cape Elizabeth to Bristol, Maine",
-  "mode": "road",
-  "miles": 71.84,
-  "interests": [
-    "Lighthouses & Coastal Towns"
-  ],
-  "art": "journeys/landmarks/mainetwolights",
-  "closingArt": "journeys/landmarks/mainetwolights-finish",
-  "intro": "Drive from the Portland Head Light visitor area to Pemaquid Point. The road follows the shape of the coast inland between peninsulas. Check both parks’ visitor hours.",
-  "points": [
-    [
-      "Fort Williams Park",
-      0
-    ],
-    [
-      "Casco Bay Bridge",
-      2.86
-    ],
-    [
-      "Pemaquid Point Lighthouse Park",
-      71.84
-    ]
-  ],
-  "location": [
-    -69.506505,
-    43.837381
-  ],
-  "guide": [
-    [
-      "A light above the entrance",
-      "Portland Head Light stands on a headland where the open sea meets the approaches to Casco Bay. Look at the space around the tower as well as the tower itself. Its exposed position is part of what makes the station visible from the water."
-    ],
-    [
-      "Between the peninsulas",
-      "Although both endpoints stand beside the Atlantic, the drive spends much of its time away from the shore. Follow the route inland and back out again. Estuaries, bays and long fingers of land shape the highway journey as surely as they shape navigation offshore."
-    ],
-    [
-      "Pemaquid Point",
-      "The ledges below the Pemaquid tower are almost as recognizable as the light. From the established viewing area you can trace the bands of rock toward the water. The contrast between the straight tower and the tilted stone makes this a memorable place to end the drive."
-    ]
-  ]
-},
-{
-  "id": "banksbeacons",
-  "name": "Outer Banks · Cape Hatteras to Bodie Island",
-  "region": "North Carolina barrier islands",
-  "mode": "road",
-  "miles": 43.53,
-  "interests": [
-    "Lighthouses & Coastal Towns"
-  ],
-  "art": "journeys/landmarks/banksbeacons",
-  "closingArt": "journeys/landmarks/banksbeacons-finish",
-  "intro": "Follow NC 12 north from the Cape Hatteras visitor area to Bodie Island. Check National Park Service conditions, road access and any tower-climb reservations.",
-  "points": [
-    [
-      "Cape Hatteras Light Station",
-      0
-    ],
-    [
-      "NC Highway 12",
-      1.17
-    ],
-    [
-      "Bodie Island Light Station",
-      43.53
-    ]
-  ],
-  "location": [
-    -75.564111,
-    35.817979
-  ],
-  "guide": [
-    [
-      "Spirals at Cape Hatteras",
-      "Look at the spiral bands on the Cape Hatteras tower before you leave. A lighthouse’s paint pattern helps mariners recognize it by day, when the sequence of light flashes is much harder to distinguish. This drive pairs two towers with very different patterns."
-    ],
-    [
-      "An island road",
-      "Highway 12 follows a narrow strip of land between sounds and ocean. Along the way, changes in dunes, marsh and open water reveal how little room there is for a road on a barrier island. Storm conditions can affect access along this corridor."
-    ],
-    [
-      "Stripes at Bodie Island",
-      "At the second station, the bands run horizontally around the tower. The keepers’ quarters and the surrounding marsh give the place a different setting from Cape Hatteras. Use the visitor area and signed paths for views of the tower and wetland."
-    ]
-  ]
-},
-{
-  "id": "kittymanteo",
-  "name": "First Flight to the Manteo Waterfront",
-  "region": "Kill Devil Hills to Roanoke Island, North Carolina",
-  "mode": "road",
-  "miles": 14.52,
-  "interests": [
-    "Space & Aviation"
-  ],
-  "art": "journeys/landmarks/kittymanteo",
-  "closingArt": "journeys/landmarks/kittymanteo-finish",
-  "intro": "Start in the memorial visitor area and drive to downtown Manteo. The Roanoke Marshes Lighthouse is reached on foot from the waterfront. Check park hours and admission.",
-  "points": [
-    [
-      "Wright Brothers National Memorial visitor area",
-      0
-    ],
-    [
-      "Washington Baum Bridge",
-      10.55
-    ],
-    [
-      "Manteo waterfront",
-      14.52
-    ]
-  ],
-  "location": [
-    -75.669046,
-    35.908746
-  ],
-  "guide": [
-    [
-      "Wind and sand",
-      "The Wright brothers chose this part of the coast for the conditions it offered their experiments. Open ground, wind and sand made a practical testing landscape. The memorial grounds let you compare the small scale of the early flights with the height of the monument on the hill."
-    ],
-    [
-      "Across the sound",
-      "Leave the memorial and head toward Roanoke Island. The bridge crossing changes the view from a long strip of barrier island to the broad surface of the sound. This is a useful place to see how water separates neighboring communities along the Outer Banks."
-    ],
-    [
-      "Manteo by the water",
-      "Finish near the Manteo waterfront and continue on foot if you want to see the Roanoke Marshes Lighthouse. Its low, house-like shape suits a very different setting from the tall towers on the ocean side of the islands. Look back toward the town from the boardwalk."
-    ]
-  ]
-},
-{
-  "id": "huntsvillerocket",
-  "name": "Rocket City · Big Spring to the Saturn V",
-  "region": "Huntsville, Alabama",
-  "mode": "road",
-  "miles": 5.18,
-  "interests": [
-    "Space & Aviation"
-  ],
-  "art": "journeys/landmarks/huntsvillerocket",
-  "closingArt": "journeys/landmarks/huntsvillerocket-finish",
-  "intro": "Start beside Big Spring Park and follow the mapped drive to the Space & Rocket Center visitor area. Check museum hours and ticket requirements for exhibits.",
-  "points": [
-    [
-      "Big Spring Park street approach",
-      0
-    ],
-    [
-      "Tranquility Base",
-      4.68
-    ],
-    [
-      "U.S. Space & Rocket Center",
-      5.18
-    ]
-  ],
-  "location": [
-    -86.653398,
-    34.71119
-  ],
-  "guide": [
-    [
-      "The spring downtown",
-      "Before Huntsville was associated with rockets, the spring gave the settlement a reliable source of water. Start near the park and look at the scale of the watercourse beside the city streets. It makes an unusually quiet beginning for a route about spaceflight."
-    ],
-    [
-      "Across Rocket City",
-      "The short drive links the older downtown with a museum devoted to engineering and exploration. On the final approach, the tall rocket on the grounds changes the skyline. Its size becomes much easier to judge once you can compare it with buildings nearby."
-    ],
-    [
-      "The Saturn V story",
-      "The upright rocket outside is a full-scale replica. The museum also displays a historic Saturn V test vehicle indoors, where visitors can see the stages arranged horizontally. Those two views offer very different ways to appreciate the length of the launch vehicle."
-    ]
-  ]
-},
-{
-  "id": "deltablues",
-  "name": "Delta Blues Museum to Highway 61 Blues Museum",
-  "region": "Clarksdale to Leland, Mississippi",
-  "mode": "road",
-  "miles": 64.8,
-  "interests": [
-    "Music Landmarks"
-  ],
-  "art": "journeys/landmarks/deltablues",
-  "closingArt": "journeys/landmarks/deltablues-finish",
-  "intro": "Drive between three museum neighborhoods via Cleveland. Check each museum separately for tickets and opening times. The mileage covers the roads between them.",
-  "points": [
-    [
-      "Delta Blues Museum approach",
-      0
-    ],
-    [
-      "GRAMMY Museum Mississippi",
-      37.37
-    ],
-    [
-      "North Broad Street in Leland",
-      64.8
-    ]
-  ],
-  "location": [
-    -90.89737,
-    33.405721
-  ],
-  "guide": [
-    [
-      "Clarksdale’s depot",
-      "Start beside the Delta Blues Museum. The old freight depot once moved goods through the Delta. Today the building holds instruments and stories from musicians who made this region heard far beyond Mississippi. Look for the railroad tracks at the depot before getting back on the road. They offer another way to picture how musicians and their audiences once moved between Delta towns."
-    ],
-    [
-      "Cleveland’s listening stop",
-      "The GRAMMY Museum shifts the story from a single region to recorded music. If you go inside, listen for what changes when a live performance becomes a recording that can travel without the performer."
-    ],
-    [
-      "North Broad Street",
-      "Leland’s Highway 61 Blues Museum takes its name from the road that linked Delta towns and their musicians. Finish along North Broad Street, where the scale changes from open highway to storefronts just a few steps apart."
-    ]
-  ]
-},
-{
-  "id": "enchantednd",
-  "name": "Enchanted Highway to Regent",
-  "region": "Southwestern North Dakota",
-  "mode": "road",
-  "miles": 32.55,
-  "interests": [
-    "Roadside Americana"
-  ],
-  "art": "journeys/landmarks/enchantednd",
-  "closingArt": "journeys/landmarks/enchantednd-finish",
-  "intro": "Drive south from the Geese in Flight visitor pullout to Regent. View the sculptures from designated pullouts. Check local road conditions before setting out.",
-  "points": [
-    [
-      "Geese in Flight pullout",
-      0
-    ],
-    [
-      "Tin Family pullout",
-      30.38
-    ],
-    [
-      "Regent town center",
-      32.55
-    ]
-  ],
-  "location": [
-    -102.557066,
-    46.421911
-  ],
-  "guide": [
-    [
-      "Geese in Flight",
-      "At the northern end of the route, the open sky shows through a giant flock of metal birds. From farther back the sculpture reads as one silhouette. Up close you can pick out the individual shapes. Look for the way the artist uses empty space between pieces of metal. Against an uninterrupted prairie horizon, the gaps become as important to the outline as the steel itself."
-    ],
-    [
-      "A family by the roadside",
-      "The Tin Family was the first sculpture made for the highway. The long approach lets visitors see the figures from a distance before their size becomes clear beside a parked car."
-    ],
-    [
-      "Arrival in Regent",
-      "The sculptures lead travelers into Regent, the town that inspired the project. Once you arrive, look back at the scale of the main street. The metal figures along the drive dwarf many of its buildings."
-    ]
-  ]
-},
-{
-  "id": "sleepybridge",
-  "name": "Sleepy Hollow’s Horseman Bridge",
-  "region": "Sleepy Hollow, New York",
-  "mode": "foot",
-  "miles": 0.19,
-  "interests": [
-    "Haunted Places & Local Legends"
-  ],
-  "art": "journeys/landmarks/sleepybridge",
-  "closingArt": "journeys/landmarks/sleepybridge-finish",
-  "intro": "Follow the public pedestrian approach along North Broadway. View the steel Horseman from the sidewalk. Check churchyard and manor hours separately.",
-  "points": [
-    [
-      "Philipsburg Manor roadside approach",
-      0
-    ],
-    [
-      "Pocantico River crossing",
-      0.13
-    ],
-    [
-      "Old Dutch Church approach",
-      0.19
-    ]
-  ],
-  "location": [
-    -73.86202,
-    41.09042
-  ],
-  "guide": [
-    [
-      "The chase begins",
-      "Washington Irving placed the end of Ichabod Crane’s ride near a real river and church. Start outside the manor and look toward the road. The landmarks fit into a surprisingly short stretch of modern village streets. From the sidewalk you can see how the steel sculpture captures a moment in the chase. The figures stand out above passing traffic, a modern interpretation of a much older local story."
-    ],
-    [
-      "Above the Pocantico",
-      "Today’s crossing occupies the setting associated with Irving’s story. Look down at the river, then toward the churchyard. In the tale, reaching the bridge was supposed to put the rider beyond the Horseman’s reach."
-    ],
-    [
-      "The church by the river",
-      "The Old Dutch Church gives the story a landmark that readers can still find. The route finishes at the approach. Visitors can appreciate the church from outside when services or gate hours limit entry."
-    ]
-  ]
-},
-{
-  "id": "taughgorge",
-  "name": "Taughannock Gorge to the Falls",
-  "region": "Finger Lakes, New York",
-  "mode": "foot",
-  "miles": 0.99,
-  "interests": [
-    "Caves & Waterfalls"
-  ],
-  "art": "journeys/landmarks/taughgorge",
-  "closingArt": "journeys/landmarks/taughgorge-finish",
-  "intro": "Walk the signed Gorge Trail one way to the base viewing area. Allow the same distance to return. Check park alerts and stay on the established path.",
-  "points": [
-    [
-      "Lower Gorge Trail entrance",
-      0
-    ],
-    [
-      "Gorge Trail beside the creek",
-      0.55
-    ],
-    [
-      "Falls viewing area",
-      0.99
-    ]
-  ],
-  "location": [
-    -76.610052,
-    42.536564
-  ],
-  "guide": [
-    [
-      "Into the gorge",
-      "Begin near Cayuga Lake and follow the creek upstream. Lower Falls introduces the rock ledges on a smaller scale before the walls rise around the path. Compare the broad, nearly level creek bed near the entrance with the narrow space at the head of the gorge. The same moving water has worked on these layers of rock for thousands of years."
-    ],
-    [
-      "Through the rock layers",
-      "Look across the creek for horizontal bands in the gorge walls. The path follows the bottom of the gorge, so the angle changes as you walk. Stay on the trail even where the streambed appears dry."
-    ],
-    [
-      "The final drop",
-      "At the viewing area, the creek falls 215 feet into the basin. The distant rim helps give the drop its scale. Retrace the Gorge Trail to return to the lower entrance."
-    ]
-  ]
-},
-{
-  "id": "daytonwright",
-  "name": "West Dayton’s Bicycle Shop and Poet’s Home",
-  "region": "Dayton, Ohio",
-  "mode": "foot",
-  "miles": 0.58,
-  "interests": [
-    "Space & Aviation"
-  ],
-  "art": "journeys/landmarks/daytonwright",
-  "closingArt": "journeys/landmarks/daytonwright-finish",
-  "intro": "Walk the neighborhood streets between the cycle shop and Dunbar’s home. The route connects the exteriors. Check National Park Service tour times for interior visits.",
-  "points": [
-    [
-      "Wright Cycle Company building",
-      0
-    ],
-    [
-      "Wright-Dunbar district paths",
-      0.06
-    ],
-    [
-      "Paul Laurence Dunbar House frontage",
-      0.58
-    ]
-  ],
-  "location": [
-    -84.218734,
-    39.757716
-  ],
-  "guide": [
-    [
-      "A bicycle workshop",
-      "Before powered flight, Wilbur and Orville Wright repaired and built bicycles in Dayton. Look at the workshop’s modest street frontage. Their early engineering work happened in the middle of a working neighborhood. Notice the short blocks as you leave the cycle shop. The street plan makes it easy to imagine a printer, a bicycle customer and a neighbor all passing the same doorway."
-    ],
-    [
-      "Ink and machinery",
-      "The brothers also ran a printing business. Their friend Paul Laurence Dunbar published a newspaper that they printed. The walk between these sites follows a neighborhood shared by writers, printers and mechanics."
-    ],
-    [
-      "Dunbar’s home",
-      "Dunbar lived here with his mother late in his life. From the street, the house looks domestic in scale after the workshop. A scheduled interior tour gives visitors a closer view of the poet’s surroundings."
-    ]
-  ]
-},
-{
-  "id": "deadwoodtower",
-  "name": "Deadwood to Devils Tower via Belle Fourche",
-  "region": "South Dakota to Wyoming",
-  "mode": "road",
-  "miles": 82.57,
-  "interests": [
-    "Wild West & Gold Rush"
-  ],
-  "art": "journeys/landmarks/deadwoodtower",
-  "closingArt": "journeys/landmarks/deadwoodtower-finish",
-  "intro": "Drive via Belle Fourche to the monument visitor area. Check road conditions, the entrance fee and parking availability. The tower trail is a separate walk.",
-  "points": [
-    [
-      "Downtown Deadwood",
-      0
-    ],
-    [
-      "Tri-State Museum approach",
-      27.11
-    ],
-    [
-      "Devils Tower visitor parking",
-      82.57
-    ]
-  ],
-  "location": [
-    -104.720314,
-    44.590297
-  ],
-  "guide": [
-    [
-      "Leaving Deadwood",
-      "Deadwood grew around a gold rush in a narrow Black Hills gulch. As you leave town, watch how the road trades the close walls of the mining district for the more open country to the north. As you head toward Belle Fourche, compare the winding roads around Deadwood with the much longer sight lines beyond the hills. The change is gradual enough to follow from the passenger seat."
-    ],
-    [
-      "Belle Fourche",
-      "At Belle Fourche, the drive turns west toward Wyoming. The Tri-State Museum makes a natural stop to explore the ranching communities that developed beyond the Black Hills mining towns."
-    ],
-    [
-      "At the Tower",
-      "The approach winds up to the visitor area beneath the Tower. Its long rock columns look different at each turn. The site is sacred to many Indigenous nations. Use an official parking area before exploring on foot."
-    ]
-  ]
-},
-{
-  "id": "missionmurals",
-  "name": "Clarion Alley to Balmy Alley",
-  "region": "Mission District, San Francisco",
-  "mode": "foot",
-  "miles": 1.31,
-  "interests": [
-    "Street Art & Murals"
-  ],
-  "art": "journeys/landmarks/missionmurals",
-  "closingArt": "journeys/landmarks/missionmurals-finish",
-  "intro": "Walk both alleys and the neighborhood between them. These are residential streets. Keep doorways, garages and vehicle access clear while viewing the paintings.",
-  "points": [
-    [
-      "Clarion Alley at Valencia Street",
-      0
-    ],
-    [
-      "Mission Street end of Clarion Alley",
-      0.12
-    ],
-    [
-      "Balmy Alley near 25th Street",
-      1.31
-    ]
-  ],
-  "location": [
-    -122.412401,
-    37.751699
-  ],
-  "guide": [
-    [
-      "Clarion Alley",
-      "The first murals stretch along a narrow lane between Valencia and Mission streets. Step back where space allows. A single wall can read as an entire composition from one side of the alley. The entrances frame the alley like opposite ends of an outdoor gallery. Looking back from Mission Street reveals details that were harder to see while walking toward the light."
-    ],
-    [
-      "At Mission Street",
-      "Outside the alley, look back at the change in scale between a painted lane and a busy commercial street. Continue south through the Mission toward 24th Street and the northern entrance to Balmy Alley."
-    ],
-    [
-      "Balmy Alley",
-      "Garage doors and fences form the surfaces here. Artists have used them to tell stories about migration, community and political life. Painted panels change, so look for the artists’ names beside the works on view today."
-    ]
-  ]
-},
-{
-  "id": "rvacanal",
-  "name": "Richmond’s Canal Walk and Mural District",
-  "region": "Richmond, Virginia",
-  "mode": "foot",
-  "miles": 0.24,
-  "interests": [
-    "Street Art & Murals"
-  ],
-  "art": "journeys/landmarks/rvacanal",
-  "closingArt": "journeys/landmarks/rvacanal-finish",
-  "intro": "Follow the downtown riverfront paths toward the Haxall Canal mural district. Use posted pedestrian crossings and follow local signs around construction.",
-  "points": [
-    [
-      "Eastern Canal Walk approach",
-      0
-    ],
-    [
-      "Haxall Canal walkway",
-      0.16
-    ],
-    [
-      "Canal Walk near the power plant murals",
-      0.24
-    ]
-  ],
-  "location": [
-    -77.43619,
-    37.533735
-  ],
-  "guide": [
-    [
-      "A canal downtown",
-      "Richmond’s canals carried boats past a difficult stretch of the James River. From the walkway, look at how narrow the sheltered water is compared with the river just beyond the buildings. Along the canal, the water surface gives you a second view of bridges and buildings. Look for the point where a reflection breaks against the old stone edge of the channel."
-    ],
-    [
-      "Water for industry",
-      "The Haxall Canal began as a millrace. Its controlled flow made the water useful for industry. The canal walls and changes of level still make that purpose visible along a short walk."
-    ],
-    [
-      "Walls for painters",
-      "The former power plant district became a canvas for Richmond muralists. Large wall panels let artists work on a scale that is hard to take in from close up. View them from the public canal path."
-    ]
-  ]
-},
-{
-  "id": "selmabridge",
-  "name": "Brown Chapel to the Edmund Pettus Bridge",
-  "region": "Selma, Alabama",
-  "mode": "foot",
-  "miles": 0.96,
-  "interests": [
-    "Civil Rights Landmarks"
-  ],
-  "art": "journeys/landmarks/selmabridge",
-  "closingArt": "journeys/landmarks/selmabridge-finish",
-  "intro": "Follow a present-day pedestrian connection from the church across the bridge. Use the bridge sidewalk. Check museum and church access before planning indoor visits.",
-  "points": [
-    [
-      "Brown Chapel street frontage",
-      0
-    ],
-    [
-      "Water Avenue at the bridge",
-      0.6
-    ],
-    [
-      "National Voting Rights Museum approach",
-      0.96
-    ]
-  ],
-  "location": [
-    -87.017317,
-    32.402287
-  ],
-  "guide": [
-    [
-      "Brown Chapel",
-      "Civil rights organizers gathered at Brown Chapel before marching for voting rights in 1965. Begin at the street frontage and respect the church as an active place of worship. The church and the bridge are close enough to connect on foot, a scale that can be easy to miss in photographs. This itinerary links the landmarks on present-day public streets."
-    ],
-    [
-      "Water Avenue",
-      "The city streets meet the bridge at the Alabama River. On March 7, 1965, roughly 600 marchers set out from Selma. The rise of the bridge limited what those in front could see on the far side."
-    ],
-    [
-      "Across the river",
-      "Troopers and local lawmen attacked the marchers on Bloody Sunday. The route finishes on the far side near the National Voting Rights Museum, where visitors can learn about the people who organized the campaign."
-    ]
-  ]
-},
-{
-  "id": "blackwatermd",
-  "name": "Blackwater Wildlife Drive to the Visitor Center",
-  "region": "Eastern Shore, Maryland",
-  "mode": "road",
-  "miles": 3.12,
-  "interests": [
-    "Wildlife & Refuges"
-  ],
-  "art": "journeys/landmarks/blackwatermd",
-  "closingArt": "journeys/landmarks/blackwatermd-finish",
-  "intro": "Drive the eastern portion of Wildlife Drive and take the Key Wallace Road exit to the visitor center. A pass is required. Check refuge closures before departure, especially on hunt days.",
-  "points": [
-    [
-      "Wildlife Drive entrance",
-      0
-    ],
-    [
-      "Marsh pools on Wildlife Drive",
-      1.26
-    ],
-    [
-      "Refuge visitor center parking",
-      3.12
-    ]
-  ],
-  "location": [
-    -76.119444,
-    38.444982
-  ],
-  "guide": [
-    [
-      "Into the refuge",
-      "Enter from Key Wallace Drive. Shallow pools, tidal marsh and woodland support different kinds of wildlife within a short distance. Watch for birds from designated pullouts. From the road, notice how little elevation separates trees from open marsh. A small change in water level can make a large difference to the patches of dry ground you can see."
-    ],
-    [
-      "Along the pools",
-      "Scan the open water first, then the edges where reeds break the surface. The same pool can look very different as water levels and migrating flocks change through the seasons."
-    ],
-    [
-      "Visitor center",
-      "Leave Wildlife Drive at the signed exit and finish at the visitor area. The visitor center and the drive have separate hours. Stop here to compare the habitats you passed with the refuge map."
-    ]
-  ]
-},
-{
-  "id": "minuteman",
-  "name": "Minuteman Bikeway",
-  "region": "Cambridge to Bedford, Massachusetts",
-  "mode": "foot",
-  "miles": 10.1,
-  "interests": [
-    "Railroads & Old Depots"
-  ],
-  "art": "journeys/landmarks/minuteman",
-  "closingArt": "journeys/landmarks/minuteman-finish",
-  "checkpointArt": [
-    "journeys/landmarks/minuteman-pond",
-    "journeys/landmarks/minuteman-lexington",
-    "journeys/landmarks/minuteman-finish"
-  ],
-  "intro": "Start at Alewife Station and follow the former railroad past Spy Pond and Lexington Depot to Bedford Depot Park.",
-  "points": [
-    [
-      "Alewife Station",
-      0.0
-    ],
-    [
-      "Spy Pond",
-      1.2
-    ],
-    [
-      "Lexington Depot",
-      6.3
-    ],
-    [
-      "Bedford Depot Park",
-      10.1
-    ]
-  ],
-  "location": [
-    -71.277276,
-    42.485812
-  ],
-  "guide": [
-    [
-      "A railway out of Cambridge",
-      "Start at Alewife, where the Red Line ends and the old railroad right-of-way continues northwest. Near Spy Pond the water opens up beside the trail. The gentle grade that made sense for trains also makes this a natural place to settle into a walking rhythm."
-    ],
-    [
-      "Lexington Depot",
-      "The trail leads straight into Lexington Center beside the depot. The Battle Green is a short detour from here. The fighting of April 1775 and the railroad belong to different chapters of the town’s history, close enough together to explore on foot."
-    ],
-    [
-      "Bedford Depot Park",
-      "At South Road, look for the surviving freight house. Freight once finished its journey here and went the rest of the way by local roads. This is the end of the Minuteman Bikeway, even though other trails carry on beyond the depot."
-    ]
-  ]
-},
-{
-  "id": "sfcrosstown",
-  "name": "San Francisco Crosstown Trail",
-  "region": "Candlestick Point to Lands End, California",
-  "mode": "foot",
-  "miles": 18.7,
-  "interests": [
-    "Islands & Harbors"
-  ],
-  "art": "journeys/landmarks/sfcrosstown",
-  "closingArt": "journeys/landmarks/sfcrosstown-finish",
-  "checkpointArt": [
-    "journeys/landmarks/sfcrosstown-mclaren",
-    "journeys/landmarks/sfcrosstown-canyon",
-    "journeys/landmarks/sfcrosstown-park",
-    "journeys/landmarks/sfcrosstown-finish"
-  ],
-  "intro": "Begin at Candlestick Point on San Francisco Bay. Cross the city through McLaren Park, Glen Canyon and Golden Gate Park to reach the Pacific at Lands End.",
-  "points": [
-    [
-      "Candlestick Point",
-      0.0
-    ],
-    [
-      "McLaren Park",
-      4.3
-    ],
-    [
-      "Glen Canyon",
-      7.5
-    ],
-    [
-      "Golden Gate Park",
-      13.0
-    ],
-    [
-      "Lands End Lookout",
-      18.7
-    ]
-  ],
-  "location": [
-    -122.511637,
-    37.779454
-  ],
-  "guide": [
-    [
-      "The bay shore and McLaren Park",
-      "At Candlestick Point the water is San Francisco Bay. The route turns inland, and by McLaren Park you can look back from the hills toward the shore where you started. Between the two, ordinary neighborhood streets link paths that are easy to miss on a conventional city tour."
-    ],
-    [
-      "Glen Canyon",
-      "Past the Glen Park neighborhood, the route slips into a canyon surrounded by city blocks. Rock and scrub rise on either side. The stairways on the next stretches make the shape of San Francisco’s hills especially clear underfoot."
-    ],
-    [
-      "Across the city to the Pacific",
-      "Golden Gate Park provides another change of scenery before the final stretch through the northwest corner of the city. At Lands End Lookout the water ahead is the Pacific Ocean. Crossing from one shore to the other gives this diagonal journey its unmistakable finish."
-    ]
-  ]
-},
-{
-  "id": "coeurtrail",
-  "name": "Trail of the Coeur d’Alenes",
-  "region": "Plummer to Mullan, Idaho",
-  "mode": "foot",
-  "miles": 73,
-  "interests": [
-    "Railroads & Old Depots",
-    "Bridges & Skylines",
-    "Wildlife & Refuges"
-  ],
-  "art": "journeys/landmarks/coeurtrail",
-  "closingArt": "journeys/landmarks/coeurtrail-finish",
-  "checkpointArt": [
-    "journeys/landmarks/coeurtrail",
-    "journeys/landmarks/coeurtrail-harrison",
-    "journeys/landmarks/coeurtrail-cataldo",
-    "journeys/landmarks/coeurtrail-wallace",
-    "journeys/landmarks/coeurtrail-finish"
-  ],
-  "intro": "Leave the Plummer trailhead for Chatcolet Bridge. Follow the lake and river into the Silver Valley, then continue through Wallace to Mullan.",
-  "points": [
-    [
-      "Plummer trailhead",
-      0.0
-    ],
-    [
-      "Chatcolet Bridge",
-      8.6
-    ],
-    [
-      "Harrison",
-      16.0
-    ],
-    [
-      "Cataldo",
-      43.2
-    ],
-    [
-      "Wallace",
-      66.0
-    ],
-    [
-      "Mullan trailhead",
-      73.0
-    ]
-  ],
-  "location": [
-    -115.79979,
-    47.469776
-  ],
-  "guide": [
-    [
-      "From the reservation to the lake",
-      "The western end begins in Plummer on the Coeur d’Alene Reservation. The path descends through forest until Lake Coeur d’Alene comes into view. Chatcolet Bridge carries the old railway out across the water, with open views that feel very different from the shaded approach."
-    ],
-    [
-      "Harrison and the river country",
-      "At Harrison, the lakeshore gives way to the long river portion of the journey. Wetlands, quiet backwaters and wooded banks mark the approach to Cataldo. The shallow railroad grades make the change from lake basin to mountain valley surprisingly gradual."
-    ],
-    [
-      "Wallace to Mullan",
-      "Wallace and Mullan belonged to a mining economy that depended on trains to move ore and supplies. The Coeur d’Alene Tribe, Idaho and their partners helped turn that rail bed into today’s paved trail. Walkers are asked to stay on the paved surface and use designated stops because the trail also forms part of an environmental cleanup."
-    ]
-  ]
-},
-{
-  "id": "timberlinehotel",
-  "name": "The Shining Road to Timberline Lodge",
-  "region": "Government Camp to Mount Hood, Oregon",
-  "mode": "road",
-  "miles": 6,
-  "interests": [
-    "Movie Locations"
-  ],
-  "art": "journeys/landmarks/timberlinehotel",
-  "closingArt": "journeys/landmarks/timberlinehotel-finish",
-  "intro": "Drive the six-mile public mountain road from Government Camp to Timberline Lodge, the exterior used for the Overlook Hotel in The Shining. Check weather, traction requirements and lodge access before leaving.",
-  "points": [
-    [
-      "Government Camp",
-      0
-    ],
-    [
-      "Timberline Road forest climb",
-      3.2
-    ],
-    [
-      "Timberline Lodge public arrival",
-      6
-    ]
-  ],
-  "location": [
-    -121.711,
-    45.3311
-  ],
-  "guide": [
-    [
-      "Government Camp and the mountain road",
-      "Begin in Government Camp below Mount Hood. The road climbs from the village through dense conifer forest, gaining enough elevation that the season can change during a six-mile drive. Check Oregon road conditions before starting; snow, ice, chain requirements or temporary closures can affect access even when the highway below is clear."
-    ],
-    [
-      "A hotel that became a movie landmark",
-      "Timberline Lodge supplied the exterior image of the Overlook Hotel in Stanley Kubrick’s The Shining. The movie’s interiors were sets, so the real lodge will not match every hallway viewers remember. Its broad stone base and steep roof still make the public approach one of America’s most recognizable film-location arrivals."
-    ],
-    [
-      "Timberline Lodge",
-      "Finish in the signed public arrival area and follow current parking rules. The Works Progress Administration built the lodge in the 1930s using regional stone, timber and hand-crafted furnishings. It remains an operating hotel and ski destination, so interior access, parking and visitor services can vary with events, weather and the season."
-    ]
-  ]
-},
-{
-  "id": "nashvillemusic",
-  "name": "Music Row to the Ryman",
-  "region": "Nashville, Tennessee",
-  "mode": "foot",
-  "miles": 1.7,
-  "interests": [
-    "Music Landmarks"
-  ],
-  "art": "journeys/landmarks/nashvillemusic",
-  "closingArt": "journeys/landmarks/nashvillemusic-finish",
-  "intro": "Walk public sidewalks from Historic RCA Studio B through Music Row and downtown to the Ryman Auditorium. Indoor tours require separate tickets and hours.",
-  "points": [
-    [
-      "Historic RCA Studio B",
-      0
-    ],
-    [
-      "Music Square",
-      0.35
-    ],
-    [
-      "Broadway at Fifth Avenue",
-      1.45
-    ],
-    [
-      "Ryman Auditorium",
-      1.7
-    ]
-  ],
-  "location": [
-    -86.7785,
-    36.1612
-  ],
-  "guide": [
-    [
-      "Historic RCA Studio B",
-      "Begin outside the studio where recordings by Elvis Presley, Dolly Parton, the Everly Brothers and many others helped define the Nashville Sound. The building is an active museum site, and admission is separate from this walk. From the sidewalk, the modest scale is a reminder that influential recordings often came from surprisingly compact rooms."
-    ],
-    [
-      "Through Music Row",
-      "Follow public sidewalks past studios, publishers and industry offices clustered around Music Square. This neighborhood linked songwriters, session musicians, producers and labels within a few blocks. Watch crossings carefully as the route heads toward downtown; the walk is about musical geography, not a closed pedestrian district, and normal city traffic continues throughout the route."
-    ],
-    [
-      "The Ryman finish",
-      "The route ends at the Ryman Auditorium, a former tabernacle that became one of country music’s defining stages. Its brick exterior differs sharply from Music Row’s converted houses and offices. Public tours and performances use scheduled admission, but the outdoor finish can be reached from the surrounding downtown sidewalks without entering the building."
-    ]
-  ]
-},
-{
-  "id": "indysports",
-  "name": "Indianapolis Sports Landmark Circuit",
-  "region": "Indianapolis, Indiana",
-  "mode": "road",
-  "miles": 14.6,
-  "interests": [
-    "Sports Landmarks"
-  ],
-  "art": "journeys/landmarks/indysports",
-  "closingArt": "journeys/landmarks/indysports-finish",
-  "intro": "Drive public city streets from Lucas Oil Stadium past Victory Field, the NCAA Hall of Champions, Gainbridge Fieldhouse and Hinkle Fieldhouse to Indianapolis Motor Speedway.",
-  "points": [
-    [
-      "Lucas Oil Stadium",
-      0
-    ],
-    [
-      "Victory Field",
-      1.1
-    ],
-    [
-      "NCAA Hall of Champions",
-      1.8
-    ],
-    [
-      "Gainbridge Fieldhouse",
-      3.2
-    ],
-    [
-      "Hinkle Fieldhouse",
-      8.4
-    ],
-    [
-      "Indianapolis Motor Speedway Museum",
-      14.6
-    ]
-  ],
-  "location": [
-    -86.2349,
-    39.7954
-  ],
-  "guide": [
-    [
-      "Downtown stadium district",
-      "Start near Lucas Oil Stadium and continue past Victory Field. Football and baseball venues sit close enough to share the downtown skyline, while event-day closures can change the normal street pattern. Use designated public parking if you stop, and never treat a stadium loading zone or event lane as an ordinary pullout."
-    ],
-    [
-      "College and basketball landmarks",
-      "The NCAA Hall of Champions interprets college sports near White River State Park. Gainbridge Fieldhouse and Hinkle Fieldhouse add professional and collegiate basketball history. Hinkle also served as the championship setting in Hoosiers. Each venue has its own admission and event calendar; the virtual route does not imply interior access."
-    ],
-    [
-      "The Brickyard",
-      "Finish at the public museum entrance for Indianapolis Motor Speedway. The 2.5-mile oval opened in 1909 and became home of the Indianapolis 500. Track tours, museum admission and access to the Yard of Bricks depend on operating schedules. The public-road journey ends outside the controlled track environment rather than directing drivers onto the racing surface."
-    ]
-  ]
-},
-{
-  "id": "gettysburgtour",
-  "name": "Gettysburg Battlefield Auto Tour",
-  "region": "Gettysburg, Pennsylvania",
-  "mode": "road",
-  "miles": 24,
-  "interests": [
-    "Haunted Places & Local Legends"
-  ],
-  "art": "journeys/landmarks/gettysburgtour",
-  "closingArt": "journeys/landmarks/gettysburgtour-finish",
-  "intro": "Follow the National Park Service’s signed 24-mile, 16-stop auto tour from the museum and visitor center through the battlefield to the National Cemetery. Park roads are generally open sunrise to sunset.",
-  "points": [
-    [
-      "Museum and Visitor Center",
-      0
-    ],
-    [
-      "McPherson Ridge",
-      2.2
-    ],
-    [
-      "Oak Ridge",
-      5.1
-    ],
-    [
-      "Culp’s Hill",
-      10.6
-    ],
-    [
-      "Little Round Top",
-      16.8
-    ],
-    [
-      "High Water Mark",
-      21.3
-    ],
-    [
-      "National Cemetery",
-      24
-    ]
-  ],
-  "location": [
-    -77.2314,
-    39.8193
-  ],
-  "guide": [
-    [
-      "A signed national park route",
-      "Begin at the Gettysburg National Military Park Museum and Visitor Center, where the National Park Service’s signed auto tour starts. The full loop has sixteen official stops and generally takes two to three hours without long walks. Park roads and battlefield grounds normally follow sunrise-to-sunset access, while buildings and services keep separate hours."
-    ],
-    [
-      "Three days across one landscape",
-      "The route moves through positions associated with the battle’s three days, including McPherson Ridge, Oak Ridge, Culp’s Hill and Little Round Top. Monuments, fences and surviving terrain make troop movements easier to understand than a map alone. Use designated pullouts, obey one-way segments and treat cyclists, walkers and tour vehicles with care."
-    ],
-    [
-      "Memory, stories and the cemetery",
-      "Gettysburg has accumulated ghost stories and local legends, but this route centers the documented battlefield and the people who experienced it. Finish at the National Cemetery, where Abraham Lincoln delivered the Gettysburg Address. Keep voices and behavior respectful, remain on public paths and observe all posted rules around monuments, graves and protected historic ground."
-    ]
-  ]
-},
-{
-  "id": "frenchquarterfood",
-  "name": "French Quarter Food Walk",
-  "region": "New Orleans, Louisiana",
-  "mode": "foot",
-  "miles": 1.5,
-  "interests": [
-    "Food Trails"
-  ],
-  "art": "journeys/landmarks/frenchquarterfood",
-  "closingArt": "journeys/landmarks/frenchquarterfood-finish",
-  "intro": "Walk public French Quarter sidewalks from Café du Monde through the French Market and Decatur Street food landmarks to a Royal Street finish. Restaurant purchases and hours are optional and separate.",
-  "points": [
-    [
-      "Café du Monde riverside entrance",
-      0
-    ],
-    [
-      "French Market",
-      0.35
-    ],
-    [
-      "Central Grocery block",
-      0.62
-    ],
-    [
-      "Jackson Square",
-      0.9
-    ],
-    [
-      "Royal Street finish",
-      1.5
-    ]
-  ],
-  "location": [
-    -90.0687,
-    29.9561
-  ],
-  "guide": [
-    [
-      "Coffee, chicory and beignets",
-      "Begin near Café du Monde beside the Mississippi River. Coffee blended with chicory and powdered-sugar beignets became enduring New Orleans flavors through a mix of trade, scarcity, adaptation and tourism. The route does not require a purchase, and queues can be long. Keep the busy riverside sidewalk clear while checking your start position."
-    ],
-    [
-      "The French Market and the muffuletta",
-      "Continue through the public market district and along Decatur Street. The neighborhood’s food traditions reflect Indigenous, African, Caribbean, European and immigrant influences rather than one single cuisine. Near the Central Grocery block, the muffuletta recalls Sicilian migration through its round loaf, cured meats, cheese and olive salad. Check current business hours independently."
-    ],
-    [
-      "Creole sweets and shared streets",
-      "Finish on Royal Street after passing blocks associated with pralines, Creole restaurants and corner groceries. These are working streets with residences, deliveries and heavy pedestrian traffic. Sample only where you choose, dispose of trash responsibly and remember that an app checkpoint is not permission to enter a private courtyard, dining room or closed business."
-    ]
-  ]
-},
-{
-  "id": "niagaragorge",
-  "name": "Niagara Gorge Rim Trail",
-  "region": "Lewiston to Niagara Falls, New York",
-  "mode": "foot",
-  "miles": 5.4,
-  "interests": [
-    "Caves & Waterfalls"
-  ],
-  "art": "journeys/landmarks/niagaragorge",
-  "closingArt": "journeys/landmarks/niagaragorge-finish",
-  "intro": "Follow the marked public rim route from Devil’s Hole State Park toward Niagara Falls State Park and Prospect Point. Stay on designated trails and check gorge alerts, weather and seasonal conditions.",
-  "points": [
-    [
-      "Devil’s Hole State Park trailhead",
-      0
-    ],
-    [
-      "Whirlpool State Park overlook",
-      1.7
-    ],
-    [
-      "Niagara Gorge Discovery area",
-      3.8
-    ],
-    [
-      "Prospect Point",
-      5.4
-    ]
-  ],
-  "location": [
-    -79.0749,
-    43.086
-  ],
-  "guide": [
-    [
-      "Above the Niagara River",
-      "Start at Devil’s Hole State Park on the gorge rim. The river below has already passed over Niagara Falls and is forced through a narrow channel, producing powerful currents and whirlpools. This itinerary stays on the rim corridor; steep stone stairs and lower gorge trails are separate, more strenuous options with their own conditions."
-    ],
-    [
-      "Whirlpool and layered rock",
-      "At Whirlpool State Park, look across the bend where the river changes direction. The gorge exposes rock layers cut by water retreating upstream from the escarpment over thousands of years. Remain behind barriers and on marked paths. Wet leaves, winter ice and spray can make even the upper route slippery, and closures should always override the app map."
-    ],
-    [
-      "Prospect Point and the falls",
-      "The finish overlooks the American Falls at Prospect Point in Niagara Falls State Park. Mist, wind and crowd levels change quickly near the brink. Use official crossings and observation areas, never climb railings and expect some seasonal facilities to close. The 5.4-mile goal follows the published rim-trail scale rather than lower gorge stair mileage."
-    ]
-  ]
-},
-{
-  "id": "daytonaviation",
-  "name": "Dayton Aviation Heritage Drive",
-  "region": "Dayton, Ohio",
-  "mode": "road",
-  "miles": 10.6,
-  "interests": [
-    "Space & Aviation"
-  ],
-  "art": "journeys/landmarks/daytonaviation",
-  "closingArt": "journeys/landmarks/daytonaviation-finish",
-  "intro": "Drive public streets from the Wright Cycle Company and Paul Laurence Dunbar neighborhood to Huffman Prairie’s visitor area and the National Museum of the United States Air Force. Check site hours and base-access directions.",
-  "points": [
-    [
-      "Wright Cycle Company",
-      0
-    ],
-    [
-      "Paul Laurence Dunbar House",
-      0.5
-    ],
-    [
-      "Huffman Prairie visitor area",
-      8.1
-    ],
-    [
-      "National Museum of the U.S. Air Force",
-      10.6
-    ]
-  ],
-  "location": [
-    -84.1109,
-    39.7821
-  ],
-  "guide": [
-    [
-      "West Dayton innovators",
-      "Begin in the Wright-Dunbar neighborhood at the Wright Cycle Company building, then pass the Paul Laurence Dunbar House. Orville and Wilbur Wright developed aviation ideas while operating their bicycle business, and Dunbar built a nationally important literary career. These neighboring stories make invention, publishing and Black history part of the same landscape."
-    ],
-    [
-      "Huffman Prairie",
-      "Continue by public roads to the visitor area associated with Huffman Prairie Flying Field, where the Wright brothers learned to control practical aircraft after their first flights in North Carolina. Some nearby roads and gates serve Wright-Patterson Air Force Base. Follow official National Park Service directions because ordinary navigation apps can suggest restricted or incorrect access points."
-    ],
-    [
-      "The Air Force museum finish",
-      "Finish at the public visitor entrance for the National Museum of the United States Air Force. Its collections extend the story from early flight through military aviation and space exploration. Museum hours, security screening and parking rules apply independently. The in-person route ends in the visitor area and never directs users through a controlled base gate."
-    ]
-  ]
-},
-{
-  "id": "tombstonebisbee",
-  "name": "Tombstone to Bisbee on Historic Highway 80",
-  "region": "Cochise County, Arizona",
-  "mode": "road",
-  "miles": 24,
-  "interests": [
-    "Wild West & Gold Rush"
-  ],
-  "art": "journeys/landmarks/tombstonebisbee",
-  "closingArt": "journeys/landmarks/tombstonebisbee-finish",
-  "intro": "Drive public Highway 80 from Tombstone’s historic district through the high desert to Bisbee and the Mule Pass approach. Check Arizona road conditions and use legal overlooks only.",
-  "points": [
-    [
-      "Tombstone Courthouse district",
-      0
-    ],
-    [
-      "Highway 80 high desert",
-      8.2
-    ],
-    [
-      "Mule Pass approach",
-      20.7
-    ],
-    [
-      "Historic Bisbee",
-      24
-    ]
-  ],
-  "location": [
-    -109.9284,
-    31.4482
-  ],
-  "guide": [
-    [
-      "Tombstone beyond the legend",
-      "Begin near Tombstone’s historic courthouse district. The town grew rapidly after silver discoveries in the late 1870s, and stories of lawmen, outlaws and the O.K. Corral later became part of the national image of the Wild West. Public streets remain active, so use designated parking before exploring buildings or boardwalks on foot."
-    ],
-    [
-      "Across Cochise County",
-      "Highway 80 crosses open grassland and basin-and-range country toward the Mule Mountains. Long views make distance easy to underestimate, while wind, summer heat and monsoon storms can change driving conditions quickly. Carry water, watch the speed limit and stop only at legal pullouts. The route is a public highway, not a staged western attraction."
-    ],
-    [
-      "A mining town in a canyon",
-      "Bisbee developed around copper mining and climbs steeply into Tombstone Canyon. The town’s narrow streets, stairs and hillside buildings contrast with Tombstone’s broad desert setting. Finish at a legal public arrival point near the historic district. Mine tours, museums and private properties require their own admission or permission and are not included automatically."
-    ]
-  ]
-},
-{
-  "id": "dinosaurdiamond",
-  "name": "Dinosaur Diamond Scenic Byway",
-  "region": "Colorado and Utah",
-  "mode": "road",
-  "miles": 512,
-  "interests": [
-    "Dinosaurs & Fossils"
-  ],
-  "art": "journeys/landmarks/dinosaurdiamond",
-  "closingArt": "journeys/landmarks/dinosaurdiamond-finish",
-  "intro": "Complete the official two-state Dinosaur Diamond loop linking Grand Junction, Dinosaur, Vernal, Price and Moab. Plan multiple days, verify seasonal conditions and never enter fossil sites or parks outside posted hours.",
-  "points": [
-    [
-      "Grand Junction",
-      0
-    ],
-    [
-      "Dinosaur, Colorado",
-      103
-    ],
-    [
-      "Vernal and Dinosaur National Monument",
-      182
-    ],
-    [
-      "Price and Jurassic National Monument region",
-      296
-    ],
-    [
-      "Moab",
-      405
-    ],
-    [
-      "Grand Junction loop finish",
-      512
-    ]
-  ],
-  "location": [
-    -108.5506,
-    39.0639
-  ],
-  "guide": [
-    [
-      "A 512-mile fossil loop",
-      "The Dinosaur Diamond is a National Scenic Byway spanning western Colorado and eastern Utah. Its loop connects communities, museums, fossil quarries, rock art and red-rock landscapes over 512 miles. Treat it as a multi-day drive: fuel gaps, heat, winter storms and remote stretches require more planning than an urban sightseeing route."
-    ],
-    [
-      "Dinosaur country",
-      "Near Dinosaur and Vernal, the byway reaches the region of Dinosaur National Monument, where exposed bones and folded canyon country reveal very different chapters of geologic time. Farther south, Price and the Jurassic National Monument area connect visitors with major fossil collections and quarry landscapes. Park entrances, quarry access and tours follow separate schedules and fees."
-    ],
-    [
-      "Moab and the return to Grand Junction",
-      "The southern part of the diamond passes the canyon-and-arch country around Moab before returning toward Grand Junction and Colorado National Monument. Do not collect fossils, disturb rock art or leave established roads and trails. The app tracks the byway mileage, but each public land agency’s closures, permits and safety instructions control what is accessible in person."
-    ]
-  ]
-},
-{
-  "id": "selmamontgomery",
-  "name": "Selma to Montgomery Historic Trail",
-  "region": "Selma to Montgomery, Alabama",
-  "mode": "road",
-  "miles": 54,
-  "interests": [
-    "Civil Rights Landmarks"
-  ],
-  "art": "journeys/landmarks/selmamontgomery",
-  "closingArt": "journeys/landmarks/selmamontgomery-finish",
-  "intro": "Follow the National Park Service historic trail from Brown Chapel across the Edmund Pettus Bridge and along U.S. 80 to the Alabama State Capitol. Use official interpretive stops and respect active churches and communities.",
-  "points": [
-    [
-      "Brown Chapel AME Church",
-      0
-    ],
-    [
-      "Edmund Pettus Bridge",
-      1.2
-    ],
-    [
-      "Lowndes Interpretive Center",
-      25.6
-    ],
-    [
-      "City of St. Jude",
-      52.1
-    ],
-    [
-      "Alabama State Capitol",
-      54
-    ]
-  ],
-  "location": [
-    -86.3006,
-    32.3777
-  ],
-  "guide": [
-    [
-      "From Brown Chapel across the bridge",
-      "Begin near Brown Chapel AME Church, where voting-rights marchers gathered in 1965. The signed historic trail crosses the Edmund Pettus Bridge and follows the corridor of the Selma-to-Montgomery marches. Brown Chapel remains an active church, so exterior access, worship services and preservation work must be respected independently of the route."
-    ],
-    [
-      "U.S. 80 and Lowndes County",
-      "The drive continues along U.S. 80 through Lowndes County. The National Park Service interpretive center near the midpoint explains the march, the tent city movement and the local people who sustained the campaign. Use official entrances and parking. The highway carries normal traffic; stopping on shoulders or attempting to walk unsafe segments is not part of this driving journey."
-    ],
-    [
-      "The final approach to the Capitol",
-      "Near Montgomery, the route passes the City of St. Jude area and follows the march’s final approach toward Dexter Avenue. Finish at the Alabama State Capitol, destination of the five-day march on March 25, 1965. Nearby museums, churches and memorials have separate hours and admissions. The route should be approached as living civil-rights history, not merely scenic mileage."
-    ]
-  ]
-},
-{
-  "id": "sharkvalley",
-  "name": "Shark Valley Tram Road Loop",
-  "region": "Everglades National Park, Florida",
-  "mode": "foot",
-  "miles": 15,
-  "interests": [
-    "Wildlife & Refuges"
-  ],
-  "art": "journeys/landmarks/sharkvalley",
-  "closingArt": "journeys/landmarks/sharkvalley-finish",
-  "intro": "Walk the National Park Service’s flat, paved 15-mile Shark Valley loop from the visitor center to the observation tower and back. Private vehicles and pets are prohibited beyond the parking area.",
-  "points": [
-    [
-      "Shark Valley Visitor Center",
-      0
-    ],
-    [
-      "West Road wildlife corridor",
-      3.8
-    ],
-    [
-      "Observation Tower",
-      7.5
-    ],
-    [
-      "East Road slough",
-      11.2
-    ],
-    [
-      "Visitor Center return",
-      15
-    ]
-  ],
-  "location": [
-    -80.9235,
-    25.7565
-  ],
-  "guide": [
-    [
-      "Into the River of Grass",
-      "Begin directly behind the Shark Valley Visitor Center on the paved tram road. The National Park Service allows walking, bicycling and authorized trams, but not private vehicles. Sawgrass marsh stretches far beyond the road, while slightly higher tree islands provide habitat that looks small from a distance but becomes clearer as the route advances."
-    ],
-    [
-      "Wildlife and the observation tower",
-      "Alligators, turtles, deer, herons, egrets and snail kites may appear beside the road. Keep at least the park’s required distance from wildlife, never feed or touch an animal and do not step off the route for a photograph. The observation tower near the halfway point provides a broad view across the slough and hardwood hammock."
-    ],
-    [
-      "A long, exposed return",
-      "The eastern side completes the fifteen-mile loop through open wetland. Shade is very limited, summer heat can be severe and seasonal water levels change where animals gather. Bring water, sun protection and food, check visitor-center and parking hours, and yield to trams and bicycles. The trail may be open when some services are not."
-    ]
-  ]
-},
-{
-  "id": "mackinacloop",
-  "name": "Mackinac Island M-185 Perimeter",
-  "region": "Mackinac Island, Michigan",
-  "mode": "foot",
-  "miles": 8.2,
-  "interests": [
-    "Islands & Harbors"
-  ],
-  "art": "journeys/landmarks/mackinacloop",
-  "closingArt": "journeys/landmarks/mackinacloop-finish",
-  "intro": "Walk the flat, paved 8.2-mile M-185 shoreline loop around car-free Mackinac Island. Share the road with bicycles and horse-drawn vehicles and check seasonal services before starting.",
-  "points": [
-    [
-      "Downtown harbor",
-      0
-    ],
-    [
-      "Mission Point shoreline",
-      1.4
-    ],
-    [
-      "Arch Rock approach",
-      2.3
-    ],
-    [
-      "British Landing",
-      5.1
-    ],
-    [
-      "Downtown harbor return",
-      8.2
-    ]
-  ],
-  "location": [
-    -84.617,
-    45.849
-  ],
-  "guide": [
-    [
-      "A state highway without ordinary cars",
-      "Leave the downtown harbor on M-185, the shoreline highway where normal motor vehicles are prohibited. Pedestrians share the pavement with bicycles and horse-drawn traffic, so keep right and stay predictable. Lake Huron remains close to the road while ferry docks, Victorian buildings and the busy village gradually give way to a quieter coast."
-    ],
-    [
-      "Limestone cliffs and British Landing",
-      "The eastern shore passes below the limestone formations near Arch Rock before the road rounds the island. Farther west, British Landing recalls the 1814 battle during the War of 1812. The flat pavement makes the loop approachable, but eight miles still requires water, weather awareness and enough time to share narrow sections safely with other users."
-    ],
-    [
-      "Back to the harbor",
-      "The final shoreline stretch returns toward the Grand Hotel hillside and downtown harbor. Lake weather can shift quickly, and many water fountains, restrooms and businesses operate seasonally. Finish where the island’s ferry traffic and carriage streets meet. Interior state-park trails are separate from this complete perimeter goal and can be explored another day."
-    ]
-  ]
-},
-{
-  "id": "palmspringsmodern",
-  "name": "Palm Springs Midcentury Architecture Drive",
-  "region": "Palm Springs, California",
-  "mode": "road",
-  "miles": 12.4,
-  "interests": [
-    "Architecture & Design"
-  ],
-  "art": "journeys/landmarks/palmspringsmodern",
-  "closingArt": "journeys/landmarks/palmspringsmodern-finish",
-  "intro": "Follow Palm Springs’ official self-guided architecture directions from the Visitor Center through Racquet Club Estates, Vista Las Palmas, Twin Palms and Deepwell. View private homes only from public streets.",
-  "points": [
-    [
-      "Palm Springs Visitor Center",
-      0
-    ],
-    [
-      "Racquet Club Estates",
-      2.4
-    ],
-    [
-      "Vista Las Palmas",
-      5.8
-    ],
-    [
-      "Twin Palms",
-      9.1
-    ],
-    [
-      "Deepwell Estates",
-      12.4
-    ]
-  ],
-  "location": [
-    -116.524,
-    33.793
-  ],
-  "guide": [
-    [
-      "The Visitor Center and Desert Modernism",
-      "Begin at the Palm Springs Visitor Center, a former tramway gas station designed by Albert Frey and Robson Chambers. Its dramatic roof introduces Desert Modernism: thin profiles, broad shade, strong geometry and an indoor-outdoor response to heat and mountain light. Check the city’s current self-guided directions before leaving the public parking area."
-    ],
-    [
-      "Neighborhoods designed for the desert",
-      "Drive public streets through Racquet Club Estates, Vista Las Palmas and Twin Palms. Steel houses, butterfly roofs, clerestory windows and deep overhangs show how architects adapted modern design to desert living. These neighborhoods are not museums. Homes remain private residences, so stay in the vehicle where stopping is unsafe and never enter a driveway, yard or gated street."
-    ],
-    [
-      "Deepwell and a respectful finish",
-      "The route finishes in Deepwell Estates, another neighborhood known for low rooflines, glass and mountain-facing courtyards. Traffic rules and resident privacy take priority over photographs. Use only legal parking, avoid blocking narrow streets and do not assume an exterior view permits interior access. Separate museums or ticketed house tours maintain their own schedules and admission requirements."
-    ]
-  ]
-},
-{
-  "id": "augustinelegends",
-  "name": "St. Augustine Legends Walk",
-  "region": "St. Augustine, Florida",
-  "mode": "foot",
-  "miles": 2.6,
-  "interests": [
-    "Haunted Places & Local Legends"
-  ],
-  "art": "journeys/landmarks/augustinelegends",
-  "closingArt": "journeys/landmarks/augustinelegends-finish",
-  "intro": "Follow public sidewalks from Castillo de San Marcos past the Huguenot and Tolomato cemetery exteriors, the old city and Bridge of Lions approach to the St. Augustine Lighthouse area. Cemetery and lighthouse entry is separate.",
-  "points": [
-    [
-      "Castillo de San Marcos",
-      0
-    ],
-    [
-      "Huguenot Cemetery exterior",
-      0.35
-    ],
-    [
-      "Tolomato Cemetery exterior",
-      0.7
-    ],
-    [
-      "Plaza de la Constitución",
-      1.1
-    ],
-    [
-      "St. Augustine Lighthouse approach",
-      2.6
-    ]
-  ],
-  "location": [
-    -81.2887,
-    29.8853
-  ],
-  "guide": [
-    [
-      "The fort and stories by the bay",
-      "Begin on the public grounds near Castillo de San Marcos, whose coquina walls anchor many stories about conflict, captivity and survival. Later ghost traditions often borrow real names and events, but legend should not replace documented history. Follow posted National Park Service rules and use the waterfront paths rather than approaching closed areas after hours."
-    ],
-    [
-      "Cemeteries and the old city",
-      "Pass the exteriors of Huguenot and Tolomato cemeteries. Both have limited public access, so gates and posted hours must be respected; the route never requires entry. Continue through the walkable old city toward the Plaza de la Constitución. Narrow streets remain active with residents, businesses, tours and traffic even when their architecture feels like a preserved stage."
-    ],
-    [
-      "Across toward the lighthouse",
-      "The longer final leg uses public pedestrian connections toward Anastasia Island and the St. Augustine Lighthouse area. The lighthouse grounds require their own ticket and operating hours, and the app checkpoint can be completed from the legal public approach. Return before severe weather, use marked crossings and remember that nighttime commercial ghost tours do not grant access to closed sites."
-    ]
-  ]
-},
-{
-  "id": "buffalowings",
-  "name": "Buffalo Wing Trail Highlights Drive",
-  "region": "Buffalo and Erie County, New York",
-  "mode": "road",
-  "miles": 82,
-  "interests": [
-    "Food Trails"
-  ],
-  "art": "journeys/landmarks/buffalowings",
-  "closingArt": "journeys/landmarks/buffalowings-finish",
-  "intro": "Drive public roads through the official Buffalo Wing Trail’s downtown, Southtowns, East Aurora, Williamsville and Amherst clusters. Dining is optional; verify each business’s hours and parking.",
-  "points": [
-    [
-      "Anchor Bar and downtown cluster",
-      0
-    ],
-    [
-      "South Buffalo tavern cluster",
-      14
-    ],
-    [
-      "Hamburg and the Southtowns",
-      33
-    ],
-    [
-      "Bar-Bill in East Aurora",
-      49
-    ],
-    [
-      "Williamsville and Amherst finish",
-      82
-    ]
-  ],
-  "location": [
-    -78.769,
-    43.03
-  ],
-  "guide": [
-    [
-      "Where the Buffalo wing began",
-      "Begin near Anchor Bar and the downtown trail cluster. Visit Buffalo Niagara traces the city’s signature wing to 1964 and organizes the official trail around longstanding neighborhood pubs and taverns. Purchases are optional for this driving goal. If you stop, use legal parking, confirm hours and never handle the app while the vehicle is moving."
-    ],
-    [
-      "Neighborhood taverns and the Southtowns",
-      "The route crosses South Buffalo and continues toward Hamburg, linking businesses whose wing styles differ in sauce, frying, grilling and neighborhood tradition. This is not a closed culinary course: ordinary city streets, school zones, weather and event traffic remain in effect. Restaurants may have age rules, waits, changed menus or private parking restrictions that the route cannot override."
-    ],
-    [
-      "East Aurora to the Northtowns",
-      "Continue through East Aurora, Williamsville and Amherst to finish near the northern trail cluster. The full official trail includes more stops than anyone should attempt to eat at in one day, so treat the 82-mile route as a multi-stop or multi-day exploration. Designate a sober driver, check winter road conditions and confirm every business independently."
-    ]
-  ]
-},
-{
-  "id": "hainsblossom",
-  "name": "Hains Point Cherry Blossom Loop",
-  "region": "Washington, D.C.",
-  "mode": "foot",
-  "miles": 4.1,
-  "interests": [
-    "Seasonal Journeys"
-  ],
-  "art": "journeys/landmarks/hainsblossom",
-  "closingArt": "journeys/landmarks/hainsblossom-finish",
-  "intro": "Walk the National Park Service’s 4.1-mile Hains Point loop through East Potomac Park. Peak bloom brings heavy crowds and limited parking, so use transit when possible and follow temporary festival routing.",
-  "points": [
-    [
-      "East Potomac Park north end",
-      0
-    ],
-    [
-      "Washington Channel shoreline",
-      1.2
-    ],
-    [
-      "Hains Point",
-      2.1
-    ],
-    [
-      "Potomac River shoreline",
-      3.1
-    ],
-    [
-      "North-end return",
-      4.1
-    ]
-  ],
-  "location": [
-    -77.026,
-    38.8734
-  ],
-  "guide": [
-    [
-      "A longer cherry-blossom loop",
-      "Begin at the north end of East Potomac Park. The National Park Service identifies this 4.1-mile loop as a chance to see multiple cherry-tree varieties while walking beside the Washington Channel, Potomac River and Anacostia River. Unlike a single photo stop, the full loop lets changes in bloom color and tree shape unfold over several miles."
-    ],
-    [
-      "Around Hains Point",
-      "The southern point opens broad water views before the route turns north. Pavement may be uneven, weather can shift along the exposed shoreline and event traffic can alter crossings. Cherry blossoms are seasonal and peak bloom dates vary each year. The route remains a public park walk even when blossoms are early, late or no longer present."
-    ],
-    [
-      "Festival access and the return",
-      "During peak bloom, congestion and scarce parking make public transportation the recommended approach. Follow current festival signs, temporary one-way rules and any closures. Remain on paths, protect tree roots and never climb branches for photographs. The journey finishes back near the north end, where connections toward the Tidal Basin and National Mall begin."
-    ]
-  ]
-},
-{
-  "id": "dodgecityhistory",
-  "name": "Historic Dodge City Walking Tour",
-  "region": "Dodge City, Kansas",
-  "mode": "foot",
-  "miles": 2.4,
-  "interests": [
-    "Wild West & Gold Rush"
-  ],
-  "art": "journeys/landmarks/dodgecityhistory",
-  "closingArt": "journeys/landmarks/dodgecityhistory-finish",
-  "intro": "Follow Dodge City’s official self-guided downtown walking tour past Front Street, Trail of Fame medallions, the Santa Fe Depot, Gospel Hill and brick streets. Construction can temporarily remove markers.",
-  "points": [
-    [
-      "Visitor Information Center",
-      0
-    ],
-    [
-      "Boot Hill and Front Street",
-      0.55
-    ],
-    [
-      "Santa Fe Depot",
-      1.05
-    ],
-    [
-      "Gospel Hill brick streets",
-      1.75
-    ],
-    [
-      "Visitor Center return",
-      2.4
-    ]
-  ],
-  "location": [
-    -100.0218,
-    37.7546
-  ],
-  "guide": [
-    [
-      "Front Street and Boot Hill",
-      "Start at the Visitor Information Center and follow the city’s published self-guided route toward Front Street and Boot Hill. Dodge City grew as a railhead and cattle-shipping center, then turned lawmen, gamblers and saloons into part of its public identity. Some attractions require admission, but the mapped walking goal stays on public downtown streets and sidewalks."
-    ],
-    [
-      "Railroad, medallions and storyboards",
-      "Trail of Fame medallions, sculptures and interpretive panels connect real people with the legends later amplified by novels, radio and television. The Santa Fe Depot shows how the railroad made the cattle town possible. Read crossings carefully near active streets and tracks, and do not assume a historic façade or private residence is open to visitors."
-    ],
-    [
-      "Gospel Hill and brick streets",
-      "The loop continues across streets where churches, homes and early civic buildings stood above the commercial district. Dodge City preserves miles of early twentieth-century brick paving, a later layer than the cattle-drive era but part of the same evolving town. Streetscape construction can temporarily remove signs or markers, so use the current city brochure and follow detours."
-    ]
-  ]
-},
-{
-  "id": "dinoridge",
-  "name": "Dinosaur Ridge Fossil Walk",
-  "region": "Morrison, Colorado",
-  "mode": "foot",
-  "miles": 2.2,
-  "interests": [
-    "Dinosaurs & Fossils"
-  ],
-  "art": "journeys/landmarks/dinoridge",
-  "closingArt": "journeys/landmarks/dinoridge-finish",
-  "intro": "Walk the free, paved 2.2-mile round trip across Dinosaur Ridge from the west visitor area to the east gate and back. The road is closed to ordinary public traffic and open sunrise to sunset.",
-  "points": [
-    [
-      "West visitor area",
-      0
-    ],
-    [
-      "Jurassic bone bed",
-      0.45
-    ],
-    [
-      "Main tracksite",
-      0.8
-    ],
-    [
-      "East gate",
-      1.1
-    ],
-    [
-      "West visitor area return",
-      2.2
-    ]
-  ],
-  "location": [
-    -105.193,
-    39.684
-  ],
-  "guide": [
-    [
-      "An uplifted fossil landscape",
-      "Begin at the west visitor area and follow the paved former road up the hogback. Rock layers that were once nearly horizontal now tilt steeply because the Front Range rose beside them. The climb is exposed, with roughly 300 feet of elevation change and very little shade or water, so heat and thunderstorms deserve serious planning."
-    ],
-    [
-      "Bone beds and trackways",
-      "Interpretive stops identify Jurassic bones, Cretaceous ripple marks and a major dinosaur tracksite. Fossils remain protected in the rock where their position helps explain the ancient environment. Do not touch, trace, cast or remove features. Walk in the designated pedestrian lane, watch for bicycles and authorized tour vehicles, and keep dogs leashed away from hot pavement."
-    ],
-    [
-      "East gate and return",
-      "Reach the east gate after roughly 1.1 miles, then return along the same ridge for the published 2.2-mile total. Walking and bicycling access is free from sunrise to sunset, while the visitor center and ticketed tours keep shorter hours. Carry water, use the official parking area and check closures before traveling to the trailhead."
-    ]
-  ]
-},
-{
-  "id": "katytrail",
-  "name": "Katy Trail State Park End to End",
-  "region": "Clinton to Machens, Missouri",
-  "mode": "foot",
-  "miles": 239.6,
-  "interests": [
-    "Railroads & Old Depots"
-  ],
-  "art": "journeys/landmarks/katytrail",
-  "closingArt": "journeys/landmarks/katytrail-finish",
-  "intro": "Complete Missouri State Parks’ 239.6-mile Katy Trail from Clinton to Machens across multiple days. The crushed-limestone rail trail is open sunrise to sunset; check advisories, water and lodging before each segment.",
-  "points": [
-    [
-      "Clinton trailhead",
-      0
-    ],
-    [
-      "Sedalia Katy Depot",
-      35.5
-    ],
-    [
-      "Boonville",
-      73.8
-    ],
-    [
-      "Rocheport",
-      86.5
-    ],
-    [
-      "North Jefferson",
-      132.4
-    ],
-    [
-      "McKittrick and Hermann area",
-      173.9
-    ],
-    [
-      "St. Charles",
-      227.2
-    ],
-    [
-      "Machens trailhead",
-      239.6
-    ]
-  ],
-  "location": [
-    -90.33138,
-    38.90344
-  ],
-  "guide": [
-    [
-      "From Clinton to the old Katy line",
-      "Start at Clinton on the former Missouri-Kansas-Texas Railroad corridor. The crushed-limestone route passes prairie, farms and towns that once depended on rail service. A 239.6-mile walking goal requires a segment plan rather than one outing. Arrange lodging, transportation, food and water before beginning, and confirm which trailheads offer current services."
-    ],
-    [
-      "Depots, river bluffs and trail towns",
-      "Sedalia’s restored depot, Boonville, Rocheport and communities along the Missouri River preserve different parts of the railway story. Much of the trail follows bluffs, wetlands and the Lewis and Clark corridor. Trailheads provide access, but water and flush restrooms may be shut off in winter. Flooding, washouts, fallen trees and maintenance can close or roughen sections."
-    ],
-    [
-      "St. Charles to Machens",
-      "The eastern miles pass St. Charles before reaching Machens. The state park is generally open sunrise to sunset for hikers and cyclists, with equestrian use limited to designated sections. Check the official advisory map before every segment, respect adjoining private land and never rely on the virtual checkpoint alone for navigation, supplies or emergency planning."
-    ]
-  ]
-},
-{
-  "id": "phillymurals",
-  "name": "Philadelphia Center City Mural Walk",
-  "region": "Philadelphia, Pennsylvania",
-  "mode": "foot",
-  "miles": 1.5,
-  "interests": [
-    "Street Art & Murals"
-  ],
-  "art": "journeys/landmarks/phillymurals",
-  "closingArt": "journeys/landmarks/phillymurals-finish",
-  "intro": "Follow a public-sidewalk route through Center City murals using Mural Arts Philadelphia’s self-guided guidance. Murals and construction change, so consult the current GPS tour before departure.",
-  "points": [
-    [
-      "Old City mural start",
-      0
-    ],
-    [
-      "Market Street murals",
-      0.45
-    ],
-    [
-      "Broad Street corridor",
-      0.9
-    ],
-    [
-      "South Street mural finish",
-      1.5
-    ]
-  ],
-  "location": [
-    -75.162,
-    39.9438
-  ],
-  "guide": [
-    [
-      "A city-sized public gallery",
-      "Begin in Center City using the current Mural Arts Philadelphia self-guided route. Murals transform blank walls into portraits, abstract designs, neighborhood histories and civic conversations. They are public-facing artworks, but the walls and surrounding buildings still have owners and occupants. View from public sidewalks and avoid blocking doors, driveways or business entrances."
-    ],
-    [
-      "How a mural meets the street",
-      "As the route crosses Market and Broad Street corridors, notice how artists respond to windows, brick, rooflines and the distance from which a wall is seen. A work that fills a photograph may occupy only one face of a much larger building. Traffic, scaffolding, new construction and temporary coverings can change the intended sightline."
-    ],
-    [
-      "A changing collection",
-      "Finish toward the southern Center City mural cluster after roughly 1.5 miles. Philadelphia’s mural inventory evolves as walls are restored, repainted or obscured, so use the organization’s current GPS guidance rather than treating the app image as a permanent guarantee. Cross at marked intersections, photograph respectfully and remember that paid guided tours follow separate schedules."
-    ]
-  ]
-}
+  {
+    "id": "hooverwalk",
+    "name": "Hoover Dam State Line Walk",
+    "region": "Nevada to Arizona",
+    "mode": "foot",
+    "miles": 0.2,
+    "art": "journeys/landmarks/hooverdrive-finish",
+    "closingArt": "journeys/landmarks/hooverdrive",
+    "intro": "Daylight only · One way. From the Nevada end of the crest, follow the open public sidewalk across to Arizona. The map follows the center of the dam. Start on foot after reaching the crest from visitor parking. Check posted access hours and closures.",
+    "location": [
+      -114.737204,
+      36.016176
+    ],
+    "points": [
+      [
+        "Nevada approach",
+        0
+      ],
+      [
+        "Center of the crest",
+        0.12
+      ],
+      [
+        "Arizona approach",
+        0.2
+      ]
+    ],
+    "guide": [
+      [
+        "Nevada approach",
+        "From the Nevada end, trace the curve of the crest with your eye. The dam bows toward Lake Mead. Water presses on that curved wall, and part of the force travels sideways into the rock walls of Black Canyon."
+      ],
+      [
+        "Two states on one sidewalk",
+        "The Colorado River marks the state boundary here. Near the middle of the crossing, look for the state markers and the intake towers rising from the reservoir. Water entering those towers can travel down to the turbines in the power plant below."
+      ],
+      [
+        "Arizona approach",
+        "Look back from the Arizona end to see how closely the concrete fits the canyon walls. Downstream, the high arch of the bypass bridge carries through traffic. This walk ends on the dam itself. Allow time to retrace your steps if you parked in Nevada."
+      ]
+    ]
+  },
+  {
+    "id": "ferncanyon",
+    "name": "The Lost World · Fern Canyon Loop",
+    "region": "Prairie Creek Redwoods State Park, California",
+    "mode": "foot",
+    "miles": 1.15,
+    "points": [
+      [
+        "Fern Canyon trailhead",
+        0
+      ],
+      [
+        "Upper trail junction",
+        0.62
+      ],
+      [
+        "Return to the trailhead",
+        1.15
+      ]
+    ],
+    "guide": [
+      [
+        "Enter the film location",
+        "From the Gold Bluffs Beach side of the park, the approach begins on an ordinary woodland path. The view changes where Home Creek turns between two nearly vertical green walls. This stretch of Fern Canyon appears in The Lost World: Jurassic Park."
+      ],
+      [
+        "Follow Home Creek",
+        "Look at the walls as well as the creek. Water seeps through the sediment and keeps the banks damp enough for ferns to grow in dense mats. Seasonal footbridges can make creek crossings easier. When they are out, conditions can change the route through the canyon."
+      ],
+      [
+        "Take the upper trail",
+        "At the upper junction, follow the signed return above the canyon. From higher ground you can see the forest that was hidden when the walls filled your view. The approach path leads back to the same trailhead where your walk began."
+      ]
+    ],
+    "art": "journeys/landmarks/ferncanyon",
+    "closingArt": "journeys/landmarks/ferncanyon-finish",
+    "intro": "Begin at the signed Fern Canyon trailhead near Gold Bluffs Beach. Follow the canyon loop along Home Creek and return by the upper trail. Check current road and creek conditions and seasonal reservation requirements with Redwood National and State Parks.",
+    "location": [
+      -124.0655516,
+      41.4006371
+    ],
+    "interests": [
+      "Movie Locations"
+    ]
+  },
+  {
+    "id": "topgunsd",
+    "name": "Top Gun · San Diego Filming Locations",
+    "region": "San Diego, California",
+    "mode": "road",
+    "miles": 4.59,
+    "points": [
+      [
+        "Kansas City Barbeque",
+        0
+      ],
+      [
+        "Barnett Avenue approach",
+        3.24
+      ],
+      [
+        "Liberty Station",
+        4.59
+      ]
+    ],
+    "guide": [
+      [
+        "The piano scene",
+        "Begin near Kansas City Barbeque on West Harbor Drive. In the original Top Gun, this is where Goose sits down at the piano and plays Great Balls of Fire with Maverick joining in. The present restaurant occupies the same downtown location."
+      ],
+      [
+        "From downtown to the training center",
+        "Leave the waterfront and follow the mapped drive north along Pacific Highway before turning toward Point Loma. This stretch connects the two filming locations. The street layout around Liberty Station still reflects its years as a naval training center."
+      ],
+      [
+        "Charlie and Maverick",
+        "At Liberty Station, park and walk to Roosevelt Road near Solare. Look down the street toward the entrance sign. The area appears in the original film when Charlie follows Maverick after class and again when she drops him off after Goose’s death."
+      ]
+    ],
+    "art": "journeys/landmarks/topgunsd",
+    "closingArt": "journeys/landmarks/topgunsd-finish",
+    "intro": "Begin on West Harbor Drive by Kansas City Barbeque. The mapped drive follows Pacific Highway and Barnett Avenue to Liberty Station. Finish on Historic Decatur Road near Roosevelt Road. Use legal visitor parking to explore the filming locations on foot.",
+    "location": [
+      -117.213775,
+      32.737216
+    ],
+    "interests": [
+      "Movie Locations"
+    ]
+  },
+  {
+    "id": "district12",
+    "name": "The Hunger Games · Shelby to District 12",
+    "region": "North Carolina",
+    "mode": "road",
+    "miles": 32.58,
+    "art": "journeys/landmarks/district12",
+    "closingArt": "journeys/landmarks/district12-finish",
+    "interests": [
+      "Movie Locations"
+    ],
+    "intro": "Start on the public street at Shelby’s historic courthouse square. Drive to the village visitor entrance. The Shelby warehouse sets are private. Check village admission and hours before visiting.",
+    "points": [
+      [
+        "Uptown Shelby courthouse square",
+        0
+      ],
+      [
+        "Old Shelby Road",
+        21.71
+      ],
+      [
+        "Henry River Mill Village",
+        32.58
+      ]
+    ],
+    "location": [
+      -81.428958,
+      35.695811
+    ],
+    "guide": [
+      [
+        "A real town behind the reaping",
+        "Shelby gave the first Hunger Games film some of its most unsettling public spaces. The reaping and Hob sequences used warehouse spaces near downtown. The courthouse square makes a recognizable public starting point for this drive. The warehouses themselves are private."
+      ],
+      [
+        "The road to District 12",
+        "The journey links two places that editing made into a single fictional district. As you leave Shelby, picture how the filmmakers pieced together the crowd scenes in one town and the homes and shopfront in another. The road between them belongs to present-day North Carolina."
+      ],
+      [
+        "A company town on camera",
+        "At Henry River Mill Village, the houses were already here long before the cameras arrived. Families lived here while the mill produced cotton yarn. The company store and rows of workers’ homes helped establish District 12 on screen. Use the visitor entrance for access to the historic property."
+      ]
+    ]
+  },
+  {
+    "id": "rockysteps",
+    "name": "Rocky · City Hall to the Museum Steps",
+    "region": "Philadelphia, Pennsylvania",
+    "mode": "foot",
+    "miles": 1.32,
+    "art": "journeys/landmarks/rockysteps",
+    "closingArt": "journeys/landmarks/rockysteps-finish",
+    "interests": [
+      "Movie Locations",
+      "Sports Landmarks"
+    ],
+    "intro": "Start on the northwest side of City Hall and follow the mapped sidewalks to the foot of the Philadelphia Museum of Art steps. The optional climb is beyond the mapped finish.",
+    "points": [
+      [
+        "Philadelphia City Hall",
+        0
+      ],
+      [
+        "Benjamin Franklin Parkway",
+        0.75
+      ],
+      [
+        "Rocky Steps approach",
+        1.32
+      ]
+    ],
+    "location": [
+      -75.180311,
+      39.965117
+    ],
+    "guide": [
+      [
+        "City Hall at street level",
+        "Start near the northwest side of City Hall. The tall central tower makes a useful reference point on this walk. When you approach the art museum later, turn around and look for that same tower framed by the long view down the boulevard."
+      ],
+      [
+        "A walk to a movie finish",
+        "Rocky’s training sequence brought far-flung Philadelphia streets together through editing. This walk gives you a continuous route between two landmarks in the real city. Watch how the street grid opens as the diagonal Benjamin Franklin Parkway brings the museum into view."
+      ],
+      [
+        "The famous staircase",
+        "The route finishes at the base of the museum’s broad east steps. If you choose to climb the seventy-two steps, turn to face the skyline at the top. That change of direction gives the famous moment its view back over Philadelphia."
+      ]
+    ]
+  },
+  {
+    "id": "memphissound",
+    "name": "Memphis Music · Sun Studio to Stax",
+    "region": "Memphis, Tennessee",
+    "mode": "road",
+    "miles": 3.05,
+    "art": "journeys/landmarks/memphissound",
+    "closingArt": "journeys/landmarks/memphissound-finish",
+    "interests": [
+      "Music Landmarks"
+    ],
+    "intro": "Begin by Sun Studio on Union Avenue and finish by the Stax Museum on East McLemore Avenue. Museum visits and studio tours are separate from the drive.",
+    "points": [
+      [
+        "Sun Studio",
+        0
+      ],
+      [
+        "South Bellevue Boulevard",
+        0.99
+      ],
+      [
+        "Stax Museum",
+        3.05
+      ]
+    ],
+    "location": [
+      -90.031184,
+      35.115512
+    ],
+    "guide": [
+      [
+        "A small room on Union Avenue",
+        "Sun Studio sits close to the street in a modest brick building. Think of a group of musicians playing within earshot of one another in a compact recording room. That working scale is part of the story behind the records that came out of Memphis."
+      ],
+      [
+        "Across the city",
+        "This drive takes you from the edge of downtown into South Memphis. The distance between the studios is short enough to hear a few songs along the way. Each address anchors a different part of the city’s recording history."
+      ],
+      [
+        "Soulsville at the finish",
+        "The Stax Museum occupies the site of the studio where musicians shaped the Memphis soul sound. The marquee recalls the movie theater that once housed the recording operation. Look for the change in neighborhood and building scale around this second landmark."
+      ]
+    ]
+  },
+  {
+    "id": "detroitmusic",
+    "name": "Detroit Music · Hitsville to Baker’s",
+    "region": "Detroit, Michigan",
+    "mode": "road",
+    "miles": 7.63,
+    "art": "journeys/landmarks/detroitmusic",
+    "closingArt": "journeys/landmarks/detroitmusic-finish",
+    "interests": [
+      "Music Landmarks"
+    ],
+    "intro": "Begin near Hitsville U.S.A. on West Grand Boulevard. Finish on Livernois Avenue at Baker’s Keyboard Lounge. Check each venue separately for tours, performances, and admission.",
+    "points": [
+      [
+        "Motown Museum",
+        0
+      ],
+      [
+        "Livernois Avenue",
+        4.84
+      ],
+      [
+        "Baker’s Keyboard Lounge",
+        7.63
+      ]
+    ],
+    "location": [
+      -83.141628,
+      42.445486
+    ],
+    "guide": [
+      [
+        "The house on West Grand Boulevard",
+        "Hitsville U.S.A. looks strikingly domestic from the street. That scale is part of what makes the Motown story memorable. Records heard around the world started with people working close together in a building that still fits into its neighborhood."
+      ],
+      [
+        "Two kinds of musical work",
+        "The drive connects a recording landmark with a place built around live performance. A studio preserves a particular take that listeners can play again. In a club, the room, the audience and the musicians all contribute to an evening that happens only once."
+      ],
+      [
+        "A jazz address on Livernois",
+        "Baker’s Keyboard Lounge is the destination on Livernois Avenue. Picture the difference between hearing a band from the back of a small club and hearing the same music through speakers at home. Check the performance calendar if you want to hear that difference firsthand."
+      ]
+    ]
+  },
+  {
+    "id": "cooperstownball",
+    "name": "Cooperstown · Hall of Fame to Doubleday Field",
+    "region": "Cooperstown, New York",
+    "mode": "foot",
+    "miles": 0.16,
+    "art": "journeys/landmarks/cooperstownball",
+    "closingArt": "journeys/landmarks/cooperstownball-finish",
+    "interests": [
+      "Sports Landmarks"
+    ],
+    "intro": "Begin outside the Baseball Hall of Fame on Main Street and follow the mapped walking route to the ballpark approach on Doubleday Court. Check the field schedule for access to the stands.",
+    "points": [
+      [
+        "National Baseball Hall of Fame",
+        0
+      ],
+      [
+        "Main Street at Doubleday Court",
+        0.14
+      ],
+      [
+        "Doubleday Court ballpark approach",
+        0.16
+      ]
+    ],
+    "location": [
+      -74.925733,
+      42.700449
+    ],
+    "guide": [
+      [
+        "Start on Main Street",
+        "The National Baseball Hall of Fame fronts the main street of a small lakeside village. Even from outside, the contrast is striking. Players spent careers traveling between major cities, yet the place that honors them stands among shops and everyday village traffic."
+      ],
+      [
+        "A short village walk",
+        "Follow the streets toward Doubleday Field and watch for the turn away from the storefronts. Part of the charm is how quickly the scene changes. A full baseball diamond sits behind the buildings you pass on this short walk."
+      ],
+      [
+        "A working ballpark",
+        "From the end of Doubleday Court, look for the grandstand and the shape of the grounds beyond it. The museum preserves baseball through objects and stories. Here the dimensions of the playing field let visitors picture a game taking place in front of them."
+      ]
+    ]
+  },
+  {
+    "id": "iowafield",
+    "name": "Field of Dreams · Dyersville to the Diamond",
+    "region": "Dyersville, Iowa",
+    "mode": "road",
+    "miles": 4.38,
+    "art": "journeys/landmarks/iowafield",
+    "closingArt": "journeys/landmarks/iowafield-finish",
+    "interests": [
+      "Movie Locations",
+      "Sports Landmarks"
+    ],
+    "intro": "Leave downtown Dyersville and follow the mapped roads to the movie site on Lansing Road. Check the site calendar for weather closures, events and visitor access.",
+    "points": [
+      [
+        "Downtown Dyersville",
+        0
+      ],
+      [
+        "Lansing Road",
+        3.7
+      ],
+      [
+        "Field of Dreams Movie Site approach",
+        4.38
+      ]
+    ],
+    "location": [
+      -91.054944,
+      42.497423
+    ],
+    "guide": [
+      [
+        "Leave town for the farm",
+        "Begin in downtown Dyersville, then follow the road out into the surrounding farm country. The change from storefronts to open fields makes a fitting introduction to a movie in which the setting is as recognizable as any individual character."
+      ],
+      [
+        "The approach on Lansing Road",
+        "The final approach leads toward the property where the movie’s baseball diamond and farmhouse became a familiar pair. The look of the landscape changes with the farming season. A winter visit offers a very different view from the tall summer corn seen on screen."
+      ],
+      [
+        "The original movie site",
+        "Finish at the visitor approach and use the designated parking area if you plan to explore. The original movie field and farmhouse belong to the same site. Events, private bookings and weather can affect access, so check the visitor calendar before making the drive."
+      ]
+    ]
+  },
+  {
+    "id": "fourcorners",
+    "name": "Four Corners · Bluff to the Monument",
+    "region": "Utah, Colorado, New Mexico and Arizona",
+    "mode": "road",
+    "miles": 127.2,
+    "interests": [
+      "State Lines & Borders"
+    ],
+    "art": "journeys/landmarks/fourcorners",
+    "closingArt": "journeys/landmarks/fourcorners-finish",
+    "intro": "Start in Bluff, Utah. Drive through Cortez, Colorado, continue across northwestern New Mexico to Teec Nos Pos, Arizona, then return to the Four Corners Monument visitor area. The monument is a Navajo tribal park with admission and seasonal hours. Check access before setting out.",
+    "location": [
+      -109.04548,
+      36.998639
+    ],
+    "points": [
+      [
+        "Bluff, Utah",
+        0
+      ],
+      [
+        "Cortez, Colorado",
+        75.49
+      ],
+      [
+        "Four Corners Monument visitor area",
+        127.2
+      ]
+    ],
+    "guide": [
+      [
+        "The bluffs above town",
+        "Start among the sandstone cliffs that give Bluff its name. From the road, look for the low corridor traced by the San Juan River. The visible landmarks here are rock, water and long ridgelines. The state boundaries that define this journey are much harder to see."
+      ],
+      [
+        "Through Cortez",
+        "Cortez is the turning point of this drive. The next stretch takes you southwest toward the Four Corners area. On a map the state lines look simple, but the roads cross them at different points. This route continues to Teec Nos Pos in Arizona before doubling back to the monument."
+      ],
+      [
+        "Four states on foot",
+        "The drive ends in the visitor area. Park and continue on foot to the plaza if the tribal park is open. The lines in the paving meet at a single marker. A few steps here take you across the same state boundaries you spent much of the drive approaching."
+      ]
+    ]
+  },
+  {
+    "id": "cadillacmid",
+    "name": "Cadillac Ranch to the Route 66 Midpoint",
+    "region": "Texas Panhandle",
+    "mode": "road",
+    "miles": 39.75,
+    "interests": [
+      "Roadside Americana"
+    ],
+    "art": "journeys/landmarks/cadillacmid",
+    "closingArt": "journeys/landmarks/cadillacmid-finish",
+    "intro": "Start at the public roadside approach. The drive connects two Route 66 landmarks using modern roads, including I-40. The buried cars are reached on foot.",
+    "points": [
+      [
+        "Cadillac Ranch roadside entrance",
+        0
+      ],
+      [
+        "Westbound highway approach",
+        1.68
+      ],
+      [
+        "Midpoint Café in Adrian",
+        39.75
+      ]
+    ],
+    "location": [
+      -102.672659,
+      35.270747
+    ],
+    "guide": [
+      [
+        "Tailfins in a field",
+        "At Cadillac Ranch, the most recognizable parts of the cars are the ends that would normally trail behind you on the highway. The installation lines them up in a field, where you can see how the shape of a Cadillac tailfin changed across model years."
+      ],
+      [
+        "Across the Panhandle",
+        "The horizon is unusually prominent on this stretch of the Texas plains. Compare the interstate with the frontage roads beside it. They run in the same general direction but give towns along the way very different entrances."
+      ],
+      [
+        "The halfway stop",
+        "Adrian celebrates its place near the midpoint of the historic Chicago to Los Angeles trip. The low café building and its broad roadside frontage make sense from a driver’s point of view. Check opening hours if you want to stop for a meal."
+      ]
+    ]
+  },
+  {
+    "id": "chicagogiant",
+    "name": "Chicago to the Gemini Giant",
+    "region": "Chicago to Wilmington, Illinois",
+    "mode": "road",
+    "miles": 60.55,
+    "interests": [
+      "Roadside Americana"
+    ],
+    "art": "journeys/landmarks/chicagogiant",
+    "closingArt": "journeys/landmarks/chicagogiant-finish",
+    "intro": "Start near the historic Route 66 beginning sign and drive to South Island Park. The mapped connection uses the expressway for part of the trip.",
+    "points": [
+      [
+        "Adams Street at Michigan Avenue",
+        0
+      ],
+      [
+        "North River Road approach",
+        54.78
+      ],
+      [
+        "South Island Park",
+        60.55
+      ]
+    ],
+    "location": [
+      -88.149915,
+      41.306137
+    ],
+    "guide": [
+      [
+        "A start in the city",
+        "The intersection at Adams and Michigan marks a familiar starting point for Route 66 travelers in Chicago. Look up from the small road signs and the setting is unmistakably urban. Tall building fronts come right down to the sidewalks on both sides."
+      ],
+      [
+        "Built to catch the eye",
+        "Roadside giants worked as advertising long before a driver could look up a restaurant on a phone. Their size mattered because the audience was moving. An oversized figure was easier to spot and remember than another small sign at the edge of a parking lot."
+      ],
+      [
+        "The astronaut in Wilmington",
+        "The Gemini Giant carries a rocket and wears a space helmet. After years at a roadside restaurant, the restored figure moved to South Island Park in Wilmington. Stop at the park entrance to see how a piece of commercial advertising became a town landmark."
+      ]
+    ]
+  },
+  {
+    "id": "salemwharf",
+    "name": "Salem · Market Square to Derby Wharf",
+    "region": "Salem, Massachusetts",
+    "mode": "foot",
+    "miles": 0.51,
+    "interests": [
+      "Islands & Harbors"
+    ],
+    "art": "journeys/landmarks/salemwharf",
+    "closingArt": "journeys/landmarks/salemwharf-finish",
+    "intro": "Begin by Old Town Hall and walk to the Salem Maritime waterfront. Park buildings and vessel access have separate opening schedules.",
+    "points": [
+      [
+        "Old Town Hall approach",
+        0
+      ],
+      [
+        "Charter Street",
+        0.08
+      ],
+      [
+        "Derby Wharf waterfront",
+        0.51
+      ]
+    ],
+    "location": [
+      -70.886605,
+      42.520732
+    ],
+    "guide": [
+      [
+        "Market Square",
+        "Old Town Hall stands among the passages and small public spaces of downtown Salem. Look at how closely the buildings face one another here. A short trip on foot was enough to carry news or goods between the market district and the working waterfront."
+      ],
+      [
+        "From town to harbor",
+        "Follow the mapped streets toward Derby Street. The important change along this route is the opening of the view. A few blocks inland, a building usually fills the end of each sight line. Near the harbor, water and sky take its place."
+      ],
+      [
+        "At Derby Wharf",
+        "The long, narrow wharves let merchants reach deeper water without moving their warehouses away from land. At Salem Maritime you can see that relationship in the shape of the shoreline. Check the park’s visitor information for access to buildings and the Friendship of Salem."
+      ]
+    ]
+  },
+  {
+    "id": "congosquare",
+    "name": "New Orleans · Jackson Square to Congo Square",
+    "region": "New Orleans, Louisiana",
+    "mode": "foot",
+    "miles": 0.52,
+    "interests": [
+      "Music Landmarks"
+    ],
+    "art": "journeys/landmarks/congosquare",
+    "closingArt": "journeys/landmarks/congosquare-finish",
+    "intro": "Follow the French Quarter sidewalks to Louis Armstrong Park. Check posted park hours before starting.",
+    "points": [
+      [
+        "Jackson Square",
+        0
+      ],
+      [
+        "Saint Ann Street",
+        0.15
+      ],
+      [
+        "Louis Armstrong Park near Congo Square",
+        0.52
+      ]
+    ],
+    "location": [
+      -90.068768,
+      29.96171
+    ],
+    "guide": [
+      [
+        "The square by the river",
+        "Jackson Square faces the Mississippi side of the French Quarter. Its fence, paths and cathedral frontage make it easy to find your bearings. Before you leave, listen for the way music carries across the open square and then changes as you turn into a narrow street."
+      ],
+      [
+        "Through the Quarter",
+        "The short walk follows a street grid where doorways, balconies and courtyards sit close to the sidewalk. It takes only a few blocks to get from one kind of public gathering space to another, even though their histories are quite different."
+      ],
+      [
+        "Congo Square",
+        "Congo Square is associated with gatherings of enslaved Africans and free people of color who danced, played music and traded here. Its history is central to the story of New Orleans music. Allow time to read the interpretation on site after you reach the park."
+      ]
+    ]
+  },
+  {
+    "id": "seattlemarkets",
+    "name": "Pike Place to the Chinatown Gate",
+    "region": "Seattle, Washington",
+    "mode": "foot",
+    "miles": 1.15,
+    "interests": [
+      "Food Trails"
+    ],
+    "art": "journeys/landmarks/seattlemarkets",
+    "closingArt": "journeys/landmarks/seattlemarkets-finish",
+    "intro": "Walk south from Pike Place Market through downtown to Fifth Avenue South and South King Street. Allow extra time for market or neighborhood stops.",
+    "points": [
+      [
+        "Pike Place and Pine Street",
+        0
+      ],
+      [
+        "Pioneer Square",
+        0.64
+      ],
+      [
+        "Historic Chinatown Gate",
+        1.15
+      ]
+    ],
+    "location": [
+      -122.32735,
+      47.598372
+    ],
+    "guide": [
+      [
+        "At the market",
+        "Pike Place begins the walk where food stalls, delivery vehicles and shoppers share a compact street above the waterfront. Look across the slope toward Elliott Bay before heading south. The market’s relationship to the water is easier to see from here than it is a few blocks inland."
+      ],
+      [
+        "Past Pioneer Square",
+        "Downtown changes in scale as you approach Pioneer Square. Keep an eye on the street names and the building materials around you. This stretch links neighborhoods that are often visited separately even though their entrances are within a comfortable walking distance."
+      ],
+      [
+        "The gate on King Street",
+        "The Chinatown Gate spans South King Street near Fifth Avenue South. It provides a visible entrance to the Chinatown–International District, where shops and places to eat continue well beyond the gate. Stop on the sidewalk to look at the roofline above the street."
+      ]
+    ]
+  },
+  {
+    "id": "phillymarkets",
+    "name": "Philadelphia · Reading Terminal to the Italian Market",
+    "region": "Philadelphia, Pennsylvania",
+    "mode": "foot",
+    "miles": 1.31,
+    "interests": [
+      "Food Trails"
+    ],
+    "art": "journeys/landmarks/phillymarkets",
+    "closingArt": "journeys/landmarks/phillymarkets-finish",
+    "intro": "Start at Reading Terminal Market and walk south to Ninth and Kimball. Vendors keep individual hours. The mapped walk is available from the public streets.",
+    "points": [
+      [
+        "Reading Terminal Market",
+        0
+      ],
+      [
+        "Kimball Street approach",
+        1.12
+      ],
+      [
+        "South Ninth Street market district",
+        1.31
+      ]
+    ],
+    "location": [
+      -75.157909,
+      39.93698
+    ],
+    "guide": [
+      [
+        "Under one roof",
+        "Reading Terminal Market takes its name from the railroad terminal above it. The enclosed aisles make it easy to move between bakers, produce sellers and lunch counters in any weather. For the walk south, step outside and notice how the street grid replaces those interior aisles."
+      ],
+      [
+        "Toward South Philadelphia",
+        "The route passes through city blocks where deliveries and daily shopping take place at street level. Think about how a vendor handles a busy morning in an indoor stall compared with a stand that opens directly onto a narrow sidewalk."
+      ],
+      [
+        "South Ninth Street",
+        "At the Italian Market, the awnings and produce displays give individual storefronts a presence out on the street. The market district continues beyond this endpoint. Take a look along Ninth Street before deciding which block or food shop to explore next."
+      ]
+    ]
+  },
+  {
+    "id": "mainetwolights",
+    "name": "Maine Light Stations · Portland Head to Pemaquid Point",
+    "region": "Cape Elizabeth to Bristol, Maine",
+    "mode": "road",
+    "miles": 71.84,
+    "interests": [
+      "Lighthouses & Coastal Towns"
+    ],
+    "art": "journeys/landmarks/mainetwolights",
+    "closingArt": "journeys/landmarks/mainetwolights-finish",
+    "intro": "Drive from the Portland Head Light visitor area to Pemaquid Point. The road follows the shape of the coast inland between peninsulas. Check both parks’ visitor hours.",
+    "points": [
+      [
+        "Fort Williams Park",
+        0
+      ],
+      [
+        "Casco Bay Bridge",
+        2.86
+      ],
+      [
+        "Pemaquid Point Lighthouse Park",
+        71.84
+      ]
+    ],
+    "location": [
+      -69.506505,
+      43.837381
+    ],
+    "guide": [
+      [
+        "A light above the entrance",
+        "Portland Head Light stands on a headland where the open sea meets the approaches to Casco Bay. Look at the space around the tower as well as the tower itself. Its exposed position is part of what makes the station visible from the water."
+      ],
+      [
+        "Between the peninsulas",
+        "Although both endpoints stand beside the Atlantic, the drive spends much of its time away from the shore. Follow the route inland and back out again. Estuaries, bays and long fingers of land shape the highway journey as surely as they shape navigation offshore."
+      ],
+      [
+        "Pemaquid Point",
+        "The ledges below the Pemaquid tower are almost as recognizable as the light. From the established viewing area you can trace the bands of rock toward the water. The contrast between the straight tower and the tilted stone makes this a memorable place to end the drive."
+      ]
+    ]
+  },
+  {
+    "id": "banksbeacons",
+    "name": "Outer Banks · Cape Hatteras to Bodie Island",
+    "region": "North Carolina barrier islands",
+    "mode": "road",
+    "miles": 43.53,
+    "interests": [
+      "Lighthouses & Coastal Towns"
+    ],
+    "art": "journeys/landmarks/banksbeacons",
+    "closingArt": "journeys/landmarks/banksbeacons-finish",
+    "intro": "Follow NC 12 north from the Cape Hatteras visitor area to Bodie Island. Check National Park Service conditions, road access and any tower-climb reservations.",
+    "points": [
+      [
+        "Cape Hatteras Light Station",
+        0
+      ],
+      [
+        "NC Highway 12",
+        1.17
+      ],
+      [
+        "Bodie Island Light Station",
+        43.53
+      ]
+    ],
+    "location": [
+      -75.564111,
+      35.817979
+    ],
+    "guide": [
+      [
+        "Spirals at Cape Hatteras",
+        "Look at the spiral bands on the Cape Hatteras tower before you leave. A lighthouse’s paint pattern helps mariners recognize it by day, when the sequence of light flashes is much harder to distinguish. This drive pairs two towers with very different patterns."
+      ],
+      [
+        "An island road",
+        "Highway 12 follows a narrow strip of land between sounds and ocean. Along the way, changes in dunes, marsh and open water reveal how little room there is for a road on a barrier island. Storm conditions can affect access along this corridor."
+      ],
+      [
+        "Stripes at Bodie Island",
+        "At the second station, the bands run horizontally around the tower. The keepers’ quarters and the surrounding marsh give the place a different setting from Cape Hatteras. Use the visitor area and signed paths for views of the tower and wetland."
+      ]
+    ]
+  },
+  {
+    "id": "kittymanteo",
+    "name": "First Flight to the Manteo Waterfront",
+    "region": "Kill Devil Hills to Roanoke Island, North Carolina",
+    "mode": "road",
+    "miles": 14.52,
+    "interests": [
+      "Space & Aviation"
+    ],
+    "art": "journeys/landmarks/kittymanteo",
+    "closingArt": "journeys/landmarks/kittymanteo-finish",
+    "intro": "Start in the memorial visitor area and drive to downtown Manteo. The Roanoke Marshes Lighthouse is reached on foot from the waterfront. Check park hours and admission.",
+    "points": [
+      [
+        "Wright Brothers National Memorial visitor area",
+        0
+      ],
+      [
+        "Washington Baum Bridge",
+        10.55
+      ],
+      [
+        "Manteo waterfront",
+        14.52
+      ]
+    ],
+    "location": [
+      -75.669046,
+      35.908746
+    ],
+    "guide": [
+      [
+        "Wind and sand",
+        "The Wright brothers chose this part of the coast for the conditions it offered their experiments. Open ground, wind and sand made a practical testing landscape. The memorial grounds let you compare the small scale of the early flights with the height of the monument on the hill."
+      ],
+      [
+        "Across the sound",
+        "Leave the memorial and head toward Roanoke Island. The bridge crossing changes the view from a long strip of barrier island to the broad surface of the sound. This is a useful place to see how water separates neighboring communities along the Outer Banks."
+      ],
+      [
+        "Manteo by the water",
+        "Finish near the Manteo waterfront and continue on foot if you want to see the Roanoke Marshes Lighthouse. Its low, house-like shape suits a very different setting from the tall towers on the ocean side of the islands. Look back toward the town from the boardwalk."
+      ]
+    ]
+  },
+  {
+    "id": "huntsvillerocket",
+    "name": "Rocket City · Big Spring to the Saturn V",
+    "region": "Huntsville, Alabama",
+    "mode": "road",
+    "miles": 5.18,
+    "interests": [
+      "Space & Aviation"
+    ],
+    "art": "journeys/landmarks/huntsvillerocket",
+    "closingArt": "journeys/landmarks/huntsvillerocket-finish",
+    "intro": "Start beside Big Spring Park and follow the mapped drive to the Space & Rocket Center visitor area. Check museum hours and ticket requirements for exhibits.",
+    "points": [
+      [
+        "Big Spring Park street approach",
+        0
+      ],
+      [
+        "Tranquility Base",
+        4.68
+      ],
+      [
+        "U.S. Space & Rocket Center",
+        5.18
+      ]
+    ],
+    "location": [
+      -86.653398,
+      34.71119
+    ],
+    "guide": [
+      [
+        "The spring downtown",
+        "Before Huntsville was associated with rockets, the spring gave the settlement a reliable source of water. Start near the park and look at the scale of the watercourse beside the city streets. It makes an unusually quiet beginning for a route about spaceflight."
+      ],
+      [
+        "Across Rocket City",
+        "The short drive links the older downtown with a museum devoted to engineering and exploration. On the final approach, the tall rocket on the grounds changes the skyline. Its size becomes much easier to judge once you can compare it with buildings nearby."
+      ],
+      [
+        "The Saturn V story",
+        "The upright rocket outside is a full-scale replica. The museum also displays a historic Saturn V test vehicle indoors, where visitors can see the stages arranged horizontally. Those two views offer very different ways to appreciate the length of the launch vehicle."
+      ]
+    ]
+  },
+  {
+    "id": "deltablues",
+    "name": "Delta Blues Museum to Highway 61 Blues Museum",
+    "region": "Clarksdale to Leland, Mississippi",
+    "mode": "road",
+    "miles": 64.8,
+    "interests": [
+      "Music Landmarks"
+    ],
+    "art": "journeys/landmarks/deltablues",
+    "closingArt": "journeys/landmarks/deltablues-finish",
+    "intro": "Drive between three museum neighborhoods via Cleveland. Check each museum separately for tickets and opening times. The mileage covers the roads between them.",
+    "points": [
+      [
+        "Delta Blues Museum approach",
+        0
+      ],
+      [
+        "GRAMMY Museum Mississippi",
+        37.37
+      ],
+      [
+        "North Broad Street in Leland",
+        64.8
+      ]
+    ],
+    "location": [
+      -90.89737,
+      33.405721
+    ],
+    "guide": [
+      [
+        "Clarksdale’s depot",
+        "Start beside the Delta Blues Museum. The old freight depot once moved goods through the Delta. Today the building holds instruments and stories from musicians who made this region heard far beyond Mississippi. Look for the railroad tracks at the depot before getting back on the road. They offer another way to picture how musicians and their audiences once moved between Delta towns."
+      ],
+      [
+        "Cleveland’s listening stop",
+        "The GRAMMY Museum shifts the story from a single region to recorded music. If you go inside, listen for what changes when a live performance becomes a recording that can travel without the performer."
+      ],
+      [
+        "North Broad Street",
+        "Leland’s Highway 61 Blues Museum takes its name from the road that linked Delta towns and their musicians. Finish along North Broad Street, where the scale changes from open highway to storefronts just a few steps apart."
+      ]
+    ]
+  },
+  {
+    "id": "enchantednd",
+    "name": "Enchanted Highway to Regent",
+    "region": "Southwestern North Dakota",
+    "mode": "road",
+    "miles": 32.55,
+    "interests": [
+      "Roadside Americana"
+    ],
+    "art": "journeys/landmarks/enchantednd",
+    "closingArt": "journeys/landmarks/enchantednd-finish",
+    "intro": "Drive south from the Geese in Flight visitor pullout to Regent. View the sculptures from designated pullouts. Check local road conditions before setting out.",
+    "points": [
+      [
+        "Geese in Flight pullout",
+        0
+      ],
+      [
+        "Tin Family pullout",
+        30.38
+      ],
+      [
+        "Regent town center",
+        32.55
+      ]
+    ],
+    "location": [
+      -102.557066,
+      46.421911
+    ],
+    "guide": [
+      [
+        "Geese in Flight",
+        "At the northern end of the route, the open sky shows through a giant flock of metal birds. From farther back the sculpture reads as one silhouette. Up close you can pick out the individual shapes. Look for the way the artist uses empty space between pieces of metal. Against an uninterrupted prairie horizon, the gaps become as important to the outline as the steel itself."
+      ],
+      [
+        "A family by the roadside",
+        "The Tin Family was the first sculpture made for the highway. The long approach lets visitors see the figures from a distance before their size becomes clear beside a parked car."
+      ],
+      [
+        "Arrival in Regent",
+        "The sculptures lead travelers into Regent, the town that inspired the project. Once you arrive, look back at the scale of the main street. The metal figures along the drive dwarf many of its buildings."
+      ]
+    ]
+  },
+  {
+    "id": "sleepybridge",
+    "name": "Sleepy Hollow’s Horseman Bridge",
+    "region": "Sleepy Hollow, New York",
+    "mode": "foot",
+    "miles": 0.19,
+    "interests": [
+      "Haunted Places & Local Legends"
+    ],
+    "art": "journeys/landmarks/sleepybridge",
+    "closingArt": "journeys/landmarks/sleepybridge-finish",
+    "intro": "Follow the public pedestrian approach along North Broadway. View the steel Horseman from the sidewalk. Check churchyard and manor hours separately.",
+    "points": [
+      [
+        "Philipsburg Manor roadside approach",
+        0
+      ],
+      [
+        "Pocantico River crossing",
+        0.13
+      ],
+      [
+        "Old Dutch Church approach",
+        0.19
+      ]
+    ],
+    "location": [
+      -73.86202,
+      41.09042
+    ],
+    "guide": [
+      [
+        "The chase begins",
+        "Washington Irving placed the end of Ichabod Crane’s ride near a real river and church. Start outside the manor and look toward the road. The landmarks fit into a surprisingly short stretch of modern village streets. From the sidewalk you can see how the steel sculpture captures a moment in the chase. The figures stand out above passing traffic, a modern interpretation of a much older local story."
+      ],
+      [
+        "Above the Pocantico",
+        "Today’s crossing occupies the setting associated with Irving’s story. Look down at the river, then toward the churchyard. In the tale, reaching the bridge was supposed to put the rider beyond the Horseman’s reach."
+      ],
+      [
+        "The church by the river",
+        "The Old Dutch Church gives the story a landmark that readers can still find. The route finishes at the approach. Visitors can appreciate the church from outside when services or gate hours limit entry."
+      ]
+    ]
+  },
+  {
+    "id": "taughgorge",
+    "name": "Taughannock Gorge to the Falls",
+    "region": "Finger Lakes, New York",
+    "mode": "foot",
+    "miles": 0.99,
+    "interests": [
+      "Caves & Waterfalls"
+    ],
+    "art": "journeys/landmarks/taughgorge",
+    "closingArt": "journeys/landmarks/taughgorge-finish",
+    "intro": "Walk the signed Gorge Trail one way to the base viewing area. Allow the same distance to return. Check park alerts and stay on the established path.",
+    "points": [
+      [
+        "Lower Gorge Trail entrance",
+        0
+      ],
+      [
+        "Gorge Trail beside the creek",
+        0.55
+      ],
+      [
+        "Falls viewing area",
+        0.99
+      ]
+    ],
+    "location": [
+      -76.610052,
+      42.536564
+    ],
+    "guide": [
+      [
+        "Into the gorge",
+        "Begin near Cayuga Lake and follow the creek upstream. Lower Falls introduces the rock ledges on a smaller scale before the walls rise around the path. Compare the broad, nearly level creek bed near the entrance with the narrow space at the head of the gorge. The same moving water has worked on these layers of rock for thousands of years."
+      ],
+      [
+        "Through the rock layers",
+        "Look across the creek for horizontal bands in the gorge walls. The path follows the bottom of the gorge, so the angle changes as you walk. Stay on the trail even where the streambed appears dry."
+      ],
+      [
+        "The final drop",
+        "At the viewing area, the creek falls 215 feet into the basin. The distant rim helps give the drop its scale. Retrace the Gorge Trail to return to the lower entrance."
+      ]
+    ]
+  },
+  {
+    "id": "daytonwright",
+    "name": "West Dayton’s Bicycle Shop and Poet’s Home",
+    "region": "Dayton, Ohio",
+    "mode": "foot",
+    "miles": 0.58,
+    "interests": [
+      "Space & Aviation"
+    ],
+    "art": "journeys/landmarks/daytonwright",
+    "closingArt": "journeys/landmarks/daytonwright-finish",
+    "intro": "Walk the neighborhood streets between the cycle shop and Dunbar’s home. The route connects the exteriors. Check National Park Service tour times for interior visits.",
+    "points": [
+      [
+        "Wright Cycle Company building",
+        0
+      ],
+      [
+        "Wright-Dunbar district paths",
+        0.06
+      ],
+      [
+        "Paul Laurence Dunbar House frontage",
+        0.58
+      ]
+    ],
+    "location": [
+      -84.218734,
+      39.757716
+    ],
+    "guide": [
+      [
+        "A bicycle workshop",
+        "Before powered flight, Wilbur and Orville Wright repaired and built bicycles in Dayton. Look at the workshop’s modest street frontage. Their early engineering work happened in the middle of a working neighborhood. Notice the short blocks as you leave the cycle shop. The street plan makes it easy to imagine a printer, a bicycle customer and a neighbor all passing the same doorway."
+      ],
+      [
+        "Ink and machinery",
+        "The brothers also ran a printing business. Their friend Paul Laurence Dunbar published a newspaper that they printed. The walk between these sites follows a neighborhood shared by writers, printers and mechanics."
+      ],
+      [
+        "Dunbar’s home",
+        "Dunbar lived here with his mother late in his life. From the street, the house looks domestic in scale after the workshop. A scheduled interior tour gives visitors a closer view of the poet’s surroundings."
+      ]
+    ]
+  },
+  {
+    "id": "deadwoodtower",
+    "name": "Deadwood to Devils Tower via Belle Fourche",
+    "region": "South Dakota to Wyoming",
+    "mode": "road",
+    "miles": 82.57,
+    "interests": [
+      "Wild West & Gold Rush"
+    ],
+    "art": "journeys/landmarks/deadwoodtower",
+    "closingArt": "journeys/landmarks/deadwoodtower-finish",
+    "intro": "Drive via Belle Fourche to the monument visitor area. Check road conditions, the entrance fee and parking availability. The tower trail is a separate walk.",
+    "points": [
+      [
+        "Downtown Deadwood",
+        0
+      ],
+      [
+        "Tri-State Museum approach",
+        27.11
+      ],
+      [
+        "Devils Tower visitor parking",
+        82.57
+      ]
+    ],
+    "location": [
+      -104.720314,
+      44.590297
+    ],
+    "guide": [
+      [
+        "Leaving Deadwood",
+        "Deadwood grew around a gold rush in a narrow Black Hills gulch. As you leave town, watch how the road trades the close walls of the mining district for the more open country to the north. As you head toward Belle Fourche, compare the winding roads around Deadwood with the much longer sight lines beyond the hills. The change is gradual enough to follow from the passenger seat."
+      ],
+      [
+        "Belle Fourche",
+        "At Belle Fourche, the drive turns west toward Wyoming. The Tri-State Museum makes a natural stop to explore the ranching communities that developed beyond the Black Hills mining towns."
+      ],
+      [
+        "At the Tower",
+        "The approach winds up to the visitor area beneath the Tower. Its long rock columns look different at each turn. The site is sacred to many Indigenous nations. Use an official parking area before exploring on foot."
+      ]
+    ]
+  },
+  {
+    "id": "missionmurals",
+    "name": "Clarion Alley to Balmy Alley",
+    "region": "Mission District, San Francisco",
+    "mode": "foot",
+    "miles": 1.31,
+    "interests": [
+      "Street Art & Murals"
+    ],
+    "art": "journeys/landmarks/missionmurals",
+    "closingArt": "journeys/landmarks/missionmurals-finish",
+    "intro": "Walk both alleys and the neighborhood between them. These are residential streets. Keep doorways, garages and vehicle access clear while viewing the paintings.",
+    "points": [
+      [
+        "Clarion Alley at Valencia Street",
+        0
+      ],
+      [
+        "Mission Street end of Clarion Alley",
+        0.12
+      ],
+      [
+        "Balmy Alley near 25th Street",
+        1.31
+      ]
+    ],
+    "location": [
+      -122.412401,
+      37.751699
+    ],
+    "guide": [
+      [
+        "Clarion Alley",
+        "The first murals stretch along a narrow lane between Valencia and Mission streets. Step back where space allows. A single wall can read as an entire composition from one side of the alley. The entrances frame the alley like opposite ends of an outdoor gallery. Looking back from Mission Street reveals details that were harder to see while walking toward the light."
+      ],
+      [
+        "At Mission Street",
+        "Outside the alley, look back at the change in scale between a painted lane and a busy commercial street. Continue south through the Mission toward 24th Street and the northern entrance to Balmy Alley."
+      ],
+      [
+        "Balmy Alley",
+        "Garage doors and fences form the surfaces here. Artists have used them to tell stories about migration, community and political life. Painted panels change, so look for the artists’ names beside the works on view today."
+      ]
+    ]
+  },
+  {
+    "id": "rvacanal",
+    "name": "Richmond’s Canal Walk and Mural District",
+    "region": "Richmond, Virginia",
+    "mode": "foot",
+    "miles": 0.24,
+    "interests": [
+      "Street Art & Murals"
+    ],
+    "art": "journeys/landmarks/rvacanal",
+    "closingArt": "journeys/landmarks/rvacanal-finish",
+    "intro": "Follow the downtown riverfront paths toward the Haxall Canal mural district. Use posted pedestrian crossings and follow local signs around construction.",
+    "points": [
+      [
+        "Eastern Canal Walk approach",
+        0
+      ],
+      [
+        "Haxall Canal walkway",
+        0.16
+      ],
+      [
+        "Canal Walk near the power plant murals",
+        0.24
+      ]
+    ],
+    "location": [
+      -77.43619,
+      37.533735
+    ],
+    "guide": [
+      [
+        "A canal downtown",
+        "Richmond’s canals carried boats past a difficult stretch of the James River. From the walkway, look at how narrow the sheltered water is compared with the river just beyond the buildings. Along the canal, the water surface gives you a second view of bridges and buildings. Look for the point where a reflection breaks against the old stone edge of the channel."
+      ],
+      [
+        "Water for industry",
+        "The Haxall Canal began as a millrace. Its controlled flow made the water useful for industry. The canal walls and changes of level still make that purpose visible along a short walk."
+      ],
+      [
+        "Walls for painters",
+        "The former power plant district became a canvas for Richmond muralists. Large wall panels let artists work on a scale that is hard to take in from close up. View them from the public canal path."
+      ]
+    ]
+  },
+  {
+    "id": "selmabridge",
+    "name": "Brown Chapel to the Edmund Pettus Bridge",
+    "region": "Selma, Alabama",
+    "mode": "foot",
+    "miles": 0.96,
+    "interests": [
+      "Civil Rights Landmarks"
+    ],
+    "art": "journeys/landmarks/selmabridge",
+    "closingArt": "journeys/landmarks/selmabridge-finish",
+    "intro": "Follow a present-day pedestrian connection from the church across the bridge. Use the bridge sidewalk. Check museum and church access before planning indoor visits.",
+    "points": [
+      [
+        "Brown Chapel street frontage",
+        0
+      ],
+      [
+        "Water Avenue at the bridge",
+        0.6
+      ],
+      [
+        "National Voting Rights Museum approach",
+        0.96
+      ]
+    ],
+    "location": [
+      -87.017317,
+      32.402287
+    ],
+    "guide": [
+      [
+        "Brown Chapel",
+        "Civil rights organizers gathered at Brown Chapel before marching for voting rights in 1965. Begin at the street frontage and respect the church as an active place of worship. The church and the bridge are close enough to connect on foot, a scale that can be easy to miss in photographs. This itinerary links the landmarks on present-day public streets."
+      ],
+      [
+        "Water Avenue",
+        "The city streets meet the bridge at the Alabama River. On March 7, 1965, roughly 600 marchers set out from Selma. The rise of the bridge limited what those in front could see on the far side."
+      ],
+      [
+        "Across the river",
+        "Troopers and local lawmen attacked the marchers on Bloody Sunday. The route finishes on the far side near the National Voting Rights Museum, where visitors can learn about the people who organized the campaign."
+      ]
+    ]
+  },
+  {
+    "id": "blackwatermd",
+    "name": "Blackwater Wildlife Drive to the Visitor Center",
+    "region": "Eastern Shore, Maryland",
+    "mode": "road",
+    "miles": 3.12,
+    "interests": [
+      "Wildlife & Refuges"
+    ],
+    "art": "journeys/landmarks/blackwatermd",
+    "closingArt": "journeys/landmarks/blackwatermd-finish",
+    "intro": "Drive the eastern portion of Wildlife Drive and take the Key Wallace Road exit to the visitor center. A pass is required. Check refuge closures before departure, especially on hunt days.",
+    "points": [
+      [
+        "Wildlife Drive entrance",
+        0
+      ],
+      [
+        "Marsh pools on Wildlife Drive",
+        1.26
+      ],
+      [
+        "Refuge visitor center parking",
+        3.12
+      ]
+    ],
+    "location": [
+      -76.119444,
+      38.444982
+    ],
+    "guide": [
+      [
+        "Into the refuge",
+        "Enter from Key Wallace Drive. Shallow pools, tidal marsh and woodland support different kinds of wildlife within a short distance. Watch for birds from designated pullouts. From the road, notice how little elevation separates trees from open marsh. A small change in water level can make a large difference to the patches of dry ground you can see."
+      ],
+      [
+        "Along the pools",
+        "Scan the open water first, then the edges where reeds break the surface. The same pool can look very different as water levels and migrating flocks change through the seasons."
+      ],
+      [
+        "Visitor center",
+        "Leave Wildlife Drive at the signed exit and finish at the visitor area. The visitor center and the drive have separate hours. Stop here to compare the habitats you passed with the refuge map."
+      ]
+    ]
+  },
+  {
+    "id": "minuteman",
+    "name": "Minuteman Bikeway",
+    "region": "Cambridge to Bedford, Massachusetts",
+    "mode": "foot",
+    "miles": 10.1,
+    "interests": [
+      "Railroads & Old Depots"
+    ],
+    "art": "journeys/landmarks/minuteman",
+    "closingArt": "journeys/landmarks/minuteman-finish",
+    "checkpointArt": [
+      "journeys/landmarks/minuteman-pond",
+      "journeys/landmarks/minuteman-lexington",
+      "journeys/landmarks/minuteman-finish"
+    ],
+    "intro": "Start at Alewife Station and follow the former railroad past Spy Pond and Lexington Depot to Bedford Depot Park.",
+    "points": [
+      [
+        "Alewife Station",
+        0
+      ],
+      [
+        "Spy Pond",
+        1.2
+      ],
+      [
+        "Lexington Depot",
+        6.3
+      ],
+      [
+        "Bedford Depot Park",
+        10.1
+      ]
+    ],
+    "location": [
+      -71.277276,
+      42.485812
+    ],
+    "guide": [
+      [
+        "A railway out of Cambridge",
+        "Start at Alewife, where the Red Line ends and the old railroad right-of-way continues northwest. Near Spy Pond the water opens up beside the trail. The gentle grade that made sense for trains also makes this a natural place to settle into a walking rhythm."
+      ],
+      [
+        "Lexington Depot",
+        "The trail leads straight into Lexington Center beside the depot. The Battle Green is a short detour from here. The fighting of April 1775 and the railroad belong to different chapters of the town’s history, close enough together to explore on foot."
+      ],
+      [
+        "Bedford Depot Park",
+        "At South Road, look for the surviving freight house. Freight once finished its journey here and went the rest of the way by local roads. This is the end of the Minuteman Bikeway, even though other trails carry on beyond the depot."
+      ]
+    ]
+  },
+  {
+    "id": "sfcrosstown",
+    "name": "San Francisco Crosstown Trail",
+    "region": "Candlestick Point to Lands End, California",
+    "mode": "foot",
+    "miles": 18.7,
+    "interests": [
+      "Islands & Harbors"
+    ],
+    "art": "journeys/landmarks/sfcrosstown",
+    "closingArt": "journeys/landmarks/sfcrosstown-finish",
+    "checkpointArt": [
+      "journeys/landmarks/sfcrosstown-mclaren",
+      "journeys/landmarks/sfcrosstown-canyon",
+      "journeys/landmarks/sfcrosstown-park",
+      "journeys/landmarks/sfcrosstown-finish"
+    ],
+    "intro": "Begin at Candlestick Point on San Francisco Bay. Cross the city through McLaren Park, Glen Canyon and Golden Gate Park to reach the Pacific at Lands End.",
+    "points": [
+      [
+        "Candlestick Point",
+        0
+      ],
+      [
+        "McLaren Park",
+        4.3
+      ],
+      [
+        "Glen Canyon",
+        7.5
+      ],
+      [
+        "Golden Gate Park",
+        13
+      ],
+      [
+        "Lands End Lookout",
+        18.7
+      ]
+    ],
+    "location": [
+      -122.511637,
+      37.779454
+    ],
+    "guide": [
+      [
+        "The bay shore and McLaren Park",
+        "At Candlestick Point the water is San Francisco Bay. The route turns inland, and by McLaren Park you can look back from the hills toward the shore where you started. Between the two, ordinary neighborhood streets link paths that are easy to miss on a conventional city tour."
+      ],
+      [
+        "Glen Canyon",
+        "Past the Glen Park neighborhood, the route slips into a canyon surrounded by city blocks. Rock and scrub rise on either side. The stairways on the next stretches make the shape of San Francisco’s hills especially clear underfoot."
+      ],
+      [
+        "Across the city to the Pacific",
+        "Golden Gate Park provides another change of scenery before the final stretch through the northwest corner of the city. At Lands End Lookout the water ahead is the Pacific Ocean. Crossing from one shore to the other gives this diagonal journey its unmistakable finish."
+      ]
+    ]
+  },
+  {
+    "id": "coeurtrail",
+    "name": "Trail of the Coeur d’Alenes",
+    "region": "Plummer to Mullan, Idaho",
+    "mode": "foot",
+    "miles": 73,
+    "interests": [
+      "Railroads & Old Depots",
+      "Bridges & Skylines",
+      "Wildlife & Refuges"
+    ],
+    "art": "journeys/landmarks/coeurtrail",
+    "closingArt": "journeys/landmarks/coeurtrail-finish",
+    "checkpointArt": [
+      "journeys/landmarks/coeurtrail",
+      "journeys/landmarks/coeurtrail-harrison",
+      "journeys/landmarks/coeurtrail-cataldo",
+      "journeys/landmarks/coeurtrail-wallace",
+      "journeys/landmarks/coeurtrail-finish"
+    ],
+    "intro": "Leave the Plummer trailhead for Chatcolet Bridge. Follow the lake and river into the Silver Valley, then continue through Wallace to Mullan.",
+    "points": [
+      [
+        "Plummer trailhead",
+        0
+      ],
+      [
+        "Chatcolet Bridge",
+        8.6
+      ],
+      [
+        "Harrison",
+        16
+      ],
+      [
+        "Cataldo",
+        43.2
+      ],
+      [
+        "Wallace",
+        66
+      ],
+      [
+        "Mullan trailhead",
+        73
+      ]
+    ],
+    "location": [
+      -115.79979,
+      47.469776
+    ],
+    "guide": [
+      [
+        "From the reservation to the lake",
+        "The western end begins in Plummer on the Coeur d’Alene Reservation. The path descends through forest until Lake Coeur d’Alene comes into view. Chatcolet Bridge carries the old railway out across the water, with open views that feel very different from the shaded approach."
+      ],
+      [
+        "Harrison and the river country",
+        "At Harrison, the lakeshore gives way to the long river portion of the journey. Wetlands, quiet backwaters and wooded banks mark the approach to Cataldo. The shallow railroad grades make the change from lake basin to mountain valley surprisingly gradual."
+      ],
+      [
+        "Wallace to Mullan",
+        "Wallace and Mullan belonged to a mining economy that depended on trains to move ore and supplies. The Coeur d’Alene Tribe, Idaho and their partners helped turn that rail bed into today’s paved trail. Walkers are asked to stay on the paved surface and use designated stops because the trail also forms part of an environmental cleanup."
+      ]
+    ]
+  },
+  {
+    "id": "timberlinehotel",
+    "name": "The Shining Road to Timberline Lodge",
+    "region": "Government Camp to Mount Hood, Oregon",
+    "mode": "road",
+    "miles": 6,
+    "interests": [
+      "Movie Locations"
+    ],
+    "art": "journeys/landmarks/timberlinehotel",
+    "closingArt": "journeys/landmarks/timberlinehotel-finish",
+    "intro": "Drive the six-mile public mountain road from Government Camp to Timberline Lodge, the exterior used for the Overlook Hotel in The Shining. Check weather, traction requirements and lodge access before leaving.",
+    "points": [
+      [
+        "Government Camp",
+        0
+      ],
+      [
+        "Timberline Road forest climb",
+        3.2
+      ],
+      [
+        "Timberline Lodge public arrival",
+        6
+      ]
+    ],
+    "location": [
+      -121.711,
+      45.3311
+    ],
+    "guide": [
+      [
+        "Government Camp and the mountain road",
+        "Begin in Government Camp below Mount Hood. The road climbs from the village through dense conifer forest, gaining enough elevation that the season can change during a six-mile drive. Check Oregon road conditions before starting; snow, ice, chain requirements or temporary closures can affect access even when the highway below is clear."
+      ],
+      [
+        "A hotel that became a movie landmark",
+        "Timberline Lodge supplied the exterior image of the Overlook Hotel in Stanley Kubrick’s The Shining. The movie’s interiors were sets, so the real lodge will not match every hallway viewers remember. Its broad stone base and steep roof still make the public approach one of America’s most recognizable film-location arrivals."
+      ],
+      [
+        "Timberline Lodge",
+        "Finish in the signed public arrival area and follow current parking rules. The Works Progress Administration built the lodge in the 1930s using regional stone, timber and hand-crafted furnishings. It remains an operating hotel and ski destination, so interior access, parking and visitor services can vary with events, weather and the season."
+      ]
+    ]
+  },
+  {
+    "id": "nashvillemusic",
+    "name": "Music Row to the Ryman",
+    "region": "Nashville, Tennessee",
+    "mode": "foot",
+    "miles": 1.7,
+    "interests": [
+      "Music Landmarks"
+    ],
+    "art": "journeys/landmarks/nashvillemusic",
+    "closingArt": "journeys/landmarks/nashvillemusic-finish",
+    "intro": "Walk public sidewalks from Historic RCA Studio B through Music Row and downtown to the Ryman Auditorium. Indoor tours require separate tickets and hours.",
+    "points": [
+      [
+        "Historic RCA Studio B",
+        0
+      ],
+      [
+        "Music Square",
+        0.35
+      ],
+      [
+        "Broadway at Fifth Avenue",
+        1.45
+      ],
+      [
+        "Ryman Auditorium",
+        1.7
+      ]
+    ],
+    "location": [
+      -86.7785,
+      36.1612
+    ],
+    "guide": [
+      [
+        "Historic RCA Studio B",
+        "Begin outside the studio where recordings by Elvis Presley, Dolly Parton, the Everly Brothers and many others helped define the Nashville Sound. The building is an active museum site, and admission is separate from this walk. From the sidewalk, the modest scale is a reminder that influential recordings often came from surprisingly compact rooms."
+      ],
+      [
+        "Through Music Row",
+        "Follow public sidewalks past studios, publishers and industry offices clustered around Music Square. This neighborhood linked songwriters, session musicians, producers and labels within a few blocks. Watch crossings carefully as the route heads toward downtown; the walk is about musical geography, not a closed pedestrian district, and normal city traffic continues throughout the route."
+      ],
+      [
+        "The Ryman finish",
+        "The route ends at the Ryman Auditorium, a former tabernacle that became one of country music’s defining stages. Its brick exterior differs sharply from Music Row’s converted houses and offices. Public tours and performances use scheduled admission, but the outdoor finish can be reached from the surrounding downtown sidewalks without entering the building."
+      ]
+    ]
+  },
+  {
+    "id": "indysports",
+    "name": "Indianapolis Sports Landmark Circuit",
+    "region": "Indianapolis, Indiana",
+    "mode": "road",
+    "miles": 14.6,
+    "interests": [
+      "Sports Landmarks"
+    ],
+    "art": "journeys/landmarks/indysports",
+    "closingArt": "journeys/landmarks/indysports-finish",
+    "intro": "Drive public city streets from Lucas Oil Stadium past Victory Field, the NCAA Hall of Champions, Gainbridge Fieldhouse and Hinkle Fieldhouse to Indianapolis Motor Speedway.",
+    "points": [
+      [
+        "Lucas Oil Stadium",
+        0
+      ],
+      [
+        "Victory Field",
+        1.1
+      ],
+      [
+        "NCAA Hall of Champions",
+        1.8
+      ],
+      [
+        "Gainbridge Fieldhouse",
+        3.2
+      ],
+      [
+        "Hinkle Fieldhouse",
+        8.4
+      ],
+      [
+        "Indianapolis Motor Speedway Museum",
+        14.6
+      ]
+    ],
+    "location": [
+      -86.2349,
+      39.7954
+    ],
+    "guide": [
+      [
+        "Downtown stadium district",
+        "Start near Lucas Oil Stadium and continue past Victory Field. Football and baseball venues sit close enough to share the downtown skyline, while event-day closures can change the normal street pattern. Use designated public parking if you stop, and never treat a stadium loading zone or event lane as an ordinary pullout."
+      ],
+      [
+        "College and basketball landmarks",
+        "The NCAA Hall of Champions interprets college sports near White River State Park. Gainbridge Fieldhouse and Hinkle Fieldhouse add professional and collegiate basketball history. Hinkle also served as the championship setting in Hoosiers. Each venue has its own admission and event calendar; the virtual route does not imply interior access."
+      ],
+      [
+        "The Brickyard",
+        "Finish at the public museum entrance for Indianapolis Motor Speedway. The 2.5-mile oval opened in 1909 and became home of the Indianapolis 500. Track tours, museum admission and access to the Yard of Bricks depend on operating schedules. The public-road journey ends outside the controlled track environment rather than directing drivers onto the racing surface."
+      ]
+    ]
+  },
+  {
+    "id": "gettysburgtour",
+    "name": "Gettysburg Battlefield Auto Tour",
+    "region": "Gettysburg, Pennsylvania",
+    "mode": "road",
+    "miles": 24,
+    "interests": [
+      "Haunted Places & Local Legends"
+    ],
+    "art": "journeys/landmarks/gettysburgtour",
+    "closingArt": "journeys/landmarks/gettysburgtour-finish",
+    "intro": "Follow the National Park Service’s signed 24-mile, 16-stop auto tour from the museum and visitor center through the battlefield to the National Cemetery. Park roads are generally open sunrise to sunset.",
+    "points": [
+      [
+        "Museum and Visitor Center",
+        0
+      ],
+      [
+        "McPherson Ridge",
+        2.2
+      ],
+      [
+        "Oak Ridge",
+        5.1
+      ],
+      [
+        "Culp’s Hill",
+        10.6
+      ],
+      [
+        "Little Round Top",
+        16.8
+      ],
+      [
+        "High Water Mark",
+        21.3
+      ],
+      [
+        "National Cemetery",
+        24
+      ]
+    ],
+    "location": [
+      -77.2314,
+      39.8193
+    ],
+    "guide": [
+      [
+        "A signed national park route",
+        "Begin at the Gettysburg National Military Park Museum and Visitor Center, where the National Park Service’s signed auto tour starts. The full loop has sixteen official stops and generally takes two to three hours without long walks. Park roads and battlefield grounds normally follow sunrise-to-sunset access, while buildings and services keep separate hours."
+      ],
+      [
+        "Three days across one landscape",
+        "The route moves through positions associated with the battle’s three days, including McPherson Ridge, Oak Ridge, Culp’s Hill and Little Round Top. Monuments, fences and surviving terrain make troop movements easier to understand than a map alone. Use designated pullouts, obey one-way segments and treat cyclists, walkers and tour vehicles with care."
+      ],
+      [
+        "Memory, stories and the cemetery",
+        "Gettysburg has accumulated ghost stories and local legends, but this route centers the documented battlefield and the people who experienced it. Finish at the National Cemetery, where Abraham Lincoln delivered the Gettysburg Address. Keep voices and behavior respectful, remain on public paths and observe all posted rules around monuments, graves and protected historic ground."
+      ]
+    ]
+  },
+  {
+    "id": "frenchquarterfood",
+    "name": "French Quarter Food Walk",
+    "region": "New Orleans, Louisiana",
+    "mode": "foot",
+    "miles": 1.5,
+    "interests": [
+      "Food Trails"
+    ],
+    "art": "journeys/landmarks/frenchquarterfood",
+    "closingArt": "journeys/landmarks/frenchquarterfood-finish",
+    "intro": "Walk public French Quarter sidewalks from Café du Monde through the French Market and Decatur Street food landmarks to a Royal Street finish. Restaurant purchases and hours are optional and separate.",
+    "points": [
+      [
+        "Café du Monde riverside entrance",
+        0
+      ],
+      [
+        "French Market",
+        0.35
+      ],
+      [
+        "Central Grocery block",
+        0.62
+      ],
+      [
+        "Jackson Square",
+        0.9
+      ],
+      [
+        "Royal Street finish",
+        1.5
+      ]
+    ],
+    "location": [
+      -90.0687,
+      29.9561
+    ],
+    "guide": [
+      [
+        "Coffee, chicory and beignets",
+        "Begin near Café du Monde beside the Mississippi River. Coffee blended with chicory and powdered-sugar beignets became enduring New Orleans flavors through a mix of trade, scarcity, adaptation and tourism. The route does not require a purchase, and queues can be long. Keep the busy riverside sidewalk clear while checking your start position."
+      ],
+      [
+        "The French Market and the muffuletta",
+        "Continue through the public market district and along Decatur Street. The neighborhood’s food traditions reflect Indigenous, African, Caribbean, European and immigrant influences rather than one single cuisine. Near the Central Grocery block, the muffuletta recalls Sicilian migration through its round loaf, cured meats, cheese and olive salad. Check current business hours independently."
+      ],
+      [
+        "Creole sweets and shared streets",
+        "Finish on Royal Street after passing blocks associated with pralines, Creole restaurants and corner groceries. These are working streets with residences, deliveries and heavy pedestrian traffic. Sample only where you choose, dispose of trash responsibly and remember that an app checkpoint is not permission to enter a private courtyard, dining room or closed business."
+      ]
+    ]
+  },
+  {
+    "id": "niagaragorge",
+    "name": "Niagara Gorge Rim Trail",
+    "region": "Lewiston to Niagara Falls, New York",
+    "mode": "foot",
+    "miles": 5.4,
+    "interests": [
+      "Caves & Waterfalls"
+    ],
+    "art": "journeys/landmarks/niagaragorge",
+    "closingArt": "journeys/landmarks/niagaragorge-finish",
+    "intro": "Follow the marked public rim route from Devil’s Hole State Park toward Niagara Falls State Park and Prospect Point. Stay on designated trails and check gorge alerts, weather and seasonal conditions.",
+    "points": [
+      [
+        "Devil’s Hole State Park trailhead",
+        0
+      ],
+      [
+        "Whirlpool State Park overlook",
+        1.7
+      ],
+      [
+        "Niagara Gorge Discovery area",
+        3.8
+      ],
+      [
+        "Prospect Point",
+        5.4
+      ]
+    ],
+    "location": [
+      -79.0749,
+      43.086
+    ],
+    "guide": [
+      [
+        "Above the Niagara River",
+        "Start at Devil’s Hole State Park on the gorge rim. The river below has already passed over Niagara Falls and is forced through a narrow channel, producing powerful currents and whirlpools. This itinerary stays on the rim corridor; steep stone stairs and lower gorge trails are separate, more strenuous options with their own conditions."
+      ],
+      [
+        "Whirlpool and layered rock",
+        "At Whirlpool State Park, look across the bend where the river changes direction. The gorge exposes rock layers cut by water retreating upstream from the escarpment over thousands of years. Remain behind barriers and on marked paths. Wet leaves, winter ice and spray can make even the upper route slippery, and closures should always override the app map."
+      ],
+      [
+        "Prospect Point and the falls",
+        "The finish overlooks the American Falls at Prospect Point in Niagara Falls State Park. Mist, wind and crowd levels change quickly near the brink. Use official crossings and observation areas, never climb railings and expect some seasonal facilities to close. The 5.4-mile goal follows the published rim-trail scale rather than lower gorge stair mileage."
+      ]
+    ]
+  },
+  {
+    "id": "daytonaviation",
+    "name": "Dayton Aviation Heritage Drive",
+    "region": "Dayton, Ohio",
+    "mode": "road",
+    "miles": 10.6,
+    "interests": [
+      "Space & Aviation"
+    ],
+    "art": "journeys/landmarks/daytonaviation",
+    "closingArt": "journeys/landmarks/daytonaviation-finish",
+    "intro": "Drive public streets from the Wright Cycle Company and Paul Laurence Dunbar neighborhood to Huffman Prairie’s visitor area and the National Museum of the United States Air Force. Check site hours and base-access directions.",
+    "points": [
+      [
+        "Wright Cycle Company",
+        0
+      ],
+      [
+        "Paul Laurence Dunbar House",
+        0.5
+      ],
+      [
+        "Huffman Prairie visitor area",
+        8.1
+      ],
+      [
+        "National Museum of the U.S. Air Force",
+        10.6
+      ]
+    ],
+    "location": [
+      -84.1109,
+      39.7821
+    ],
+    "guide": [
+      [
+        "West Dayton innovators",
+        "Begin in the Wright-Dunbar neighborhood at the Wright Cycle Company building, then pass the Paul Laurence Dunbar House. Orville and Wilbur Wright developed aviation ideas while operating their bicycle business, and Dunbar built a nationally important literary career. These neighboring stories make invention, publishing and Black history part of the same landscape."
+      ],
+      [
+        "Huffman Prairie",
+        "Continue by public roads to the visitor area associated with Huffman Prairie Flying Field, where the Wright brothers learned to control practical aircraft after their first flights in North Carolina. Some nearby roads and gates serve Wright-Patterson Air Force Base. Follow official National Park Service directions because ordinary navigation apps can suggest restricted or incorrect access points."
+      ],
+      [
+        "The Air Force museum finish",
+        "Finish at the public visitor entrance for the National Museum of the United States Air Force. Its collections extend the story from early flight through military aviation and space exploration. Museum hours, security screening and parking rules apply independently. The in-person route ends in the visitor area and never directs users through a controlled base gate."
+      ]
+    ]
+  },
+  {
+    "id": "tombstonebisbee",
+    "name": "Tombstone to Bisbee on Historic Highway 80",
+    "region": "Cochise County, Arizona",
+    "mode": "road",
+    "miles": 24,
+    "interests": [
+      "Wild West & Gold Rush"
+    ],
+    "art": "journeys/landmarks/tombstonebisbee",
+    "closingArt": "journeys/landmarks/tombstonebisbee-finish",
+    "intro": "Drive public Highway 80 from Tombstone’s historic district through the high desert to Bisbee and the Mule Pass approach. Check Arizona road conditions and use legal overlooks only.",
+    "points": [
+      [
+        "Tombstone Courthouse district",
+        0
+      ],
+      [
+        "Highway 80 high desert",
+        8.2
+      ],
+      [
+        "Mule Pass approach",
+        20.7
+      ],
+      [
+        "Historic Bisbee",
+        24
+      ]
+    ],
+    "location": [
+      -109.9284,
+      31.4482
+    ],
+    "guide": [
+      [
+        "Tombstone beyond the legend",
+        "Begin near Tombstone’s historic courthouse district. The town grew rapidly after silver discoveries in the late 1870s, and stories of lawmen, outlaws and the O.K. Corral later became part of the national image of the Wild West. Public streets remain active, so use designated parking before exploring buildings or boardwalks on foot."
+      ],
+      [
+        "Across Cochise County",
+        "Highway 80 crosses open grassland and basin-and-range country toward the Mule Mountains. Long views make distance easy to underestimate, while wind, summer heat and monsoon storms can change driving conditions quickly. Carry water, watch the speed limit and stop only at legal pullouts. The route is a public highway, not a staged western attraction."
+      ],
+      [
+        "A mining town in a canyon",
+        "Bisbee developed around copper mining and climbs steeply into Tombstone Canyon. The town’s narrow streets, stairs and hillside buildings contrast with Tombstone’s broad desert setting. Finish at a legal public arrival point near the historic district. Mine tours, museums and private properties require their own admission or permission and are not included automatically."
+      ]
+    ]
+  },
+  {
+    "id": "dinosaurdiamond",
+    "name": "Dinosaur Diamond Scenic Byway",
+    "region": "Colorado and Utah",
+    "mode": "road",
+    "miles": 512,
+    "interests": [
+      "Dinosaurs & Fossils"
+    ],
+    "art": "journeys/landmarks/dinosaurdiamond",
+    "closingArt": "journeys/landmarks/dinosaurdiamond-finish",
+    "intro": "Complete the official two-state Dinosaur Diamond loop linking Grand Junction, Dinosaur, Vernal, Price and Moab. Plan multiple days, verify seasonal conditions and never enter fossil sites or parks outside posted hours.",
+    "points": [
+      [
+        "Grand Junction",
+        0
+      ],
+      [
+        "Dinosaur, Colorado",
+        103
+      ],
+      [
+        "Vernal and Dinosaur National Monument",
+        182
+      ],
+      [
+        "Price and Jurassic National Monument region",
+        296
+      ],
+      [
+        "Moab",
+        405
+      ],
+      [
+        "Grand Junction loop finish",
+        512
+      ]
+    ],
+    "location": [
+      -108.5506,
+      39.0639
+    ],
+    "guide": [
+      [
+        "A 512-mile fossil loop",
+        "The Dinosaur Diamond is a National Scenic Byway spanning western Colorado and eastern Utah. Its loop connects communities, museums, fossil quarries, rock art and red-rock landscapes over 512 miles. Treat it as a multi-day drive: fuel gaps, heat, winter storms and remote stretches require more planning than an urban sightseeing route."
+      ],
+      [
+        "Dinosaur country",
+        "Near Dinosaur and Vernal, the byway reaches the region of Dinosaur National Monument, where exposed bones and folded canyon country reveal very different chapters of geologic time. Farther south, Price and the Jurassic National Monument area connect visitors with major fossil collections and quarry landscapes. Park entrances, quarry access and tours follow separate schedules and fees."
+      ],
+      [
+        "Moab and the return to Grand Junction",
+        "The southern part of the diamond passes the canyon-and-arch country around Moab before returning toward Grand Junction and Colorado National Monument. Do not collect fossils, disturb rock art or leave established roads and trails. The app tracks the byway mileage, but each public land agency’s closures, permits and safety instructions control what is accessible in person."
+      ]
+    ]
+  },
+  {
+    "id": "selmamontgomery",
+    "name": "Selma to Montgomery Historic Trail",
+    "region": "Selma to Montgomery, Alabama",
+    "mode": "road",
+    "miles": 54,
+    "interests": [
+      "Civil Rights Landmarks"
+    ],
+    "art": "journeys/landmarks/selmamontgomery",
+    "closingArt": "journeys/landmarks/selmamontgomery-finish",
+    "intro": "Follow the National Park Service historic trail from Brown Chapel across the Edmund Pettus Bridge and along U.S. 80 to the Alabama State Capitol. Use official interpretive stops and respect active churches and communities.",
+    "points": [
+      [
+        "Brown Chapel AME Church",
+        0
+      ],
+      [
+        "Edmund Pettus Bridge",
+        1.2
+      ],
+      [
+        "Lowndes Interpretive Center",
+        25.6
+      ],
+      [
+        "City of St. Jude",
+        52.1
+      ],
+      [
+        "Alabama State Capitol",
+        54
+      ]
+    ],
+    "location": [
+      -86.3006,
+      32.3777
+    ],
+    "guide": [
+      [
+        "From Brown Chapel across the bridge",
+        "Begin near Brown Chapel AME Church, where voting-rights marchers gathered in 1965. The signed historic trail crosses the Edmund Pettus Bridge and follows the corridor of the Selma-to-Montgomery marches. Brown Chapel remains an active church, so exterior access, worship services and preservation work must be respected independently of the route."
+      ],
+      [
+        "U.S. 80 and Lowndes County",
+        "The drive continues along U.S. 80 through Lowndes County. The National Park Service interpretive center near the midpoint explains the march, the tent city movement and the local people who sustained the campaign. Use official entrances and parking. The highway carries normal traffic; stopping on shoulders or attempting to walk unsafe segments is not part of this driving journey."
+      ],
+      [
+        "The final approach to the Capitol",
+        "Near Montgomery, the route passes the City of St. Jude area and follows the march’s final approach toward Dexter Avenue. Finish at the Alabama State Capitol, destination of the five-day march on March 25, 1965. Nearby museums, churches and memorials have separate hours and admissions. The route should be approached as living civil-rights history, not merely scenic mileage."
+      ]
+    ]
+  },
+  {
+    "id": "sharkvalley",
+    "name": "Shark Valley Tram Road Loop",
+    "region": "Everglades National Park, Florida",
+    "mode": "foot",
+    "miles": 15,
+    "interests": [
+      "Wildlife & Refuges"
+    ],
+    "art": "journeys/landmarks/sharkvalley",
+    "closingArt": "journeys/landmarks/sharkvalley-finish",
+    "intro": "Walk the National Park Service’s flat, paved 15-mile Shark Valley loop from the visitor center to the observation tower and back. Private vehicles and pets are prohibited beyond the parking area.",
+    "points": [
+      [
+        "Shark Valley Visitor Center",
+        0
+      ],
+      [
+        "West Road wildlife corridor",
+        3.8
+      ],
+      [
+        "Observation Tower",
+        7.5
+      ],
+      [
+        "East Road slough",
+        11.2
+      ],
+      [
+        "Visitor Center return",
+        15
+      ]
+    ],
+    "location": [
+      -80.9235,
+      25.7565
+    ],
+    "guide": [
+      [
+        "Into the River of Grass",
+        "Begin directly behind the Shark Valley Visitor Center on the paved tram road. The National Park Service allows walking, bicycling and authorized trams, but not private vehicles. Sawgrass marsh stretches far beyond the road, while slightly higher tree islands provide habitat that looks small from a distance but becomes clearer as the route advances."
+      ],
+      [
+        "Wildlife and the observation tower",
+        "Alligators, turtles, deer, herons, egrets and snail kites may appear beside the road. Keep at least the park’s required distance from wildlife, never feed or touch an animal and do not step off the route for a photograph. The observation tower near the halfway point provides a broad view across the slough and hardwood hammock."
+      ],
+      [
+        "A long, exposed return",
+        "The eastern side completes the fifteen-mile loop through open wetland. Shade is very limited, summer heat can be severe and seasonal water levels change where animals gather. Bring water, sun protection and food, check visitor-center and parking hours, and yield to trams and bicycles. The trail may be open when some services are not."
+      ]
+    ]
+  },
+  {
+    "id": "mackinacloop",
+    "name": "Mackinac Island M-185 Perimeter",
+    "region": "Mackinac Island, Michigan",
+    "mode": "foot",
+    "miles": 8.2,
+    "interests": [
+      "Islands & Harbors"
+    ],
+    "art": "journeys/landmarks/mackinacloop",
+    "closingArt": "journeys/landmarks/mackinacloop-finish",
+    "intro": "Walk the flat, paved 8.2-mile M-185 shoreline loop around car-free Mackinac Island. Share the road with bicycles and horse-drawn vehicles and check seasonal services before starting.",
+    "points": [
+      [
+        "Downtown harbor",
+        0
+      ],
+      [
+        "Mission Point shoreline",
+        1.4
+      ],
+      [
+        "Arch Rock approach",
+        2.3
+      ],
+      [
+        "British Landing",
+        5.1
+      ],
+      [
+        "Downtown harbor return",
+        8.2
+      ]
+    ],
+    "location": [
+      -84.617,
+      45.849
+    ],
+    "guide": [
+      [
+        "A state highway without ordinary cars",
+        "Leave the downtown harbor on M-185, the shoreline highway where normal motor vehicles are prohibited. Pedestrians share the pavement with bicycles and horse-drawn traffic, so keep right and stay predictable. Lake Huron remains close to the road while ferry docks, Victorian buildings and the busy village gradually give way to a quieter coast."
+      ],
+      [
+        "Limestone cliffs and British Landing",
+        "The eastern shore passes below the limestone formations near Arch Rock before the road rounds the island. Farther west, British Landing recalls the 1814 battle during the War of 1812. The flat pavement makes the loop approachable, but eight miles still requires water, weather awareness and enough time to share narrow sections safely with other users."
+      ],
+      [
+        "Back to the harbor",
+        "The final shoreline stretch returns toward the Grand Hotel hillside and downtown harbor. Lake weather can shift quickly, and many water fountains, restrooms and businesses operate seasonally. Finish where the island’s ferry traffic and carriage streets meet. Interior state-park trails are separate from this complete perimeter goal and can be explored another day."
+      ]
+    ]
+  },
+  {
+    "id": "palmspringsmodern",
+    "name": "Palm Springs Midcentury Architecture Drive",
+    "region": "Palm Springs, California",
+    "mode": "road",
+    "miles": 12.4,
+    "interests": [
+      "Architecture & Design"
+    ],
+    "art": "journeys/landmarks/palmspringsmodern",
+    "closingArt": "journeys/landmarks/palmspringsmodern-finish",
+    "intro": "Follow Palm Springs’ official self-guided architecture directions from the Visitor Center through Racquet Club Estates, Vista Las Palmas, Twin Palms and Deepwell. View private homes only from public streets.",
+    "points": [
+      [
+        "Palm Springs Visitor Center",
+        0
+      ],
+      [
+        "Racquet Club Estates",
+        2.4
+      ],
+      [
+        "Vista Las Palmas",
+        5.8
+      ],
+      [
+        "Twin Palms",
+        9.1
+      ],
+      [
+        "Deepwell Estates",
+        12.4
+      ]
+    ],
+    "location": [
+      -116.524,
+      33.793
+    ],
+    "guide": [
+      [
+        "The Visitor Center and Desert Modernism",
+        "Begin at the Palm Springs Visitor Center, a former tramway gas station designed by Albert Frey and Robson Chambers. Its dramatic roof introduces Desert Modernism: thin profiles, broad shade, strong geometry and an indoor-outdoor response to heat and mountain light. Check the city’s current self-guided directions before leaving the public parking area."
+      ],
+      [
+        "Neighborhoods designed for the desert",
+        "Drive public streets through Racquet Club Estates, Vista Las Palmas and Twin Palms. Steel houses, butterfly roofs, clerestory windows and deep overhangs show how architects adapted modern design to desert living. These neighborhoods are not museums. Homes remain private residences, so stay in the vehicle where stopping is unsafe and never enter a driveway, yard or gated street."
+      ],
+      [
+        "Deepwell and a respectful finish",
+        "The route finishes in Deepwell Estates, another neighborhood known for low rooflines, glass and mountain-facing courtyards. Traffic rules and resident privacy take priority over photographs. Use only legal parking, avoid blocking narrow streets and do not assume an exterior view permits interior access. Separate museums or ticketed house tours maintain their own schedules and admission requirements."
+      ]
+    ]
+  },
+  {
+    "id": "augustinelegends",
+    "name": "St. Augustine Legends Walk",
+    "region": "St. Augustine, Florida",
+    "mode": "foot",
+    "miles": 2.6,
+    "interests": [
+      "Haunted Places & Local Legends"
+    ],
+    "art": "journeys/landmarks/augustinelegends",
+    "closingArt": "journeys/landmarks/augustinelegends-finish",
+    "intro": "Follow public sidewalks from Castillo de San Marcos past the Huguenot and Tolomato cemetery exteriors, the old city and Bridge of Lions approach to the St. Augustine Lighthouse area. Cemetery and lighthouse entry is separate.",
+    "points": [
+      [
+        "Castillo de San Marcos",
+        0
+      ],
+      [
+        "Huguenot Cemetery exterior",
+        0.35
+      ],
+      [
+        "Tolomato Cemetery exterior",
+        0.7
+      ],
+      [
+        "Plaza de la Constitución",
+        1.1
+      ],
+      [
+        "St. Augustine Lighthouse approach",
+        2.6
+      ]
+    ],
+    "location": [
+      -81.2887,
+      29.8853
+    ],
+    "guide": [
+      [
+        "The fort and stories by the bay",
+        "Begin on the public grounds near Castillo de San Marcos, whose coquina walls anchor many stories about conflict, captivity and survival. Later ghost traditions often borrow real names and events, but legend should not replace documented history. Follow posted National Park Service rules and use the waterfront paths rather than approaching closed areas after hours."
+      ],
+      [
+        "Cemeteries and the old city",
+        "Pass the exteriors of Huguenot and Tolomato cemeteries. Both have limited public access, so gates and posted hours must be respected; the route never requires entry. Continue through the walkable old city toward the Plaza de la Constitución. Narrow streets remain active with residents, businesses, tours and traffic even when their architecture feels like a preserved stage."
+      ],
+      [
+        "Across toward the lighthouse",
+        "The longer final leg uses public pedestrian connections toward Anastasia Island and the St. Augustine Lighthouse area. The lighthouse grounds require their own ticket and operating hours, and the app checkpoint can be completed from the legal public approach. Return before severe weather, use marked crossings and remember that nighttime commercial ghost tours do not grant access to closed sites."
+      ]
+    ]
+  },
+  {
+    "id": "buffalowings",
+    "name": "Buffalo Wing Trail Highlights Drive",
+    "region": "Buffalo and Erie County, New York",
+    "mode": "road",
+    "miles": 82,
+    "interests": [
+      "Food Trails"
+    ],
+    "art": "journeys/landmarks/buffalowings",
+    "closingArt": "journeys/landmarks/buffalowings-finish",
+    "intro": "Drive public roads through the official Buffalo Wing Trail’s downtown, Southtowns, East Aurora, Williamsville and Amherst clusters. Dining is optional; verify each business’s hours and parking.",
+    "points": [
+      [
+        "Anchor Bar and downtown cluster",
+        0
+      ],
+      [
+        "South Buffalo tavern cluster",
+        14
+      ],
+      [
+        "Hamburg and the Southtowns",
+        33
+      ],
+      [
+        "Bar-Bill in East Aurora",
+        49
+      ],
+      [
+        "Williamsville and Amherst finish",
+        82
+      ]
+    ],
+    "location": [
+      -78.769,
+      43.03
+    ],
+    "guide": [
+      [
+        "Where the Buffalo wing began",
+        "Begin near Anchor Bar and the downtown trail cluster. Visit Buffalo Niagara traces the city’s signature wing to 1964 and organizes the official trail around longstanding neighborhood pubs and taverns. Purchases are optional for this driving goal. If you stop, use legal parking, confirm hours and never handle the app while the vehicle is moving."
+      ],
+      [
+        "Neighborhood taverns and the Southtowns",
+        "The route crosses South Buffalo and continues toward Hamburg, linking businesses whose wing styles differ in sauce, frying, grilling and neighborhood tradition. This is not a closed culinary course: ordinary city streets, school zones, weather and event traffic remain in effect. Restaurants may have age rules, waits, changed menus or private parking restrictions that the route cannot override."
+      ],
+      [
+        "East Aurora to the Northtowns",
+        "Continue through East Aurora, Williamsville and Amherst to finish near the northern trail cluster. The full official trail includes more stops than anyone should attempt to eat at in one day, so treat the 82-mile route as a multi-stop or multi-day exploration. Designate a sober driver, check winter road conditions and confirm every business independently."
+      ]
+    ]
+  },
+  {
+    "id": "hainsblossom",
+    "name": "Hains Point Cherry Blossom Loop",
+    "region": "Washington, D.C.",
+    "mode": "foot",
+    "miles": 4.1,
+    "interests": [
+      "Seasonal Journeys"
+    ],
+    "art": "journeys/landmarks/hainsblossom",
+    "closingArt": "journeys/landmarks/hainsblossom-finish",
+    "intro": "Walk the National Park Service’s 4.1-mile Hains Point loop through East Potomac Park. Peak bloom brings heavy crowds and limited parking, so use transit when possible and follow temporary festival routing.",
+    "points": [
+      [
+        "East Potomac Park north end",
+        0
+      ],
+      [
+        "Washington Channel shoreline",
+        1.2
+      ],
+      [
+        "Hains Point",
+        2.1
+      ],
+      [
+        "Potomac River shoreline",
+        3.1
+      ],
+      [
+        "North-end return",
+        4.1
+      ]
+    ],
+    "location": [
+      -77.026,
+      38.8734
+    ],
+    "guide": [
+      [
+        "A longer cherry-blossom loop",
+        "Begin at the north end of East Potomac Park. The National Park Service identifies this 4.1-mile loop as a chance to see multiple cherry-tree varieties while walking beside the Washington Channel, Potomac River and Anacostia River. Unlike a single photo stop, the full loop lets changes in bloom color and tree shape unfold over several miles."
+      ],
+      [
+        "Around Hains Point",
+        "The southern point opens broad water views before the route turns north. Pavement may be uneven, weather can shift along the exposed shoreline and event traffic can alter crossings. Cherry blossoms are seasonal and peak bloom dates vary each year. The route remains a public park walk even when blossoms are early, late or no longer present."
+      ],
+      [
+        "Festival access and the return",
+        "During peak bloom, congestion and scarce parking make public transportation the recommended approach. Follow current festival signs, temporary one-way rules and any closures. Remain on paths, protect tree roots and never climb branches for photographs. The journey finishes back near the north end, where connections toward the Tidal Basin and National Mall begin."
+      ]
+    ]
+  },
+  {
+    "id": "dodgecityhistory",
+    "name": "Historic Dodge City Walking Tour",
+    "region": "Dodge City, Kansas",
+    "mode": "foot",
+    "miles": 2.4,
+    "interests": [
+      "Wild West & Gold Rush"
+    ],
+    "art": "journeys/landmarks/dodgecityhistory",
+    "closingArt": "journeys/landmarks/dodgecityhistory-finish",
+    "intro": "Follow Dodge City’s official self-guided downtown walking tour past Front Street, Trail of Fame medallions, the Santa Fe Depot, Gospel Hill and brick streets. Construction can temporarily remove markers.",
+    "points": [
+      [
+        "Visitor Information Center",
+        0
+      ],
+      [
+        "Boot Hill and Front Street",
+        0.55
+      ],
+      [
+        "Santa Fe Depot",
+        1.05
+      ],
+      [
+        "Gospel Hill brick streets",
+        1.75
+      ],
+      [
+        "Visitor Center return",
+        2.4
+      ]
+    ],
+    "location": [
+      -100.0218,
+      37.7546
+    ],
+    "guide": [
+      [
+        "Front Street and Boot Hill",
+        "Start at the Visitor Information Center and follow the city’s published self-guided route toward Front Street and Boot Hill. Dodge City grew as a railhead and cattle-shipping center, then turned lawmen, gamblers and saloons into part of its public identity. Some attractions require admission, but the mapped walking goal stays on public downtown streets and sidewalks."
+      ],
+      [
+        "Railroad, medallions and storyboards",
+        "Trail of Fame medallions, sculptures and interpretive panels connect real people with the legends later amplified by novels, radio and television. The Santa Fe Depot shows how the railroad made the cattle town possible. Read crossings carefully near active streets and tracks, and do not assume a historic façade or private residence is open to visitors."
+      ],
+      [
+        "Gospel Hill and brick streets",
+        "The loop continues across streets where churches, homes and early civic buildings stood above the commercial district. Dodge City preserves miles of early twentieth-century brick paving, a later layer than the cattle-drive era but part of the same evolving town. Streetscape construction can temporarily remove signs or markers, so use the current city brochure and follow detours."
+      ]
+    ]
+  },
+  {
+    "id": "dinoridge",
+    "name": "Dinosaur Ridge Fossil Walk",
+    "region": "Morrison, Colorado",
+    "mode": "foot",
+    "miles": 2.2,
+    "interests": [
+      "Dinosaurs & Fossils"
+    ],
+    "art": "journeys/landmarks/dinoridge",
+    "closingArt": "journeys/landmarks/dinoridge-finish",
+    "intro": "Walk the free, paved 2.2-mile round trip across Dinosaur Ridge from the west visitor area to the east gate and back. The road is closed to ordinary public traffic and open sunrise to sunset.",
+    "points": [
+      [
+        "West visitor area",
+        0
+      ],
+      [
+        "Jurassic bone bed",
+        0.45
+      ],
+      [
+        "Main tracksite",
+        0.8
+      ],
+      [
+        "East gate",
+        1.1
+      ],
+      [
+        "West visitor area return",
+        2.2
+      ]
+    ],
+    "location": [
+      -105.193,
+      39.684
+    ],
+    "guide": [
+      [
+        "An uplifted fossil landscape",
+        "Begin at the west visitor area and follow the paved former road up the hogback. Rock layers that were once nearly horizontal now tilt steeply because the Front Range rose beside them. The climb is exposed, with roughly 300 feet of elevation change and very little shade or water, so heat and thunderstorms deserve serious planning."
+      ],
+      [
+        "Bone beds and trackways",
+        "Interpretive stops identify Jurassic bones, Cretaceous ripple marks and a major dinosaur tracksite. Fossils remain protected in the rock where their position helps explain the ancient environment. Do not touch, trace, cast or remove features. Walk in the designated pedestrian lane, watch for bicycles and authorized tour vehicles, and keep dogs leashed away from hot pavement."
+      ],
+      [
+        "East gate and return",
+        "Reach the east gate after roughly 1.1 miles, then return along the same ridge for the published 2.2-mile total. Walking and bicycling access is free from sunrise to sunset, while the visitor center and ticketed tours keep shorter hours. Carry water, use the official parking area and check closures before traveling to the trailhead."
+      ]
+    ]
+  },
+  {
+    "id": "katytrail",
+    "name": "Katy Trail State Park End to End",
+    "region": "Clinton to Machens, Missouri",
+    "mode": "foot",
+    "miles": 239.6,
+    "interests": [
+      "Railroads & Old Depots"
+    ],
+    "art": "journeys/landmarks/katytrail",
+    "closingArt": "journeys/landmarks/katytrail-finish",
+    "intro": "Complete Missouri State Parks’ 239.6-mile Katy Trail from Clinton to Machens across multiple days. The crushed-limestone rail trail is open sunrise to sunset; check advisories, water and lodging before each segment.",
+    "points": [
+      [
+        "Clinton trailhead",
+        0
+      ],
+      [
+        "Sedalia Katy Depot",
+        35.5
+      ],
+      [
+        "Boonville",
+        73.8
+      ],
+      [
+        "Rocheport",
+        86.5
+      ],
+      [
+        "North Jefferson",
+        132.4
+      ],
+      [
+        "McKittrick and Hermann area",
+        173.9
+      ],
+      [
+        "St. Charles",
+        227.2
+      ],
+      [
+        "Machens trailhead",
+        239.6
+      ]
+    ],
+    "location": [
+      -90.33138,
+      38.90344
+    ],
+    "guide": [
+      [
+        "From Clinton to the old Katy line",
+        "Start at Clinton on the former Missouri-Kansas-Texas Railroad corridor. The crushed-limestone route passes prairie, farms and towns that once depended on rail service. A 239.6-mile walking goal requires a segment plan rather than one outing. Arrange lodging, transportation, food and water before beginning, and confirm which trailheads offer current services."
+      ],
+      [
+        "Depots, river bluffs and trail towns",
+        "Sedalia’s restored depot, Boonville, Rocheport and communities along the Missouri River preserve different parts of the railway story. Much of the trail follows bluffs, wetlands and the Lewis and Clark corridor. Trailheads provide access, but water and flush restrooms may be shut off in winter. Flooding, washouts, fallen trees and maintenance can close or roughen sections."
+      ],
+      [
+        "St. Charles to Machens",
+        "The eastern miles pass St. Charles before reaching Machens. The state park is generally open sunrise to sunset for hikers and cyclists, with equestrian use limited to designated sections. Check the official advisory map before every segment, respect adjoining private land and never rely on the virtual checkpoint alone for navigation, supplies or emergency planning."
+      ]
+    ]
+  },
+  {
+    "id": "phillymurals",
+    "name": "Philadelphia Center City Mural Walk",
+    "region": "Philadelphia, Pennsylvania",
+    "mode": "foot",
+    "miles": 1.5,
+    "interests": [
+      "Street Art & Murals"
+    ],
+    "art": "journeys/landmarks/phillymurals",
+    "closingArt": "journeys/landmarks/phillymurals-finish",
+    "intro": "Follow a public-sidewalk route through Center City murals using Mural Arts Philadelphia’s self-guided guidance. Murals and construction change, so consult the current GPS tour before departure.",
+    "points": [
+      [
+        "Old City mural start",
+        0
+      ],
+      [
+        "Market Street murals",
+        0.45
+      ],
+      [
+        "Broad Street corridor",
+        0.9
+      ],
+      [
+        "South Street mural finish",
+        1.5
+      ]
+    ],
+    "location": [
+      -75.162,
+      39.9438
+    ],
+    "guide": [
+      [
+        "A city-sized public gallery",
+        "Begin in Center City using the current Mural Arts Philadelphia self-guided route. Murals transform blank walls into portraits, abstract designs, neighborhood histories and civic conversations. They are public-facing artworks, but the walls and surrounding buildings still have owners and occupants. View from public sidewalks and avoid blocking doors, driveways or business entrances."
+      ],
+      [
+        "How a mural meets the street",
+        "As the route crosses Market and Broad Street corridors, notice how artists respond to windows, brick, rooflines and the distance from which a wall is seen. A work that fills a photograph may occupy only one face of a much larger building. Traffic, scaffolding, new construction and temporary coverings can change the intended sightline."
+      ],
+      [
+        "A changing collection",
+        "Finish toward the southern Center City mural cluster after roughly 1.5 miles. Philadelphia’s mural inventory evolves as walls are restored, repainted or obscured, so use the organization’s current GPS guidance rather than treating the app image as a permanent guarantee. Cross at marked intersections, photograph respectfully and remember that paid guided tours follow separate schedules."
+      ]
+    ]
+  },
+  {
+    "id": "birminghamrights",
+    "name": "Birmingham Civil Rights Heritage Trail",
+    "region": "Birmingham, Alabama",
+    "mode": "foot",
+    "miles": 2.5,
+    "interests": [
+      "Civil Rights Landmarks"
+    ],
+    "art": "journeys/landmarks/birminghamrights",
+    "closingArt": "journeys/landmarks/birminghamrights-finish",
+    "intro": "Follow downtown Birmingham’s signed civil-rights heritage route from Kelly Ingram Park through the monument district and Fourth Avenue business district on public sidewalks.",
+    "points": [
+      [
+        "Kelly Ingram Park",
+        0
+      ],
+      [
+        "16th Street Baptist Church",
+        0.2
+      ],
+      [
+        "A.G. Gaston Motel",
+        0.9
+      ],
+      [
+        "Fourth Avenue Historic District",
+        1.7
+      ],
+      [
+        "Birmingham Civil Rights Institute",
+        2.5
+      ]
+    ],
+    "location": [
+      -86.8147,
+      33.5164
+    ],
+    "guide": [
+      [
+        "A movement mapped onto downtown",
+        "Begin at Kelly Ingram Park, where sculptures and interpretive markers recall the 1963 Birmingham Campaign and the young demonstrators who faced police dogs and fire hoses. The neighboring 16th Street Baptist Church remains an active congregation and memorial. View exterior checkpoints quietly, follow current visitor rules and remember that worship services, school groups or commemorations may change normal access."
+      ],
+      [
+        "Project C and the business district",
+        "Continue along public sidewalks toward the A.G. Gaston Motel and Fourth Avenue Historic District. Leaders used the motel as a headquarters during Project C, while Black-owned businesses along Fourth Avenue sustained community life under segregation. The route is short in mileage but dense in history; pause at the signed markers instead of treating the journey as a race."
+      ],
+      [
+        "Finish with context, not mythology",
+        "Return toward the Birmingham Civil Rights Institute and Kelly Ingram Park to complete roughly 2.5 miles. The national monument covers only several downtown blocks, and building interiors keep separate hours or admission. Use marked crossings, allow space at memorials and consult the National Park Service or Alabama tourism trail before departure for closures and programs."
+      ]
+    ]
+  },
+  {
+    "id": "bosqueauto",
+    "name": "Bosque del Apache Auto Tour Loop",
+    "region": "San Antonio, New Mexico",
+    "mode": "road",
+    "miles": 12,
+    "interests": [
+      "Wildlife & Refuges"
+    ],
+    "art": "journeys/landmarks/bosqueauto",
+    "closingArt": "journeys/landmarks/bosqueauto-finish",
+    "intro": "Drive the approximately 12-mile signed auto-tour loop through Bosque del Apache National Wildlife Refuge, observing one-way signs, turnouts and low speed limits.",
+    "points": [
+      [
+        "Visitor Center entrance",
+        0
+      ],
+      [
+        "North Loop wetlands",
+        3.1
+      ],
+      [
+        "Flight Deck observation area",
+        5.8
+      ],
+      [
+        "South Loop marshes",
+        9.1
+      ],
+      [
+        "Visitor Center return",
+        12
+      ]
+    ],
+    "location": [
+      -106.8909,
+      33.8048
+    ],
+    "guide": [
+      [
+        "Enter a managed floodplain",
+        "Start near the visitor center and enter the refuge’s approximately 12-mile gravel auto-tour loop. Managers use gates, ditches and seasonal water levels to recreate Rio Grande floodplain habitat for cranes, geese and other wildlife. Drive slowly, obey one-way sections and use designated pullouts when stopping. The refuge normally opens one hour before sunrise and closes one hour after sunset."
+      ],
+      [
+        "Watching without crowding",
+        "North and south loop wetlands change with season, weather and water management. A quiet pond in summer may hold thousands of birds in winter. Keep wildlife wild: remain in the vehicle where directed, never feed animals and leave enough road space for other visitors. Vehicles ahead may stop suddenly, so stay well below the posted maximum and anticipate photographers at every turnout."
+      ],
+      [
+        "Desert conditions still matter",
+        "Complete the loop back toward the visitor center after about 12 miles. Potable water is not available on the auto-tour road, and shade is limited. Bring water, sun protection and layers for large temperature swings. Fees may apply, camping and overnight parking are prohibited, and closures or maintenance can alter access; check the U.S. Fish and Wildlife Service page that day."
+      ]
+    ]
+  },
+  {
+    "id": "angelisland",
+    "name": "Angel Island Perimeter Road",
+    "region": "Angel Island State Park, California",
+    "mode": "foot",
+    "miles": 5,
+    "interests": [
+      "Islands & Harbors"
+    ],
+    "art": "journeys/landmarks/angelisland",
+    "closingArt": "journeys/landmarks/angelisland-finish",
+    "intro": "Hike the five-mile mostly paved perimeter road around Angel Island from Ayala Cove, planning the route around current ferry times and island advisories.",
+    "points": [
+      [
+        "Ayala Cove ferry landing",
+        0
+      ],
+      [
+        "U.S. Immigration Station turnoff",
+        1.2
+      ],
+      [
+        "Fort McDowell area",
+        2.3
+      ],
+      [
+        "Point Blunt overlook",
+        3.4
+      ],
+      [
+        "Camp Reynolds",
+        4.2
+      ],
+      [
+        "Ayala Cove return",
+        5
+      ]
+    ],
+    "location": [
+      -122.433,
+      37.864
+    ],
+    "guide": [
+      [
+        "The ferry is part of the plan",
+        "Angel Island has no bridge or mainland road, so begin only after confirming the day’s public-ferry schedule from San Francisco or Tiburon. From Ayala Cove, climb past the visitor center to the perimeter road. California State Parks describes the loop as five miles, mostly paved and generally moderate, but ferry deadlines make pacing and turnaround decisions more important than the mileage alone."
+      ],
+      [
+        "A bay island with layered history",
+        "The perimeter road connects views and historic areas associated with military posts, immigration detention and the working bay. The U.S. Immigration Station requires a side trip and may keep separate hours. Share the road with bicycles, trams, shuttles and park vehicles, keep right, and avoid entering closed buildings or service areas even when a virtual checkpoint appears nearby."
+      ],
+      [
+        "Return with time to spare",
+        "Continue past bay overlooks and the Camp Reynolds area before descending toward Ayala Cove. Water availability can change during repairs, trails may close after landslides or fallen trees, and winter ferry service is limited. Carry water and a downloaded map, check alerts before boarding, and aim to reach the dock well before the final ferry rather than finishing the loop on a deadline."
+      ]
+    ]
+  },
+  {
+    "id": "columbusmodern",
+    "name": "Columbus Historic Architecture Loop",
+    "region": "Columbus, Indiana",
+    "mode": "foot",
+    "miles": 15,
+    "interests": [
+      "Architecture & Design"
+    ],
+    "art": "journeys/landmarks/columbusmodern",
+    "closingArt": "journeys/landmarks/columbusmodern-finish",
+    "intro": "Turn Columbus’s official 15-mile historic cycling loop into a long walking goal on public streets and People Trails, completed in one day or planned segments.",
+    "points": [
+      [
+        "Columbus Visitors Center",
+        0
+      ],
+      [
+        "Fifth Street architecture corridor",
+        1.2
+      ],
+      [
+        "North Christian Church area",
+        5.1
+      ],
+      [
+        "Miller House neighborhood",
+        8.2
+      ],
+      [
+        "First Christian Church and library plaza",
+        13.7
+      ],
+      [
+        "Visitors Center return",
+        15
+      ]
+    ],
+    "location": [
+      -85.9214,
+      39.2015
+    ],
+    "guide": [
+      [
+        "A small city with a large design legacy",
+        "Begin at the Columbus Visitors Center, where current maps identify more than 90 architecture sites and several official cycling loops. This journey adapts the 15-mile historic loop as a substantial walk. The route uses public streets and People Trails, but not every building is open to visitors. Treat private homes, schools and working churches as exterior-only stops unless a scheduled tour says otherwise."
+      ],
+      [
+        "Read the city as a collection",
+        "Modernist landmarks appear beside Victorian and Edwardian buildings rather than inside a single museum campus. Notice how Fifth Street aligns civic buildings, sculpture, landscape and pedestrian space. Farther sections reach celebrated churches and residential work. Use the official map at every turn because the app checkpoints summarize the experience and do not replace current trail routing, construction detours or property rules."
+      ],
+      [
+        "A fifteen-mile goal deserves a plan",
+        "A 15-mile urban walk can take most of a day and works well as multiple segments. Carry water, allow time for street crossings and confirm restrooms and opening hours. The city also promotes shorter two-, three-, five- and six-mile routes, so shorten the outing if weather or daylight changes. Finish back near the visitor center after the final downtown landmarks."
+      ]
+    ]
+  },
+  {
+    "id": "gooniesastoria",
+    "name": "The Goonies Astoria Film Locations Drive",
+    "region": "Astoria, Oregon",
+    "mode": "road",
+    "miles": 6.2,
+    "interests": [
+      "Movie Locations"
+    ],
+    "art": "journeys/landmarks/gooniesastoria",
+    "closingArt": "journeys/landmarks/gooniesastoria-finish",
+    "intro": "Connect Astoria’s public film locations and recommended riverfront viewpoints without approaching the private Goonies house.",
+    "points": [
+      [
+        "Oregon Film Museum",
+        0
+      ],
+      [
+        "Flavel House Museum",
+        0.2
+      ],
+      [
+        "Lower Columbia Bowl area",
+        1.1
+      ],
+      [
+        "Astoria Riverwalk public viewpoint",
+        3.8
+      ],
+      [
+        "Columbia Baseball Field viewpoint",
+        5.1
+      ],
+      [
+        "Downtown Astoria finish",
+        6.2
+      ]
+    ],
+    "location": [
+      -123.837,
+      46.188
+    ],
+    "guide": [
+      [
+        "Begin where the jailbreak was filmed",
+        "Start at the former Clatsop County Jail, now the Oregon Film Museum, then pass the Flavel House and other downtown exteriors featured in Astoria productions. Museums and businesses set their own admission and hours; completing the drive never requires entry. Park only where legal and avoid stopping in traffic for a photograph, especially on the city’s steep streets."
+      ],
+      [
+        "The house is a private home",
+        "Local visitor guidance specifically asks fans to view the Goonies hillside from public locations instead of approaching the private residence. Continue east to the Astoria Riverwalk area between Safeway and 37th Street or the Columbia Baseball Field viewpoint near Highway 30. Do not enter a driveway, climb a residential hill or treat a movie location as public property."
+      ],
+      [
+        "Movie geography is not real geography",
+        "The film joins Astoria, the Oregon coast and imagined underground spaces into one adventure, but those scenes do not form a continuous real route. This 6.2-mile city drive links respectful public viewpoints and recognizable locations, ending back downtown. Coastal fog, rain, trains and port traffic can affect the route, so use current local directions and extend to state-park filming sites only as a separate trip."
+      ]
+    ]
+  },
+  {
+    "id": "muscleshoals",
+    "name": "Muscle Shoals Roots of American Music Drive",
+    "region": "Florence, Muscle Shoals and Tuscumbia, Alabama",
+    "mode": "road",
+    "miles": 19.4,
+    "interests": [
+      "Music Landmarks"
+    ],
+    "art": "journeys/landmarks/muscleshoals",
+    "closingArt": "journeys/landmarks/muscleshoals-finish",
+    "intro": "Follow a 19.4-mile public-road sequence through northwest Alabama’s Roots of American Music Trail, linking W.C. Handy history with landmark recording studios.",
+    "points": [
+      [
+        "W.C. Handy Birthplace and Museum",
+        0
+      ],
+      [
+        "FAME Recording Studios",
+        8.8
+      ],
+      [
+        "Muscle Shoals Sound Studio",
+        14.5
+      ],
+      [
+        "Alabama Music Hall of Fame",
+        19.4
+      ]
+    ],
+    "location": [
+      -87.68,
+      34.8
+    ],
+    "guide": [
+      [
+        "Start with the Father of the Blues",
+        "Begin in Florence at the W.C. Handy birthplace and museum, one of the anchors in northwest Alabama’s Roots of American Music Trail. The regional trail connects museums, studios, venues and festivals across several communities. Interior visits are optional and keep separate tickets or hours; the playable journey follows the public roads between sites and can be completed entirely from legal exterior viewpoints."
+      ],
+      [
+        "Two studios, one worldwide sound",
+        "Cross the Tennessee River toward FAME Recording Studios, established in 1959, then continue to the compact building associated with Muscle Shoals Sound Studio. These are working or preserved music sites, not open public lobbies at all times. Book tours in advance if desired, never interrupt a session, and use designated parking rather than roadside shoulders."
+      ],
+      [
+        "Finish the regional story in Tuscumbia",
+        "Continue toward the Alabama Music Hall of Fame to complete roughly 19.4 miles. The route’s importance comes from songwriters, session musicians, engineers and communities whose work crossed gospel, blues, soul, country and rock. Verify museum and studio schedules before departure, expect ordinary town traffic, and use the Roots of American Music Trail’s current listings if a venue changes access."
+      ]
+    ]
+  },
+  {
+    "id": "bostonsports",
+    "name": "Greater Boston Sports Landmark Walk",
+    "region": "Boston, Massachusetts",
+    "mode": "foot",
+    "miles": 3.5,
+    "interests": [
+      "Sports Landmarks"
+    ],
+    "art": "journeys/landmarks/bostonsports",
+    "closingArt": "journeys/landmarks/bostonsports-finish",
+    "intro": "Walk 3.5 miles on public sidewalks from TD Garden through downtown and the Boston Marathon finish line to Fenway Park.",
+    "points": [
+      [
+        "TD Garden",
+        0
+      ],
+      [
+        "Government Center",
+        0.7
+      ],
+      [
+        "Boston Marathon finish line",
+        2.3
+      ],
+      [
+        "Fenway Park",
+        3.5
+      ]
+    ],
+    "location": [
+      -71.0622,
+      42.3662
+    ],
+    "guide": [
+      [
+        "Title Town begins at the Garden",
+        "Start outside TD Garden, home to major basketball and hockey history and the Sports Museum. Massachusetts tourism identifies the arena, the Boston Marathon finish and Fenway Park as the core Greater Boston Sports Trail stops. Tickets and interior tours are optional; this journey uses public sidewalks and exterior landmarks so it remains playable on days without games."
+      ],
+      [
+        "Cross the city to the finish line",
+        "Walk through Government Center and central Boston toward Boylston Street. Active streets, construction and event closures can change the best pedestrian path, so follow current crosswalks rather than a rigid straight line. At the painted marathon finish, remember that it is part of an operating city street except during managed events; take photographs only when signals and traffic allow."
+      ],
+      [
+        "A brick ballpark finish",
+        "Continue through Back Bay and Kenmore Square to Fenway Park, completing about 3.5 miles. Game days can bring security perimeters, crowds and restricted curb access, while winter weather may make sidewalks slick. The outside checkpoint is sufficient. Use transit for the return trip if needed and consult venue calendars before planning a quiet architectural visit."
+      ]
+    ]
+  },
+  {
+    "id": "sdi90americana",
+    "name": "South Dakota I-90 Roadside Americana",
+    "region": "Sioux Falls to Rapid City, South Dakota",
+    "mode": "road",
+    "miles": 350,
+    "interests": [
+      "Roadside Americana"
+    ],
+    "art": "journeys/landmarks/sdi90americana",
+    "closingArt": "journeys/landmarks/sdi90americana-finish",
+    "intro": "Cross South Dakota westbound for about 350 miles, linking official tourism’s classic I-90 roadside stops from Sioux Falls to Rapid City.",
+    "points": [
+      [
+        "Falls Park, Sioux Falls",
+        0
+      ],
+      [
+        "Corn Palace, Mitchell",
+        72
+      ],
+      [
+        "Dignity of Earth and Sky, Chamberlain",
+        141
+      ],
+      [
+        "1880 Town and Murdo",
+        220
+      ],
+      [
+        "Wall Drug",
+        293
+      ],
+      [
+        "Dinosaur Park, Rapid City",
+        350
+      ]
+    ],
+    "location": [
+      -96.731,
+      43.55
+    ],
+    "guide": [
+      [
+        "A state-sized roadside journey",
+        "Begin at Falls Park in Sioux Falls and join I-90 westbound for a roughly 350-mile route to Rapid City. Travel South Dakota’s official itinerary treats the interstate as a sequence of prairie cities, museums, giant objects and famous billboards rather than dead time. This is a full-day minimum and works better with an overnight stop, especially if you enter attractions."
+      ],
+      [
+        "Corn, steel and highway mythology",
+        "Mitchell’s Corn Palace, the Dignity sculpture above the Missouri River, Murdo’s collections and the succession of Wall Drug signs turn the drive into an American roadside timeline. Some attractions charge admission or operate seasonally, while exterior checkpoints remain optional stops. Use rest areas, refuel before long stretches and never photograph from a travel lane or unauthorized shoulder."
+      ],
+      [
+        "Finish above Rapid City",
+        "After Wall, continue through the Badlands gateway toward Rapid City and finish near Dinosaur Park on Skyline Drive. Weather can change quickly across the prairie, and winter closures or high winds can make a simple interstate trip unsafe. Check South Dakota 511, split driving responsibilities, stop when tired and treat the 350 miles as a planned road trip rather than a single uninterrupted push."
+      ]
+    ]
+  },
+  {
+    "id": "virginiacityghosts",
+    "name": "Virginia City Haunted Comstock Walk",
+    "region": "Virginia City, Nevada",
+    "mode": "foot",
+    "miles": 2.4,
+    "interests": [
+      "Haunted Places & Local Legends"
+    ],
+    "art": "journeys/landmarks/virginiacityghosts",
+    "closingArt": "journeys/landmarks/virginiacityghosts-finish",
+    "intro": "Follow a 2.4-mile public-boardwalk loop through Virginia City’s officially promoted haunted and historic Comstock landmarks.",
+    "points": [
+      [
+        "Virginia City Visitors Center",
+        0
+      ],
+      [
+        "Mackay Mansion exterior",
+        0.5
+      ],
+      [
+        "Fourth Ward School",
+        1.2
+      ],
+      [
+        "Piper’s Opera House",
+        1.8
+      ],
+      [
+        "Old Washoe Club and C Street",
+        2.4
+      ]
+    ],
+    "location": [
+      -119.649,
+      39.31
+    ],
+    "guide": [
+      [
+        "Legends on a high-desert main street",
+        "Begin near the visitor center and C Street boardwalk, where Virginia City tourism links Comstock history with stories attached to saloons, mansions, schools and theaters. The route is playable from public sidewalks and boardwalks. Interior ghost tours, museums and performances are separate paid experiences with their own schedules; never test a locked door or enter a closed building for a checkpoint."
+      ],
+      [
+        "Historic streets are uneven streets",
+        "Walk toward Mackay Mansion and the Fourth Ward School before returning through the historic district. Steep grades, wooden boardwalks, stairs and uneven surfaces are part of the town’s character and can limit accessibility. At altitude, cold and wind arrive quickly after sunset. Carry a light, use marked crossings and choose daylight if footing or weather is uncertain."
+      ],
+      [
+        "Stories are not proof",
+        "Finish near Piper’s Opera House and the Old Washoe Club after roughly 2.4 miles. Local accounts mix documented fires, mining history and deaths with legends that changed through retelling. The guide presents those stories as cultural history, not verified paranormal fact. Respect active businesses, residents and memorial spaces, and check the official Virginia City calendar before relying on nighttime access."
+      ]
+    ]
+  },
+  {
+    "id": "greenchiletrail",
+    "name": "Central New Mexico Green Chile Cheeseburger Trail",
+    "region": "Santa Fe to San Antonio, New Mexico",
+    "mode": "road",
+    "miles": 159,
+    "interests": [
+      "Food Trails"
+    ],
+    "art": "journeys/landmarks/greenchiletrail",
+    "closingArt": "journeys/landmarks/greenchiletrail-finish",
+    "intro": "Drive a 159-mile sampler of New Mexico True’s official Green Chile Cheeseburger Trail from Santa Fe through Madrid and Albuquerque to San Antonio.",
+    "points": [
+      [
+        "Santa Fe trail restaurant",
+        0
+      ],
+      [
+        "Mine Shaft Tavern, Madrid",
+        35
+      ],
+      [
+        "Albuquerque Route 66 stop",
+        78
+      ],
+      [
+        "Buckhorn Tavern, San Antonio",
+        159
+      ]
+    ],
+    "location": [
+      -105.938,
+      35.687
+    ],
+    "guide": [
+      [
+        "The trail is a menu, not a mandate",
+        "Begin in Santa Fe with a current restaurant listed on New Mexico True’s Green Chile Cheeseburger Trail, then follow public roads south. The official trail is a statewide collection rather than one fixed highway, so this 159-mile sampler selects a practical central corridor. Eating at every stop is unnecessary; exterior checkpoints, normal business hours and legal parking keep the journey playable."
+      ],
+      [
+        "Madrid to Route 66",
+        "Continue along the Turquoise Trail through Madrid, then descend toward Albuquerque and its Route 66 restaurant cluster. Green chile heat and preparation differ by kitchen, and listings can change when restaurants close or relocate. Confirm the current official trail before leaving, check menus for dietary needs and never assume a dining room is open merely because the virtual route is active."
+      ],
+      [
+        "Finish where burger history runs deep",
+        "Drive south toward San Antonio, New Mexico, for the final checkpoint near long-running green-chile cheeseburger institutions. The route is long enough for a full day once meals and stops are included. Do not drive impaired or distracted, take breaks after heavy meals, and use New Mexico road-condition information during winter storms or monsoon flooding. The journey celebrates the regional dish without ranking one business above another."
+      ]
+    ]
+  }
 ];
 for (const {id, location, ...route} of landmarkJourneys) {
  extraJourneys[id] = {

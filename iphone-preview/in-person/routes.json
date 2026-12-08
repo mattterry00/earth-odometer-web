@@ -1415,5 +1415,95 @@
     "art": "journeys/landmarks/phillymurals",
     "startNote": "Begin in the current Center City self-guided area and remain on public sidewalks. Use Mural Arts’ current GPS guide because artworks and closures change.",
     "source": "Mural Arts Philadelphia self-guided Center City tours · https://muralarts.org/tours/"
+  },
+  {
+    "id": "birminghamrights",
+    "title": "Birmingham Civil Rights Heritage Trail",
+    "place": "Birmingham, Alabama",
+    "walking": true,
+    "art": "journeys/landmarks/birminghamrights",
+    "startNote": "Begin at Kelly Ingram Park and follow current heritage-trail signs on public sidewalks. Active churches, museums and memorials keep separate hours.",
+    "source": "National Park Service and Alabama Tourism Birmingham Civil Rights Heritage Trail · https://www.nps.gov/bicr/planyourvisit/hours.htm · https://www.alabama.travel/places-to-go/birmingham-civil-rights-heritage-trail/"
+  },
+  {
+    "id": "bosqueauto",
+    "title": "Bosque del Apache Auto Tour Loop",
+    "place": "San Antonio, New Mexico",
+    "walking": false,
+    "art": "journeys/landmarks/bosqueauto",
+    "startNote": "Enter the signed auto-tour road near the visitor center. Observe one-way signs, posted low speed limits, wildlife distance and refuge hours.",
+    "source": "U.S. Fish and Wildlife Service Bosque del Apache Auto Tour · https://www.fws.gov/locations/bosque-del-apache-national-wildlife-refuge/auto-tour"
+  },
+  {
+    "id": "angelisland",
+    "title": "Angel Island Perimeter Road",
+    "place": "Angel Island State Park, California",
+    "walking": true,
+    "art": "journeys/landmarks/angelisland",
+    "startNote": "Start at Ayala Cove after confirming the return ferry. Follow the five-mile perimeter road and allow extra time for hills and historic stops.",
+    "source": "California State Parks Angel Island trails and ferry access · https://parks.ca.gov/?page_id=24054 · https://www.parks.ca.gov/?page_id=1313"
+  },
+  {
+    "id": "columbusmodern",
+    "title": "Columbus Historic Architecture Loop",
+    "place": "Columbus, Indiana",
+    "walking": true,
+    "art": "journeys/landmarks/columbusmodern",
+    "startNote": "Begin at the visitors center with the current 15-mile historic-loop map. Complete the public-street and People Trail route in one day or planned segments.",
+    "source": "Visit Columbus Indiana architecture maps and 15-mile historic loop · https://visitcolumbusindiana.com/about-columbus/guides-maps/"
+  },
+  {
+    "id": "gooniesastoria",
+    "title": "The Goonies Astoria Film Locations Drive",
+    "place": "Astoria, Oregon",
+    "walking": false,
+    "art": "journeys/landmarks/gooniesastoria",
+    "startNote": "Start at the Oregon Film Museum and use public viewpoints. Do not approach the private Goonies house; local guidance directs visitors to the Riverwalk or baseball field.",
+    "source": "Travel Astoria and City of Astoria public film-location guidance · https://www.travelastoria.com/trip-ideas/never-say-die.html · https://astoriaor.us/film-locations"
+  },
+  {
+    "id": "muscleshoals",
+    "title": "Muscle Shoals Roots of American Music Drive",
+    "place": "Northwest Alabama",
+    "walking": false,
+    "art": "journeys/landmarks/muscleshoals",
+    "startNote": "Begin at the W.C. Handy museum and follow public roads between official trail sites. Book studio or museum interiors separately and verify hours.",
+    "source": "Roots of American Music Trail and FAME Studios · https://musictrail.una.edu/ · https://famestudios.com/tour/"
+  },
+  {
+    "id": "bostonsports",
+    "title": "Greater Boston Sports Landmark Walk",
+    "place": "Boston, Massachusetts",
+    "walking": true,
+    "art": "journeys/landmarks/bostonsports",
+    "startNote": "Start outside TD Garden, walk via public sidewalks to the marathon finish and Fenway Park, and check game-day or event closures.",
+    "source": "Massachusetts Office of Travel and Tourism Greater Boston Sports Trail · https://www.visitma.com/greater-boston-sports-trail/"
+  },
+  {
+    "id": "sdi90americana",
+    "title": "South Dakota I-90 Roadside Americana",
+    "place": "Sioux Falls to Rapid City, South Dakota",
+    "walking": false,
+    "art": "journeys/landmarks/sdi90americana",
+    "startNote": "Begin at Falls Park and plan the 350-mile westbound drive with fuel, rest breaks and current South Dakota 511 conditions. Split it across days if needed.",
+    "source": "Travel South Dakota official I-90 itinerary · https://www.travelsouthdakota.com/trip-ideas/interstate-90-itinerary-road-most-traveled"
+  },
+  {
+    "id": "virginiacityghosts",
+    "title": "Virginia City Haunted Comstock Walk",
+    "place": "Virginia City, Nevada",
+    "walking": true,
+    "art": "journeys/landmarks/virginiacityghosts",
+    "startNote": "Begin near the visitor center and stay on public boardwalks. Interior tours are optional; uneven grades, altitude and nighttime weather require care.",
+    "source": "Official Virginia City haunted and historic itineraries · https://visitvirginiacitynv.com/the-comstock-itinerary-haunted-virginia-city-nevada/ · https://visitvirginiacitynv.com/itineraries/step-back-in-time-itinerary/"
+  },
+  {
+    "id": "greenchiletrail",
+    "title": "Central New Mexico Green Chile Cheeseburger Trail",
+    "place": "Santa Fe to San Antonio, New Mexico",
+    "walking": false,
+    "art": "journeys/landmarks/greenchiletrail",
+    "startNote": "Start at a current Santa Fe trail restaurant and confirm every business before departure. Dining is optional; use public roads and legal parking.",
+    "source": "New Mexico True Green Chile Cheeseburger Trail · https://www.newmexico.org/things-to-do/cuisine/culinary-trails/green-chile-cheeseburger-trail/"
   }
 ]
