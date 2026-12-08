@@ -2135,5 +2135,86 @@
     "art": "journeys/landmarks/eadsstateline",
     "startNote": "Begin on Gateway Arch grounds and use the open Eads Bridge pedestrian route to Illinois and back.",
     "source": "Gateway Arch National Park"
+  },
+  {
+    "id": "ancientcity",
+    "title": "St Augustine’s Bridge of Lions Drive",
+    "place": "St. Augustine to Anastasia Island, Florida",
+    "walking": false,
+    "art": "journeys/landmarks/ancientcity",
+    "startNote": "Begin on Cathedral Place by the plaza, cross the Bridge of Lions on A1A and finish at the public lighthouse approach.",
+    "source": "Florida's Historic Coast"
+  },
+  {
+    "id": "capelights",
+    "title": "Cape Elizabeth Lighthouse Coast",
+    "place": "Portland Head Light to Two Lights State Park, Maine",
+    "walking": false,
+    "art": "journeys/landmarks/capelights",
+    "startNote": "Begin at public Fort Williams Park and follow Shore Road and signed town roads to Two Lights State Park.",
+    "source": "Portland Head Light / Maine State Parks"
+  },
+  {
+    "id": "coquilledrive",
+    "title": "Bandon to Coquille River Lighthouse",
+    "place": "Face Rock to Bullards Beach State Park, Oregon",
+    "walking": false,
+    "art": "journeys/landmarks/coquilledrive",
+    "startNote": "Begin at Face Rock State Scenic Viewpoint and follow public roads to Bullards Beach and the lighthouse day-use area.",
+    "source": "Oregon State Parks"
+  },
+  {
+    "id": "gulfshore",
+    "title": "Bay St Louis to Biloxi",
+    "place": "Mississippi Gulf Coast Highway 90",
+    "walking": false,
+    "art": "journeys/landmarks/gulfshore",
+    "startNote": "Begin at the Bay St. Louis waterfront and follow U.S. 90 east to the public Biloxi Lighthouse district.",
+    "source": "Visit Mississippi / Mississippi Gulf Coast"
+  },
+  {
+    "id": "morrobay",
+    "title": "Morro Bay to Cayucos",
+    "place": "Highway 1, California Central Coast",
+    "walking": false,
+    "art": "journeys/landmarks/morrobay",
+    "startNote": "Begin near Morro Rock, follow Highway 1 north and finish at public Cayucos State Beach or pier access.",
+    "source": "Visit Morro Bay / California State Parks"
+  },
+  {
+    "id": "northshore",
+    "title": "Duluth to Two Harbors",
+    "place": "North Shore Scenic Drive, Minnesota",
+    "walking": false,
+    "art": "journeys/landmarks/northshore",
+    "startNote": "Begin near Duluth Canal Park and follow Scenic Highway 61 to public Two Harbors waterfront parking.",
+    "source": "Visit Duluth"
+  },
+  {
+    "id": "oakcreekdrive",
+    "title": "Sedona through Oak Creek Canyon",
+    "place": "State Route 89A, Arizona",
+    "walking": false,
+    "art": "journeys/landmarks/oakcreekdrive",
+    "startNote": "Begin in Uptown Sedona and follow State Route 89A through Oak Creek Canyon to the public vista.",
+    "source": "Coconino National Forest"
+  },
+  {
+    "id": "palmsdrive",
+    "title": "Palm Springs to Tramway Road",
+    "place": "Downtown Palm Springs to Valley Station, California",
+    "walking": false,
+    "art": "journeys/landmarks/palmsdrive",
+    "startNote": "Begin downtown, follow signed Tramway Road and finish in the authorized Valley Station arrival area.",
+    "source": "Palm Springs Aerial Tramway"
+  },
+  {
+    "id": "riverway",
+    "title": "Moab’s Colorado River Scenic Byway",
+    "place": "Utah 128 to Fisher Towers, Utah",
+    "walking": false,
+    "art": "journeys/landmarks/riverway",
+    "startNote": "Begin in Moab, join Utah 128 at the Colorado River and finish at authorized Fisher Towers trailhead parking.",
+    "source": "Discover Moab"
   }
 ]
