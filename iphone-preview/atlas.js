@@ -129,7 +129,6 @@ const starterJourneyKeys = [
  'panhandleroad', 'cadescove', 'skylinedrive', 'artistsdrive', 'redrockdrive',
  'brycedrive', 'archesdrive', 'craterdrive'
 ];
-destinations.parkreturn.starter = true; // Honor the original free route for returning users.
 for (const key of starterJourneyKeys) destinations[key].starter = true;
 const activeRuns = {};
 const bestMiles = {};
@@ -258,12 +257,20 @@ function restoreJourneyState(storageKey=journeyStorageKey){
   for(const table of [activeRuns,bestMiles,pausedRuns])for(const key of Object.keys(table))delete table[key];
   roadTokens=state.roadTokens||{};appliedRoad=state.appliedRoad||{};
   footTokens=state.footTokens||{};appliedHealth=state.appliedHealth||{};
-  Object.assign(bestMiles,state.bestMiles);Object.assign(pausedRuns,state.pausedRuns);
+  Object.assign(bestMiles,state.bestMiles||{});Object.assign(pausedRuns,state.pausedRuns||{});
+  let cleaned=false;
+  for(const table of [bestMiles,pausedRuns]){
+   for(const key of Object.keys(table))if(!destinations[key]?.miles){delete table[key];cleaned=true;}
+  }
+  for(const [tokens,applied] of [[roadTokens,appliedRoad],[footTokens,appliedHealth]]){
+   for(const [key,token] of Object.entries(tokens))if(!destinations[key]?.miles){
+    delete applied[token];delete tokens[key];cleaned=true;
+   }
+  }
   for(const mode of modes){
    const run=state.activeRuns?.[mode];
-   if(run && !destinations[run.key] && run.key){
-    pausedRuns[run.key]=Math.max(bestMiles[run.key]||0,run.initialMiles||0);
-   }else if(run&&destinations[run.key]?.miles&&modeFor(run.key)===mode)activeRuns[mode]=run;
+   if(run&&!destinations[run.key])cleaned=true;
+   else if(run&&destinations[run.key]?.miles&&modeFor(run.key)===mode)activeRuns[mode]=run;
   }
   const old=state.activeRun;
   if(state.version===1&&old&&destinations[old.key]?.miles){
@@ -275,7 +282,8 @@ function restoreJourneyState(storageKey=journeyStorageKey){
   dismissedPausedNotice=state.dismissedPausedNotice||'';
   lastCompletion=destinations[state.lastCompletion?.key]?.miles?state.lastCompletion:null;
   pendingFinishes=(state.pendingFinishes||[]).filter(f=>routeFinished(f.key));
-  if(updateJourneyProgress())saveJourneyState();
+  const progressChanged=updateJourneyProgress();
+  if(cleaned||progressChanged)saveJourneyState();
  }catch{journeyStorageAvailable=false;}
 }
 function pauseJourney(mode){

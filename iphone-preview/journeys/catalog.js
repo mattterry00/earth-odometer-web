@@ -69,7 +69,6 @@ extraJourneys.bostoncommon={...extraJourneys.freedom,art:'journeys/bostoncommon'
 const walkingSections=[
  ['northendwalk','freedom',1,3,'North End to Charlestown','Walk from the Old State House past Old North Church to the Bunker Hill Monument.'],
  ['landsendwalk','goldengate',1,3,'Lands End to the Golden Gate','Trace the San Francisco coast past Baker Beach to the bridge.'],
- ['parkreturn','centralpark',2,4,'Central Park West Side','Round the north end of the park and follow West Drive back to the southern end.'],
  ['whitemountainswalk','appalachian',3,4,'White Mountains to Katahdin','Leave the White Mountains for the final northern stretch of the virtual Appalachian Trail.']
 ];
 for(const [id,parent,start,end,name,intro] of walkingSections){

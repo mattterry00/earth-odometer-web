@@ -210,44 +210,6 @@ const landmarkJourneys = [
     ]
   },
   {
-    "id": "morrobay",
-    "name": "Morro Bay to Cayucos",
-    "region": "California coast",
-    "mode": "road",
-    "miles": 8.19,
-    "art": "journeys/landmarks/morrobay",
-    "closingArt": "journeys/landmarks/morrobay-finish",
-    "intro": "Drive from Morro Rock waterfront to Cayucos Pier approach via Highway 1 at Toro Creek.",
-    "points": [
-      [
-        "Morro Rock waterfront",
-        0
-      ],
-      [
-        "Highway 1 at Toro Creek",
-        4.23
-      ],
-      [
-        "Cayucos Pier approach",
-        8.19
-      ]
-    ],
-    "location": [
-      -120.905318,
-      35.449308
-    ],
-    "guide": [
-      [
-        "A rock above the harbor",
-        "Morro Rock is a remnant of ancient volcanic activity. Low harbor buildings and the sand spit make its rounded outline especially easy to recognize from the waterfront where the route begins."
-      ],
-      [
-        "A coast road to the pier",
-        "North of Morro Bay, the highway draws close to the shore before reaching Cayucos. The pier marks a town whose early wharf gave coastal vessels a place to load local produce."
-      ]
-    ]
-  },
-  {
     "id": "columbiagorge",
     "name": "Historic Columbia River Highway",
     "region": "Oregon",
@@ -374,44 +336,6 @@ const landmarkJourneys = [
     ]
   },
   {
-    "id": "natchez",
-    "name": "Natchez Bluff and Under-the-Hill",
-    "region": "Natchez, Mississippi",
-    "mode": "road",
-    "miles": 0.84,
-    "art": "journeys/landmarks/natchez",
-    "closingArt": "journeys/landmarks/natchez-finish",
-    "intro": "Drive from Rosalie Mansion district to Silver Street riverfront via Bluff Park.",
-    "points": [
-      [
-        "Rosalie Mansion district",
-        0
-      ],
-      [
-        "Bluff Park",
-        0.35
-      ],
-      [
-        "Silver Street riverfront",
-        0.84
-      ]
-    ],
-    "location": [
-      -91.410042,
-      31.559889
-    ],
-    "guide": [
-      [
-        "Looking down from the bluff",
-        "Natchez grew around two very different elevations. The upper town overlooked the Mississippi, while the landing below brought together boat crews, passengers and cargo moving along the river."
-      ],
-      [
-        "Under-the-Hill",
-        "Silver Street follows the narrow strip between the bluff and the water. Looking back uphill from the landing explains the name Under-the-Hill more clearly than any street sign could."
-      ]
-    ]
-  },
-  {
     "id": "hollywoodwalk",
     "name": "Hollywood Walk of Fame",
     "region": "Los Angeles, California",
@@ -496,158 +420,6 @@ const landmarkJourneys = [
     ]
   },
   {
-    "id": "reflectingpool",
-    "name": "Lincoln Memorial and Reflecting Pool",
-    "region": "Washington, D.C.",
-    "mode": "foot",
-    "miles": 0.59,
-    "art": "journeys/landmarks/reflectingpool",
-    "closingArt": "journeys/landmarks/reflectingpool-finish",
-    "intro": "Walk from Lincoln Memorial plaza to World War II Memorial.",
-    "points": [
-      [
-        "Lincoln Memorial plaza",
-        0
-      ],
-      [
-        "Reflecting Pool north side",
-        0.3
-      ],
-      [
-        "World War II Memorial",
-        0.59
-      ]
-    ],
-    "location": [
-      -77.040822,
-      38.889459
-    ],
-    "guide": [
-      [
-        "Steps above the Mall",
-        "From the Lincoln Memorial, the long reflecting pool leads the eye toward the Washington Monument. The elm-lined walk beside it lets that carefully aligned view unfold at walking speed."
-      ],
-      [
-        "A memorial in the landscape",
-        "At the eastern end, the World War II Memorial changes the scale. Its low pool and ring of pillars sit below the surrounding lawns, keeping the long sightline across the Mall open."
-      ]
-    ]
-  },
-  {
-    "id": "moonwalk",
-    "name": "Jackson Square and the Moon Walk",
-    "region": "New Orleans, Louisiana",
-    "mode": "foot",
-    "miles": 0.41,
-    "art": "journeys/landmarks/moonwalk",
-    "closingArt": "journeys/landmarks/moonwalk-finish",
-    "intro": "Walk from St Louis Cathedral to Moon Walk near Toulouse Street.",
-    "points": [
-      [
-        "St Louis Cathedral",
-        0
-      ],
-      [
-        "Washington Artillery Park",
-        0.2
-      ],
-      [
-        "Moon Walk near Toulouse Street",
-        0.41
-      ]
-    ],
-    "location": [
-      -90.062519,
-      29.95436
-    ],
-    "guide": [
-      [
-        "A square facing the water",
-        "Jackson Square faces the Mississippi, the river that connected early New Orleans with distant markets. Cross from the cathedral toward the raised riverfront and the working waterway comes into view."
-      ],
-      [
-        "A walk named for a mayor",
-        "The Moon Walk takes its name from Mayor Moon Landrieu. From the promenade you can look back toward the cathedral spires or downriver toward the wharves and passing boats."
-      ]
-    ]
-  },
-  {
-    "id": "rainbowrow",
-    "name": "Rainbow Row to the Pineapple Fountain",
-    "region": "Charleston, South Carolina",
-    "mode": "foot",
-    "miles": 0.39,
-    "art": "journeys/landmarks/rainbowrow",
-    "closingArt": "journeys/landmarks/rainbowrow-finish",
-    "intro": "Walk from Rainbow Row to Pineapple Fountain.",
-    "points": [
-      [
-        "Rainbow Row",
-        0
-      ],
-      [
-        "Exchange Building",
-        0.14
-      ],
-      [
-        "Pineapple Fountain",
-        0.39
-      ]
-    ],
-    "location": [
-      -79.925324,
-      32.7789
-    ],
-    "guide": [
-      [
-        "A row of working houses",
-        "The colorful houses along East Bay once stood near Charleston’s wharves. Their narrow fronts put merchant buildings side by side on the street where goods came ashore."
-      ],
-      [
-        "A park at the harbor",
-        "At Waterfront Park the view opens beyond the buildings to the water. The tiered pineapple fountain stands near the harbor edge, a different silhouette from the tight line of rooftops behind you."
-      ]
-    ]
-  },
-  {
-    "id": "pikeplace",
-    "name": "Pike Place to the Seattle Waterfront",
-    "region": "Seattle, Washington",
-    "mode": "foot",
-    "miles": 0.41,
-    "art": "journeys/landmarks/pikeplace",
-    "closingArt": "journeys/landmarks/pikeplace-finish",
-    "intro": "Walk from Pike Place Market entrance to Seattle Great Wheel.",
-    "points": [
-      [
-        "Pike Place Market entrance",
-        0
-      ],
-      [
-        "Pike Street Hillclimb",
-        0.15
-      ],
-      [
-        "Seattle Great Wheel",
-        0.41
-      ]
-    ],
-    "location": [
-      -122.342262,
-      47.605918
-    ],
-    "guide": [
-      [
-        "Market above the bay",
-        "Pike Place Market grew on the hillside overlooking Elliott Bay. Look down the cross streets and you can see just how much higher the stalls stand than the piers below."
-      ],
-      [
-        "From hill to pier",
-        "The Hillclimb takes the walk from the market district toward the water. On the waterfront, the wheel on Pier 57 makes the change from a working wharf to a visitor destination visible."
-      ]
-    ]
-  },
-  {
     "id": "savannah",
     "name": "Forsyth Park to River Street",
     "region": "Savannah, Georgia",
@@ -686,196 +458,6 @@ const landmarkJourneys = [
       [
         "A city above its wharves",
         "Street level drops toward River Street, where brick warehouses face the Savannah River. Their height against the bluff tells you how cargo could meet one street below and another above."
-      ]
-    ]
-  },
-  {
-    "id": "embarcadero",
-    "name": "San Francisco’s Embarcadero",
-    "region": "San Francisco, California",
-    "mode": "foot",
-    "miles": 1.55,
-    "art": "journeys/landmarks/embarcadero",
-    "closingArt": "journeys/landmarks/embarcadero-finish",
-    "intro": "Walk from Ferry Building plaza to Pier 39 sea lion docks.",
-    "points": [
-      [
-        "Ferry Building plaza",
-        0
-      ],
-      [
-        "Pier 23",
-        0.78
-      ],
-      [
-        "Pier 39 sea lion docks",
-        1.55
-      ]
-    ],
-    "location": [
-      -122.411183,
-      37.810559
-    ],
-    "guide": [
-      [
-        "A clock tower for ferry passengers",
-        "The Ferry Building marks the foot of Market Street. Its long waterfront frontage served boats arriving across the bay, with the clock tower visible long before a passenger reached the dock."
-      ],
-      [
-        "Piers along the curve",
-        "Follow the bay around the numbered piers toward Fisherman’s Wharf. The floating docks by Pier 39 are famous for sea lions, although the animals choose when to visit."
-      ]
-    ]
-  },
-  {
-    "id": "honkytonk",
-    "name": "Broadway to the Nashville Pedestrian Bridge",
-    "region": "Nashville, Tennessee",
-    "mode": "foot",
-    "miles": 1.02,
-    "art": "journeys/landmarks/honkytonk",
-    "closingArt": "journeys/landmarks/honkytonk-finish",
-    "intro": "Walk from Broadway at Fifth Avenue to East bank bridge landing.",
-    "points": [
-      [
-        "Broadway at Fifth Avenue",
-        0
-      ],
-      [
-        "Broadway at Second Avenue",
-        0.25
-      ],
-      [
-        "East bank bridge landing",
-        1.02
-      ]
-    ],
-    "location": [
-      -86.769737,
-      36.161682
-    ],
-    "guide": [
-      [
-        "Broadway at street level",
-        "On Lower Broadway the music venues occupy narrow storefronts close together. Look above the doorways and the old brick upper stories make a continuous wall behind the neon signs."
-      ],
-      [
-        "The view across the Cumberland",
-        "Crossing the pedestrian bridge trades the close-up view of Broadway for a much wider one. From the east bank the entertainment district becomes part of the skyline across the river."
-      ]
-    ]
-  },
-  {
-    "id": "oldport",
-    "name": "Portland’s Old Port Waterfront",
-    "region": "Portland, Maine",
-    "mode": "foot",
-    "miles": 0.57,
-    "art": "journeys/landmarks/oldport",
-    "closingArt": "journeys/landmarks/oldport-finish",
-    "intro": "Walk from Old Port at Milk Street to Casco Bay ferry terminal entrance.",
-    "points": [
-      [
-        "Old Port at Milk Street",
-        0
-      ],
-      [
-        "Fore Street",
-        0.1
-      ],
-      [
-        "Casco Bay ferry terminal entrance",
-        0.57
-      ]
-    ],
-    "location": [
-      -70.249295,
-      43.657322
-    ],
-    "guide": [
-      [
-        "A port built on small blocks",
-        "The streets around Milk and Fore are lined with brick commercial buildings. Their short blocks link the inland shopping streets to the long wharves reaching into Portland Harbor."
-      ],
-      [
-        "An island connection",
-        "The Casco Bay ferries keep the waterfront connected to the islands offshore. Near the terminal the regular movement of passengers and cargo gives the old port a continuing working role."
-      ]
-    ]
-  },
-  {
-    "id": "santafe",
-    "name": "Santa Fe Plaza and Cathedral Walk",
-    "region": "Santa Fe, New Mexico",
-    "mode": "foot",
-    "miles": 0.22,
-    "art": "journeys/landmarks/santafe",
-    "closingArt": "journeys/landmarks/santafe-finish",
-    "intro": "Walk from Santa Fe Plaza to Cathedral Basilica forecourt.",
-    "points": [
-      [
-        "Santa Fe Plaza",
-        0
-      ],
-      [
-        "Palace of the Governors",
-        0.06
-      ],
-      [
-        "Cathedral Basilica forecourt",
-        0.22
-      ]
-    ],
-    "location": [
-      -105.935549,
-      35.686523
-    ],
-    "guide": [
-      [
-        "Under the portal",
-        "The long covered walkway at the Palace of the Governors forms one edge of Santa Fe Plaza. Its shade and low roof give the square an intimate scale beside the surrounding streets."
-      ],
-      [
-        "Two towers at the finish",
-        "Near the cathedral the low adobe streetscape gives way to pale stone and twin bell towers. The short walk connects two different chapters in the architecture of Santa Fe."
-      ]
-    ]
-  },
-  {
-    "id": "threewaters",
-    "name": "Clemente Bridge to the Point",
-    "region": "Pittsburgh, Pennsylvania",
-    "mode": "foot",
-    "miles": 0.95,
-    "art": "journeys/landmarks/threewaters",
-    "closingArt": "journeys/landmarks/threewaters-finish",
-    "intro": "Walk from North Shore end of Clemente Bridge to Point State Park fountain.",
-    "points": [
-      [
-        "North Shore end of Clemente Bridge",
-        0
-      ],
-      [
-        "Fort Duquesne Boulevard",
-        0.32
-      ],
-      [
-        "Point State Park fountain",
-        0.95
-      ]
-    ],
-    "location": [
-      -80.011844,
-      40.441696
-    ],
-    "guide": [
-      [
-        "A bridge named for a ballplayer",
-        "The yellow Roberto Clemente Bridge carries the walk from the North Shore into downtown. Its name commemorates the Pittsburgh Pirates outfielder who played just across this stretch of river country."
-      ],
-      [
-        "The point of the city",
-        "At Point State Park the Allegheny and Monongahela meet to form the Ohio. The fountain marks the tip of the downtown triangle, with a different riverbank visible on either side."
       ]
     ]
   },
@@ -922,44 +504,6 @@ const landmarkJourneys = [
     ]
   },
   {
-    "id": "oakcreekdrive",
-    "name": "Sedona through Oak Creek Canyon",
-    "region": "Arizona",
-    "mode": "road",
-    "miles": 16.49,
-    "art": "journeys/landmarks/oakcreekdrive",
-    "closingArt": "journeys/landmarks/oakcreekdrive-finish",
-    "intro": "Head north from Sedona on State Route 89A and climb the canyon switchbacks to Oak Creek Vista.",
-    "points": [
-      [
-        "Uptown Sedona",
-        0
-      ],
-      [
-        "Slide Rock approach",
-        7.5
-      ],
-      [
-        "Oak Creek Vista parking",
-        16.49
-      ]
-    ],
-    "location": [
-      -111.733771,
-      35.02968
-    ],
-    "guide": [
-      [
-        "From red rock to creek bottom",
-        "North of Sedona the road enters a narrow corridor shared by Oak Creek. Around Slide Rock the creek runs over smooth sandstone, a former orchard setting now recognizable by its red ledges."
-      ],
-      [
-        "Looking back into the canyon",
-        "The switchbacks lift the highway from the creek bottom to the rim. At the vista the scattered views from the drive resolve into one long, wooded cut in the plateau."
-      ]
-    ]
-  },
-  {
     "id": "mauidrive",
     "name": "Pāʻia to the Keʻanae Peninsula",
     "region": "Maui, Hawaiʻi",
@@ -998,272 +542,6 @@ const landmarkJourneys = [
       [
         "A peninsula below the highway",
         "The side road descends toward a low shelf of land beside the ocean. At Keʻanae, cultivated ground and palms sit just inland from the rough black lava at the water’s edge."
-      ]
-    ]
-  },
-  {
-    "id": "palmsdrive",
-    "name": "Palm Springs to Tramway Road",
-    "region": "California",
-    "mode": "road",
-    "miles": 7.37,
-    "art": "journeys/landmarks/palmsdrive",
-    "closingArt": "journeys/landmarks/palmsdrive-finish",
-    "intro": "Drive from Downtown Palm Springs to Valley Station arrival area.",
-    "points": [
-      [
-        "Downtown Palm Springs",
-        0
-      ],
-      [
-        "Tramway Road junction",
-        2.66
-      ],
-      [
-        "Valley Station arrival area",
-        7.37
-      ]
-    ],
-    "location": [
-      -116.614339,
-      33.837355
-    ],
-    "guide": [
-      [
-        "A town on the desert floor",
-        "Central Palm Springs spreads across level desert ground at the foot of the San Jacinto Mountains. The mountains grow larger in the windshield as the drive turns onto Tramway Road."
-      ],
-      [
-        "Where the road ends",
-        "Tramway Road climbs into a narrow canyon to the lower tram station. From here the aerial tram continues up the mountain, while the driving journey ends on the valley side."
-      ]
-    ]
-  },
-  {
-    "id": "riverway",
-    "name": "Moab’s Colorado River Scenic Byway",
-    "region": "Utah",
-    "mode": "road",
-    "miles": 29.94,
-    "art": "journeys/landmarks/riverway",
-    "closingArt": "journeys/landmarks/riverway-finish",
-    "intro": "Drive from Moab Main Street to Fisher Towers trailhead parking.",
-    "points": [
-      [
-        "Moab Main Street",
-        0
-      ],
-      [
-        "Colorado River bridge approach",
-        3.41
-      ],
-      [
-        "Fisher Towers trailhead parking",
-        29.94
-      ]
-    ],
-    "location": [
-      -109.308832,
-      38.72492
-    ],
-    "guide": [
-      [
-        "Following the Colorado",
-        "From Moab the drive turns onto the river road, where the Colorado cuts between sandstone walls. The bends follow the river’s path through the rock rather than a straight line across the plateau."
-      ],
-      [
-        "The towers ahead",
-        "Near Fisher Towers the rock breaks into isolated pinnacles and fins. The finish is at the trailhead parking area, where the red formations can be seen beyond the road approach."
-      ]
-    ]
-  },
-  {
-    "id": "coquilledrive",
-    "name": "Bandon to Coquille River Lighthouse",
-    "region": "Oregon",
-    "mode": "road",
-    "miles": 9.38,
-    "art": "journeys/landmarks/coquilledrive",
-    "closingArt": "journeys/landmarks/coquilledrive-finish",
-    "intro": "Drive from Face Rock viewpoint to Coquille River Lighthouse parking.",
-    "points": [
-      [
-        "Face Rock viewpoint",
-        0
-      ],
-      [
-        "Bullards Beach park approach",
-        5.92
-      ],
-      [
-        "Coquille River Lighthouse parking",
-        9.38
-      ]
-    ],
-    "location": [
-      -124.423387,
-      43.124522
-    ],
-    "guide": [
-      [
-        "Sea stacks off Bandon",
-        "At Face Rock the surf breaks around isolated masses of stone. The road leaves that open ocean frontage and heads inland to reach the opposite bank of the Coquille River."
-      ],
-      [
-        "A light at the river mouth",
-        "The Coquille River Lighthouse stands on the north side of the entrance. Its short white tower and attached building once helped mariners identify the river mouth along this exposed stretch of coast."
-      ]
-    ]
-  },
-  {
-    "id": "capelights",
-    "name": "Cape Elizabeth Lighthouse Coast",
-    "region": "Maine",
-    "mode": "road",
-    "miles": 9.3,
-    "art": "journeys/landmarks/capelights",
-    "closingArt": "journeys/landmarks/capelights-finish",
-    "intro": "Drive from Portland Head Light parking to Two Lights State Park parking.",
-    "points": [
-      [
-        "Portland Head Light parking",
-        0
-      ],
-      [
-        "Cape Elizabeth town center",
-        6.27
-      ],
-      [
-        "Two Lights State Park parking",
-        9.3
-      ]
-    ],
-    "location": [
-      -70.20055,
-      43.565859
-    ],
-    "guide": [
-      [
-        "At Portland Head",
-        "The tower at Portland Head rises above a rocky promontory near the entrance to Portland Harbor. The keeper’s quarters and white tower form a single recognizable silhouette from the surrounding paths."
-      ],
-      [
-        "A different stretch of ledge",
-        "Two Lights State Park brings the route back to the open Atlantic. The finish is at the state park, where the rocky headlands and breaking water are the main view."
-      ]
-    ]
-  },
-  {
-    "id": "ancientcity",
-    "name": "St Augustine’s Bridge of Lions Drive",
-    "region": "Florida",
-    "mode": "road",
-    "miles": 1.73,
-    "art": "journeys/landmarks/ancientcity",
-    "closingArt": "journeys/landmarks/ancientcity-finish",
-    "intro": "Drive from Cathedral Place at the plaza to St Augustine Lighthouse approach.",
-    "points": [
-      [
-        "Cathedral Place at the plaza",
-        0
-      ],
-      [
-        "Bridge of Lions",
-        0.43
-      ],
-      [
-        "St Augustine Lighthouse approach",
-        1.73
-      ]
-    ],
-    "location": [
-      -81.289592,
-      29.885244
-    ],
-    "guide": [
-      [
-        "Across the Matanzas",
-        "The Bridge of Lions connects the old city with Anastasia Island. Looking back across the water reveals how tightly the historic waterfront fits between the downtown streets and the bay."
-      ],
-      [
-        "Finding the light",
-        "On the island the lighthouse rises in contrasting black and white stripes beneath a red lantern. The drive finishes near its base, away from the busier waterfront at the start."
-      ]
-    ]
-  },
-  {
-    "id": "gulfshore",
-    "name": "Bay St Louis to Biloxi",
-    "region": "Mississippi",
-    "mode": "road",
-    "miles": 27.69,
-    "art": "journeys/landmarks/gulfshore",
-    "closingArt": "journeys/landmarks/gulfshore-finish",
-    "intro": "Drive from Bay St Louis waterfront to Biloxi Lighthouse district.",
-    "points": [
-      [
-        "Bay St Louis waterfront",
-        0
-      ],
-      [
-        "Gulfport Beach Boulevard",
-        16.04
-      ],
-      [
-        "Biloxi Lighthouse district",
-        27.69
-      ]
-    ],
-    "location": [
-      -88.902331,
-      30.394499
-    ],
-    "guide": [
-      [
-        "A town facing the bay",
-        "Bay St Louis begins this drive with a waterfront lined by small buildings and piers. Crossing the bay opens a longer view along the Mississippi Sound toward the beach towns ahead."
-      ],
-      [
-        "A lighthouse beside the road",
-        "The white Biloxi Lighthouse stands beside the coast highway, surrounded today by beach traffic. Its position makes the relationship between the old maritime landmark and the modern shore road especially clear."
-      ]
-    ]
-  },
-  {
-    "id": "northshore",
-    "name": "Duluth to Two Harbors",
-    "region": "Minnesota",
-    "mode": "road",
-    "miles": 29,
-    "art": "journeys/landmarks/northshore",
-    "closingArt": "journeys/landmarks/northshore-finish",
-    "intro": "Drive from Duluth Aerial Lift Bridge to Two Harbors lighthouse parking.",
-    "points": [
-      [
-        "Duluth Aerial Lift Bridge",
-        0
-      ],
-      [
-        "Scenic Drive at Knife River",
-        20.03
-      ],
-      [
-        "Two Harbors lighthouse parking",
-        29
-      ]
-    ],
-    "location": [
-      -91.665093,
-      47.013938
-    ],
-    "guide": [
-      [
-        "Under the lift span",
-        "Duluth’s Aerial Lift Bridge raises its roadway to let ships through the canal. From the nearby streets you can see how closely the working port and the city meet."
-      ],
-      [
-        "Freight on Lake Superior",
-        "The rail and harbor facilities at Two Harbors grew around ore shipping. Beside the waterfront the red lighthouse provides a human-scale landmark against the much larger structures serving the lake trade."
       ]
     ]
   },
@@ -6692,7 +5970,7 @@ const landmarkJourneys = [
       ]
     ]
   },
-{
+  {
     "id": "capecodlights",
     "name": "Cape Cod Lighthouse Coast Drive",
     "region": "Cape Cod, Massachusetts",
@@ -7265,598 +6543,597 @@ const landmarkJourneys = [
         "Climb toward Meyersdale and the Eastern Continental Divide, then descend through Frostburg to Cumberland. Big Savage Tunnel typically closes from late November into early April and has no easy trail detour, so verify its official status before committing. Finish at Canal Place without automatically continuing onto the C&O Canal towpath."
       ]
     ]
-  }
-,
+  },
   {
-  "id": "wynwoodwalk",
-  "name": "Wynwood Murals and Warehouse Walk",
-  "region": "Miami, Florida",
-  "mode": "foot",
-  "miles": 3.2,
-  "interests": [
-    "Street Art & Murals"
-  ],
-  "art": "journeys/landmarks/wynwoodwalk",
-  "closingArt": "journeys/landmarks/wynwoodwalk-finish",
-  "intro": "Walk 3.2 public-sidewalk miles through Wynwood's mural-covered warehouse district and outdoor art blocks.",
-  "points": [
-    [
-      "Wynwood Walls visitor entrance",
-      0
+    "id": "wynwoodwalk",
+    "name": "Wynwood Murals and Warehouse Walk",
+    "region": "Miami, Florida",
+    "mode": "foot",
+    "miles": 3.2,
+    "interests": [
+      "Street Art & Murals"
     ],
-    [
-      "NW Second Avenue murals",
-      0.6
+    "art": "journeys/landmarks/wynwoodwalk",
+    "closingArt": "journeys/landmarks/wynwoodwalk-finish",
+    "intro": "Walk 3.2 public-sidewalk miles through Wynwood's mural-covered warehouse district and outdoor art blocks.",
+    "points": [
+      [
+        "Wynwood Walls visitor entrance",
+        0
+      ],
+      [
+        "NW Second Avenue murals",
+        0.6
+      ],
+      [
+        "NW 29th Street galleries",
+        1.2
+      ],
+      [
+        "Wynwood Marketplace area",
+        2
+      ],
+      [
+        "Museum of Graffiti exterior",
+        2.6
+      ],
+      [
+        "Wynwood district finish",
+        3.2
+      ]
     ],
-    [
-      "NW 29th Street galleries",
-      1.2
+    "location": [
+      -80.1992,
+      25.801
     ],
-    [
-      "Wynwood Marketplace area",
-      2
-    ],
-    [
-      "Museum of Graffiti exterior",
-      2.6
-    ],
-    [
-      "Wynwood district finish",
-      3.2
+    "guide": [
+      [
+        "Begin with the district's public face",
+        "Start outside the Wynwood Walls visitor entrance and use public sidewalks along NW Second Avenue. Greater Miami's official guide describes Wynwood as a former warehouse district where nearly every block became a canvas. Admission to the ticketed Walls complex is optional; the journey's checkpoints remain on public streets and never require entering a gallery or business."
+      ],
+      [
+        "Read change across the warehouse blocks",
+        "Continue north through the legal mural district, noticing how loading doors, windows and old industrial walls shape each composition. Paint changes frequently, so this route treats the neighborhood itself—not one temporary image—as the landmark. Cross only at marked intersections, avoid active loading zones and photograph working studios without blocking their entrances."
+      ],
+      [
+        "Close the loop without claiming private art",
+        "Return through NW Fifth Avenue and the southern warehouse blocks. Murals visible from the sidewalk are the finish experience; fenced lots, rooftops and closed courtyards are never implied public access. Daylight is best for traffic visibility, and event closures or construction should be followed with the nearest legal sidewalk detour."
+      ]
     ]
-  ],
-  "location": [
-    -80.1992,
-    25.801
-  ],
-  "guide": [
-    [
-      "Begin with the district's public face",
-      "Start outside the Wynwood Walls visitor entrance and use public sidewalks along NW Second Avenue. Greater Miami's official guide describes Wynwood as a former warehouse district where nearly every block became a canvas. Admission to the ticketed Walls complex is optional; the journey's checkpoints remain on public streets and never require entering a gallery or business."
-    ],
-    [
-      "Read change across the warehouse blocks",
-      "Continue north through the legal mural district, noticing how loading doors, windows and old industrial walls shape each composition. Paint changes frequently, so this route treats the neighborhood itself—not one temporary image—as the landmark. Cross only at marked intersections, avoid active loading zones and photograph working studios without blocking their entrances."
-    ],
-    [
-      "Close the loop without claiming private art",
-      "Return through NW Fifth Avenue and the southern warehouse blocks. Murals visible from the sidewalk are the finish experience; fenced lots, rooftops and closed courtyards are never implied public access. Daylight is best for traffic visibility, and event closures or construction should be followed with the nearest legal sidewalk detour."
-    ]
-  ]
-},
+  },
   {
-  "id": "atlantaking",
-  "name": "Atlanta King District and Sweet Auburn Walk",
-  "region": "Atlanta, Georgia",
-  "mode": "foot",
-  "miles": 3.1,
-  "interests": [
-    "Civil Rights Landmarks"
-  ],
-  "art": "journeys/landmarks/atlantaking",
-  "closingArt": "journeys/landmarks/atlantaking-finish",
-  "intro": "Walk 3.1 public-sidewalk miles through Sweet Auburn and the Martin Luther King Jr. National Historical Park district.",
-  "points": [
-    [
-      "Temporary park visitor center",
-      0
+    "id": "atlantaking",
+    "name": "Atlanta King District and Sweet Auburn Walk",
+    "region": "Atlanta, Georgia",
+    "mode": "foot",
+    "miles": 3.1,
+    "interests": [
+      "Civil Rights Landmarks"
     ],
-    [
-      "Historic Ebenezer Baptist Church",
-      0.4
+    "art": "journeys/landmarks/atlantaking",
+    "closingArt": "journeys/landmarks/atlantaking-finish",
+    "intro": "Walk 3.1 public-sidewalk miles through Sweet Auburn and the Martin Luther King Jr. National Historical Park district.",
+    "points": [
+      [
+        "Temporary park visitor center",
+        0
+      ],
+      [
+        "Historic Ebenezer Baptist Church",
+        0.4
+      ],
+      [
+        "King Center and reflection pool",
+        0.8
+      ],
+      [
+        "Birth Home block",
+        1.2
+      ],
+      [
+        "APEX Museum exterior",
+        2.1
+      ],
+      [
+        "International Civil Rights Walk of Fame",
+        3.1
+      ]
     ],
-    [
-      "King Center and reflection pool",
-      0.8
+    "location": [
+      -84.3726,
+      33.7568
     ],
-    [
-      "Birth Home block",
-      1.2
-    ],
-    [
-      "APEX Museum exterior",
-      2.1
-    ],
-    [
-      "International Civil Rights Walk of Fame",
-      3.1
+    "guide": [
+      [
+        "Start with current park information",
+        "Begin at the park's current visitor contact point at Historic Fire Station No. 6 while the main visitor center is under renovation. The National Park Service publishes current hours, tour availability and maps. Public sidewalks and outdoor memorials make the route playable even when an interior program is full, but never bypass a closure or enter staff-only space."
+      ],
+      [
+        "Walk the places that shaped King's life",
+        "Continue to Historic Ebenezer Baptist Church, the King Center grounds and the Birth Home block. Ranger-led Birth Home presentations are free but capacity-limited and are not required checkpoints. Move quietly through the residential block, view homes from the sidewalk and use the waysides to distinguish preserved historic buildings from active private residences."
+      ],
+      [
+        "Connect Sweet Auburn's wider story",
+        "Extend west toward the APEX Museum exterior before returning to the promenade, Gandhi statue and International Civil Rights Walk of Fame. Businesses and museums keep separate hours, while the outdoor route follows ordinary city crossings. Finish with the district's connected story of worship, organizing, family life and public memory rather than reducing it to a single building."
+      ]
     ]
-  ],
-  "location": [
-    -84.3726,
-    33.7568
-  ],
-  "guide": [
-    [
-      "Start with current park information",
-      "Begin at the park's current visitor contact point at Historic Fire Station No. 6 while the main visitor center is under renovation. The National Park Service publishes current hours, tour availability and maps. Public sidewalks and outdoor memorials make the route playable even when an interior program is full, but never bypass a closure or enter staff-only space."
-    ],
-    [
-      "Walk the places that shaped King's life",
-      "Continue to Historic Ebenezer Baptist Church, the King Center grounds and the Birth Home block. Ranger-led Birth Home presentations are free but capacity-limited and are not required checkpoints. Move quietly through the residential block, view homes from the sidewalk and use the waysides to distinguish preserved historic buildings from active private residences."
-    ],
-    [
-      "Connect Sweet Auburn's wider story",
-      "Extend west toward the APEX Museum exterior before returning to the promenade, Gandhi statue and International Civil Rights Walk of Fame. Businesses and museums keep separate hours, while the outdoor route follows ordinary city crossings. Finish with the district's connected story of worship, organizing, family life and public memory rather than reducing it to a single building."
-    ]
-  ]
-},
+  },
   {
-  "id": "wichitawildlife",
-  "name": "Wichita Mountains Wildlife Byway",
-  "region": "Wichita Mountains Wildlife Refuge, Oklahoma",
-  "mode": "road",
-  "miles": 30,
-  "interests": [
-    "Wildlife & Refuges"
-  ],
-  "art": "journeys/landmarks/wichitawildlife",
-  "closingArt": "journeys/landmarks/wichitawildlife-finish",
-  "intro": "Drive 30 public-road miles across Wichita Mountains prairie, including the open Mount Scott summit spur.",
-  "points": [
-    [
-      "Eastern Highway 49 refuge gate",
-      0
+    "id": "wichitawildlife",
+    "name": "Wichita Mountains Wildlife Byway",
+    "region": "Wichita Mountains Wildlife Refuge, Oklahoma",
+    "mode": "road",
+    "miles": 30,
+    "interests": [
+      "Wildlife & Refuges"
     ],
-    [
-      "Mount Scott road junction",
-      6
+    "art": "journeys/landmarks/wichitawildlife",
+    "closingArt": "journeys/landmarks/wichitawildlife-finish",
+    "intro": "Drive 30 public-road miles across Wichita Mountains prairie, including the open Mount Scott summit spur.",
+    "points": [
+      [
+        "Eastern Highway 49 refuge gate",
+        0
+      ],
+      [
+        "Mount Scott road junction",
+        6
+      ],
+      [
+        "Mount Scott summit",
+        9
+      ],
+      [
+        "Refuge Visitor Center",
+        17
+      ],
+      [
+        "Prairie Dog Town area",
+        21
+      ],
+      [
+        "Holy City area",
+        26
+      ],
+      [
+        "Western refuge gate",
+        30
+      ]
     ],
-    [
-      "Mount Scott summit",
-      9
+    "location": [
+      -98.49,
+      34.733
     ],
-    [
-      "Refuge Visitor Center",
-      17
-    ],
-    [
-      "Prairie Dog Town area",
-      21
-    ],
-    [
-      "Holy City area",
-      26
-    ],
-    [
-      "Western refuge gate",
-      30
+    "guide": [
+      [
+        "Enter a working wildlife refuge",
+        "Begin at the eastern Highway 49 gate after checking refuge alerts. The U.S. Fish and Wildlife Service keeps refuge lands and roads generally open sunrise to sunset and warns that cell service is spotty. Bison, longhorn and elk roam freely: remain inside the vehicle near animals, never feed them and be prepared to stop without blocking traffic."
+      ],
+      [
+        "Use the summit spur only when open",
+        "Take the three-mile public road to Mount Scott's summit when gates and weather permit, then return to Highway 49. The Fish and Wildlife Service identifies Highway 49's roughly twenty refuge miles and the summit road as scenic drives. High wind, ice, fire or crowding can close the spur independently; a closure never authorizes walking around the gate."
+      ],
+      [
+        "Cross the prairie on legal roads",
+        "Continue past the visitor center, prairie dog viewing area and Holy City approach toward the western gate. Pull over only in signed parking areas, bring drinking water because potable water is unavailable, and keep a long distance from wildlife. The thirty-mile goal includes the summit out-and-back; if that road is closed, complete the main corridor and return for the spur later."
+      ]
     ]
-  ],
-  "location": [
-    -98.49,
-    34.733
-  ],
-  "guide": [
-    [
-      "Enter a working wildlife refuge",
-      "Begin at the eastern Highway 49 gate after checking refuge alerts. The U.S. Fish and Wildlife Service keeps refuge lands and roads generally open sunrise to sunset and warns that cell service is spotty. Bison, longhorn and elk roam freely: remain inside the vehicle near animals, never feed them and be prepared to stop without blocking traffic."
-    ],
-    [
-      "Use the summit spur only when open",
-      "Take the three-mile public road to Mount Scott's summit when gates and weather permit, then return to Highway 49. The Fish and Wildlife Service identifies Highway 49's roughly twenty refuge miles and the summit road as scenic drives. High wind, ice, fire or crowding can close the spur independently; a closure never authorizes walking around the gate."
-    ],
-    [
-      "Cross the prairie on legal roads",
-      "Continue past the visitor center, prairie dog viewing area and Holy City approach toward the western gate. Pull over only in signed parking areas, bring drinking water because potable water is unavailable, and keep a long distance from wildlife. The thirty-mile goal includes the summit out-and-back; if that road is closed, complete the main corridor and return for the spur later."
-    ]
-  ]
-},
+  },
   {
-  "id": "sanjuanbyway",
-  "name": "San Juan Island Scenic Byway Loop",
-  "region": "San Juan Island, Washington",
-  "mode": "road",
-  "miles": 45,
-  "interests": [
-    "Islands & Harbors"
-  ],
-  "art": "journeys/landmarks/sanjuanbyway",
-  "closingArt": "journeys/landmarks/sanjuanbyway-finish",
-  "intro": "Drive a 45-mile public-road loop from Friday Harbor to American Camp, Cattle Point, Lime Kiln and Roche Harbor.",
-  "points": [
-    [
-      "Friday Harbor ferry landing",
-      0
+    "id": "sanjuanbyway",
+    "name": "San Juan Island Scenic Byway Loop",
+    "region": "San Juan Island, Washington",
+    "mode": "road",
+    "miles": 45,
+    "interests": [
+      "Islands & Harbors"
     ],
-    [
-      "American Camp",
-      9
+    "art": "journeys/landmarks/sanjuanbyway",
+    "closingArt": "journeys/landmarks/sanjuanbyway-finish",
+    "intro": "Drive a 45-mile public-road loop from Friday Harbor to American Camp, Cattle Point, Lime Kiln and Roche Harbor.",
+    "points": [
+      [
+        "Friday Harbor ferry landing",
+        0
+      ],
+      [
+        "American Camp",
+        9
+      ],
+      [
+        "Cattle Point",
+        14
+      ],
+      [
+        "Lime Kiln Point",
+        26
+      ],
+      [
+        "English Camp",
+        34
+      ],
+      [
+        "Roche Harbor",
+        39
+      ],
+      [
+        "Friday Harbor return",
+        45
+      ]
     ],
-    [
-      "Cattle Point",
-      14
+    "location": [
+      -123.015,
+      48.535
     ],
-    [
-      "Lime Kiln Point",
-      26
-    ],
-    [
-      "English Camp",
-      34
-    ],
-    [
-      "Roche Harbor",
-      39
-    ],
-    [
-      "Friday Harbor return",
-      45
+    "guide": [
+      [
+        "Leave the ferry on the island route",
+        "Begin at Friday Harbor after confirming Washington State Ferries schedules and vehicle-loading requirements. Visit San Juans recommends the Scenic Byway for a day trip and identifies the national historical parks, Roche Harbor and Lime Kiln among its stops. Ferry mileage is not part of this forty-five-mile island loop."
+      ],
+      [
+        "Circle the public southern and western roads",
+        "Follow the byway toward American Camp, South Beach, Cattle Point and Lime Kiln Point. Park units, lighthouse grounds and shore access have their own hours, fees and seasonal rules. Stay on paved public roads, use signed pullouts, and never stop in a travel lane for wildlife or water views."
+      ],
+      [
+        "Return through the north end",
+        "Continue through English Camp and Roche Harbor before returning to Friday Harbor. Interior visits, whale tours and businesses are optional; every checkpoint can be completed from an open public approach. Island roads are narrow and shared with cyclists, so drive slowly, expect deer and preserve enough time to meet the return ferry without rushing."
+      ]
     ]
-  ],
-  "location": [
-    -123.015,
-    48.535
-  ],
-  "guide": [
-    [
-      "Leave the ferry on the island route",
-      "Begin at Friday Harbor after confirming Washington State Ferries schedules and vehicle-loading requirements. Visit San Juans recommends the Scenic Byway for a day trip and identifies the national historical parks, Roche Harbor and Lime Kiln among its stops. Ferry mileage is not part of this forty-five-mile island loop."
-    ],
-    [
-      "Circle the public southern and western roads",
-      "Follow the byway toward American Camp, South Beach, Cattle Point and Lime Kiln Point. Park units, lighthouse grounds and shore access have their own hours, fees and seasonal rules. Stay on paved public roads, use signed pullouts, and never stop in a travel lane for wildlife or water views."
-    ],
-    [
-      "Return through the north end",
-      "Continue through English Camp and Roche Harbor before returning to Friday Harbor. Interior visits, whale tours and businesses are optional; every checkpoint can be completed from an open public approach. Island roads are narrow and shared with cyclists, so drive slowly, expect deer and preserve enough time to meet the return ferry without rushing."
-    ]
-  ]
-},
+  },
   {
-  "id": "buffalowright",
-  "name": "Buffalo Wright Lakeshore Architecture Drive",
-  "region": "Buffalo to Derby, New York",
-  "mode": "road",
-  "miles": 27,
-  "interests": [
-    "Architecture & Design"
-  ],
-  "art": "journeys/landmarks/buffalowright",
-  "closingArt": "journeys/landmarks/buffalowright-finish",
-  "intro": "Drive 27 public-road miles from Frank Lloyd Wright's Martin House through Buffalo to Graycliff above Lake Erie.",
-  "points": [
-    [
-      "Martin House public approach",
-      0
+    "id": "buffalowright",
+    "name": "Buffalo Wright Lakeshore Architecture Drive",
+    "region": "Buffalo to Derby, New York",
+    "mode": "road",
+    "miles": 27,
+    "interests": [
+      "Architecture & Design"
     ],
-    [
-      "Buffalo AKG district",
-      2
+    "art": "journeys/landmarks/buffalowright",
+    "closingArt": "journeys/landmarks/buffalowright-finish",
+    "intro": "Drive 27 public-road miles from Frank Lloyd Wright's Martin House through Buffalo to Graycliff above Lake Erie.",
+    "points": [
+      [
+        "Martin House public approach",
+        0
+      ],
+      [
+        "Buffalo AKG district",
+        2
+      ],
+      [
+        "Fontana Boathouse exterior",
+        6
+      ],
+      [
+        "Downtown Buffalo",
+        9
+      ],
+      [
+        "Lake Shore Road",
+        17
+      ],
+      [
+        "Graycliff visitor entrance",
+        27
+      ]
     ],
-    [
-      "Fontana Boathouse exterior",
-      6
+    "location": [
+      -78.848,
+      42.935
     ],
-    [
-      "Downtown Buffalo",
-      9
-    ],
-    [
-      "Lake Shore Road",
-      17
-    ],
-    [
-      "Graycliff visitor entrance",
-      27
+    "guide": [
+      [
+        "Begin with the Prairie house in the city",
+        "Start from the public approach to the Martin House in Buffalo's Parkside neighborhood. Visit Buffalo's Wright road-trip guidance connects the region's Wright sites, while the Martin House publishes current tour and pavilion hours. Tickets are optional for this journey; view private neighboring homes only from public streets and never use residential driveways for photographs."
+      ],
+      [
+        "Trace Wright's work toward the waterfront",
+        "Continue past Buffalo's museum district and the public exterior approach to the Fontana Boathouse, then use legal city streets toward NY 5. Wright's regional story includes completed historic buildings and later constructions from his designs. Each site has separate ownership and access, so the route claims only the roadway and signed visitor entrances."
+      ],
+      [
+        "Finish at the lake estate",
+        "Follow Lake Shore Road to Graycliff in Derby, roughly thirty minutes south of Buffalo. Graycliff is a public museum but operates on posted tour days and hours; reaching the visitor entrance completes the checkpoint when it is closed. Do not enter the grounds outside permitted times, and use the lakeside architecture as a contrast with the Martin House's dense urban setting."
+      ]
     ]
-  ],
-  "location": [
-    -78.848,
-    42.935
-  ],
-  "guide": [
-    [
-      "Begin with the Prairie house in the city",
-      "Start from the public approach to the Martin House in Buffalo's Parkside neighborhood. Visit Buffalo's Wright road-trip guidance connects the region's Wright sites, while the Martin House publishes current tour and pavilion hours. Tickets are optional for this journey; view private neighboring homes only from public streets and never use residential driveways for photographs."
-    ],
-    [
-      "Trace Wright's work toward the waterfront",
-      "Continue past Buffalo's museum district and the public exterior approach to the Fontana Boathouse, then use legal city streets toward NY 5. Wright's regional story includes completed historic buildings and later constructions from his designs. Each site has separate ownership and access, so the route claims only the roadway and signed visitor entrances."
-    ],
-    [
-      "Finish at the lake estate",
-      "Follow Lake Shore Road to Graycliff in Derby, roughly thirty minutes south of Buffalo. Graycliff is a public museum but operates on posted tour days and hours; reaching the visitor entrance completes the checkpoint when it is closed. Do not enter the grounds outside permitted times, and use the lakeside architecture as a contrast with the Martin House's dense urban setting."
-    ]
-  ]
-},
+  },
   {
-  "id": "canalharpers",
-  "name": "C&O Canal Georgetown to Harpers Ferry",
-  "region": "Washington, D.C. to Harpers Ferry, West Virginia",
-  "mode": "foot",
-  "miles": 60.8,
-  "interests": [
-    "Multi-day walks"
-  ],
-  "art": "journeys/landmarks/canalharpers",
-  "closingArt": "journeys/landmarks/canalharpers-finish",
-  "intro": "Walk 60.8 towpath miles from Georgetown's canal mile zero to Lock 33 and the Harpers Ferry connection.",
-  "points": [
-    [
-      "Georgetown mile zero",
-      0
+    "id": "canalharpers",
+    "name": "C&O Canal Georgetown to Harpers Ferry",
+    "region": "Washington, D.C. to Harpers Ferry, West Virginia",
+    "mode": "foot",
+    "miles": 60.8,
+    "interests": [
+      "Multi-day walks"
     ],
-    [
-      "Great Falls",
-      14.3
+    "art": "journeys/landmarks/canalharpers",
+    "closingArt": "journeys/landmarks/canalharpers-finish",
+    "intro": "Walk 60.8 towpath miles from Georgetown's canal mile zero to Lock 33 and the Harpers Ferry connection.",
+    "points": [
+      [
+        "Georgetown mile zero",
+        0
+      ],
+      [
+        "Great Falls",
+        14.3
+      ],
+      [
+        "Edwards Ferry",
+        30.8
+      ],
+      [
+        "Monocacy Aqueduct",
+        42.2
+      ],
+      [
+        "Point of Rocks",
+        48.2
+      ],
+      [
+        "Brunswick",
+        55
+      ],
+      [
+        "Lock 33 and Harpers Ferry connection",
+        60.8
+      ]
     ],
-    [
-      "Edwards Ferry",
-      30.8
+    "location": [
+      -77.058,
+      38.903
     ],
-    [
-      "Monocacy Aqueduct",
-      42.2
-    ],
-    [
-      "Point of Rocks",
-      48.2
-    ],
-    [
-      "Brunswick",
-      55
-    ],
-    [
-      "Lock 33 and Harpers Ferry connection",
-      60.8
+    "guide": [
+      [
+        "Start a real multi-day towpath walk",
+        "Begin at canal mile zero in Georgetown and treat the route as a multi-day backcountry-style journey, not a sixty-mile day hike. The National Park Service lists the towpath as 184.5 miles overall and publishes a recreation guide by milepost. Plan legal lodging or hiker-biker camping, carry water treatment and check the live conditions page before departure."
+      ],
+      [
+        "Use the canal's numbered landmarks",
+        "Progress through Great Falls, Edwards Ferry, Monocacy Aqueduct, Point of Rocks and Brunswick using the official mileposts. Surface conditions range from compacted stone to mud, and services can be far apart. Stay on the towpath or signed detours, cross roads cautiously and never walk active railroad tracks even when they appear to parallel the canal."
+      ],
+      [
+        "Finish at the reopened Harpers Ferry connection",
+        "Reach Lock 33 at mile 60.8 and use the Goodloe Byron Memorial Footbridge connection only if currently open. The NPS conditions page reported the stairway reopened November 20, 2026, but floods or construction can change access again. If the connection closes, finish safely on the Maryland towpath side; crossing into historic Harpers Ferry is optional."
+      ]
     ]
-  ],
-  "location": [
-    -77.058,
-    38.903
-  ],
-  "guide": [
-    [
-      "Start a real multi-day towpath walk",
-      "Begin at canal mile zero in Georgetown and treat the route as a multi-day backcountry-style journey, not a sixty-mile day hike. The National Park Service lists the towpath as 184.5 miles overall and publishes a recreation guide by milepost. Plan legal lodging or hiker-biker camping, carry water treatment and check the live conditions page before departure."
-    ],
-    [
-      "Use the canal's numbered landmarks",
-      "Progress through Great Falls, Edwards Ferry, Monocacy Aqueduct, Point of Rocks and Brunswick using the official mileposts. Surface conditions range from compacted stone to mud, and services can be far apart. Stay on the towpath or signed detours, cross roads cautiously and never walk active railroad tracks even when they appear to parallel the canal."
-    ],
-    [
-      "Finish at the reopened Harpers Ferry connection",
-      "Reach Lock 33 at mile 60.8 and use the Goodloe Byron Memorial Footbridge connection only if currently open. The NPS conditions page reported the stairway reopened November 20, 2026, but floods or construction can change access again. If the connection closes, finish safely on the Maryland towpath side; crossing into historic Harpers Ferry is optional."
-    ]
-  ]
-},
+  },
   {
-  "id": "ferrischicago",
-  "name": "Ferris Bueller Chicago Day Off Walk",
-  "region": "Chicago, Illinois",
-  "mode": "foot",
-  "miles": 4.2,
-  "interests": [
-    "Movie Locations"
-  ],
-  "art": "journeys/landmarks/ferrischicago",
-  "closingArt": "journeys/landmarks/ferrischicago-finish",
-  "intro": "Walk 4.2 public-sidewalk miles through downtown Chicago locations seen in Ferris Bueller's Day Off.",
-  "points": [
-    [
-      "Art Institute exterior",
-      0
+    "id": "ferrischicago",
+    "name": "Ferris Bueller Chicago Day Off Walk",
+    "region": "Chicago, Illinois",
+    "mode": "foot",
+    "miles": 4.2,
+    "interests": [
+      "Movie Locations"
     ],
-    [
-      "Grant Park",
-      0.5
+    "art": "journeys/landmarks/ferrischicago",
+    "closingArt": "journeys/landmarks/ferrischicago-finish",
+    "intro": "Walk 4.2 public-sidewalk miles through downtown Chicago locations seen in Ferris Bueller's Day Off.",
+    "points": [
+      [
+        "Art Institute exterior",
+        0
+      ],
+      [
+        "Grant Park",
+        0.5
+      ],
+      [
+        "Chicago Board of Trade",
+        1.3
+      ],
+      [
+        "Willis Tower exterior",
+        1.8
+      ],
+      [
+        "Daley Plaza",
+        2.8
+      ],
+      [
+        "Dearborn parade corridor",
+        3.4
+      ],
+      [
+        "Federal Plaza and Flamingo",
+        4.2
+      ]
     ],
-    [
-      "Chicago Board of Trade",
-      1.3
+    "location": [
+      -87.6237,
+      41.8796
     ],
-    [
-      "Willis Tower exterior",
-      1.8
-    ],
-    [
-      "Daley Plaza",
-      2.8
-    ],
-    [
-      "Dearborn parade corridor",
-      3.4
-    ],
-    [
-      "Federal Plaza and Flamingo",
-      4.2
+    "guide": [
+      [
+        "Begin with the museum day out",
+        "Start outside the Art Institute of Chicago, which Choose Chicago highlights in its Ferris Bueller locations guide. A museum ticket and the film-inspired interior art tour are optional. Use Michigan Avenue and Grant Park's public paths, respect event closures and avoid recreating scenes in traffic or on stairways needed by other visitors."
+      ],
+      [
+        "Cross the Loop's screen geography",
+        "Continue to the Board of Trade canyon, Willis Tower exterior and Daley Plaza. The movie compresses locations and time, so this journey uses a safe sidewalk order rather than pretending the screen sequence is a literal route. Building interiors, observation decks and garages have separate admission or business access and are not required."
+      ],
+      [
+        "Finish where public art meets the parade corridor",
+        "Follow the public Dearborn Street area and return to Federal Plaza near Calder's Flamingo. Choose Chicago and Enjoy Illinois document these downtown locations as visitable film landmarks. Complete the walk in daylight, use marked crossings and remember that this is a celebration of public locations—not permission to enter sets, offices or restricted lower-road spaces."
+      ]
     ]
-  ],
-  "location": [
-    -87.6237,
-    41.8796
-  ],
-  "guide": [
-    [
-      "Begin with the museum day out",
-      "Start outside the Art Institute of Chicago, which Choose Chicago highlights in its Ferris Bueller locations guide. A museum ticket and the film-inspired interior art tour are optional. Use Michigan Avenue and Grant Park's public paths, respect event closures and avoid recreating scenes in traffic or on stairways needed by other visitors."
-    ],
-    [
-      "Cross the Loop's screen geography",
-      "Continue to the Board of Trade canyon, Willis Tower exterior and Daley Plaza. The movie compresses locations and time, so this journey uses a safe sidewalk order rather than pretending the screen sequence is a literal route. Building interiors, observation decks and garages have separate admission or business access and are not required."
-    ],
-    [
-      "Finish where public art meets the parade corridor",
-      "Follow the public Dearborn Street area and return to Federal Plaza near Calder's Flamingo. Choose Chicago and Enjoy Illinois document these downtown locations as visitable film landmarks. Complete the walk in daylight, use marked crossings and remember that this is a celebration of public locations—not permission to enter sets, offices or restricted lower-road spaces."
-    ]
-  ]
-},
+  },
   {
-  "id": "austinmusic",
-  "name": "Austin Live Music Landmarks Walk",
-  "region": "Austin, Texas",
-  "mode": "foot",
-  "miles": 4.3,
-  "interests": [
-    "Music Landmarks"
-  ],
-  "art": "journeys/landmarks/austinmusic",
-  "closingArt": "journeys/landmarks/austinmusic-finish",
-  "intro": "Walk 4.3 public-sidewalk miles from the Willie Nelson statue and Sixth Street through East Austin to South Congress.",
-  "points": [
-    [
-      "Willie Nelson statue and Moody Theater",
-      0
+    "id": "austinmusic",
+    "name": "Austin Live Music Landmarks Walk",
+    "region": "Austin, Texas",
+    "mode": "foot",
+    "miles": 4.3,
+    "interests": [
+      "Music Landmarks"
     ],
-    [
-      "Paramount Theatre exterior",
-      0.8
+    "art": "journeys/landmarks/austinmusic",
+    "closingArt": "journeys/landmarks/austinmusic-finish",
+    "intro": "Walk 4.3 public-sidewalk miles from the Willie Nelson statue and Sixth Street through East Austin to South Congress.",
+    "points": [
+      [
+        "Willie Nelson statue and Moody Theater",
+        0
+      ],
+      [
+        "Paramount Theatre exterior",
+        0.8
+      ],
+      [
+        "Sixth Street and Congress",
+        1.2
+      ],
+      [
+        "Victory Grill exterior",
+        2.3
+      ],
+      [
+        "Texas Music Museum exterior",
+        2.7
+      ],
+      [
+        "Continental Club exterior",
+        4.3
+      ]
     ],
-    [
-      "Sixth Street and Congress",
-      1.2
+    "location": [
+      -97.747,
+      30.265
     ],
-    [
-      "Victory Grill exterior",
-      2.3
-    ],
-    [
-      "Texas Music Museum exterior",
-      2.7
-    ],
-    [
-      "Continental Club exterior",
-      4.3
+    "guide": [
+      [
+        "Start with Austin's televised music landmark",
+        "Begin outside the Moody Theater area and Willie Nelson statue on Willie Nelson Boulevard. Austin's official visitor guide identifies the statue and the city's country-music lineage. The venue interior and any performance require separate tickets; the route starts on the public plaza and counts the exterior landmark in every operating season."
+      ],
+      [
+        "Cross downtown into East Austin history",
+        "Walk past the Paramount exterior and Sixth Street before continuing to the Victory Grill and Texas Music Museum approaches. Clubs are active businesses, and neighborhoods are homes as well as entertainment districts. Use daytime sidewalks for the virtual checkpoint, do not block doors or photograph through private windows, and follow event-related pedestrian controls."
+      ],
+      [
+        "Finish south of the river",
+        "Use a legal Colorado River crossing and public sidewalks to reach the Continental Club exterior on South Congress. This point-to-point walk connects different eras and neighborhoods rather than claiming every important venue. Shows and food are optional, while heat, construction and nightlife crowds can materially change conditions; carry water and choose a time when crossings remain comfortable."
+      ]
     ]
-  ],
-  "location": [
-    -97.747,
-    30.265
-  ],
-  "guide": [
-    [
-      "Start with Austin's televised music landmark",
-      "Begin outside the Moody Theater area and Willie Nelson statue on Willie Nelson Boulevard. Austin's official visitor guide identifies the statue and the city's country-music lineage. The venue interior and any performance require separate tickets; the route starts on the public plaza and counts the exterior landmark in every operating season."
-    ],
-    [
-      "Cross downtown into East Austin history",
-      "Walk past the Paramount exterior and Sixth Street before continuing to the Victory Grill and Texas Music Museum approaches. Clubs are active businesses, and neighborhoods are homes as well as entertainment districts. Use daytime sidewalks for the virtual checkpoint, do not block doors or photograph through private windows, and follow event-related pedestrian controls."
-    ],
-    [
-      "Finish south of the river",
-      "Use a legal Colorado River crossing and public sidewalks to reach the Continental Club exterior on South Congress. This point-to-point walk connects different eras and neighborhoods rather than claiming every important venue. Shows and food are optional, while heat, construction and nightlife crowds can materially change conditions; carry water and choose a time when crossings remain comfortable."
-    ]
-  ]
-},
+  },
   {
-  "id": "alilouisville",
-  "name": "Muhammad Ali Louisville Footsteps Drive",
-  "region": "Louisville, Kentucky",
-  "mode": "road",
-  "miles": 17,
-  "interests": [
-    "Sports Landmarks"
-  ],
-  "art": "journeys/landmarks/alilouisville",
-  "closingArt": "journeys/landmarks/alilouisville-finish",
-  "intro": "Drive 17 public-road miles among Louisville landmarks that shaped Muhammad Ali's life, sport and civic legacy.",
-  "points": [
-    [
-      "Ali Childhood Home exterior",
-      0
+    "id": "alilouisville",
+    "name": "Muhammad Ali Louisville Footsteps Drive",
+    "region": "Louisville, Kentucky",
+    "mode": "road",
+    "miles": 17,
+    "interests": [
+      "Sports Landmarks"
     ],
-    [
-      "Central High School exterior",
-      3
+    "art": "journeys/landmarks/alilouisville",
+    "closingArt": "journeys/landmarks/alilouisville-finish",
+    "intro": "Drive 17 public-road miles among Louisville landmarks that shaped Muhammad Ali's life, sport and civic legacy.",
+    "points": [
+      [
+        "Ali Childhood Home exterior",
+        0
+      ],
+      [
+        "Central High School exterior",
+        3
+      ],
+      [
+        "Muhammad Ali Center",
+        6
+      ],
+      [
+        "Columbia Gym exterior",
+        7
+      ],
+      [
+        "Freedom Hall public approach",
+        12
+      ],
+      [
+        "Cave Hill Cemetery visitor route",
+        17
+      ]
     ],
-    [
-      "Muhammad Ali Center",
-      6
+    "location": [
+      -85.805,
+      38.253
     ],
-    [
-      "Columbia Gym exterior",
-      7
-    ],
-    [
-      "Freedom Hall public approach",
-      12
-    ],
-    [
-      "Cave Hill Cemetery visitor route",
-      17
+    "guide": [
+      [
+        "Begin where Cassius Clay grew up",
+        "Start with the public-street view of Ali's childhood home. Louisville Tourism's Footsteps of Greatness guide states that outside photographs are available but there is no inside admittance. Remain on the sidewalk or in a legal parking space, respect the surrounding residential block and never approach the house as if it were an open museum."
+      ],
+      [
+        "Connect school, training and public achievement",
+        "Continue past Central High School, the Muhammad Ali Center and the former Columbia Gym location. The school and university spaces are active institutions; exterior checkpoints do not grant entry. The Ali Center is a ticketed museum with its own hours. Use public roads and legal parking, making the route about the connected places rather than a race between them."
+      ],
+      [
+        "Finish with arena history and reflection",
+        "Drive by the public approach to Freedom Hall, where Ali made his professional debut, then finish via Cave Hill Cemetery's permitted visitor route. The cemetery publishes its own open hours and rules; follow the marked route and leave before closing. This final checkpoint honors Ali as athlete and humanitarian without turning a burial place into a spectacle."
+      ]
     ]
-  ],
-  "location": [
-    -85.805,
-    38.253
-  ],
-  "guide": [
-    [
-      "Begin where Cassius Clay grew up",
-      "Start with the public-street view of Ali's childhood home. Louisville Tourism's Footsteps of Greatness guide states that outside photographs are available but there is no inside admittance. Remain on the sidewalk or in a legal parking space, respect the surrounding residential block and never approach the house as if it were an open museum."
-    ],
-    [
-      "Connect school, training and public achievement",
-      "Continue past Central High School, the Muhammad Ali Center and the former Columbia Gym location. The school and university spaces are active institutions; exterior checkpoints do not grant entry. The Ali Center is a ticketed museum with its own hours. Use public roads and legal parking, making the route about the connected places rather than a race between them."
-    ],
-    [
-      "Finish with arena history and reflection",
-      "Drive by the public approach to Freedom Hall, where Ali made his professional debut, then finish via Cave Hill Cemetery's permitted visitor route. The cemetery publishes its own open hours and rules; follow the marked route and leave before closing. This final checkpoint honors Ali as athlete and humanitarian without turning a burial place into a spectacle."
-    ]
-  ]
-},
+  },
   {
-  "id": "palincoln",
-  "name": "Pennsylvania Lincoln Highway Americana Drive",
-  "region": "Bedford to York, Pennsylvania",
-  "mode": "road",
-  "miles": 112,
-  "interests": [
-    "Roadside Americana"
-  ],
-  "art": "journeys/landmarks/palincoln",
-  "closingArt": "journeys/landmarks/palincoln-finish",
-  "intro": "Drive 112 public-road miles from Bedford's giant Coffee Pot along U.S. 30 to the Haines Shoe House near York.",
-  "points": [
-    [
-      "Bedford Coffee Pot",
-      0
+    "id": "palincoln",
+    "name": "Pennsylvania Lincoln Highway Americana Drive",
+    "region": "Bedford to York, Pennsylvania",
+    "mode": "road",
+    "miles": 112,
+    "interests": [
+      "Roadside Americana"
     ],
-    [
-      "Grand View Point",
-      17
+    "art": "journeys/landmarks/palincoln",
+    "closingArt": "journeys/landmarks/palincoln-finish",
+    "intro": "Drive 112 public-road miles from Bedford's giant Coffee Pot along U.S. 30 to the Haines Shoe House near York.",
+    "points": [
+      [
+        "Bedford Coffee Pot",
+        0
+      ],
+      [
+        "Grand View Point",
+        17
+      ],
+      [
+        "Breezewood",
+        31
+      ],
+      [
+        "Chambersburg",
+        63
+      ],
+      [
+        "Gettysburg Lincoln Square",
+        88
+      ],
+      [
+        "York",
+        106
+      ],
+      [
+        "Haines Shoe House public approach",
+        112
+      ]
     ],
-    [
-      "Breezewood",
-      31
+    "location": [
+      -78.503,
+      40.018
     ],
-    [
-      "Chambersburg",
-      63
-    ],
-    [
-      "Gettysburg Lincoln Square",
-      88
-    ],
-    [
-      "York",
-      106
-    ],
-    [
-      "Haines Shoe House public approach",
-      112
+    "guide": [
+      [
+        "Start with a preserved roadside advertisement",
+        "Begin at Bedford's eighteen-foot Coffee Pot, documented by Visit Pennsylvania as a 1927 Lincoln Highway attraction. Use the legal public approach and continue on current drivable roads. The Lincoln Highway Association's map distinguishes surviving alignments from sections that are gone, private or unsuitable, so never follow an abandoned historic line merely for authenticity."
+      ],
+      [
+        "Follow the marked south-central corridor",
+        "Use the U.S. 30 corridor through Breezewood, Chambersburg and Gettysburg. The Lincoln Highway Association describes roughly two hundred marked heritage miles across south-central Pennsylvania; this journey uses a 112-mile playable section. Historic businesses and museums set their own hours, and roadside photographs must be taken only from safe parking areas—not shoulders or travel lanes."
+      ],
+      [
+        "Finish at the house shaped like a shoe",
+        "Continue through York to the public-road view of the Haines Shoe House near Hallam. Visit Pennsylvania identifies the five-story 1949 structure as a recognized roadside oddity near the Lincoln Highway. It can operate as private lodging, so the finish never implies entry, parking on the property or disturbing occupants; complete the checkpoint from a lawful public approach."
+      ]
     ]
-  ],
-  "location": [
-    -78.503,
-    40.018
-  ],
-  "guide": [
-    [
-      "Start with a preserved roadside advertisement",
-      "Begin at Bedford's eighteen-foot Coffee Pot, documented by Visit Pennsylvania as a 1927 Lincoln Highway attraction. Use the legal public approach and continue on current drivable roads. The Lincoln Highway Association's map distinguishes surviving alignments from sections that are gone, private or unsuitable, so never follow an abandoned historic line merely for authenticity."
-    ],
-    [
-      "Follow the marked south-central corridor",
-      "Use the U.S. 30 corridor through Breezewood, Chambersburg and Gettysburg. The Lincoln Highway Association describes roughly two hundred marked heritage miles across south-central Pennsylvania; this journey uses a 112-mile playable section. Historic businesses and museums set their own hours, and roadside photographs must be taken only from safe parking areas—not shoulders or travel lanes."
-    ],
-    [
-      "Finish at the house shaped like a shoe",
-      "Continue through York to the public-road view of the Haines Shoe House near Hallam. Visit Pennsylvania identifies the five-story 1949 structure as a recognized roadside oddity near the Lincoln Highway. It can operate as private lodging, so the finish never implies entry, parking on the property or disturbing occupants; complete the checkpoint from a lawful public approach."
-    ]
-  ]
-},
+  },
   {
     "id": "salemheritage",
     "name": "Salem Witch Trials and Heritage Trail",
@@ -8455,596 +7732,596 @@ const landmarkJourneys = [
       ]
     ]
   },
-    {
-      "id": "dinosilence",
-      "name": "Dinosaur Sound of Silence Geology Loop",
-      "region": "Dinosaur National Monument, Utah",
-      "mode": "foot",
-      "miles": 3.2,
-      "interests": [
-        "Dinosaurs & Fossils"
+  {
+    "id": "dinosilence",
+    "name": "Dinosaur Sound of Silence Geology Loop",
+    "region": "Dinosaur National Monument, Utah",
+    "mode": "foot",
+    "miles": 3.2,
+    "interests": [
+      "Dinosaurs & Fossils"
+    ],
+    "art": "journeys/landmarks/dinosilence",
+    "closingArt": "journeys/landmarks/dinosilence-finish",
+    "intro": "Hike a rugged 3.2-mile loop through tilted rock layers, desert washes and Split Mountain views in Dinosaur National Monument.",
+    "points": [
+      [
+        "Sound of Silence trailhead",
+        0
       ],
-      "art": "journeys/landmarks/dinosilence",
-      "closingArt": "journeys/landmarks/dinosilence-finish",
-      "intro": "Hike a rugged 3.2-mile loop through tilted rock layers, desert washes and Split Mountain views in Dinosaur National Monument.",
-      "points": [
-        [
-          "Sound of Silence trailhead",
-          0
-        ],
-        [
-          "Lower wash",
-          0.6
-        ],
-        [
-          "Tilted rock layers",
-          1.2
-        ],
-        [
-          "Split Mountain viewpoint",
-          1.7
-        ],
-        [
-          "Slickrock descent",
-          2.4
-        ],
-        [
-          "Trailhead return",
-          3.2
-        ]
+      [
+        "Lower wash",
+        0.6
       ],
-      "location": [
-        -109.279,
-        40.437
+      [
+        "Tilted rock layers",
+        1.2
       ],
-      "guide": [
-        [
-          "Read the rocks before the fossils",
-          "Begin at the signed Sound of Silence trailhead on Cub Creek Road, about two miles east of the Quarry Visitor Center. The National Park Service rates this 3.2-mile loop moderate to difficult. It crosses an intermittent wash and exposed rock layers rather than a paved fossil exhibit, showing the geologic setting that preserved Dinosaur's world-famous remains."
-        ],
-        [
-          "Expect a desert route, not a city path",
-          "Follow the numbered posts through badlands, slickrock and a roughly 400-foot elevation change. Carry more water than the mileage suggests, use sun protection and expect sections where hands help with scrambling. There is almost no shade, pets are prohibited and the trail is not wheelchair accessible."
-        ],
-        [
-          "Treat current damage as a real condition",
-          "NPS reported the trail open on December 4, 2026, but with significant washouts, debris and missing signs after storm damage. Download the official map before leaving service, turn around if route-finding becomes uncertain and never create a shortcut across fragile desert soil. The loop finishes where it began."
-        ]
+      [
+        "Split Mountain viewpoint",
+        1.7
+      ],
+      [
+        "Slickrock descent",
+        2.4
+      ],
+      [
+        "Trailhead return",
+        3.2
       ]
-    },
-    {
-      "id": "hiawathatrail",
-      "name": "Route of the Hiawatha Tunnel and Trestle Walk",
-      "region": "Montana–Idaho border to Pearson, Idaho",
-      "mode": "foot",
-      "miles": 15,
-      "interests": [
-        "Railroads & Old Depots"
+    ],
+    "location": [
+      -109.279,
+      40.437
+    ],
+    "guide": [
+      [
+        "Read the rocks before the fossils",
+        "Begin at the signed Sound of Silence trailhead on Cub Creek Road, about two miles east of the Quarry Visitor Center. The National Park Service rates this 3.2-mile loop moderate to difficult. It crosses an intermittent wash and exposed rock layers rather than a paved fossil exhibit, showing the geologic setting that preserved Dinosaur's world-famous remains."
       ],
-      "art": "journeys/landmarks/hiawathatrail",
-      "closingArt": "journeys/landmarks/hiawathatrail-finish",
-      "intro": "Walk 15 miles of former Milwaukee Road grade through ten tunnels and across seven high trestles from East Portal to Pearson.",
-      "points": [
-        [
-          "East Portal trailhead",
-          0
-        ],
-        [
-          "St. Paul Pass Tunnel exit",
-          1.7
-        ],
-        [
-          "Roland",
-          2.4
-        ],
-        [
-          "Moss Creek",
-          4.7
-        ],
-        [
-          "Clear Creek trestle",
-          7.4
-        ],
-        [
-          "Loop Creek trestles",
-          10.5
-        ],
-        [
-          "Pearson trailhead",
-          15
-        ]
+      [
+        "Expect a desert route, not a city path",
+        "Follow the numbered posts through badlands, slickrock and a roughly 400-foot elevation change. Carry more water than the mileage suggests, use sun protection and expect sections where hands help with scrambling. There is almost no shade, pets are prohibited and the trail is not wheelchair accessible."
       ],
-      "location": [
-        -115.649,
-        47.392
-      ],
-      "guide": [
-        [
-          "Enter the railroad mountain with a light",
-          "Start at East Portal only during the official operating season and after buying the required trail pass. Visit Idaho identifies the Route of the Hiawatha as a 15-mile biking and walking trail on a former Milwaukee Road railroad. The opening St. Paul Pass tunnel is 1.6 miles long, dark, wet and cool even in summer, so a working light and warm layer are essential."
-        ],
-        [
-          "Cross the engineering story in order",
-          "Continue downhill through ten tunnels and over seven high trestles, staying right and yielding to faster cyclists. Do not stop in tunnels or block the deck of a trestle. Interpretive signs explain the 1910 forest fire, construction camps and the rail line's mountain engineering; artifacts must remain where they are."
-        ],
-        [
-          "Plan the return before taking the first step",
-          "The route normally operates from late May into September, with trailhead hours and shuttle times set by the operator. Confirm that walkers may use the return shuttle on your date, or arrange a legal pickup at Pearson. Pets are not permitted. Missing the last shuttle turns a long walk into an unsafe transportation problem, so begin early."
-        ]
+      [
+        "Treat current damage as a real condition",
+        "NPS reported the trail open on December 4, 2026, but with significant washouts, debris and missing signs after storm damage. Download the official map before leaving service, turn around if route-finding becomes uncertain and never create a shortcut across fragile desert soil. The loop finishes where it began."
       ]
-    },
-    {
-      "id": "austinmurals",
-      "name": "Austin South Congress to Burnet Mural Drive",
-      "region": "Austin, Texas",
-      "mode": "road",
-      "miles": 10.5,
-      "interests": [
-        "Street Art & Murals"
+    ]
+  },
+  {
+    "id": "hiawathatrail",
+    "name": "Route of the Hiawatha Tunnel and Trestle Walk",
+    "region": "Montana–Idaho border to Pearson, Idaho",
+    "mode": "foot",
+    "miles": 15,
+    "interests": [
+      "Railroads & Old Depots"
+    ],
+    "art": "journeys/landmarks/hiawathatrail",
+    "closingArt": "journeys/landmarks/hiawathatrail-finish",
+    "intro": "Walk 15 miles of former Milwaukee Road grade through ten tunnels and across seven high trestles from East Portal to Pearson.",
+    "points": [
+      [
+        "East Portal trailhead",
+        0
       ],
-      "art": "journeys/landmarks/austinmurals",
-      "closingArt": "journeys/landmarks/austinmurals-finish",
-      "intro": "Drive a 10.5-mile public-road mural route from Greetings From Austin through downtown, East Austin and the university area to Burnet Road.",
-      "points": [
-        [
-          "Greetings From Austin",
-          0
-        ],
-        [
-          "Willie for President and I Love You So Much",
-          1.2
-        ],
-        [
-          "Women Vote and Tau Ceti",
-          3.2
-        ],
-        [
-          "Selena and Lotería",
-          4.8
-        ],
-        [
-          "Rhapsody and We Rise",
-          6.2
-        ],
-        [
-          "You're My Butter Half",
-          7.4
-        ],
-        [
-          "Hi, How Are You?",
-          8.5
-        ],
-        [
-          "Kindness Is Always Fashionable",
-          10.5
-        ]
+      [
+        "St. Paul Pass Tunnel exit",
+        1.7
       ],
-      "location": [
-        -97.755,
-        30.248
+      [
+        "Roland",
+        2.4
       ],
-      "guide": [
-        [
-          "Start with the postcard on South First",
-          "Begin at Greetings From Austin, then use public streets and legal parking for the South Congress murals. Visit Austin's self-guided guide identifies Willie for President and I Love You So Much as active storefront artworks. Photograph from the sidewalk without blocking doors, driveways or customers."
-        ],
-        [
-          "Cross downtown into living neighborhoods",
-          "Continue past Women Vote, Tau Ceti, Selena and Lotería, Rhapsody and We Rise. These works reflect voting rights, Tejano culture and the Black and Latino history of East Austin. Murals can be repainted or obscured, and businesses set their own access rules; the checkpoint is the lawful public view, not entry or a guaranteed unchanged image."
-        ],
-        [
-          "Finish north of the university",
-          "Reach You're My Butter Half, Hi, How Are You? and the Burnet Road Kindness Is Always Fashionable mural. The route follows Visit Austin's current published sequence but does not authorize stopping in traffic. Use a passenger to navigate, or pull over before checking the app. Public art is best treated as neighborhood culture rather than a drive-by photo contest."
-        ]
+      [
+        "Moss Creek",
+        4.7
+      ],
+      [
+        "Clear Creek trestle",
+        7.4
+      ],
+      [
+        "Loop Creek trestles",
+        10.5
+      ],
+      [
+        "Pearson trailhead",
+        15
       ]
-    },
-    {
-      "id": "hburgfreedom",
-      "name": "Hattiesburg 1964 Freedom Summer Driving Tour",
-      "region": "Hattiesburg, Mississippi",
-      "mode": "road",
-      "miles": 8.6,
-      "interests": [
-        "Civil Rights Landmarks"
+    ],
+    "location": [
+      -115.649,
+      47.392
+    ],
+    "guide": [
+      [
+        "Enter the railroad mountain with a light",
+        "Start at East Portal only during the official operating season and after buying the required trail pass. Visit Idaho identifies the Route of the Hiawatha as a 15-mile biking and walking trail on a former Milwaukee Road railroad. The opening St. Paul Pass tunnel is 1.6 miles long, dark, wet and cool even in summer, so a working light and warm layer are essential."
       ],
-      "art": "journeys/landmarks/hburgfreedom",
-      "closingArt": "journeys/landmarks/hburgfreedom-finish",
-      "intro": "Follow Hattiesburg's official 16-stop Freedom Summer driving and audio tour from the Visitors Center to the University of Southern Mississippi.",
-      "points": [
-        [
-          "Hattiesburg Visitors Center",
-          0
-        ],
-        [
-          "Mobile Street Freedom School area",
-          1.1
-        ],
-        [
-          "Forrest County Courthouse",
-          2.4
-        ],
-        [
-          "Morning Star Baptist Church",
-          3.3
-        ],
-        [
-          "Mt. Zion Baptist Church site",
-          4.7
-        ],
-        [
-          "Palmer's Crossing community",
-          6.4
-        ],
-        [
-          "University of Southern Mississippi",
-          8.6
-        ]
+      [
+        "Cross the engineering story in order",
+        "Continue downhill through ten tunnels and over seven high trestles, staying right and yielding to faster cyclists. Do not stop in tunnels or block the deck of a trestle. Interpretive signs explain the 1910 forest fire, construction camps and the rail line's mountain engineering; artifacts must remain where they are."
       ],
-      "location": [
-        -89.291,
-        31.328
-      ],
-      "guide": [
-        [
-          "Begin with the voices of Freedom Summer",
-          "Start at the Hattiesburg Visitors Center and use the official brochure and audio tour. VisitHATTIESBURG describes sixteen stops selected to honor local people who organized voter registration, Freedom Schools and the 1964 Freedom Day campaign. Play narration only while parked or through a passenger; never operate the phone while driving."
-        ],
-        [
-          "Move respectfully through churches and neighborhoods",
-          "The route winds through downtown, the courthouse area, Black churches and Palmer's Crossing. Several checkpoints are active congregations, community spaces or the sites of buildings that no longer stand. A marker and the public roadway complete the journey; services, private property and neighborhood life take priority over photography."
-        ],
-        [
-          "Finish at the university, not at a simplified ending",
-          "The official trail ends at the University of Southern Mississippi after connecting more than a dozen stories. Freedom Summer did not belong to a single building or famous visitor, so the guide treats the complete community route as the achievement. Follow the brochure's current turns, obey campus parking rules and allow time to listen between stops."
-        ]
+      [
+        "Plan the return before taking the first step",
+        "The route normally operates from late May into September, with trailhead hours and shuttle times set by the operator. Confirm that walkers may use the return shuttle on your date, or arrange a legal pickup at Pearson. Pets are not permitted. Missing the last shuttle turns a long walk into an unsafe transportation problem, so begin early."
       ]
-    },
-    {
-      "id": "tomaleselk",
-      "name": "Tomales Point Tule Elk Trail",
-      "region": "Point Reyes National Seashore, California",
-      "mode": "foot",
-      "miles": 9.5,
-      "interests": [
-        "Wildlife & Refuges"
+    ]
+  },
+  {
+    "id": "austinmurals",
+    "name": "Austin South Congress to Burnet Mural Drive",
+    "region": "Austin, Texas",
+    "mode": "road",
+    "miles": 10.5,
+    "interests": [
+      "Street Art & Murals"
+    ],
+    "art": "journeys/landmarks/austinmurals",
+    "closingArt": "journeys/landmarks/austinmurals-finish",
+    "intro": "Drive a 10.5-mile public-road mural route from Greetings From Austin through downtown, East Austin and the university area to Burnet Road.",
+    "points": [
+      [
+        "Greetings From Austin",
+        0
       ],
-      "art": "journeys/landmarks/tomaleselk",
-      "closingArt": "journeys/landmarks/tomaleselk-finish",
-      "intro": "Walk up to 9.5 miles out and back from historic Pierce Ranch along the ridge of the Tomales Point tule elk reserve.",
-      "points": [
-        [
-          "Pierce Ranch trailhead",
-          0
-        ],
-        [
-          "Windy Gap",
-          1
-        ],
-        [
-          "Lower Pierce Point Ranch site",
-          3
-        ],
-        [
-          "Tomales Point turnaround",
-          4.75
-        ],
-        [
-          "Lower ranch return",
-          6.5
-        ],
-        [
-          "Windy Gap return",
-          8.5
-        ],
-        [
-          "Pierce Ranch finish",
-          9.5
-        ]
+      [
+        "Willie for President and I Love You So Much",
+        1.2
       ],
-      "location": [
-        -122.993,
-        38.224
+      [
+        "Women Vote and Tau Ceti",
+        3.2
       ],
-      "guide": [
-        [
-          "Enter the reserve from Pierce Ranch",
-          "Begin at the small gravel lot beside historic Pierce Ranch. The National Park Service describes the Tomales Point Trail as up to 9.5 miles round trip, following an old ranch road along a narrow peninsula. Parking can fill before 10 a.m.; use only marked spaces and leave pets at home."
-        ],
-        [
-          "Give tule elk the right of way",
-          "Stay on the official ridge trail and watch for elk from a respectful distance. Never approach, feed or come between a bull and other elk. Fog, wind and rapid weather changes are common, while the open ridge has little shelter. The route is out and back, so every mile north must still be walked south."
-        ],
-        [
-          "Know where maintenance ends",
-          "Current NPS advisories list the trail open with an asterisk: the northern 1.7 miles are unmaintained, can be overgrown and include social paths near unstable bluffs. Stay well back from cliff cracks and turn around early if navigation or footing is uncertain. A shorter safe turnaround still preserves the real-world outing, but the 9.5-mile checkpoint requires the official route."
-        ]
+      [
+        "Selena and Lotería",
+        4.8
+      ],
+      [
+        "Rhapsody and We Rise",
+        6.2
+      ],
+      [
+        "You're My Butter Half",
+        7.4
+      ],
+      [
+        "Hi, How Are You?",
+        8.5
+      ],
+      [
+        "Kindness Is Always Fashionable",
+        10.5
       ]
-    },
-    {
-      "id": "waimeakalalau",
-      "name": "Waimea Canyon to Kalalau Lookout Drive",
-      "region": "Kauaʻi, Hawaiʻi",
-      "mode": "road",
-      "miles": 18.5,
-      "interests": [
-        "Islands & Harbors"
+    ],
+    "location": [
+      -97.755,
+      30.248
+    ],
+    "guide": [
+      [
+        "Start with the postcard on South First",
+        "Begin at Greetings From Austin, then use public streets and legal parking for the South Congress murals. Visit Austin's self-guided guide identifies Willie for President and I Love You So Much as active storefront artworks. Photograph from the sidewalk without blocking doors, driveways or customers."
       ],
-      "art": "journeys/landmarks/waimeakalalau",
-      "closingArt": "journeys/landmarks/waimeakalalau-finish",
-      "intro": "Climb 18.5 paved miles from Waimea on Route 550 through canyon overlooks and Kōkeʻe forest to Kalalau Lookout.",
-      "points": [
-        [
-          "Waimea and Route 550",
-          0
-        ],
-        [
-          "Lower Waimea Canyon overlook",
-          4.5
-        ],
-        [
-          "Waimea Canyon State Park",
-          10.2
-        ],
-        [
-          "Kōkeʻe Natural History Museum",
-          15.2
-        ],
-        [
-          "Kalalau Lookout",
-          18.5
-        ]
+      [
+        "Cross downtown into living neighborhoods",
+        "Continue past Women Vote, Tau Ceti, Selena and Lotería, Rhapsody and We Rise. These works reflect voting rights, Tejano culture and the Black and Latino history of East Austin. Murals can be repainted or obscured, and businesses set their own access rules; the checkpoint is the lawful public view, not entry or a guaranteed unchanged image."
       ],
-      "location": [
-        -159.672,
-        21.958
-      ],
-      "guide": [
-        [
-          "Climb from the island's west side",
-          "Start in Waimea and follow signed Route 550, Waimea Canyon Drive, as it becomes Kōkeʻe Road. Hawaiʻi's state park system identifies this as a paved scenic drive through Waimea Canyon and Kōkeʻe State Parks. The road is narrow and winding, and viewpoints must be entered only through designated parking areas."
-        ],
-        [
-          "Watch the canyon change into cloud forest",
-          "Pause at currently open lookouts, then continue toward Kōkeʻe's museum and high forest. Nonresident entry and parking fees apply at state park lots. Elevation brings cooler air, rain and fog even when the coast is sunny; drivers should expect limited parking and ongoing recovery work rather than assume every facility or side trail is open."
-        ],
-        [
-          "Finish at the legal open viewpoint",
-          "Kōkeʻe and Waimea Canyon State Parks reopened November 7, 2026, for daylight use, with reduced services. This route ends at Kalalau Lookout instead of assuming Puʻu o Kila road access during continuing work. Check the state Park Notices and highway work page that morning, obey any earlier barricade and never drive beyond a closure for a checkpoint."
-        ]
+      [
+        "Finish north of the university",
+        "Reach You're My Butter Half, Hi, How Are You? and the Burnet Road Kindness Is Always Fashionable mural. The route follows Visit Austin's current published sequence but does not authorize stopping in traffic. Use a passenger to navigate, or pull over before checking the app. Public art is best treated as neighborhood culture rather than a drive-by photo contest."
       ]
-    },
-    {
-      "id": "newportcliff",
-      "name": "Newport Gilded Age Cliff Walk",
-      "region": "Newport, Rhode Island",
-      "mode": "foot",
-      "miles": 3.5,
-      "interests": [
-        "Architecture & Design"
+    ]
+  },
+  {
+    "id": "hburgfreedom",
+    "name": "Hattiesburg 1964 Freedom Summer Driving Tour",
+    "region": "Hattiesburg, Mississippi",
+    "mode": "road",
+    "miles": 8.6,
+    "interests": [
+      "Civil Rights Landmarks"
+    ],
+    "art": "journeys/landmarks/hburgfreedom",
+    "closingArt": "journeys/landmarks/hburgfreedom-finish",
+    "intro": "Follow Hattiesburg's official 16-stop Freedom Summer driving and audio tour from the Visitors Center to the University of Southern Mississippi.",
+    "points": [
+      [
+        "Hattiesburg Visitors Center",
+        0
       ],
-      "art": "journeys/landmarks/newportcliff",
-      "closingArt": "journeys/landmarks/newportcliff-finish",
-      "intro": "Walk Newport's 3.5-mile National Recreation Trail between Easton's Beach and Bellevue Avenue mansion grounds, using the signed structural-damage detour.",
-      "points": [
-        [
-          "Easton's Beach entrance",
-          0
-        ],
-        [
-          "Forty Steps",
-          1.2
-        ],
-        [
-          "The Breakers exterior",
-          1.8
-        ],
-        [
-          "Marble House exterior",
-          2.5
-        ],
-        [
-          "Rough Point exterior",
-          3.1
-        ],
-        [
-          "Bellevue Avenue exit",
-          3.5
-        ]
+      [
+        "Mobile Street Freedom School area",
+        1.1
       ],
-      "location": [
-        -71.305,
-        41.49
+      [
+        "Forrest County Courthouse",
+        2.4
       ],
-      "guide": [
-        [
-          "Enter where shoreline meets design history",
-          "Begin near Easton's Beach and follow Newport's public Cliff Walk south. The city describes this 3.5-mile National Recreation Trail as a combination of Atlantic shoreline and Gilded Age architectural history. Mansion interiors and grounds have separate tickets; the public trail and exterior views are enough for the journey."
-        ],
-        [
-          "Expect the path to become rougher",
-          "About two-thirds of the walk is considered easy. Southern sections include uneven stone, narrow passages and exposure near the cliff. Wear sturdy shoes, keep children close and stay behind barriers. Seasonal restrooms and water do not make this a fully serviced promenade, so carry what you need."
-        ],
-        [
-          "Use the detour, not the damaged section",
-          "Newport currently requires a signed street detour between Narragansett Avenue and Webster Street after structural damage. Follow it exactly and rejoin only where posted. Do not cross fencing for a continuous shoreline trace. The in-person path represents the authorized walk plus detour; the finish is the Bellevue Avenue end, not private mansion property."
-        ]
+      [
+        "Morning Star Baptist Church",
+        3.3
+      ],
+      [
+        "Mt. Zion Baptist Church site",
+        4.7
+      ],
+      [
+        "Palmer's Crossing community",
+        6.4
+      ],
+      [
+        "University of Southern Mississippi",
+        8.6
       ]
-    },
-    {
-      "id": "shenandoahat",
-      "name": "Shenandoah Appalachian Trail End to End",
-      "region": "Rockfish Gap to Front Royal, Virginia",
-      "mode": "foot",
-      "miles": 101,
-      "interests": [
-        "Multi-day walks"
+    ],
+    "location": [
+      -89.291,
+      31.328
+    ],
+    "guide": [
+      [
+        "Begin with the voices of Freedom Summer",
+        "Start at the Hattiesburg Visitors Center and use the official brochure and audio tour. VisitHATTIESBURG describes sixteen stops selected to honor local people who organized voter registration, Freedom Schools and the 1964 Freedom Day campaign. Play narration only while parked or through a passenger; never operate the phone while driving."
       ],
-      "art": "journeys/landmarks/shenandoahat",
-      "closingArt": "journeys/landmarks/shenandoahat-finish",
-      "intro": "Backpack the 101-mile Appalachian Trail corridor through Shenandoah National Park from Rockfish Gap to Front Royal.",
-      "points": [
-        [
-          "Rockfish Gap",
-          0
-        ],
-        [
-          "Loft Mountain",
-          20
-        ],
-        [
-          "Swift Run Gap",
-          34
-        ],
-        [
-          "Big Meadows",
-          52
-        ],
-        [
-          "Thornton Gap",
-          73
-        ],
-        [
-          "Elkwallow",
-          88
-        ],
-        [
-          "Front Royal boundary",
-          101
-        ]
+      [
+        "Move respectfully through churches and neighborhoods",
+        "The route winds through downtown, the courthouse area, Black churches and Palmer's Crossing. Several checkpoints are active congregations, community spaces or the sites of buildings that no longer stand. A marker and the public roadway complete the journey; services, private property and neighborhood life take priority over photography."
       ],
-      "location": [
-        -78.859,
-        38.033
-      ],
-      "guide": [
-        [
-          "Plan a backpack, not a very long day hike",
-          "Begin at Rockfish Gap with a current park map, water plan and transportation arranged for the far end. The National Park Service documents 101 miles of Appalachian Trail in Shenandoah. Terrain is generally rolling by Appalachian standards but still rocky, remote and repeatedly climbing; this journey is meant to take several days."
-        ],
-        [
-          "Camp only under the current rules",
-          "A backcountry camping permit is required for overnight travel and can be obtained through Recreation.gov up to ninety days ahead. Shelters and associated campsites remain first-come, first-served even with a permit. Carry approved food storage, identify more than one legal camp option and do not assume waysides, water taps or seasonal facilities are operating."
-        ],
-        [
-          "Walk the ridge without depending on Skyline Drive",
-          "Follow white Appalachian Trail blazes through Loft Mountain, Big Meadows, Thornton Gap and the park's northern district to Front Royal. Skyline Drive is a nearby emergency and resupply reference, not the walking route. Check alerts for fire, ice, water availability and closures before each section; a vehicle road closure does not automatically describe trail conditions."
-        ]
+      [
+        "Finish at the university, not at a simplified ending",
+        "The official trail ends at the University of Southern Mississippi after connecting more than a dozen stories. Freedom Summer did not belong to a single building or famous visitor, so the guide treats the complete community route as the achievement. Follow the brochure's current turns, obey campus parking rules and allow time to listen between stops."
       ]
-    },
-    {
-      "id": "jawsvineyard",
-      "name": "Jaws Martha's Vineyard Filming Locations Drive",
-      "region": "Edgartown to Menemsha, Massachusetts",
-      "mode": "road",
-      "miles": 31,
-      "interests": [
-        "Movie Locations"
+    ]
+  },
+  {
+    "id": "tomaleselk",
+    "name": "Tomales Point Tule Elk Trail",
+    "region": "Point Reyes National Seashore, California",
+    "mode": "foot",
+    "miles": 9.5,
+    "interests": [
+      "Wildlife & Refuges"
+    ],
+    "art": "journeys/landmarks/tomaleselk",
+    "closingArt": "journeys/landmarks/tomaleselk-finish",
+    "intro": "Walk up to 9.5 miles out and back from historic Pierce Ranch along the ridge of the Tomales Point tule elk reserve.",
+    "points": [
+      [
+        "Pierce Ranch trailhead",
+        0
       ],
-      "art": "journeys/landmarks/jawsvineyard",
-      "closingArt": "journeys/landmarks/jawsvineyard-finish",
-      "intro": "Drive 31 island miles through the public Martha's Vineyard places that became Amity in Jaws, from Edgartown to Menemsha.",
-      "points": [
-        [
-          "Edgartown Amity streets",
-          0
-        ],
-        [
-          "South Beach public approach",
-          4.5
-        ],
-        [
-          "American Legion Memorial Bridge",
-          10
-        ],
-        [
-          "Oak Bluffs harbor",
-          13
-        ],
-        [
-          "Vineyard Haven",
-          18
-        ],
-        [
-          "Menemsha fishing village",
-          31
-        ]
+      [
+        "Windy Gap",
+        1
       ],
-      "location": [
-        -70.513,
-        41.389
+      [
+        "Lower Pierce Point Ranch site",
+        3
       ],
-      "guide": [
-        [
-          "Start in the town that played Amity",
-          "Begin on Edgartown's public streets, where civic buildings and storefronts became the center of fictional Amity. The Martha's Vineyard Chamber identifies the island as the film's principal backdrop and publishes a film-tourism guide. Historic buildings remain working properties; exterior views never imply access to offices, homes or sets."
-        ],
-        [
-          "Cross the bridge without copying the movie",
-          "Continue by South Beach and the American Legion Memorial Bridge, widely recognized by fans as the Jaws Bridge. Swimming, jumping and stopping on the roadway can be dangerous and may be restricted. Use only legal parking and sidewalks, then continue through Oak Bluffs and Vineyard Haven rather than treating the bridge as a stunt location."
-        ],
-        [
-          "Finish where Quint's harbor scenes found their texture",
-          "Drive west to Menemsha's working fishing village, the visual source for several harbor scenes. Docks, boats and fishing facilities are active workplaces, and some areas are private. Complete the route from public harbor access, respect posted limits and check seasonal traffic and ferry conditions before starting. No Chappaquiddick vehicle ferry is required for this itinerary."
-        ]
+      [
+        "Tomales Point turnaround",
+        4.75
+      ],
+      [
+        "Lower ranch return",
+        6.5
+      ],
+      [
+        "Windy Gap return",
+        8.5
+      ],
+      [
+        "Pierce Ranch finish",
+        9.5
       ]
-    },
-    {
-      "id": "harlemjazz",
-      "name": "Harlem Jazz Museum to Apollo Walk",
-      "region": "Harlem, New York City",
-      "mode": "foot",
-      "miles": 4.2,
-      "interests": [
-        "Music Landmarks"
+    ],
+    "location": [
+      -122.993,
+      38.224
+    ],
+    "guide": [
+      [
+        "Enter the reserve from Pierce Ranch",
+        "Begin at the small gravel lot beside historic Pierce Ranch. The National Park Service describes the Tomales Point Trail as up to 9.5 miles round trip, following an old ranch road along a narrow peninsula. Parking can fill before 10 a.m.; use only marked spaces and leave pets at home."
       ],
-      "art": "journeys/landmarks/harlemjazz",
-      "closingArt": "journeys/landmarks/harlemjazz-finish",
-      "intro": "Walk 4.2 Harlem miles among Duke Ellington Circle, Minton's, the National Jazz Museum, the Apollo and the Schomburg Center.",
-      "points": [
-        [
-          "Duke Ellington Circle",
-          0
-        ],
-        [
-          "Minton's Playhouse exterior",
-          1.1
-        ],
-        [
-          "National Jazz Museum in Harlem",
-          1.9
-        ],
-        [
-          "Apollo Theater",
-          2.7
-        ],
-        [
-          "Strivers' Row public streets",
-          3.4
-        ],
-        [
-          "Schomburg Center",
-          4.2
-        ]
+      [
+        "Give tule elk the right of way",
+        "Stay on the official ridge trail and watch for elk from a respectful distance. Never approach, feed or come between a bull and other elk. Fog, wind and rapid weather changes are common, while the open ridge has little shelter. The route is out and back, so every mile north must still be walked south."
       ],
-      "location": [
-        -73.951,
-        40.797
-      ],
-      "guide": [
-        [
-          "Begin with the composer at the park's edge",
-          "Start at Duke Ellington Circle and follow public sidewalks north into Harlem. The route links places associated with composition, bebop, recorded history and live performance rather than claiming a single official music trail. Minton's and other venues are active businesses; an exterior checkpoint does not include a table, performance or private entry."
-        ],
-        [
-          "Use the museum as the listening room",
-          "The National Jazz Museum in Harlem lists public hours Thursday through Saturday, noon to 5 p.m., at 58 West 129th Street, with suggested-donation admission. Visiting inside is optional. Continue to the Apollo's public exterior and Walk of Fame area; its historic theater has been undergoing renovation, so check current access before expecting a tour."
-        ],
-        [
-          "Finish where Harlem's archive keeps the wider story",
-          "Pass the public streets around Strivers' Row and finish at the Schomburg Center on Malcolm X Boulevard. Library exhibitions and research rooms keep their own schedules and rules. The walk deliberately connects music to Harlem's literary and civic history, using marked crossings and ordinary sidewalks while leaving homes, rehearsals and community life undisturbed."
-        ]
+      [
+        "Know where maintenance ends",
+        "Current NPS advisories list the trail open with an asterisk: the northern 1.7 miles are unmaintained, can be overgrown and include social paths near unstable bluffs. Stay well back from cliff cracks and turn around early if navigation or footing is uncertain. A shorter safe turnaround still preserves the real-world outing, but the 9.5-mile checkpoint requires the official route."
       ]
-    },
+    ]
+  },
+  {
+    "id": "waimeakalalau",
+    "name": "Waimea Canyon to Kalalau Lookout Drive",
+    "region": "Kauaʻi, Hawaiʻi",
+    "mode": "road",
+    "miles": 18.5,
+    "interests": [
+      "Islands & Harbors"
+    ],
+    "art": "journeys/landmarks/waimeakalalau",
+    "closingArt": "journeys/landmarks/waimeakalalau-finish",
+    "intro": "Climb 18.5 paved miles from Waimea on Route 550 through canyon overlooks and Kōkeʻe forest to Kalalau Lookout.",
+    "points": [
+      [
+        "Waimea and Route 550",
+        0
+      ],
+      [
+        "Lower Waimea Canyon overlook",
+        4.5
+      ],
+      [
+        "Waimea Canyon State Park",
+        10.2
+      ],
+      [
+        "Kōkeʻe Natural History Museum",
+        15.2
+      ],
+      [
+        "Kalalau Lookout",
+        18.5
+      ]
+    ],
+    "location": [
+      -159.672,
+      21.958
+    ],
+    "guide": [
+      [
+        "Climb from the island's west side",
+        "Start in Waimea and follow signed Route 550, Waimea Canyon Drive, as it becomes Kōkeʻe Road. Hawaiʻi's state park system identifies this as a paved scenic drive through Waimea Canyon and Kōkeʻe State Parks. The road is narrow and winding, and viewpoints must be entered only through designated parking areas."
+      ],
+      [
+        "Watch the canyon change into cloud forest",
+        "Pause at currently open lookouts, then continue toward Kōkeʻe's museum and high forest. Nonresident entry and parking fees apply at state park lots. Elevation brings cooler air, rain and fog even when the coast is sunny; drivers should expect limited parking and ongoing recovery work rather than assume every facility or side trail is open."
+      ],
+      [
+        "Finish at the legal open viewpoint",
+        "Kōkeʻe and Waimea Canyon State Parks reopened November 7, 2026, for daylight use, with reduced services. This route ends at Kalalau Lookout instead of assuming Puʻu o Kila road access during continuing work. Check the state Park Notices and highway work page that morning, obey any earlier barricade and never drive beyond a closure for a checkpoint."
+      ]
+    ]
+  },
+  {
+    "id": "newportcliff",
+    "name": "Newport Gilded Age Cliff Walk",
+    "region": "Newport, Rhode Island",
+    "mode": "foot",
+    "miles": 3.5,
+    "interests": [
+      "Architecture & Design"
+    ],
+    "art": "journeys/landmarks/newportcliff",
+    "closingArt": "journeys/landmarks/newportcliff-finish",
+    "intro": "Walk Newport's 3.5-mile National Recreation Trail between Easton's Beach and Bellevue Avenue mansion grounds, using the signed structural-damage detour.",
+    "points": [
+      [
+        "Easton's Beach entrance",
+        0
+      ],
+      [
+        "Forty Steps",
+        1.2
+      ],
+      [
+        "The Breakers exterior",
+        1.8
+      ],
+      [
+        "Marble House exterior",
+        2.5
+      ],
+      [
+        "Rough Point exterior",
+        3.1
+      ],
+      [
+        "Bellevue Avenue exit",
+        3.5
+      ]
+    ],
+    "location": [
+      -71.305,
+      41.49
+    ],
+    "guide": [
+      [
+        "Enter where shoreline meets design history",
+        "Begin near Easton's Beach and follow Newport's public Cliff Walk south. The city describes this 3.5-mile National Recreation Trail as a combination of Atlantic shoreline and Gilded Age architectural history. Mansion interiors and grounds have separate tickets; the public trail and exterior views are enough for the journey."
+      ],
+      [
+        "Expect the path to become rougher",
+        "About two-thirds of the walk is considered easy. Southern sections include uneven stone, narrow passages and exposure near the cliff. Wear sturdy shoes, keep children close and stay behind barriers. Seasonal restrooms and water do not make this a fully serviced promenade, so carry what you need."
+      ],
+      [
+        "Use the detour, not the damaged section",
+        "Newport currently requires a signed street detour between Narragansett Avenue and Webster Street after structural damage. Follow it exactly and rejoin only where posted. Do not cross fencing for a continuous shoreline trace. The in-person path represents the authorized walk plus detour; the finish is the Bellevue Avenue end, not private mansion property."
+      ]
+    ]
+  },
+  {
+    "id": "shenandoahat",
+    "name": "Shenandoah Appalachian Trail End to End",
+    "region": "Rockfish Gap to Front Royal, Virginia",
+    "mode": "foot",
+    "miles": 101,
+    "interests": [
+      "Multi-day walks"
+    ],
+    "art": "journeys/landmarks/shenandoahat",
+    "closingArt": "journeys/landmarks/shenandoahat-finish",
+    "intro": "Backpack the 101-mile Appalachian Trail corridor through Shenandoah National Park from Rockfish Gap to Front Royal.",
+    "points": [
+      [
+        "Rockfish Gap",
+        0
+      ],
+      [
+        "Loft Mountain",
+        20
+      ],
+      [
+        "Swift Run Gap",
+        34
+      ],
+      [
+        "Big Meadows",
+        52
+      ],
+      [
+        "Thornton Gap",
+        73
+      ],
+      [
+        "Elkwallow",
+        88
+      ],
+      [
+        "Front Royal boundary",
+        101
+      ]
+    ],
+    "location": [
+      -78.859,
+      38.033
+    ],
+    "guide": [
+      [
+        "Plan a backpack, not a very long day hike",
+        "Begin at Rockfish Gap with a current park map, water plan and transportation arranged for the far end. The National Park Service documents 101 miles of Appalachian Trail in Shenandoah. Terrain is generally rolling by Appalachian standards but still rocky, remote and repeatedly climbing; this journey is meant to take several days."
+      ],
+      [
+        "Camp only under the current rules",
+        "A backcountry camping permit is required for overnight travel and can be obtained through Recreation.gov up to ninety days ahead. Shelters and associated campsites remain first-come, first-served even with a permit. Carry approved food storage, identify more than one legal camp option and do not assume waysides, water taps or seasonal facilities are operating."
+      ],
+      [
+        "Walk the ridge without depending on Skyline Drive",
+        "Follow white Appalachian Trail blazes through Loft Mountain, Big Meadows, Thornton Gap and the park's northern district to Front Royal. Skyline Drive is a nearby emergency and resupply reference, not the walking route. Check alerts for fire, ice, water availability and closures before each section; a vehicle road closure does not automatically describe trail conditions."
+      ]
+    ]
+  },
+  {
+    "id": "jawsvineyard",
+    "name": "Jaws Martha's Vineyard Filming Locations Drive",
+    "region": "Edgartown to Menemsha, Massachusetts",
+    "mode": "road",
+    "miles": 31,
+    "interests": [
+      "Movie Locations"
+    ],
+    "art": "journeys/landmarks/jawsvineyard",
+    "closingArt": "journeys/landmarks/jawsvineyard-finish",
+    "intro": "Drive 31 island miles through the public Martha's Vineyard places that became Amity in Jaws, from Edgartown to Menemsha.",
+    "points": [
+      [
+        "Edgartown Amity streets",
+        0
+      ],
+      [
+        "South Beach public approach",
+        4.5
+      ],
+      [
+        "American Legion Memorial Bridge",
+        10
+      ],
+      [
+        "Oak Bluffs harbor",
+        13
+      ],
+      [
+        "Vineyard Haven",
+        18
+      ],
+      [
+        "Menemsha fishing village",
+        31
+      ]
+    ],
+    "location": [
+      -70.513,
+      41.389
+    ],
+    "guide": [
+      [
+        "Start in the town that played Amity",
+        "Begin on Edgartown's public streets, where civic buildings and storefronts became the center of fictional Amity. The Martha's Vineyard Chamber identifies the island as the film's principal backdrop and publishes a film-tourism guide. Historic buildings remain working properties; exterior views never imply access to offices, homes or sets."
+      ],
+      [
+        "Cross the bridge without copying the movie",
+        "Continue by South Beach and the American Legion Memorial Bridge, widely recognized by fans as the Jaws Bridge. Swimming, jumping and stopping on the roadway can be dangerous and may be restricted. Use only legal parking and sidewalks, then continue through Oak Bluffs and Vineyard Haven rather than treating the bridge as a stunt location."
+      ],
+      [
+        "Finish where Quint's harbor scenes found their texture",
+        "Drive west to Menemsha's working fishing village, the visual source for several harbor scenes. Docks, boats and fishing facilities are active workplaces, and some areas are private. Complete the route from public harbor access, respect posted limits and check seasonal traffic and ferry conditions before starting. No Chappaquiddick vehicle ferry is required for this itinerary."
+      ]
+    ]
+  },
+  {
+    "id": "harlemjazz",
+    "name": "Harlem Jazz Museum to Apollo Walk",
+    "region": "Harlem, New York City",
+    "mode": "foot",
+    "miles": 4.2,
+    "interests": [
+      "Music Landmarks"
+    ],
+    "art": "journeys/landmarks/harlemjazz",
+    "closingArt": "journeys/landmarks/harlemjazz-finish",
+    "intro": "Walk 4.2 Harlem miles among Duke Ellington Circle, Minton's, the National Jazz Museum, the Apollo and the Schomburg Center.",
+    "points": [
+      [
+        "Duke Ellington Circle",
+        0
+      ],
+      [
+        "Minton's Playhouse exterior",
+        1.1
+      ],
+      [
+        "National Jazz Museum in Harlem",
+        1.9
+      ],
+      [
+        "Apollo Theater",
+        2.7
+      ],
+      [
+        "Strivers' Row public streets",
+        3.4
+      ],
+      [
+        "Schomburg Center",
+        4.2
+      ]
+    ],
+    "location": [
+      -73.951,
+      40.797
+    ],
+    "guide": [
+      [
+        "Begin with the composer at the park's edge",
+        "Start at Duke Ellington Circle and follow public sidewalks north into Harlem. The route links places associated with composition, bebop, recorded history and live performance rather than claiming a single official music trail. Minton's and other venues are active businesses; an exterior checkpoint does not include a table, performance or private entry."
+      ],
+      [
+        "Use the museum as the listening room",
+        "The National Jazz Museum in Harlem lists public hours Thursday through Saturday, noon to 5 p.m., at 58 West 129th Street, with suggested-donation admission. Visiting inside is optional. Continue to the Apollo's public exterior and Walk of Fame area; its historic theater has been undergoing renovation, so check current access before expecting a tour."
+      ],
+      [
+        "Finish where Harlem's archive keeps the wider story",
+        "Pass the public streets around Strivers' Row and finish at the Schomburg Center on Malcolm X Boulevard. Library exhibitions and research rooms keep their own schedules and rules. The walk deliberately connects music to Harlem's literary and civic history, using marked crossings and ordinary sidewalks while leaving homes, rehearsals and community life undisturbed."
+      ]
+    ]
+  },
   {
     "id": "chicagostadiums",
     "name": "Chicago Stadiums Lakefront Walk",
@@ -9618,6 +8895,3 @@ for (const {id, location, ...route} of landmarkJourneys) {
   stamp: route.closingArt, checkpointArt: route.checkpointArt || [route.art, route.closingArt]
  };
 }
-
-// Keep earlier routes addressable for existing journeys and earned stamps.
-for (const id of ["ancientcity", "capelights", "coquilledrive", "embarcadero", "gulfshore", "honkytonk", "moonwalk", "morrobay", "natchez", "northshore", "oakcreekdrive", "oldport", "palmsdrive", "parkreturn", "pikeplace", "rainbowrow", "reflectingpool", "riverway", "santafe", "threewaters"]) extraJourneys[id].archived = true;
