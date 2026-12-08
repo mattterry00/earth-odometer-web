@@ -238,16 +238,12 @@ const landmarkJourneys = [
     ],
     "guide": [
       [
-        "Start beneath Morro Rock",
-        "Begin at a legal public waterfront or beach access near Morro Rock, the volcanic landmark at the harbor entrance. Follow local signs back to Highway 1 rather than improvising through marina or industrial property. Morro Bay State Park describes the surrounding estuary and volcanic peaks; pause only in designated parking because harbor roads can be busy with pedestrians and working vehicles."
+        "A rock above the harbor",
+        "Morro Rock is a remnant of ancient volcanic activity. Low harbor buildings and the sand spit make its rounded outline especially easy to recognize from the waterfront where the route begins."
       ],
       [
-        "Follow the only paved coastal connection",
-        "Take Highway 1 north toward Cayucos, passing the open Estero Bay coast and Toro Creek. California coastal planning documents identify Highway 1 as the only paved route between these communities. Check Caltrans conditions first: collisions, bridge work, flooding or a larger Highway 1 closure can affect access. Do not stop on the shoulder for ocean views unless a signed turnout permits it."
-      ],
-      [
-        "End at Cayucos State Beach and pier",
-        "Exit for Cayucos and complete the journey at an authorized public approach to Cayucos State Beach or the pier. California State Parks lists day-use beach access without an entry fee, though parking rules still apply. The pier and compact beach town make a clear contrast with Morro Rock. If the pier or waterfront is closed, finish at the nearest legal public access rather than entering a work zone."
+        "A coast road to the pier",
+        "North of Morro Bay, the highway draws close to the shore before reaching Cayucos. The pier marks a town whose early wharf gave coastal vessels a place to load local produce."
       ]
     ]
   },
@@ -574,16 +570,12 @@ const landmarkJourneys = [
     ],
     "guide": [
       [
-        "Enter Oak Creek Canyon from Sedona",
-        "Begin in Uptown Sedona and follow State Route 89A north into Oak Creek Canyon. The Coconino National Forest calls 89A an outstanding scenic drive, but it is also a busy two-lane highway shared with residents, visitors and emergency traffic. Check forest alerts and Arizona 511, then stay in lane and use only signed pullouts or recreation sites for stops."
+        "From red rock to creek bottom",
+        "North of Sedona the road enters a narrow corridor shared by Oak Creek. Around Slide Rock the creek runs over smooth sandstone, a former orchard setting now recognizable by its red ledges."
       ],
       [
-        "Pass the creek and recreation corridor",
-        "The highway threads between red walls, forest and Oak Creek near Midgley Bridge, Grasshopper Point and the Slide Rock area. Recreation sites can require a pass, fill early or close during flooding and fire danger; none is required to earn this driving journey. Protect water quality, obey no-glass rules near the creek and never walk along an unsafe shoulder for a checkpoint."
-      ],
-      [
-        "Climb the switchbacks to Oak Creek Vista",
-        "Continue through the narrowing canyon and climb the signed switchbacks to the public Oak Creek Vista area. The overlook reveals the wooded cut that the road has followed from Sedona. Large vehicles, winter ice, rockfall, road work or wildfire response can restrict this final climb. If authorities close 89A or the vista, postpone the route rather than using an unverified forest-road detour."
+        "Looking back into the canyon",
+        "The switchbacks lift the highway from the creek bottom to the rim. At the vista the scattered views from the drive resolve into one long, wooded cut in the plateau."
       ]
     ]
   },
@@ -658,16 +650,12 @@ const landmarkJourneys = [
     ],
     "guide": [
       [
-        "Leave downtown for Tramway Road",
-        "Begin in central Palm Springs and follow public streets north toward the signed Tramway Road junction. The desert floor is level, but the San Jacinto Mountains quickly fill the windshield. Set directions before moving and watch for cyclists, event traffic and strong crosswinds. The journey uses the public approach road only; a tram ticket is not required."
+        "A town on the desert floor",
+        "Central Palm Springs spreads across level desert ground at the foot of the San Jacinto Mountains. The mountains grow larger in the windshield as the drive turns onto Tramway Road."
       ],
       [
-        "Climb the steep public approach",
-        "Turn onto Tramway Road and climb toward Chino Canyon. The Palm Springs Aerial Tramway identifies the Valley Station at 1 Tram Way, about 6.5 miles from its signed directions point. The road gains substantial elevation through tight desert terrain, so use a safe gear, keep distance and do not stop in the travel lane for photographs or checkpoints."
-      ],
-      [
-        "Finish at Valley Station arrival",
-        "Complete the drive in the authorized Valley Station arrival or parking area. The aerial tram continues from roughly 2,643 feet to the Mountain Station at 8,516 feet, but that ticketed ride is optional and outside this route. Check the tramway's current operating, parking and road notices first; special events, high winds, maintenance or full lots may limit access to the finish."
+        "Where the road ends",
+        "Tramway Road climbs into a narrow canyon to the lower tram station. From here the aerial tram continues up the mountain, while the driving journey ends on the valley side."
       ]
     ]
   },
@@ -700,16 +688,12 @@ const landmarkJourneys = [
     ],
     "guide": [
       [
-        "Join Utah 128 at the Colorado River",
-        "Begin in Moab and take U.S. 191 north to the signed Utah 128 junction by the Colorado River bridge. Discover Moab describes the paved byway as the River Road and starts its mile-by-mile tour at this intersection. Fuel up, carry water and download directions before leaving town because cell service and services diminish quickly in the canyon."
+        "Following the Colorado",
+        "From Moab the drive turns onto the river road, where the Colorado cuts between sandstone walls. The bends follow the river’s path through the rock rather than a straight line across the plateau."
       ],
       [
-        "Follow the river through red-rock walls",
-        "Stay on Utah 128 as it parallels the Colorado through a narrow sandstone gorge. Public campgrounds, Grandstaff Canyon and river viewpoints appear along the first miles, but stop only in designated pullouts. Rockfall, flash flooding, summer heat and winter ice can affect the corridor. Never park in a lane or enter a closed recreation site to collect a checkpoint."
-      ],
-      [
-        "Turn legally for Fisher Towers",
-        "Near Castle Valley, continue to the signed Fisher Towers Road and use the public trailhead approach only when conditions permit. The formations rise beyond the Colorado corridor with the La Sal Mountains behind them. The final unpaved access can be rough after storms; check BLM or county notices and finish at the nearest authorized parking if the trailhead road is closed or unsafe."
+        "The towers ahead",
+        "Near Fisher Towers the rock breaks into isolated pinnacles and fins. The finish is at the trailhead parking area, where the red formations can be seen beyond the road approach."
       ]
     ]
   },
@@ -742,16 +726,12 @@ const landmarkJourneys = [
     ],
     "guide": [
       [
-        "Begin at Face Rock's public viewpoint",
-        "Start at Face Rock State Scenic Viewpoint on Bandon's oceanfront, where public access looks across surf and sea stacks. Use the signed viewpoint and local streets, then follow current navigation north toward U.S. 101. Weather can turn quickly on the southern Oregon coast, so check road conditions and never pause in an active lane for the opening checkpoint."
+        "Sea stacks off Bandon",
+        "At Face Rock the surf breaks around isolated masses of stone. The road leaves that open ocean frontage and heads inland to reach the opposite bank of the Coquille River."
       ],
       [
-        "Cross toward Bullards Beach",
-        "Follow public roads around the Coquille River to Bullards Beach State Park. This is a road connection rather than a beach shortcut: remain on signed vehicle routes and respect campground controls. Oregon State Parks lists year-round day use, but seasonal services, reservations and parking fees can vary. Watch for cyclists, wildlife and fog along the park approach."
-      ],
-      [
-        "Arrive at the lighthouse access road",
-        "Continue to the authorized day-use parking near Coquille River Lighthouse. The historic light stands at the end of Bullards Beach Road; its signal room has seasonal volunteer hours, while the tower remains closed for safety. Complete the checkpoint from public grounds and shoreline access. Check park alerts before travel because storms, river conditions or maintenance can restrict the final area."
+        "A light at the river mouth",
+        "The Coquille River Lighthouse stands on the north side of the entrance. Its short white tower and attached building once helped mariners identify the river mouth along this exposed stretch of coast."
       ]
     ]
   },
@@ -784,16 +764,12 @@ const landmarkJourneys = [
     ],
     "guide": [
       [
-        "Start at Maine's oldest lighthouse",
-        "Begin inside Fort Williams Park at the public Portland Head Light area. The municipal park is normally open year-round from sunrise to sunset, with metered lots and a free overflow option subject to current rules. The tower itself is generally closed, so use the public grounds and cliff views; no interior visit is required for this drive."
+        "At Portland Head",
+        "The tower at Portland Head rises above a rocky promontory near the entrance to Portland Harbor. The keeper’s quarters and white tower form a single recognizable silhouette from the surrounding paths."
       ],
       [
-        "Follow Cape Elizabeth's public roads",
-        "Leave Fort Williams by Shore Road and follow legal town roads through Cape Elizabeth toward the Two Lights area. Portland Head Light was first lit in 1791, while the coast ahead shifts from Casco Bay toward the open Atlantic. Drive slowly through residential sections and do not enter private lighthouse lanes or stop on narrow shoulders."
-      ],
-      [
-        "Finish at the state park, not the private lights",
-        "Complete the journey at public Two Lights State Park parking. The nearby Cape Elizabeth lights gave the park its name, but the lighthouse property is not public access. Enjoy the park's rocky headland from authorized paths and overlooks only. Confirm Maine State Parks hours, seasonal services and any parking or weather advisories before starting."
+        "A different stretch of ledge",
+        "Two Lights State Park brings the route back to the open Atlantic. The finish is at the state park, where the rocky headlands and breaking water are the main view."
       ]
     ]
   },
@@ -826,16 +802,12 @@ const landmarkJourneys = [
     ],
     "guide": [
       [
-        "Leave the plaza for the Bridge of Lions",
-        "Begin on Cathedral Place beside St. Augustine's Plaza de la Constitución, then follow signed public streets toward the Bridge of Lions. The bridge carries A1A across Matanzas Bay and links the historic city to Anastasia Island. Expect slow tourist traffic, pedestrians and a movable span; obey bridge signals and never stop in a travel lane for a checkpoint."
+        "Across the Matanzas",
+        "The Bridge of Lions connects the old city with Anastasia Island. Looking back across the water reveals how tightly the historic waterfront fits between the downtown streets and the bay."
       ],
       [
-        "Cross to Anastasia Island",
-        "The crossing opens a clear look back toward the old waterfront, where the Castillo, marina and compact street grid meet the bay. Continue east on A1A using current navigation and lane controls. Florida's Historic Coast identifies this bridge as the scenic connection to the island and the lighthouse corridor beyond it."
-      ],
-      [
-        "Finish on the public lighthouse approach",
-        "Turn toward the St. Augustine Lighthouse and complete the drive at the public approach rather than inside any ticketed or restricted area. The black-and-white spiral tower and red lantern are visible from legal public access. Admission, parking rules and operating hours can change, so check the lighthouse and local traffic notices before leaving."
+        "Finding the light",
+        "On the island the lighthouse rises in contrasting black and white stripes beneath a red lantern. The drive finishes near its base, away from the busier waterfront at the start."
       ]
     ]
   },
@@ -868,16 +840,12 @@ const landmarkJourneys = [
     ],
     "guide": [
       [
-        "Leave Bay St. Louis on Highway 90",
-        "Begin on the public Bay St. Louis waterfront and join U.S. Highway 90 east. The route follows Mississippi Sound through communities rebuilt repeatedly after Gulf hurricanes. Stay on the marked highway and use designated pullouts for any stop; sand, standing water, construction and storm closures can change the coastal roadway faster than an ordinary inland drive."
+        "A town facing the bay",
+        "Bay St Louis begins this drive with a waterfront lined by small buildings and piers. Crossing the bay opens a longer view along the Mississippi Sound toward the beach towns ahead."
       ],
       [
-        "Trace the beach through Gulfport",
-        "Continue through Pass Christian, Long Beach and Gulfport with the water generally to the south. Visit Mississippi highlights the Bay St. Louis-to-Biloxi stretch for its shoreline scenery and carved Katrina trees. Those sculptures and beaches should be viewed only from legal parking or while a passenger; the driver must keep attention on frequent signals, crossings and beach traffic."
-      ],
-      [
-        "Finish beside the Biloxi Lighthouse district",
-        "Complete the journey in the public Biloxi Lighthouse and visitors-center district. The 1848 cast-iron lighthouse now stands beside the modern coastal highway, a visible marker of the city's maritime and storm history. Parking, tours and beach access are optional and may have separate hours. Check Mississippi Department of Transportation and local emergency guidance whenever severe weather threatens the coast."
+        "A lighthouse beside the road",
+        "The white Biloxi Lighthouse stands beside the coast highway, surrounded today by beach traffic. Its position makes the relationship between the old maritime landmark and the modern shore road especially clear."
       ]
     ]
   },
@@ -910,16 +878,12 @@ const landmarkJourneys = [
     ],
     "guide": [
       [
-        "Depart Duluth's working harbor",
-        "Begin near Canal Park and the Aerial Lift Bridge, then use public streets to reach the old North Shore Scenic Drive. The bridge still serves ship traffic, so expect raised-span delays and crowded waterfront crossings. Set navigation before moving and complete the opening checkpoint only from legal parking; do not block canal operations or stop on the bridge approach."
+        "Under the lift span",
+        "Duluth’s Aerial Lift Bridge raises its roadway to let ships through the canal. From the nearby streets you can see how closely the working port and the city meet."
       ],
       [
-        "Stay with Lake Superior on Scenic 61",
-        "Follow signed Scenic Highway 61 northeast through wooded shoreline communities toward Knife River. Visit Duluth describes the broader North Shore drive as a corridor of pine forests, waterfalls, lighthouses, small towns and Lake Superior views. Weather off the lake can create fog, ice, snow or powerful winds. Use established waysides and never treat a narrow shoulder as a scenic turnout."
-      ],
-      [
-        "Finish at the Two Harbors waterfront",
-        "Continue into Two Harbors and complete the route at public harbor or lighthouse parking. Ore docks and rail lines reveal why the town grew around Lake Superior shipping, while the red lighthouse provides the closing landmark. Working port property and tracks are not public shortcuts. Verify Minnesota 511 conditions, winter maintenance and local parking rules before starting, especially outside the summer season."
+        "Freight on Lake Superior",
+        "The rail and harbor facilities at Two Harbors grew around ore shipping. Beside the waterfront the red lighthouse provides a human-scale landmark against the much larger structures serving the lake trade."
       ]
     ]
   },
@@ -9265,7 +9229,443 @@ const landmarkJourneys = [
         "Reach the public Illinois-side landing, then return over the same authorized bridge route to the Arch grounds. Do not improvise through fenced rail property if a sidewalk is closed. Gateway Arch information includes Eads Bridge pedestrian routing, but closures can supersede it; if the pedestrian way is unavailable, postpone the checkpoint instead of substituting a road shoulder."
       ]
     ]
-  }
+  },
+{
+  "id": "selmamarchwalk",
+  "name": "Selma to Montgomery Voting Rights Trail",
+  "region": "Alabama · Brown Chapel to the State Capitol",
+  "mode": "foot",
+  "miles": 54,
+  "art": "journeys/landmarks/selmamarchwalk",
+  "closingArt": "journeys/landmarks/selmamarchwalk-finish",
+  "intro": "Follow the 54-mile route of the 1965 voting-rights march from Brown Chapel in Selma, across the Edmund Pettus Bridge and through Lowndes County to the Alabama State Capitol.",
+  "points": [
+    [
+      "Brown Chapel A.M.E. Church",
+      0
+    ],
+    [
+      "Edmund Pettus Bridge",
+      1
+    ],
+    [
+      "Lowndes Interpretive Center",
+      25
+    ],
+    [
+      "City of St. Jude",
+      50
+    ],
+    [
+      "Alabama State Capitol",
+      54
+    ]
+  ],
+  "location": [
+    -87.0161,
+    32.4121
+  ],
+  "guide": [
+    [
+      "Five days that changed voting rights",
+      "On March 21, 1965, marchers left Brown Chapel under federal protection and reached Montgomery five days later. The route carries the story beyond the famous bridge: through Lowndes County, past campsites and gathering places, and to the Capitol steps where thousands assembled. The trail became a national historic trail in 1996."
+    ],
+    [
+      "The bridge is the beginning, not the whole story",
+      "Crossing the Edmund Pettus Bridge recalls Bloody Sunday, when peaceful marchers were attacked on March 7, 1965. The successful march later that month continued for roughly 54 miles. As the mileage grows, notice how the checkpoints shift the story from one nationally remembered image to the sustained work, endurance and local organizing that made the march possible."
+    ],
+    [
+      "Plan the real route with care",
+      "The historic trail follows U.S. Highway 80 and is not a continuous protected pedestrian trail. For an in-person attempt, use current National Park Service guidance, verify legal pedestrian access and traffic conditions for every segment, arrange support and water, and never walk an unsafe shoulder. Organized commemorative events or short public-site sections are safer ways to experience the route."
+    ]
+  ]
+},
+{
+  "id": "greatsaunter",
+  "name": "Manhattan Great Saunter",
+  "region": "New York City · 32-mile shoreline circuit",
+  "mode": "foot",
+  "miles": 32,
+  "art": "journeys/landmarks/greatsaunter",
+  "closingArt": "journeys/landmarks/greatsaunter-finish",
+  "intro": "Circle Manhattan as close to the shoreline as public paths allow, from Lower Manhattan up the Hudson, around Inwood and back down the East River.",
+  "points": [
+    [
+      "55 Water Street Plaza",
+      0
+    ],
+    [
+      "West 42nd Street waterfront",
+      4.8
+    ],
+    [
+      "Little Red Lighthouse",
+      11.5
+    ],
+    [
+      "Inwood Hill Park",
+      16
+    ],
+    [
+      "Carl Schurz Park",
+      24
+    ],
+    [
+      "Fraunces Tavern finish",
+      32
+    ]
+  ],
+  "location": [
+    -74.009,
+    40.7032
+  ],
+  "guide": [
+    [
+      "An island understood from its edge",
+      "The Great Saunter has circled Manhattan since 1985. Its 32 miles connect polished esplanades, working waterfront, new parks, old seawalls and neighborhoods where the shoreline disappears behind streets or infrastructure. The route turns the familiar skyline inside out: the city becomes the backdrop while the rivers and harbor lead the way."
+    ],
+    [
+      "Halfway is the northern tip",
+      "The west side carries you beneath the George Washington Bridge and past the Little Red Lighthouse before Inwood Hill Park marks roughly half the journey. The return down the Harlem and East rivers feels different—more street connections, bridges overhead and close views across to the Bronx, Queens and Brooklyn—before Lower Manhattan reappears."
+    ],
+    [
+      "Use the current shoreline map",
+      "Waterfront construction and resiliency projects can change the legal walking line. Shorewalkers publishes the current event map and detours. Stay on marked public paths and sidewalks, obey crossings, carry water and battery power, and treat 32 miles as an endurance effort. The app’s checkpoints are stable milestones, not turn-by-turn directions."
+    ]
+  ]
+},
+{
+  "id": "battleroadgrand",
+  "name": "Revolutionary Boston to Concord",
+  "region": "Massachusetts · Beacon Hill to Old North Bridge",
+  "mode": "foot",
+  "miles": 22.8,
+  "art": "journeys/landmarks/battleroadgrand",
+  "closingArt": "journeys/landmarks/battleroadgrand-finish",
+  "intro": "Build a long revolutionary-history walk from Boston Common and Beacon Hill through Charlestown, Lexington and Minute Man National Historical Park to Concord’s Old North Bridge.",
+  "points": [
+    [
+      "Boston Common",
+      0
+    ],
+    [
+      "Beacon Hill and State House",
+      0.7
+    ],
+    [
+      "Bunker Hill Monument",
+      3.1
+    ],
+    [
+      "Lexington Battle Green",
+      13.8
+    ],
+    [
+      "Meriam’s Corner and Battle Road Trail",
+      19.3
+    ],
+    [
+      "Old North Bridge",
+      22.8
+    ]
+  ],
+  "location": [
+    -71.0656,
+    42.355
+  ],
+  "guide": [
+    [
+      "From political capital to battle road",
+      "Boston Common and Beacon Hill place the journey beside the Massachusetts State House and the city’s revolutionary core. Bunker Hill then looks back toward Boston from Charlestown. The long middle miles shift from monuments to the road network leading toward Lexington and Concord, where the fighting of April 19, 1775 unfolded across farms, villages and bridges."
+    ],
+    [
+      "The retreat became a running battle",
+      "Minute Man National Historical Park preserves sections of Battle Road between Lexington and Concord. At Meriam’s Corner, colonial militia attacked the British column as it withdrew toward Boston. The preserved trail passes stone walls, fields, wetlands and historic house sites, making the landscape—not only a single monument—part of the history."
+    ],
+    [
+      "Connect public routes, not highway shoulders",
+      "This is an Earth Odometer grand route assembled from legal urban sidewalks, public greenways and the park’s Battle Road Trail. It is not a single signed trail from Boston to Concord. Check current pedestrian routing, transit interruptions and park hours before an in-person segment; use crossings and public paths, and do not substitute shoulders or private property."
+    ]
+  ]
+},
+{
+  "id": "neworleansgrand",
+  "name": "New Orleans History and Jazz Grand Walk",
+  "region": "Louisiana · Audubon to the Bywater",
+  "mode": "foot",
+  "miles": 12.4,
+  "art": "journeys/landmarks/neworleansgrand",
+  "closingArt": "journeys/landmarks/neworleansgrand-finish",
+  "intro": "Cross New Orleans on foot from Audubon Park through the Garden District, Congo Square and the French Quarter to the Mississippi River in the Bywater.",
+  "points": [
+    [
+      "Audubon Park",
+      0
+    ],
+    [
+      "Garden District",
+      3.4
+    ],
+    [
+      "Congo Square",
+      7.6
+    ],
+    [
+      "New Orleans Jazz National Historical Park",
+      9.1
+    ],
+    [
+      "Crescent Park overlook",
+      12.4
+    ]
+  ],
+  "location": [
+    -90.1228,
+    29.932
+  ],
+  "guide": [
+    [
+      "A city told neighborhood by neighborhood",
+      "The route begins beneath Audubon’s live oaks, follows the long urban axis toward the Garden District and reaches Congo Square, where African and Caribbean musical traditions gathered in public. The French Quarter adds river commerce, courtyards and brass-band history before the walk finishes where Crescent Park opens a broad view of the Mississippi."
+    ],
+    [
+      "Jazz has geography",
+      "New Orleans jazz did not emerge from one room. It grew through neighborhoods, social clubs, churches, dance halls, parades and the movement of people through a port city. The national historical park interprets that living story. Use each checkpoint to connect the sound to a physical place rather than treating the French Quarter as the entire city."
+    ],
+    [
+      "Heat, storms and street conditions matter",
+      "Use public sidewalks and marked crossings, check park and riverfront hours, and avoid any closed cemetery or private courtyard. Summer heat and humidity can make 12 miles demanding; carry water, split the walk across days and monitor severe-weather alerts. The in-person line is an overview, not turn-by-turn navigation."
+    ]
+  ]
+},
+{
+  "id": "route66grand",
+  "name": "Route 66 · Chicago to Santa Monica",
+  "region": "Eight states · The full Mother Road",
+  "mode": "road",
+  "miles": 2448,
+  "art": "journeys/landmarks/route66grand",
+  "closingArt": "journeys/landmarks/route66grand-finish",
+  "intro": "Take the full 2,448-mile Mother Road from Chicago through eight states to the Pacific at Santa Monica, collecting the cities, landscapes and roadside culture between them.",
+  "points": [
+    [
+      "Chicago",
+      0
+    ],
+    [
+      "St. Louis",
+      300
+    ],
+    [
+      "Tulsa",
+      700
+    ],
+    [
+      "Oklahoma City",
+      940
+    ],
+    [
+      "Amarillo",
+      1200
+    ],
+    [
+      "Albuquerque",
+      1490
+    ],
+    [
+      "Flagstaff",
+      1810
+    ],
+    [
+      "Santa Monica",
+      2448
+    ]
+  ],
+  "location": [
+    -87.6298,
+    41.8781
+  ],
+  "guide": [
+    [
+      "A road that became a national story",
+      "Designated in 1926, U.S. 66 linked Chicago with Southern California through Illinois, Missouri, Kansas, Oklahoma, Texas, New Mexico, Arizona and California. Migration, military movement and postwar tourism changed towns along the corridor. The highway was decommissioned in 1985, but its surviving alignments remain one of America’s most recognizable travel stories."
+    ],
+    [
+      "The old road is many roads now",
+      "Route 66 never had only one permanent alignment. Bypasses, business loops and later interstates changed the path, while some historic pavement became local streets or ended at closures. The checkpoint mileage follows Earth Odometer’s 2,448-mile commemorative edition, keeping the goal stable while the map traces major historic communities."
+    ],
+    [
+      "Plan each segment with current maps",
+      "Do not treat the overview line as turn-by-turn navigation. Use state and National Park Service historic-route resources, obey closures and private-property boundaries, and confirm fuel, weather and desert conditions. Some original pavement is unmaintained or inaccessible; use legal signed alignments and safe modern connectors."
+    ]
+  ]
+},
+{
+  "id": "blueridgegrand",
+  "name": "Blue Ridge Parkway End to End",
+  "region": "Virginia to North Carolina · Milepost 0 to 469",
+  "mode": "road",
+  "miles": 469,
+  "art": "journeys/landmarks/blueridgegrand",
+  "closingArt": "journeys/landmarks/blueridgegrand-finish",
+  "intro": "Drive all 469 miles of the Blue Ridge Parkway from Rockfish Gap near Shenandoah to Cherokee at Great Smoky Mountains National Park.",
+  "points": [
+    [
+      "Rockfish Gap · Milepost 0",
+      0
+    ],
+    [
+      "Mabry Mill",
+      176
+    ],
+    [
+      "Linn Cove Viaduct",
+      304
+    ],
+    [
+      "Asheville",
+      384
+    ],
+    [
+      "Cherokee · Milepost 469",
+      469
+    ]
+  ],
+  "location": [
+    -78.857,
+    38.033
+  ],
+  "guide": [
+    [
+      "A park measured by mileposts",
+      "The parkway begins at Milepost 0 in Virginia and ends at Milepost 469 in North Carolina. Its designed overlooks, stonework and gently curving road turn travel itself into the park experience. Mabry Mill, the high country near Linn Cove and the long descent toward Cherokee divide the drive into goals that can remain visible for days."
+    ],
+    [
+      "The road follows the Appalachian Highlands",
+      "Rather than crossing the mountains quickly, the parkway repeatedly returns to ridgelines, gaps and pastoral valleys. Elevation changes bring different forests, weather and seasons into one route. The Linn Cove Viaduct is a particularly visible example of designing the roadway around a sensitive mountainside."
+    ],
+    [
+      "Closures outrank the virtual route",
+      "Weather, rockfall, maintenance and winter conditions can close sections, and commercial traffic is restricted. Check the National Park Service road-status map, use signed detours, watch fuel range and never stop in travel lanes for a view. The app’s line and mileposts are a progress overview, not live navigation."
+    ]
+  ]
+},
+{
+  "id": "highway1grand",
+  "name": "California Highway 1 End to End",
+  "region": "Dana Point to Leggett · More than 650 coastal miles",
+  "mode": "road",
+  "miles": 656,
+  "art": "journeys/landmarks/highway1grand",
+  "closingArt": "journeys/landmarks/highway1grand-finish",
+  "intro": "Follow California Highway 1 for a curated 656-mile journey from Dana Point past Los Angeles, the Central Coast, Big Sur and San Francisco to the redwoods near Leggett.",
+  "points": [
+    [
+      "Dana Point",
+      0
+    ],
+    [
+      "Santa Monica",
+      70
+    ],
+    [
+      "Morro Bay",
+      235
+    ],
+    [
+      "Big Sur",
+      325
+    ],
+    [
+      "San Francisco",
+      520
+    ],
+    [
+      "Leggett",
+      656
+    ]
+  ],
+  "location": [
+    -117.6981,
+    33.4672
+  ],
+  "guide": [
+    [
+      "One highway, many Californias",
+      "Highway 1 links surf towns, working harbors, chaparral bluffs, the cliffs of Big Sur, the Golden Gate and northern redwood country. The character changes repeatedly rather than building toward a single viewpoint. The 656-mile Earth Odometer goal uses stable curated checkpoints for a highway that Visit California describes as extending more than 650 miles."
+    ],
+    [
+      "Big Sur makes the road feel engineered into the coast",
+      "Along the Central Coast, bridges and cut slopes occupy a narrow space between mountains and the Pacific. Bixby Creek Bridge is famous, but the larger story is the continuous work required to keep a coastal road open through slides, storms and erosion. That is why a familiar segment can have a new detour on a later trip."
+    ],
+    [
+      "Check Caltrans before every coastal segment",
+      "Landslides, wildfire, storms and construction can close Highway 1 with little warning, especially through Big Sur. Never drive around barriers or rely on the overview line for navigation. Confirm current Caltrans conditions, allow large detours, use overlooks instead of road shoulders and keep extra fuel and daylight."
+    ]
+  ]
+},
+{
+  "id": "blackhillsgrand",
+  "name": "Black Hills Grand Drive",
+  "region": "South Dakota · Rushmore, Needles and Spearfish Canyon",
+  "mode": "road",
+  "miles": 210,
+  "art": "journeys/landmarks/blackhillsgrand",
+  "closingArt": "journeys/landmarks/blackhillsgrand-finish",
+  "intro": "Cross the Black Hills from Rapid City through Mount Rushmore, Iron Mountain Road, Custer State Park, Needles Highway, Crazy Horse, Deadwood and Spearfish Canyon.",
+  "points": [
+    [
+      "Rapid City",
+      0
+    ],
+    [
+      "Mount Rushmore",
+      32
+    ],
+    [
+      "Iron Mountain Road",
+      49
+    ],
+    [
+      "Wildlife Loop Road",
+      78
+    ],
+    [
+      "Needles Highway and Sylvan Lake",
+      112
+    ],
+    [
+      "Crazy Horse area",
+      128
+    ],
+    [
+      "Deadwood",
+      174
+    ],
+    [
+      "Spearfish Canyon",
+      210
+    ]
+  ],
+  "location": [
+    -103.231,
+    44.0805
+  ],
+  "guide": [
+    [
+      "Granite roads built to reveal the landscape",
+      "Iron Mountain Road uses pigtail bridges and one-lane tunnels to gain elevation slowly, with carefully framed views toward Mount Rushmore. Needles Highway follows an even tighter line between granite spires. Governor Peter Norbeck promoted both roads as experiences to be driven slowly, not merely connections between destinations."
+    ],
+    [
+      "The Hills hold more than one story",
+      "The checkpoints pass memorials, park landscapes, wildlife habitat, mining-era Deadwood and the steep limestone walls of Spearfish Canyon. The Black Hills are also Pahá Sápa, sacred to the Lakota and other Indigenous peoples. Treat tribal history and living cultural connections as central to the region, not a footnote to monuments or tourism."
+    ],
+    [
+      "Tunnels, wildlife and seasons set the pace",
+      "Needles Highway closes seasonally, Iron Mountain Road can close in winter, and tunnel clearances exclude some large vehicles. Check South Dakota park and road conditions, measure the vehicle before entering, keep distance from bison and never stop in a traffic lane or approach wildlife. The 210 miles are curated checkpoint mileage, not live navigation."
+    ]
+  ]
+}
 ];
 for (const {id, location, ...route} of landmarkJourneys) {
  extraJourneys[id] = {

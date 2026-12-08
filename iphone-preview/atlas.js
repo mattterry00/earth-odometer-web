@@ -118,6 +118,376 @@ function interestPicker(entries) {
  }).join('');
  return '<label for="journey-interest"><strong>Browse by Interest</strong></label><select class="pill wide" style="display:block;width:100%;font-size:16px;margin:8px 0 16px" id="journey-interest">'+options+'</select>';
 }
+const stateNames = ["Alabama","Alaska","Arizona","Arkansas","California","Colorado","Connecticut","Delaware","Florida","Georgia","Hawaii","Idaho","Illinois","Indiana","Iowa","Kansas","Kentucky","Louisiana","Maine","Maryland","Massachusetts","Michigan","Minnesota","Mississippi","Missouri","Montana","Nebraska","Nevada","New Hampshire","New Jersey","New Mexico","New York","North Carolina","North Dakota","Ohio","Oklahoma","Oregon","Pennsylvania","Rhode Island","South Carolina","South Dakota","Tennessee","Texas","Utah","Vermont","Virginia","Washington","West Virginia","Wisconsin","Wyoming"];
+const journeyStateTags = {
+  "vegas": [
+    "Nevada"
+  ],
+  "freedom": [
+    "Massachusetts"
+  ],
+  "centralpark": [
+    "New York"
+  ],
+  "goldengate": [
+    "California"
+  ],
+  "stripdrive": [
+    "Nevada"
+  ],
+  "bostoncommon": [
+    "Massachusetts"
+  ],
+  "northendwalk": [
+    "Massachusetts"
+  ],
+  "landsendwalk": [
+    "California"
+  ],
+  "whitemountainswalk": [
+    "New Hampshire",
+    "Maine"
+  ],
+  "prairieroad": [
+    "Illinois",
+    "Missouri",
+    "Kansas",
+    "Oklahoma"
+  ],
+  "oklahomaroad": [
+    "Oklahoma"
+  ],
+  "panhandleroad": [
+    "Oklahoma",
+    "Texas",
+    "New Mexico"
+  ],
+  "pacificroad": [
+    "New Mexico",
+    "Arizona",
+    "California"
+  ],
+  "stonyman": [
+    "Virginia"
+  ],
+  "cadescove": [
+    "Tennessee"
+  ],
+  "skylinedrive": [
+    "Virginia"
+  ],
+  "artistsdrive": [
+    "California"
+  ],
+  "brycedrive": [
+    "Utah"
+  ],
+  "archesdrive": [
+    "Utah"
+  ],
+  "craterdrive": [
+    "Oregon"
+  ],
+  "walkarch": [
+    "Utah"
+  ],
+  "walkbadl": [
+    "South Dakota"
+  ],
+  "walkbrca": [
+    "Utah"
+  ],
+  "walkgrca": [
+    "Arizona"
+  ],
+  "walkglac": [
+    "Montana"
+  ],
+  "walkyell": [
+    "Wyoming"
+  ],
+  "walkyose": [
+    "California"
+  ],
+  "walkromo": [
+    "Colorado"
+  ],
+  "walkacad": [
+    "Maine"
+  ],
+  "walkzion": [
+    "Utah"
+  ],
+  "walkjotr": [
+    "California"
+  ],
+  "walksagu": [
+    "Arizona"
+  ],
+  "walkgrte": [
+    "Wyoming"
+  ],
+  "walkpefo": [
+    "Arizona"
+  ],
+  "walkgrba": [
+    "Nevada"
+  ],
+  "walkcany": [
+    "Utah"
+  ],
+  "walkcrla": [
+    "Oregon"
+  ],
+  "walklavo": [
+    "California"
+  ],
+  "walkmora": [
+    "Washington"
+  ],
+  "walkolym": [
+    "Washington"
+  ],
+  "eocadillac": [
+    "Maine"
+  ],
+  "eojenny": [
+    "Wyoming"
+  ],
+  "eosunroad": [
+    "Montana"
+  ],
+  "eofirehole": [
+    "Wyoming"
+  ],
+  "eobearlake": [
+    "Colorado"
+  ],
+  "eoglacierpoint": [
+    "California"
+  ],
+  "eobeargulch": [
+    "California"
+  ],
+  "eokeysview": [
+    "California"
+  ],
+  "eodantesview": [
+    "California"
+  ],
+  "eobadlands": [
+    "South Dakota"
+  ],
+  "eograndview": [
+    "Utah"
+  ],
+  "eofruita": [
+    "Utah"
+  ],
+  "eobluemesa": [
+    "Arizona"
+  ],
+  "eomahogany": [
+    "Florida"
+  ],
+  "eolassen": [
+    "California"
+  ],
+  "eomesatop": [
+    "Colorado"
+  ],
+  "eodesertview": [
+    "Arizona"
+  ],
+  "eochisos": [
+    "Texas"
+  ],
+  "eohurricane": [
+    "Washington"
+  ],
+  "eosunrise": [
+    "Washington"
+  ],
+  "mauidrive": [
+    "Hawaii"
+  ],
+  "missionmurals": [
+    "California"
+  ],
+  "kilaueaiki": [
+    "Hawaii"
+  ],
+  "waimeakalalau": [
+    "Hawaii"
+  ],
+  "chicagostadiums": [
+    "Illinois"
+  ],
+  "riverway": [
+    "Utah"
+  ],
+  "virginiacityghosts": [
+    "Nevada"
+  ],
+  "pittsburghrivers": [
+    "Pennsylvania"
+  ],
+  "walkcapital": [
+    "Virginia",
+    "Washington, D.C."
+  ],
+  "walkchesapeake": [
+    "Maryland",
+    "Washington, D.C."
+  ],
+  "walkpa": [
+    "Pennsylvania",
+    "Delaware",
+    "Maryland",
+    "Washington, D.C."
+  ],
+  "smithsonianair": [
+    "Virginia",
+    "Washington, D.C."
+  ],
+  "canalharpers": [
+    "Washington, D.C.",
+    "Maryland",
+    "West Virginia"
+  ],
+  "appalachian": [
+    "Georgia",
+    "North Carolina",
+    "Tennessee",
+    "Virginia",
+    "West Virginia",
+    "Maryland",
+    "Pennsylvania",
+    "New Jersey",
+    "New York",
+    "Connecticut",
+    "Massachusetts",
+    "Vermont",
+    "New Hampshire",
+    "Maine"
+  ],
+  "drivecarolina": [
+    "Georgia",
+    "South Carolina",
+    "North Carolina"
+  ],
+  "walkcontinent": [
+    "Massachusetts",
+    "New York",
+    "Pennsylvania",
+    "Ohio",
+    "Indiana",
+    "Illinois",
+    "Missouri",
+    "Kansas",
+    "Colorado",
+    "Wyoming",
+    "Utah",
+    "Nevada",
+    "California"
+  ],
+  "drivecontinent": [
+    "Maryland",
+    "Washington, D.C.",
+    "West Virginia",
+    "Ohio",
+    "Indiana",
+    "Illinois",
+    "Missouri",
+    "Kansas",
+    "Colorado",
+    "Utah",
+    "Nevada",
+    "California"
+  ],
+  "route66grand": [
+    "Illinois",
+    "Missouri",
+    "Kansas",
+    "Oklahoma",
+    "Texas",
+    "New Mexico",
+    "Arizona",
+    "California"
+  ],
+  "route66": [
+    "Illinois",
+    "Missouri",
+    "Kansas",
+    "Oklahoma",
+    "Texas",
+    "New Mexico",
+    "Arizona",
+    "California"
+  ],
+  "boston": [
+    "Massachusetts"
+  ],
+  "selmamarchwalk": [
+    "Alabama"
+  ],
+  "greatsaunter": [
+    "New York"
+  ],
+  "battleroadgrand": [
+    "Massachusetts"
+  ],
+  "neworleansgrand": [
+    "Louisiana"
+  ],
+  "blueridgegrand": [
+    "Virginia",
+    "North Carolina"
+  ],
+  "highway1grand": [
+    "California"
+  ],
+  "blackhillsgrand": [
+    "South Dakota"
+  ]
+};
+const multiStateLabel = "Multi-state / Cross-country";
+let selectedState = "";
+function statesFor(key) {
+ if (journeyStateTags[key]) return journeyStateTags[key];
+ const route = destinations[key] || {};
+ let text = [route.region, route.park].filter(Boolean).join(" ");
+ const found = [];
+ if (/Washington,\s*D\.?C\.?/i.test(text)) {
+  found.push("Washington, D.C.");
+  text = text.replace(/Washington,\s*D\.?C\.?/ig, "");
+ }
+ if (/West Virginia/i.test(text)) {
+  found.push("West Virginia");
+  text = text.replace(/West Virginia/ig, "");
+ }
+ for (const state of [...stateNames].sort((a,b)=>b.length-a.length)) {
+  if (new RegExp("\\b"+state.replaceAll(" ","\\s+")+"\\b","i").test(text)) found.push(state);
+ }
+ return [...new Set(found)];
+}
+function matchesState(key, state = selectedState) {
+ if (!state) return true;
+ const tags = statesFor(key);
+ if (state === multiStateLabel) return tags.length > 1;
+ return tags.length === 1 && tags[0] === state;
+}
+function statePicker(entries) {
+ const covered = new Set(entries.flatMap(([key])=>statesFor(key)).filter(state=>stateNames.includes(state)));
+ const missing = stateNames.filter(state=>!covered.has(state));
+ const stateOptions = stateNames.map(state => {
+  const count = entries.filter(([key])=>matchesState(key,state)).length;
+  return '<option value="'+state+'"'+(selectedState===state?' selected':'')+(count?'':' disabled')+'>'+state+(count?' ('+count+')':' — no journeys yet')+'</option>';
+ }).join("");
+ const multiCount = entries.filter(([key])=>matchesState(key,multiStateLabel)).length;
+ const multiOption = '<option value="'+multiStateLabel+'"'+(selectedState===multiStateLabel?' selected':'')+'>'+multiStateLabel+' ('+multiCount+')</option>';
+ return '<label for="journey-state"><strong>Browse by State</strong></label><select class="pill wide" style="display:block;width:100%;font-size:16px;margin:8px 0 6px" id="journey-state"><option value="">All journeys ('+entries.length+')</option>'+stateOptions+multiOption+'</select><small style="display:block;margin:0 0 16px;color:var(--muted,#5d716d)">'+covered.size+' of 50 states represented'+(missing.length?' · Still open: '+missing.join(", "):' · All 50 covered')+'. Multi-state routes are kept in one section so cards are never duplicated.</small>';
+}
 const modes = ['foot','road'];
 const modeLabel = {foot:'Walking & Running',road:'By road'};
 const modeFor = key => destinations[key]?.mode || (key==='route66'?'road':'foot');
@@ -373,8 +743,8 @@ function inPersonJourneyAction(key){
 function journeyGroup(id, label, count, content, expanded=false){
  return '<details class="journey-group" data-journey-group="'+id+'"'+(expanded?' open':'')+'><summary>'+label+' <span class="group-count">('+count+')</span></summary>'+content+'</details>';
 }
-function inPersonJourneySection(interest=""){
- const routes=Object.entries(destinations).filter(([key,route])=>route.miles>0&&!route.archived&&matchesInterest(key,interest)).sort(byJourneyDistance);
+function inPersonJourneySection(){
+ const routes=Object.entries(destinations).filter(([key,route])=>route.miles>0&&!route.archived&&matchesInterest(key)&&matchesState(key)).sort(byJourneyDistance);
  const groups=modes.map(mode=>{
   const matching=routes.filter(([key])=>modeFor(key)===mode);
   if(!matching.length)return "";
@@ -470,10 +840,12 @@ function catalogSection(entries, starter){
  return journeyGroup(tier,title,available.length,groups,true);
 }
 document.addEventListener('change',event=>{
- if(event.target.id!=='journey-interest')return;
- selectedInterest=event.target.value;
+ if(event.target.id==='journey-interest')selectedInterest=event.target.value;
+ else if(event.target.id==='journey-state')selectedState=event.target.value;
+ else return;
+ const focusID=event.target.id;
  render();
- document.getElementById('journey-interest')?.focus({preventScroll:true});
+ document.getElementById(focusID)?.focus({preventScroll:true});
 });
 function atlasJourneys(){
  const current=modes.map(mode=>{
@@ -486,9 +858,9 @@ function atlasJourneys(){
  }).join('');
  const available=Object.entries(destinations).filter(([,d])=>d.miles&&!d.archived).sort(byJourneyDistance);
  const paused=pausedJourneyEntries();
- const filtered=available.filter(([key])=>matchesInterest(key));
+ const filtered=available.filter(([key])=>matchesInterest(key)&&matchesState(key));
  const pausedSection=paused.length?'<section><h2>Paused journeys ('+paused.length+')</h2>'+paused.map(destinationCard).join('')+'</section>':'';
- return mark()+'<h1>Journeys</h1>'+journeyChoices()+pausedSection+current+interestPicker(available)+journeyGroupControls()+catalogSection(filtered,true)+catalogSection(filtered,false)+inPersonJourneySection(selectedInterest);
+ return mark()+'<h1>Journeys</h1>'+journeyChoices()+pausedSection+current+interestPicker(available)+statePicker(available)+journeyGroupControls()+catalogSection(filtered,true)+catalogSection(filtered,false)+inPersonJourneySection();
 }
 function completedJourneyRecords(){
  const records=Object.keys(bestMiles).map(key=>[key,destinations[key]]).filter(([key,d])=>d?.miles&&bestMiles[key]>=d.miles);
