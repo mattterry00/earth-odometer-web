@@ -1505,5 +1505,95 @@
     "art": "journeys/landmarks/greenchiletrail",
     "startNote": "Start at a current Santa Fe trail restaurant and confirm every business before departure. Dining is optional; use public roads and legal parking.",
     "source": "New Mexico True Green Chile Cheeseburger Trail · https://www.newmexico.org/things-to-do/cuisine/culinary-trails/green-chile-cheeseburger-trail/"
+  },
+  {
+    "id": "mammothsprings",
+    "title": "Mammoth Cave Springs and Bluffs Loop",
+    "place": "Mammoth Cave National Park, Kentucky",
+    "walking": true,
+    "art": "journeys/landmarks/mammothsprings",
+    "startNote": "Start at the visitor center and follow only open signed trails. Heritage, Old Guides, Sunset Point and areas of Sinkhole Trail are currently closed.",
+    "source": "National Park Service Mammoth Cave south-side trails and current closures · https://www.nps.gov/maca/planyourvisit/visitor-center-area-and-south-side-trails.htm"
+  },
+  {
+    "id": "houstonspace",
+    "title": "Houston Moon Speech to Mission Control Drive",
+    "place": "Houston, Texas",
+    "walking": false,
+    "art": "journeys/landmarks/houstonspace",
+    "startNote": "Begin at the public Rice Stadium marker and finish at Space Center Houston's legal visitor entrance. Do not enter a restricted Johnson Space Center gate.",
+    "source": "NASA, Rice University and Space Center Houston · https://www.nasa.gov/news-release/nasa-rice-university-to-mark-anniversary-of-kennedys-moon-speech/ · https://www.rice.edu/nasa · https://spacecenter.org/visitor-information/"
+  },
+  {
+    "id": "cincinnatibridges",
+    "title": "Cincinnati Two-State River Bridges Loop",
+    "place": "Cincinnati, Ohio and Northern Kentucky",
+    "walking": true,
+    "art": "journeys/landmarks/cincinnatibridges",
+    "startNote": "Start in Smale Park and use marked pedestrian approaches across the Roebling and Purple People bridges. Check closures and high-water detours.",
+    "source": "Cincinnati Parks, City bridge guidance and regional visitor information · https://www.cincinnati-oh.gov/cincyparks/visit-a-park/find-a-parkfacility/smale-riverfront-park/ · https://www.cincinnati-oh.gov/cityofcincinnati/traffic-alerts/i-471-bridge-closure-alternate-routes-resources/"
+  },
+  {
+    "id": "vermont100fall",
+    "title": "Vermont Route 100 Fall Color Drive",
+    "place": "Wilmington to Killington, Vermont",
+    "walking": false,
+    "art": "journeys/landmarks/vermont100fall",
+    "startNote": "Begin in Wilmington and remain on signed Route 100 to Killington. Use legal pullouts, current foliage reports and road conditions.",
+    "source": "Vermont Tourism fall foliage guidance and tracker · https://vermontvacation.com/where-to-view-fall-foliage/ · https://vermontvacation.com/vermont-seasons/fall/fall-foliage-report/"
+  },
+  {
+    "id": "bristolstateline",
+    "title": "Bristol Two States, One Street Walk",
+    "place": "Bristol, Virginia and Tennessee",
+    "walking": true,
+    "art": "journeys/landmarks/bristolstateline",
+    "startNote": "Use Bristol's current one-mile self-guided downtown tour and public sidewalks. Photograph state-line markers only from a safe crossing.",
+    "source": "Virginia Tourism and Bristol official downtown tour · https://www.virginia.org/listing/historic-downtown-state-street-an-official-main-street-community/4554/ · https://www.movetobristol.com/walkingtour"
+  },
+  {
+    "id": "sacramentogold",
+    "title": "Sacramento Gold Rush River-to-Fort Walk",
+    "place": "Sacramento, California",
+    "walking": true,
+    "art": "journeys/landmarks/sacramentogold",
+    "startNote": "Begin on Old Sacramento's public grounds and finish outside Sutter's Fort. Museum interiors are optional and have separate hours and fees.",
+    "source": "California State Parks Old Sacramento and Sutter's Fort · https://www.parks.ca.gov/?page_id=497 · https://www.parks.ca.gov/?page_id=485"
+  },
+  {
+    "id": "sunsetwupatki",
+    "title": "Sunset Crater to Wupatki Volcano Loop",
+    "place": "Flagstaff, Arizona",
+    "walking": false,
+    "art": "journeys/landmarks/sunsetwupatki",
+    "startNote": "Enter the paved FR-545 loop from U.S. 89. Avoid GPS dirt-road shortcuts and check both monuments for weather or fire closures.",
+    "source": "National Park Service Sunset Crater and Wupatki scenic loop · https://www.nps.gov/sucr/planyourvisit/index.htm · https://www.nps.gov/wupa/planyourvisit/directions.htm"
+  },
+  {
+    "id": "johndayfossils",
+    "title": "John Day Sheep Rock to Painted Hills Drive",
+    "place": "John Day Fossil Beds, Oregon",
+    "walking": false,
+    "art": "journeys/landmarks/johndayfossils",
+    "startNote": "Begin at Sheep Rock with fuel and downloaded maps. Follow the official 45-mile connection to Painted Hills and never collect fossils.",
+    "source": "National Park Service John Day Fossil Beds directions and conditions · https://www.nps.gov/joda/planyourvisit/directions.htm · https://www.nps.gov/joda/planyourvisit/conditions.htm"
+  },
+  {
+    "id": "creeperwestern",
+    "title": "Virginia Creeper Western Rail-Trail",
+    "place": "Abingdon to Damascus, Virginia",
+    "walking": true,
+    "art": "journeys/landmarks/creeperwestern",
+    "startNote": "Walk only the open Abingdon-to-Damascus western section. The Damascus-to-Whitetop section remains closed until spring 2027.",
+    "source": "Virginia Creeper Trail current advisory · https://vacreepertrail.com/information/curradvisory.html"
+  },
+  {
+    "id": "detroitmurals",
+    "title": "Detroit Eastern Market to Riverfront Mural Walk",
+    "place": "Detroit, Michigan",
+    "walking": true,
+    "art": "journeys/landmarks/detroitmurals",
+    "startNote": "Use public Eastern Market streets and the Dequindre Cut. Keep loading areas clear, respect artwork and share the path with cyclists.",
+    "source": "City of Detroit and Visit Detroit Eastern Market mural guidance · https://detroitmi.gov/departments/planning-and-development-department/neighborhood-plans/central-design-region/eastern-market · https://visitdetroit.com/destinations/downtown-detroit/eastern-market/"
   }
 ]
