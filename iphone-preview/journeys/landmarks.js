@@ -4160,6 +4160,544 @@ const landmarkJourneys = [
       "Near Montgomery, the route passes the City of St. Jude area and follows the march’s final approach toward Dexter Avenue. Finish at the Alabama State Capitol, destination of the five-day march on March 25, 1965. Nearby museums, churches and memorials have separate hours and admissions. The route should be approached as living civil-rights history, not merely scenic mileage."
     ]
   ]
+},
+{
+  "id": "sharkvalley",
+  "name": "Shark Valley Tram Road Loop",
+  "region": "Everglades National Park, Florida",
+  "mode": "foot",
+  "miles": 15,
+  "interests": [
+    "Wildlife & Refuges"
+  ],
+  "art": "journeys/landmarks/sharkvalley",
+  "closingArt": "journeys/landmarks/sharkvalley-finish",
+  "intro": "Walk the National Park Service’s flat, paved 15-mile Shark Valley loop from the visitor center to the observation tower and back. Private vehicles and pets are prohibited beyond the parking area.",
+  "points": [
+    [
+      "Shark Valley Visitor Center",
+      0
+    ],
+    [
+      "West Road wildlife corridor",
+      3.8
+    ],
+    [
+      "Observation Tower",
+      7.5
+    ],
+    [
+      "East Road slough",
+      11.2
+    ],
+    [
+      "Visitor Center return",
+      15
+    ]
+  ],
+  "location": [
+    -80.9235,
+    25.7565
+  ],
+  "guide": [
+    [
+      "Into the River of Grass",
+      "Begin directly behind the Shark Valley Visitor Center on the paved tram road. The National Park Service allows walking, bicycling and authorized trams, but not private vehicles. Sawgrass marsh stretches far beyond the road, while slightly higher tree islands provide habitat that looks small from a distance but becomes clearer as the route advances."
+    ],
+    [
+      "Wildlife and the observation tower",
+      "Alligators, turtles, deer, herons, egrets and snail kites may appear beside the road. Keep at least the park’s required distance from wildlife, never feed or touch an animal and do not step off the route for a photograph. The observation tower near the halfway point provides a broad view across the slough and hardwood hammock."
+    ],
+    [
+      "A long, exposed return",
+      "The eastern side completes the fifteen-mile loop through open wetland. Shade is very limited, summer heat can be severe and seasonal water levels change where animals gather. Bring water, sun protection and food, check visitor-center and parking hours, and yield to trams and bicycles. The trail may be open when some services are not."
+    ]
+  ]
+},
+{
+  "id": "mackinacloop",
+  "name": "Mackinac Island M-185 Perimeter",
+  "region": "Mackinac Island, Michigan",
+  "mode": "foot",
+  "miles": 8.2,
+  "interests": [
+    "Islands & Harbors"
+  ],
+  "art": "journeys/landmarks/mackinacloop",
+  "closingArt": "journeys/landmarks/mackinacloop-finish",
+  "intro": "Walk the flat, paved 8.2-mile M-185 shoreline loop around car-free Mackinac Island. Share the road with bicycles and horse-drawn vehicles and check seasonal services before starting.",
+  "points": [
+    [
+      "Downtown harbor",
+      0
+    ],
+    [
+      "Mission Point shoreline",
+      1.4
+    ],
+    [
+      "Arch Rock approach",
+      2.3
+    ],
+    [
+      "British Landing",
+      5.1
+    ],
+    [
+      "Downtown harbor return",
+      8.2
+    ]
+  ],
+  "location": [
+    -84.617,
+    45.849
+  ],
+  "guide": [
+    [
+      "A state highway without ordinary cars",
+      "Leave the downtown harbor on M-185, the shoreline highway where normal motor vehicles are prohibited. Pedestrians share the pavement with bicycles and horse-drawn traffic, so keep right and stay predictable. Lake Huron remains close to the road while ferry docks, Victorian buildings and the busy village gradually give way to a quieter coast."
+    ],
+    [
+      "Limestone cliffs and British Landing",
+      "The eastern shore passes below the limestone formations near Arch Rock before the road rounds the island. Farther west, British Landing recalls the 1814 battle during the War of 1812. The flat pavement makes the loop approachable, but eight miles still requires water, weather awareness and enough time to share narrow sections safely with other users."
+    ],
+    [
+      "Back to the harbor",
+      "The final shoreline stretch returns toward the Grand Hotel hillside and downtown harbor. Lake weather can shift quickly, and many water fountains, restrooms and businesses operate seasonally. Finish where the island’s ferry traffic and carriage streets meet. Interior state-park trails are separate from this complete perimeter goal and can be explored another day."
+    ]
+  ]
+},
+{
+  "id": "palmspringsmodern",
+  "name": "Palm Springs Midcentury Architecture Drive",
+  "region": "Palm Springs, California",
+  "mode": "road",
+  "miles": 12.4,
+  "interests": [
+    "Architecture & Design"
+  ],
+  "art": "journeys/landmarks/palmspringsmodern",
+  "closingArt": "journeys/landmarks/palmspringsmodern-finish",
+  "intro": "Follow Palm Springs’ official self-guided architecture directions from the Visitor Center through Racquet Club Estates, Vista Las Palmas, Twin Palms and Deepwell. View private homes only from public streets.",
+  "points": [
+    [
+      "Palm Springs Visitor Center",
+      0
+    ],
+    [
+      "Racquet Club Estates",
+      2.4
+    ],
+    [
+      "Vista Las Palmas",
+      5.8
+    ],
+    [
+      "Twin Palms",
+      9.1
+    ],
+    [
+      "Deepwell Estates",
+      12.4
+    ]
+  ],
+  "location": [
+    -116.524,
+    33.793
+  ],
+  "guide": [
+    [
+      "The Visitor Center and Desert Modernism",
+      "Begin at the Palm Springs Visitor Center, a former tramway gas station designed by Albert Frey and Robson Chambers. Its dramatic roof introduces Desert Modernism: thin profiles, broad shade, strong geometry and an indoor-outdoor response to heat and mountain light. Check the city’s current self-guided directions before leaving the public parking area."
+    ],
+    [
+      "Neighborhoods designed for the desert",
+      "Drive public streets through Racquet Club Estates, Vista Las Palmas and Twin Palms. Steel houses, butterfly roofs, clerestory windows and deep overhangs show how architects adapted modern design to desert living. These neighborhoods are not museums. Homes remain private residences, so stay in the vehicle where stopping is unsafe and never enter a driveway, yard or gated street."
+    ],
+    [
+      "Deepwell and a respectful finish",
+      "The route finishes in Deepwell Estates, another neighborhood known for low rooflines, glass and mountain-facing courtyards. Traffic rules and resident privacy take priority over photographs. Use only legal parking, avoid blocking narrow streets and do not assume an exterior view permits interior access. Separate museums or ticketed house tours maintain their own schedules and admission requirements."
+    ]
+  ]
+},
+{
+  "id": "augustinelegends",
+  "name": "St. Augustine Legends Walk",
+  "region": "St. Augustine, Florida",
+  "mode": "foot",
+  "miles": 2.6,
+  "interests": [
+    "Haunted Places & Local Legends"
+  ],
+  "art": "journeys/landmarks/augustinelegends",
+  "closingArt": "journeys/landmarks/augustinelegends-finish",
+  "intro": "Follow public sidewalks from Castillo de San Marcos past the Huguenot and Tolomato cemetery exteriors, the old city and Bridge of Lions approach to the St. Augustine Lighthouse area. Cemetery and lighthouse entry is separate.",
+  "points": [
+    [
+      "Castillo de San Marcos",
+      0
+    ],
+    [
+      "Huguenot Cemetery exterior",
+      0.35
+    ],
+    [
+      "Tolomato Cemetery exterior",
+      0.7
+    ],
+    [
+      "Plaza de la Constitución",
+      1.1
+    ],
+    [
+      "St. Augustine Lighthouse approach",
+      2.6
+    ]
+  ],
+  "location": [
+    -81.2887,
+    29.8853
+  ],
+  "guide": [
+    [
+      "The fort and stories by the bay",
+      "Begin on the public grounds near Castillo de San Marcos, whose coquina walls anchor many stories about conflict, captivity and survival. Later ghost traditions often borrow real names and events, but legend should not replace documented history. Follow posted National Park Service rules and use the waterfront paths rather than approaching closed areas after hours."
+    ],
+    [
+      "Cemeteries and the old city",
+      "Pass the exteriors of Huguenot and Tolomato cemeteries. Both have limited public access, so gates and posted hours must be respected; the route never requires entry. Continue through the walkable old city toward the Plaza de la Constitución. Narrow streets remain active with residents, businesses, tours and traffic even when their architecture feels like a preserved stage."
+    ],
+    [
+      "Across toward the lighthouse",
+      "The longer final leg uses public pedestrian connections toward Anastasia Island and the St. Augustine Lighthouse area. The lighthouse grounds require their own ticket and operating hours, and the app checkpoint can be completed from the legal public approach. Return before severe weather, use marked crossings and remember that nighttime commercial ghost tours do not grant access to closed sites."
+    ]
+  ]
+},
+{
+  "id": "buffalowings",
+  "name": "Buffalo Wing Trail Highlights Drive",
+  "region": "Buffalo and Erie County, New York",
+  "mode": "road",
+  "miles": 82,
+  "interests": [
+    "Food Trails"
+  ],
+  "art": "journeys/landmarks/buffalowings",
+  "closingArt": "journeys/landmarks/buffalowings-finish",
+  "intro": "Drive public roads through the official Buffalo Wing Trail’s downtown, Southtowns, East Aurora, Williamsville and Amherst clusters. Dining is optional; verify each business’s hours and parking.",
+  "points": [
+    [
+      "Anchor Bar and downtown cluster",
+      0
+    ],
+    [
+      "South Buffalo tavern cluster",
+      14
+    ],
+    [
+      "Hamburg and the Southtowns",
+      33
+    ],
+    [
+      "Bar-Bill in East Aurora",
+      49
+    ],
+    [
+      "Williamsville and Amherst finish",
+      82
+    ]
+  ],
+  "location": [
+    -78.769,
+    43.03
+  ],
+  "guide": [
+    [
+      "Where the Buffalo wing began",
+      "Begin near Anchor Bar and the downtown trail cluster. Visit Buffalo Niagara traces the city’s signature wing to 1964 and organizes the official trail around longstanding neighborhood pubs and taverns. Purchases are optional for this driving goal. If you stop, use legal parking, confirm hours and never handle the app while the vehicle is moving."
+    ],
+    [
+      "Neighborhood taverns and the Southtowns",
+      "The route crosses South Buffalo and continues toward Hamburg, linking businesses whose wing styles differ in sauce, frying, grilling and neighborhood tradition. This is not a closed culinary course: ordinary city streets, school zones, weather and event traffic remain in effect. Restaurants may have age rules, waits, changed menus or private parking restrictions that the route cannot override."
+    ],
+    [
+      "East Aurora to the Northtowns",
+      "Continue through East Aurora, Williamsville and Amherst to finish near the northern trail cluster. The full official trail includes more stops than anyone should attempt to eat at in one day, so treat the 82-mile route as a multi-stop or multi-day exploration. Designate a sober driver, check winter road conditions and confirm every business independently."
+    ]
+  ]
+},
+{
+  "id": "hainsblossom",
+  "name": "Hains Point Cherry Blossom Loop",
+  "region": "Washington, D.C.",
+  "mode": "foot",
+  "miles": 4.1,
+  "interests": [
+    "Seasonal Journeys"
+  ],
+  "art": "journeys/landmarks/hainsblossom",
+  "closingArt": "journeys/landmarks/hainsblossom-finish",
+  "intro": "Walk the National Park Service’s 4.1-mile Hains Point loop through East Potomac Park. Peak bloom brings heavy crowds and limited parking, so use transit when possible and follow temporary festival routing.",
+  "points": [
+    [
+      "East Potomac Park north end",
+      0
+    ],
+    [
+      "Washington Channel shoreline",
+      1.2
+    ],
+    [
+      "Hains Point",
+      2.1
+    ],
+    [
+      "Potomac River shoreline",
+      3.1
+    ],
+    [
+      "North-end return",
+      4.1
+    ]
+  ],
+  "location": [
+    -77.026,
+    38.8734
+  ],
+  "guide": [
+    [
+      "A longer cherry-blossom loop",
+      "Begin at the north end of East Potomac Park. The National Park Service identifies this 4.1-mile loop as a chance to see multiple cherry-tree varieties while walking beside the Washington Channel, Potomac River and Anacostia River. Unlike a single photo stop, the full loop lets changes in bloom color and tree shape unfold over several miles."
+    ],
+    [
+      "Around Hains Point",
+      "The southern point opens broad water views before the route turns north. Pavement may be uneven, weather can shift along the exposed shoreline and event traffic can alter crossings. Cherry blossoms are seasonal and peak bloom dates vary each year. The route remains a public park walk even when blossoms are early, late or no longer present."
+    ],
+    [
+      "Festival access and the return",
+      "During peak bloom, congestion and scarce parking make public transportation the recommended approach. Follow current festival signs, temporary one-way rules and any closures. Remain on paths, protect tree roots and never climb branches for photographs. The journey finishes back near the north end, where connections toward the Tidal Basin and National Mall begin."
+    ]
+  ]
+},
+{
+  "id": "dodgecityhistory",
+  "name": "Historic Dodge City Walking Tour",
+  "region": "Dodge City, Kansas",
+  "mode": "foot",
+  "miles": 2.4,
+  "interests": [
+    "Wild West & Gold Rush"
+  ],
+  "art": "journeys/landmarks/dodgecityhistory",
+  "closingArt": "journeys/landmarks/dodgecityhistory-finish",
+  "intro": "Follow Dodge City’s official self-guided downtown walking tour past Front Street, Trail of Fame medallions, the Santa Fe Depot, Gospel Hill and brick streets. Construction can temporarily remove markers.",
+  "points": [
+    [
+      "Visitor Information Center",
+      0
+    ],
+    [
+      "Boot Hill and Front Street",
+      0.55
+    ],
+    [
+      "Santa Fe Depot",
+      1.05
+    ],
+    [
+      "Gospel Hill brick streets",
+      1.75
+    ],
+    [
+      "Visitor Center return",
+      2.4
+    ]
+  ],
+  "location": [
+    -100.0218,
+    37.7546
+  ],
+  "guide": [
+    [
+      "Front Street and Boot Hill",
+      "Start at the Visitor Information Center and follow the city’s published self-guided route toward Front Street and Boot Hill. Dodge City grew as a railhead and cattle-shipping center, then turned lawmen, gamblers and saloons into part of its public identity. Some attractions require admission, but the mapped walking goal stays on public downtown streets and sidewalks."
+    ],
+    [
+      "Railroad, medallions and storyboards",
+      "Trail of Fame medallions, sculptures and interpretive panels connect real people with the legends later amplified by novels, radio and television. The Santa Fe Depot shows how the railroad made the cattle town possible. Read crossings carefully near active streets and tracks, and do not assume a historic façade or private residence is open to visitors."
+    ],
+    [
+      "Gospel Hill and brick streets",
+      "The loop continues across streets where churches, homes and early civic buildings stood above the commercial district. Dodge City preserves miles of early twentieth-century brick paving, a later layer than the cattle-drive era but part of the same evolving town. Streetscape construction can temporarily remove signs or markers, so use the current city brochure and follow detours."
+    ]
+  ]
+},
+{
+  "id": "dinoridge",
+  "name": "Dinosaur Ridge Fossil Walk",
+  "region": "Morrison, Colorado",
+  "mode": "foot",
+  "miles": 2.2,
+  "interests": [
+    "Dinosaurs & Fossils"
+  ],
+  "art": "journeys/landmarks/dinoridge",
+  "closingArt": "journeys/landmarks/dinoridge-finish",
+  "intro": "Walk the free, paved 2.2-mile round trip across Dinosaur Ridge from the west visitor area to the east gate and back. The road is closed to ordinary public traffic and open sunrise to sunset.",
+  "points": [
+    [
+      "West visitor area",
+      0
+    ],
+    [
+      "Jurassic bone bed",
+      0.45
+    ],
+    [
+      "Main tracksite",
+      0.8
+    ],
+    [
+      "East gate",
+      1.1
+    ],
+    [
+      "West visitor area return",
+      2.2
+    ]
+  ],
+  "location": [
+    -105.193,
+    39.684
+  ],
+  "guide": [
+    [
+      "An uplifted fossil landscape",
+      "Begin at the west visitor area and follow the paved former road up the hogback. Rock layers that were once nearly horizontal now tilt steeply because the Front Range rose beside them. The climb is exposed, with roughly 300 feet of elevation change and very little shade or water, so heat and thunderstorms deserve serious planning."
+    ],
+    [
+      "Bone beds and trackways",
+      "Interpretive stops identify Jurassic bones, Cretaceous ripple marks and a major dinosaur tracksite. Fossils remain protected in the rock where their position helps explain the ancient environment. Do not touch, trace, cast or remove features. Walk in the designated pedestrian lane, watch for bicycles and authorized tour vehicles, and keep dogs leashed away from hot pavement."
+    ],
+    [
+      "East gate and return",
+      "Reach the east gate after roughly 1.1 miles, then return along the same ridge for the published 2.2-mile total. Walking and bicycling access is free from sunrise to sunset, while the visitor center and ticketed tours keep shorter hours. Carry water, use the official parking area and check closures before traveling to the trailhead."
+    ]
+  ]
+},
+{
+  "id": "katytrail",
+  "name": "Katy Trail State Park End to End",
+  "region": "Clinton to Machens, Missouri",
+  "mode": "foot",
+  "miles": 239.6,
+  "interests": [
+    "Railroads & Old Depots"
+  ],
+  "art": "journeys/landmarks/katytrail",
+  "closingArt": "journeys/landmarks/katytrail-finish",
+  "intro": "Complete Missouri State Parks’ 239.6-mile Katy Trail from Clinton to Machens across multiple days. The crushed-limestone rail trail is open sunrise to sunset; check advisories, water and lodging before each segment.",
+  "points": [
+    [
+      "Clinton trailhead",
+      0
+    ],
+    [
+      "Sedalia Katy Depot",
+      35.5
+    ],
+    [
+      "Boonville",
+      73.8
+    ],
+    [
+      "Rocheport",
+      86.5
+    ],
+    [
+      "North Jefferson",
+      132.4
+    ],
+    [
+      "McKittrick and Hermann area",
+      173.9
+    ],
+    [
+      "St. Charles",
+      227.2
+    ],
+    [
+      "Machens trailhead",
+      239.6
+    ]
+  ],
+  "location": [
+    -90.33138,
+    38.90344
+  ],
+  "guide": [
+    [
+      "From Clinton to the old Katy line",
+      "Start at Clinton on the former Missouri-Kansas-Texas Railroad corridor. The crushed-limestone route passes prairie, farms and towns that once depended on rail service. A 239.6-mile walking goal requires a segment plan rather than one outing. Arrange lodging, transportation, food and water before beginning, and confirm which trailheads offer current services."
+    ],
+    [
+      "Depots, river bluffs and trail towns",
+      "Sedalia’s restored depot, Boonville, Rocheport and communities along the Missouri River preserve different parts of the railway story. Much of the trail follows bluffs, wetlands and the Lewis and Clark corridor. Trailheads provide access, but water and flush restrooms may be shut off in winter. Flooding, washouts, fallen trees and maintenance can close or roughen sections."
+    ],
+    [
+      "St. Charles to Machens",
+      "The eastern miles pass St. Charles before reaching Machens. The state park is generally open sunrise to sunset for hikers and cyclists, with equestrian use limited to designated sections. Check the official advisory map before every segment, respect adjoining private land and never rely on the virtual checkpoint alone for navigation, supplies or emergency planning."
+    ]
+  ]
+},
+{
+  "id": "phillymurals",
+  "name": "Philadelphia Center City Mural Walk",
+  "region": "Philadelphia, Pennsylvania",
+  "mode": "foot",
+  "miles": 1.5,
+  "interests": [
+    "Street Art & Murals"
+  ],
+  "art": "journeys/landmarks/phillymurals",
+  "closingArt": "journeys/landmarks/phillymurals-finish",
+  "intro": "Follow a public-sidewalk route through Center City murals using Mural Arts Philadelphia’s self-guided guidance. Murals and construction change, so consult the current GPS tour before departure.",
+  "points": [
+    [
+      "Old City mural start",
+      0
+    ],
+    [
+      "Market Street murals",
+      0.45
+    ],
+    [
+      "Broad Street corridor",
+      0.9
+    ],
+    [
+      "South Street mural finish",
+      1.5
+    ]
+  ],
+  "location": [
+    -75.162,
+    39.9438
+  ],
+  "guide": [
+    [
+      "A city-sized public gallery",
+      "Begin in Center City using the current Mural Arts Philadelphia self-guided route. Murals transform blank walls into portraits, abstract designs, neighborhood histories and civic conversations. They are public-facing artworks, but the walls and surrounding buildings still have owners and occupants. View from public sidewalks and avoid blocking doors, driveways or business entrances."
+    ],
+    [
+      "How a mural meets the street",
+      "As the route crosses Market and Broad Street corridors, notice how artists respond to windows, brick, rooflines and the distance from which a wall is seen. A work that fills a photograph may occupy only one face of a much larger building. Traffic, scaffolding, new construction and temporary coverings can change the intended sightline."
+    ],
+    [
+      "A changing collection",
+      "Finish toward the southern Center City mural cluster after roughly 1.5 miles. Philadelphia’s mural inventory evolves as walls are restored, repainted or obscured, so use the organization’s current GPS guidance rather than treating the app image as a permanent guarantee. Cross at marked intersections, photograph respectfully and remember that paid guided tours follow separate schedules."
+    ]
+  ]
 }
 ];
 for (const {id, location, ...route} of landmarkJourneys) {

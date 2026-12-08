@@ -1325,5 +1325,95 @@
     "art": "journeys/landmarks/selmamontgomery",
     "startNote": "Begin at Brown Chapel, cross the Edmund Pettus Bridge and follow U.S. 80 and signed interpretive stops to the Alabama State Capitol.",
     "source": "National Park Service Selma to Montgomery National Historic Trail maps · https://www.nps.gov/semo/planyourvisit/maps.htm"
+  },
+  {
+    "id": "sharkvalley",
+    "title": "Shark Valley Tram Road Loop",
+    "place": "Everglades National Park, Florida",
+    "walking": true,
+    "art": "journeys/landmarks/sharkvalley",
+    "startNote": "Begin behind the Shark Valley Visitor Center. Walk the paved loop clockwise and keep the park-required distance from wildlife. No pets or private vehicles are allowed.",
+    "source": "National Park Service Shark Valley Tram Road · https://www.nps.gov/ever/planyourvisit/tram-road.htm"
+  },
+  {
+    "id": "mackinacloop",
+    "title": "Mackinac Island M-185 Perimeter",
+    "place": "Mackinac Island, Michigan",
+    "walking": true,
+    "art": "journeys/landmarks/mackinacloop",
+    "startNote": "Begin at the downtown harbor and follow M-185 around the island. Keep right and share the car-free highway with bicycles and horse-drawn traffic.",
+    "source": "Mackinac Island Tourism M-185 hiking guide · https://www.mackinacisland.org/plan-your-trip/suggested-itineraries/mackinac-island-a-hikers-paradise/"
+  },
+  {
+    "id": "palmspringsmodern",
+    "title": "Palm Springs Midcentury Architecture Drive",
+    "place": "Palm Springs, California",
+    "walking": false,
+    "art": "journeys/landmarks/palmspringsmodern",
+    "startNote": "Start at the Palm Springs Visitor Center and follow the official neighborhood sequence. View private homes only from public streets and legal parking.",
+    "source": "Visit Palm Springs self-guided architecture tour · https://visitpalmsprings.com/mid-century-architecture-self-guided-tour/"
+  },
+  {
+    "id": "augustinelegends",
+    "title": "St. Augustine Legends Walk",
+    "place": "St. Augustine, Florida",
+    "walking": true,
+    "art": "journeys/landmarks/augustinelegends",
+    "startNote": "Begin near Castillo de San Marcos and remain on public sidewalks. Cemetery and lighthouse grounds require their own hours or admission; exterior checkpoints are sufficient.",
+    "source": "Visit St. Augustine historic sites and haunts guides · https://visitstaugustine.com/things-to-do/historic-sites · https://www.visitstaugustine.com/article/st-augustine-haunts"
+  },
+  {
+    "id": "buffalowings",
+    "title": "Buffalo Wing Trail Highlights Drive",
+    "place": "Buffalo and Erie County, New York",
+    "walking": false,
+    "art": "journeys/landmarks/buffalowings",
+    "startNote": "Start near Anchor Bar and follow public roads through the official trail’s neighborhood clusters. Dining is optional; confirm hours and use legal parking.",
+    "source": "Visit Buffalo Niagara official Buffalo Wing Trail · https://visitbuffalo.com/crawl/buffalo-wing-trail/"
+  },
+  {
+    "id": "hainsblossom",
+    "title": "Hains Point Cherry Blossom Loop",
+    "place": "Washington, D.C.",
+    "walking": true,
+    "art": "journeys/landmarks/hainsblossom",
+    "startNote": "Begin at East Potomac Park’s north end and follow the Hains Point loop. Use transit during peak bloom and obey all temporary festival routing.",
+    "source": "National Park Service Cherry Blossom trail guides · https://www.nps.gov/featurecontent/cherryblossom/trail-guides.html"
+  },
+  {
+    "id": "dodgecityhistory",
+    "title": "Historic Dodge City Walking Tour",
+    "place": "Dodge City, Kansas",
+    "walking": true,
+    "art": "journeys/landmarks/dodgecityhistory",
+    "startNote": "Start at the Visitor Information Center and follow the city’s current walking-tour map. Construction may temporarily relocate markers.",
+    "source": "Dodge City Convention & Visitors Bureau historic walking tour · https://www.visitdodgecity.org/69/Historic-Dodge-City-Walking-Tour"
+  },
+  {
+    "id": "dinoridge",
+    "title": "Dinosaur Ridge Fossil Walk",
+    "place": "Morrison, Colorado",
+    "walking": true,
+    "art": "journeys/landmarks/dinoridge",
+    "startNote": "Start at the west visitor area and walk to the east gate, then return. Bring water, stay in the pedestrian lane and check sunrise-to-sunset access.",
+    "source": "Dinosaur Ridge official trail map and access FAQ · https://dinoridge.org/visit-dinosaur-ridge/faqs/"
+  },
+  {
+    "id": "katytrail",
+    "title": "Katy Trail State Park End to End",
+    "place": "Clinton to Machens, Missouri",
+    "walking": true,
+    "art": "journeys/landmarks/katytrail",
+    "startNote": "Begin at the Clinton trailhead and complete the state trail in planned segments to Machens. Check advisories, services, lodging and transport for each day.",
+    "source": "Missouri State Parks Katy Trail map and mileage chart · https://mostateparks.com/park/katy-trail-state-park"
+  },
+  {
+    "id": "phillymurals",
+    "title": "Philadelphia Center City Mural Walk",
+    "place": "Philadelphia, Pennsylvania",
+    "walking": true,
+    "art": "journeys/landmarks/phillymurals",
+    "startNote": "Begin in the current Center City self-guided area and remain on public sidewalks. Use Mural Arts’ current GPS guide because artworks and closures change.",
+    "source": "Mural Arts Philadelphia self-guided Center City tours · https://muralarts.org/tours/"
   }
 ]
