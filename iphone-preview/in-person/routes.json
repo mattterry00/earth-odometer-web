@@ -1028,5 +1028,95 @@
     "art": "journeys/landmarks/fourcorners",
     "startNote": "Start in Bluff, Utah. Drive through Cortez, Colorado, continue across northwestern New Mexico to Teec Nos Pos, Arizona, then return to the Four Corners Monument visitor area. The monument is a Navajo tribal park with admission and seasonal hours. Check access before setting out.",
     "source": "© OpenStreetMap contributors · ODbL 1.0 · https://navajonationparks.org/permits/four-corners-monument/"
+  },
+  {
+    "id": "cadillacmid",
+    "title": "Cadillac Ranch to the Route 66 Midpoint",
+    "place": "Texas Panhandle",
+    "walking": false,
+    "art": "journeys/landmarks/cadillacmid",
+    "startNote": "Start at the public roadside approach. The drive connects two Route 66 landmarks using modern roads, including I-40. The buried cars are reached on foot.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0 · https://www.traveltexas.com/articles/post/take-a-trip-down-route-66/"
+  },
+  {
+    "id": "chicagogiant",
+    "title": "Chicago to the Gemini Giant",
+    "place": "Chicago to Wilmington, Illinois",
+    "walking": false,
+    "art": "journeys/landmarks/chicagogiant",
+    "startNote": "Start near the historic Route 66 beginning sign and drive to South Island Park. The mapped connection uses the expressway for part of the trip.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0 · https://illinoisroute66.org/"
+  },
+  {
+    "id": "salemwharf",
+    "title": "Salem · Market Square to Derby Wharf",
+    "place": "Salem, Massachusetts",
+    "walking": true,
+    "art": "journeys/landmarks/salemwharf",
+    "startNote": "Begin by Old Town Hall and walk to the Salem Maritime waterfront. Park buildings and vessel access have separate opening schedules.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0 · https://www.nps.gov/sama/"
+  },
+  {
+    "id": "congosquare",
+    "title": "New Orleans · Jackson Square to Congo Square",
+    "place": "New Orleans, Louisiana",
+    "walking": true,
+    "art": "journeys/landmarks/congosquare",
+    "startNote": "Follow the French Quarter sidewalks to Louis Armstrong Park. Check posted park hours before starting.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0 · https://www.nps.gov/jazz/learn/historyculture/new-orleans-jazz-cellphone-tour.htm"
+  },
+  {
+    "id": "seattlemarkets",
+    "title": "Pike Place to the Chinatown Gate",
+    "place": "Seattle, Washington",
+    "walking": true,
+    "art": "journeys/landmarks/seattlemarkets",
+    "startNote": "Walk south from Pike Place Market through downtown to Fifth Avenue South and South King Street. Allow extra time for market or neighborhood stops.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0 · https://www.pikeplacemarket.org/"
+  },
+  {
+    "id": "phillymarkets",
+    "title": "Philadelphia · Reading Terminal to the Italian Market",
+    "place": "Philadelphia, Pennsylvania",
+    "walking": true,
+    "art": "journeys/landmarks/phillymarkets",
+    "startNote": "Start at Reading Terminal Market and walk south to Ninth and Kimball. Vendors keep individual hours. The mapped walk is available from the public streets.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0 · https://www.italianmarketphilly.org/"
+  },
+  {
+    "id": "mainetwolights",
+    "title": "Maine Light Stations · Portland Head to Pemaquid Point",
+    "place": "Cape Elizabeth to Bristol, Maine",
+    "walking": false,
+    "art": "journeys/landmarks/mainetwolights",
+    "startNote": "Drive from the Portland Head Light visitor area to Pemaquid Point. The road follows the shape of the coast inland between peninsulas. Check both parks’ visitor hours.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0 · https://www.bristolmaine.org/parks-recreation"
+  },
+  {
+    "id": "banksbeacons",
+    "title": "Outer Banks · Cape Hatteras to Bodie Island",
+    "place": "North Carolina barrier islands",
+    "walking": false,
+    "art": "journeys/landmarks/banksbeacons",
+    "startNote": "Follow NC 12 north from the Cape Hatteras visitor area to Bodie Island. Check National Park Service conditions, road access and any tower-climb reservations.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0 · https://www.nps.gov/caha/planyourvisit/visitor-centers.htm"
+  },
+  {
+    "id": "kittymanteo",
+    "title": "First Flight to the Manteo Waterfront",
+    "place": "Kill Devil Hills to Roanoke Island, North Carolina",
+    "walking": false,
+    "art": "journeys/landmarks/kittymanteo",
+    "startNote": "Start in the memorial visitor area and drive to downtown Manteo. The Roanoke Marshes Lighthouse is reached on foot from the waterfront. Check park hours and admission.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0 · https://www.nps.gov/wrbr/planyourvisit/basicinfo.htm"
+  },
+  {
+    "id": "huntsvillerocket",
+    "title": "Rocket City · Big Spring to the Saturn V",
+    "place": "Huntsville, Alabama",
+    "walking": false,
+    "art": "journeys/landmarks/huntsvillerocket",
+    "startNote": "Start beside Big Spring Park and follow the mapped drive to the Space & Rocket Center visitor area. Check museum hours and ticket requirements for exhibits.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0 · https://www.rocketcenter.com/"
   }
 ]

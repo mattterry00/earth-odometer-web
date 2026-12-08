@@ -2559,6 +2559,456 @@ const landmarkJourneys = [
       "The drive ends in the visitor area. Park and continue on foot to the plaza if the tribal park is open. The lines in the paving meet at a single marker. A few steps here take you across the same state boundaries you spent much of the drive approaching."
     ]
   ]
+},
+{
+  "id": "cadillacmid",
+  "name": "Cadillac Ranch to the Route 66 Midpoint",
+  "region": "Texas Panhandle",
+  "mode": "road",
+  "miles": 39.75,
+  "interests": [
+    "Roadside Americana"
+  ],
+  "art": "journeys/landmarks/cadillacmid",
+  "closingArt": "journeys/landmarks/cadillacmid-finish",
+  "intro": "Start at the public roadside approach. The drive connects two Route 66 landmarks using modern roads, including I-40. The buried cars are reached on foot.",
+  "points": [
+    [
+      "Cadillac Ranch roadside entrance",
+      0
+    ],
+    [
+      "Westbound highway approach",
+      1.68
+    ],
+    [
+      "Midpoint Café in Adrian",
+      39.75
+    ]
+  ],
+  "location": [
+    -102.672659,
+    35.270747
+  ],
+  "guide": [
+    [
+      "Tailfins in a field",
+      "At Cadillac Ranch, the most recognizable parts of the cars are the ends that would normally trail behind you on the highway. The installation lines them up in a field, where you can see how the shape of a Cadillac tailfin changed across model years."
+    ],
+    [
+      "Across the Panhandle",
+      "The horizon is unusually prominent on this stretch of the Texas plains. Compare the interstate with the frontage roads beside it. They run in the same general direction but give towns along the way very different entrances."
+    ],
+    [
+      "The halfway stop",
+      "Adrian celebrates its place near the midpoint of the historic Chicago to Los Angeles trip. The low café building and its broad roadside frontage make sense from a driver’s point of view. Check opening hours if you want to stop for a meal."
+    ]
+  ]
+},
+{
+  "id": "chicagogiant",
+  "name": "Chicago to the Gemini Giant",
+  "region": "Chicago to Wilmington, Illinois",
+  "mode": "road",
+  "miles": 60.55,
+  "interests": [
+    "Roadside Americana"
+  ],
+  "art": "journeys/landmarks/chicagogiant",
+  "closingArt": "journeys/landmarks/chicagogiant-finish",
+  "intro": "Start near the historic Route 66 beginning sign and drive to South Island Park. The mapped connection uses the expressway for part of the trip.",
+  "points": [
+    [
+      "Adams Street at Michigan Avenue",
+      0
+    ],
+    [
+      "North River Road approach",
+      54.78
+    ],
+    [
+      "South Island Park",
+      60.55
+    ]
+  ],
+  "location": [
+    -88.149915,
+    41.306137
+  ],
+  "guide": [
+    [
+      "A start in the city",
+      "The intersection at Adams and Michigan marks a familiar starting point for Route 66 travelers in Chicago. Look up from the small road signs and the setting is unmistakably urban. Tall building fronts come right down to the sidewalks on both sides."
+    ],
+    [
+      "Built to catch the eye",
+      "Roadside giants worked as advertising long before a driver could look up a restaurant on a phone. Their size mattered because the audience was moving. An oversized figure was easier to spot and remember than another small sign at the edge of a parking lot."
+    ],
+    [
+      "The astronaut in Wilmington",
+      "The Gemini Giant carries a rocket and wears a space helmet. After years at a roadside restaurant, the restored figure moved to South Island Park in Wilmington. Stop at the park entrance to see how a piece of commercial advertising became a town landmark."
+    ]
+  ]
+},
+{
+  "id": "salemwharf",
+  "name": "Salem · Market Square to Derby Wharf",
+  "region": "Salem, Massachusetts",
+  "mode": "foot",
+  "miles": 0.51,
+  "interests": [
+    "Islands & Harbors"
+  ],
+  "art": "journeys/landmarks/salemwharf",
+  "closingArt": "journeys/landmarks/salemwharf-finish",
+  "intro": "Begin by Old Town Hall and walk to the Salem Maritime waterfront. Park buildings and vessel access have separate opening schedules.",
+  "points": [
+    [
+      "Old Town Hall approach",
+      0
+    ],
+    [
+      "Charter Street",
+      0.08
+    ],
+    [
+      "Derby Wharf waterfront",
+      0.51
+    ]
+  ],
+  "location": [
+    -70.886605,
+    42.520732
+  ],
+  "guide": [
+    [
+      "Market Square",
+      "Old Town Hall stands among the passages and small public spaces of downtown Salem. Look at how closely the buildings face one another here. A short trip on foot was enough to carry news or goods between the market district and the working waterfront."
+    ],
+    [
+      "From town to harbor",
+      "Follow the mapped streets toward Derby Street. The important change along this route is the opening of the view. A few blocks inland, a building usually fills the end of each sight line. Near the harbor, water and sky take its place."
+    ],
+    [
+      "At Derby Wharf",
+      "The long, narrow wharves let merchants reach deeper water without moving their warehouses away from land. At Salem Maritime you can see that relationship in the shape of the shoreline. Check the park’s visitor information for access to buildings and the Friendship of Salem."
+    ]
+  ]
+},
+{
+  "id": "congosquare",
+  "name": "New Orleans · Jackson Square to Congo Square",
+  "region": "New Orleans, Louisiana",
+  "mode": "foot",
+  "miles": 0.52,
+  "interests": [
+    "Music Landmarks"
+  ],
+  "art": "journeys/landmarks/congosquare",
+  "closingArt": "journeys/landmarks/congosquare-finish",
+  "intro": "Follow the French Quarter sidewalks to Louis Armstrong Park. Check posted park hours before starting.",
+  "points": [
+    [
+      "Jackson Square",
+      0
+    ],
+    [
+      "Saint Ann Street",
+      0.15
+    ],
+    [
+      "Louis Armstrong Park near Congo Square",
+      0.52
+    ]
+  ],
+  "location": [
+    -90.068768,
+    29.96171
+  ],
+  "guide": [
+    [
+      "The square by the river",
+      "Jackson Square faces the Mississippi side of the French Quarter. Its fence, paths and cathedral frontage make it easy to find your bearings. Before you leave, listen for the way music carries across the open square and then changes as you turn into a narrow street."
+    ],
+    [
+      "Through the Quarter",
+      "The short walk follows a street grid where doorways, balconies and courtyards sit close to the sidewalk. It takes only a few blocks to get from one kind of public gathering space to another, even though their histories are quite different."
+    ],
+    [
+      "Congo Square",
+      "Congo Square is associated with gatherings of enslaved Africans and free people of color who danced, played music and traded here. Its history is central to the story of New Orleans music. Allow time to read the interpretation on site after you reach the park."
+    ]
+  ]
+},
+{
+  "id": "seattlemarkets",
+  "name": "Pike Place to the Chinatown Gate",
+  "region": "Seattle, Washington",
+  "mode": "foot",
+  "miles": 1.15,
+  "interests": [
+    "Food Trails"
+  ],
+  "art": "journeys/landmarks/seattlemarkets",
+  "closingArt": "journeys/landmarks/seattlemarkets-finish",
+  "intro": "Walk south from Pike Place Market through downtown to Fifth Avenue South and South King Street. Allow extra time for market or neighborhood stops.",
+  "points": [
+    [
+      "Pike Place and Pine Street",
+      0
+    ],
+    [
+      "Pioneer Square",
+      0.64
+    ],
+    [
+      "Historic Chinatown Gate",
+      1.15
+    ]
+  ],
+  "location": [
+    -122.32735,
+    47.598372
+  ],
+  "guide": [
+    [
+      "At the market",
+      "Pike Place begins the walk where food stalls, delivery vehicles and shoppers share a compact street above the waterfront. Look across the slope toward Elliott Bay before heading south. The market’s relationship to the water is easier to see from here than it is a few blocks inland."
+    ],
+    [
+      "Past Pioneer Square",
+      "Downtown changes in scale as you approach Pioneer Square. Keep an eye on the street names and the building materials around you. This stretch links neighborhoods that are often visited separately even though their entrances are within a comfortable walking distance."
+    ],
+    [
+      "The gate on King Street",
+      "The Chinatown Gate spans South King Street near Fifth Avenue South. It provides a visible entrance to the Chinatown–International District, where shops and places to eat continue well beyond the gate. Stop on the sidewalk to look at the roofline above the street."
+    ]
+  ]
+},
+{
+  "id": "phillymarkets",
+  "name": "Philadelphia · Reading Terminal to the Italian Market",
+  "region": "Philadelphia, Pennsylvania",
+  "mode": "foot",
+  "miles": 1.31,
+  "interests": [
+    "Food Trails"
+  ],
+  "art": "journeys/landmarks/phillymarkets",
+  "closingArt": "journeys/landmarks/phillymarkets-finish",
+  "intro": "Start at Reading Terminal Market and walk south to Ninth and Kimball. Vendors keep individual hours. The mapped walk is available from the public streets.",
+  "points": [
+    [
+      "Reading Terminal Market",
+      0
+    ],
+    [
+      "Kimball Street approach",
+      1.12
+    ],
+    [
+      "South Ninth Street market district",
+      1.31
+    ]
+  ],
+  "location": [
+    -75.157909,
+    39.93698
+  ],
+  "guide": [
+    [
+      "Under one roof",
+      "Reading Terminal Market takes its name from the railroad terminal above it. The enclosed aisles make it easy to move between bakers, produce sellers and lunch counters in any weather. For the walk south, step outside and notice how the street grid replaces those interior aisles."
+    ],
+    [
+      "Toward South Philadelphia",
+      "The route passes through city blocks where deliveries and daily shopping take place at street level. Think about how a vendor handles a busy morning in an indoor stall compared with a stand that opens directly onto a narrow sidewalk."
+    ],
+    [
+      "South Ninth Street",
+      "At the Italian Market, the awnings and produce displays give individual storefronts a presence out on the street. The market district continues beyond this endpoint. Take a look along Ninth Street before deciding which block or food shop to explore next."
+    ]
+  ]
+},
+{
+  "id": "mainetwolights",
+  "name": "Maine Light Stations · Portland Head to Pemaquid Point",
+  "region": "Cape Elizabeth to Bristol, Maine",
+  "mode": "road",
+  "miles": 71.84,
+  "interests": [
+    "Lighthouses & Coastal Towns"
+  ],
+  "art": "journeys/landmarks/mainetwolights",
+  "closingArt": "journeys/landmarks/mainetwolights-finish",
+  "intro": "Drive from the Portland Head Light visitor area to Pemaquid Point. The road follows the shape of the coast inland between peninsulas. Check both parks’ visitor hours.",
+  "points": [
+    [
+      "Fort Williams Park",
+      0
+    ],
+    [
+      "Casco Bay Bridge",
+      2.86
+    ],
+    [
+      "Pemaquid Point Lighthouse Park",
+      71.84
+    ]
+  ],
+  "location": [
+    -69.506505,
+    43.837381
+  ],
+  "guide": [
+    [
+      "A light above the entrance",
+      "Portland Head Light stands on a headland where the open sea meets the approaches to Casco Bay. Look at the space around the tower as well as the tower itself. Its exposed position is part of what makes the station visible from the water."
+    ],
+    [
+      "Between the peninsulas",
+      "Although both endpoints stand beside the Atlantic, the drive spends much of its time away from the shore. Follow the route inland and back out again. Estuaries, bays and long fingers of land shape the highway journey as surely as they shape navigation offshore."
+    ],
+    [
+      "Pemaquid Point",
+      "The ledges below the Pemaquid tower are almost as recognizable as the light. From the established viewing area you can trace the bands of rock toward the water. The contrast between the straight tower and the tilted stone makes this a memorable place to end the drive."
+    ]
+  ]
+},
+{
+  "id": "banksbeacons",
+  "name": "Outer Banks · Cape Hatteras to Bodie Island",
+  "region": "North Carolina barrier islands",
+  "mode": "road",
+  "miles": 43.53,
+  "interests": [
+    "Lighthouses & Coastal Towns"
+  ],
+  "art": "journeys/landmarks/banksbeacons",
+  "closingArt": "journeys/landmarks/banksbeacons-finish",
+  "intro": "Follow NC 12 north from the Cape Hatteras visitor area to Bodie Island. Check National Park Service conditions, road access and any tower-climb reservations.",
+  "points": [
+    [
+      "Cape Hatteras Light Station",
+      0
+    ],
+    [
+      "NC Highway 12",
+      1.17
+    ],
+    [
+      "Bodie Island Light Station",
+      43.53
+    ]
+  ],
+  "location": [
+    -75.564111,
+    35.817979
+  ],
+  "guide": [
+    [
+      "Spirals at Cape Hatteras",
+      "Look at the spiral bands on the Cape Hatteras tower before you leave. A lighthouse’s paint pattern helps mariners recognize it by day, when the sequence of light flashes is much harder to distinguish. This drive pairs two towers with very different patterns."
+    ],
+    [
+      "An island road",
+      "Highway 12 follows a narrow strip of land between sounds and ocean. Along the way, changes in dunes, marsh and open water reveal how little room there is for a road on a barrier island. Storm conditions can affect access along this corridor."
+    ],
+    [
+      "Stripes at Bodie Island",
+      "At the second station, the bands run horizontally around the tower. The keepers’ quarters and the surrounding marsh give the place a different setting from Cape Hatteras. Use the visitor area and signed paths for views of the tower and wetland."
+    ]
+  ]
+},
+{
+  "id": "kittymanteo",
+  "name": "First Flight to the Manteo Waterfront",
+  "region": "Kill Devil Hills to Roanoke Island, North Carolina",
+  "mode": "road",
+  "miles": 14.52,
+  "interests": [
+    "Space & Aviation"
+  ],
+  "art": "journeys/landmarks/kittymanteo",
+  "closingArt": "journeys/landmarks/kittymanteo-finish",
+  "intro": "Start in the memorial visitor area and drive to downtown Manteo. The Roanoke Marshes Lighthouse is reached on foot from the waterfront. Check park hours and admission.",
+  "points": [
+    [
+      "Wright Brothers National Memorial visitor area",
+      0
+    ],
+    [
+      "Washington Baum Bridge",
+      10.55
+    ],
+    [
+      "Manteo waterfront",
+      14.52
+    ]
+  ],
+  "location": [
+    -75.669046,
+    35.908746
+  ],
+  "guide": [
+    [
+      "Wind and sand",
+      "The Wright brothers chose this part of the coast for the conditions it offered their experiments. Open ground, wind and sand made a practical testing landscape. The memorial grounds let you compare the small scale of the early flights with the height of the monument on the hill."
+    ],
+    [
+      "Across the sound",
+      "Leave the memorial and head toward Roanoke Island. The bridge crossing changes the view from a long strip of barrier island to the broad surface of the sound. This is a useful place to see how water separates neighboring communities along the Outer Banks."
+    ],
+    [
+      "Manteo by the water",
+      "Finish near the Manteo waterfront and continue on foot if you want to see the Roanoke Marshes Lighthouse. Its low, house-like shape suits a very different setting from the tall towers on the ocean side of the islands. Look back toward the town from the boardwalk."
+    ]
+  ]
+},
+{
+  "id": "huntsvillerocket",
+  "name": "Rocket City · Big Spring to the Saturn V",
+  "region": "Huntsville, Alabama",
+  "mode": "road",
+  "miles": 5.18,
+  "interests": [
+    "Space & Aviation"
+  ],
+  "art": "journeys/landmarks/huntsvillerocket",
+  "closingArt": "journeys/landmarks/huntsvillerocket-finish",
+  "intro": "Start beside Big Spring Park and follow the mapped drive to the Space & Rocket Center visitor area. Check museum hours and ticket requirements for exhibits.",
+  "points": [
+    [
+      "Big Spring Park street approach",
+      0
+    ],
+    [
+      "Tranquility Base",
+      4.68
+    ],
+    [
+      "U.S. Space & Rocket Center",
+      5.18
+    ]
+  ],
+  "location": [
+    -86.653398,
+    34.71119
+  ],
+  "guide": [
+    [
+      "The spring downtown",
+      "Before Huntsville was associated with rockets, the spring gave the settlement a reliable source of water. Start near the park and look at the scale of the watercourse beside the city streets. It makes an unusually quiet beginning for a route about spaceflight."
+    ],
+    [
+      "Across Rocket City",
+      "The short drive links the older downtown with a museum devoted to engineering and exploration. On the final approach, the tall rocket on the grounds changes the skyline. Its size becomes much easier to judge once you can compare it with buildings nearby."
+    ],
+    [
+      "The Saturn V story",
+      "The upright rocket outside is a full-scale replica. The museum also displays a historic Saturn V test vehicle indoors, where visitors can see the stages arranged horizontally. Those two views offer very different ways to appreciate the length of the launch vehicle."
+    ]
+  ]
 }
 ];
 for (const {id, location, ...route} of landmarkJourneys) {
