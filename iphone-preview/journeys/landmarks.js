@@ -244,6 +244,10 @@ const landmarkJourneys = [
       [
         "A coast road to the pier",
         "North of Morro Bay, the highway draws close to the shore before reaching Cayucos. The pier marks a town whose early wharf gave coastal vessels a place to load local produce."
+      ],
+      [
+        "Estuary, harbor and open coast",
+        "Morro Rock is the fixed landmark, but the road also traces a changing edge between working harbor, protected estuary and exposed Pacific shore. North of town, Cayucos keeps its pier and compact beach community close to the highway. Watch for cyclists, beach traffic and sudden coastal fog; use signed turnouts and legal parking instead of stopping on a shoulder."
       ]
     ]
   },
@@ -576,6 +580,10 @@ const landmarkJourneys = [
       [
         "Looking back into the canyon",
         "The switchbacks lift the highway from the creek bottom to the rim. At the vista the scattered views from the drive resolve into one long, wooded cut in the plateau."
+      ],
+      [
+        "A canyon that changes elevation quickly",
+        "State Route 89A climbs from Sedona’s red-rock basin into a narrow forested canyon and then toward the Colorado Plateau. The switchbacks compress several landscapes into a short drive, from sandstone walls and creek shade to cooler pine country. Check seasonal weather and construction, stay within vehicle limits, and use designated overlooks rather than improvised roadside stops."
       ]
     ]
   },
@@ -656,6 +664,10 @@ const landmarkJourneys = [
       [
         "Where the road ends",
         "Tramway Road climbs into a narrow canyon to the lower tram station. From here the aerial tram continues up the mountain, while the driving journey ends on the valley side."
+      ],
+      [
+        "Desert floor to mountain wall",
+        "Downtown Palm Springs sits on the Coachella Valley floor while Tramway Road aims directly toward the steep face of Mount San Jacinto. The short drive makes the elevation contrast visible even before a tram cabin leaves the valley station. Heat, wind and event traffic can change the experience; confirm tram operations and park only in authorized arrival areas."
       ]
     ]
   },
@@ -694,6 +706,10 @@ const landmarkJourneys = [
       [
         "The towers ahead",
         "Near Fisher Towers the rock breaks into isolated pinnacles and fins. The finish is at the trailhead parking area, where the red formations can be seen beyond the road approach."
+      ],
+      [
+        "Following water through sandstone",
+        "Utah 128 begins beside the Colorado River and stays close to it as cliffs tighten around the road. Fisher Towers rise from a different scale of eroded sandstone farther upstream, making the finish feel more remote than the mileage suggests. Watch for rockfall, flash-flood weather, cyclists and limited services, and use established pullouts or trailhead parking for every stop."
       ]
     ]
   },
@@ -732,6 +748,10 @@ const landmarkJourneys = [
       [
         "A light at the river mouth",
         "The Coquille River Lighthouse stands on the north side of the entrance. Its short white tower and attached building once helped mariners identify the river mouth along this exposed stretch of coast."
+      ],
+      [
+        "A lighthouse built for a shifting river mouth",
+        "The Coquille River lighthouse stands where river current, harbor engineering and Pacific surf meet. Bandon’s waterfront shows the working side of that entrance before the route turns toward Bullards Beach and the historic light. Wind, tides and seasonal park conditions matter along this coast; stay on public roads and trails and respect any beach or jetty closure."
       ]
     ]
   },
@@ -770,6 +790,10 @@ const landmarkJourneys = [
       [
         "A different stretch of ledge",
         "Two Lights State Park brings the route back to the open Atlantic. The finish is at the state park, where the rocky headlands and breaking water are the main view."
+      ],
+      [
+        "Three views of a defended coast",
+        "Cape Elizabeth’s shoreline pairs lighthouse history with headlands that once helped guard the approaches to Portland Harbor. Portland Head Light is the best-known landmark, but the connecting roads reveal coves, rocky ledges and offshore islands from changing angles. Park only in designated lots, check seasonal gates and hours, and remain behind barriers when surf or ice makes the rocks unsafe."
       ]
     ]
   },
@@ -808,6 +832,10 @@ const landmarkJourneys = [
       [
         "Finding the light",
         "On the island the lighthouse rises in contrasting black and white stripes beneath a red lantern. The drive finishes near its base, away from the busier waterfront at the start."
+      ],
+      [
+        "A bridge between the old city and the barrier island",
+        "The Bridge of Lions crosses Matanzas Bay between St. Augustine’s historic street grid and Anastasia Island. Its towers and opening span turn an everyday crossing into part of the waterfront’s identity. Traffic, bridge openings and busy pedestrian areas can slow the short route; follow current signs, avoid stopping on the bridge, and use legal waterfront parking for views."
       ]
     ]
   },
@@ -846,6 +874,10 @@ const landmarkJourneys = [
       [
         "A lighthouse beside the road",
         "The white Biloxi Lighthouse stands beside the coast highway, surrounded today by beach traffic. Its position makes the relationship between the old maritime landmark and the modern shore road especially clear."
+      ],
+      [
+        "A coast shaped by water and rebuilding",
+        "The drive from Bay St. Louis to Biloxi follows beaches, bays and bridges along a shoreline repeatedly reshaped by hurricanes. Historic downtowns, fishing piers and casinos sit within sight of open Gulf water, showing different chapters of the coast’s economy. Check storm and bridge conditions, expect sand or water on low roads, and use public pullouts rather than travel lanes."
       ]
     ]
   },
@@ -884,6 +916,10 @@ const landmarkJourneys = [
       [
         "Freight on Lake Superior",
         "The rail and harbor facilities at Two Harbors grew around ore shipping. Beside the waterfront the red lighthouse provides a human-scale landmark against the much larger structures serving the lake trade."
+      ],
+      [
+        "Lake Superior sets the scale",
+        "Leaving Duluth, the road trades the city’s harbor and ore docks for long views across Lake Superior, rocky shore and forest. Two Harbors adds another working waterfront and lighthouse setting at the finish. The lake can produce fog, strong crosswinds, snow and rapidly changing temperatures; check Minnesota road conditions and stop only at signed overlooks or public harbor areas."
       ]
     ]
   },
@@ -9230,442 +9266,442 @@ const landmarkJourneys = [
       ]
     ]
   },
-{
-  "id": "selmamarchwalk",
-  "name": "Selma to Montgomery Voting Rights Trail",
-  "region": "Alabama · Brown Chapel to the State Capitol",
-  "mode": "foot",
-  "miles": 54,
-  "art": "journeys/landmarks/selmamarchwalk",
-  "closingArt": "journeys/landmarks/selmamarchwalk-finish",
-  "intro": "Follow the 54-mile route of the 1965 voting-rights march from Brown Chapel in Selma, across the Edmund Pettus Bridge and through Lowndes County to the Alabama State Capitol.",
-  "points": [
-    [
-      "Brown Chapel A.M.E. Church",
-      0
+  {
+    "id": "selmamarchwalk",
+    "name": "Selma to Montgomery Voting Rights Trail",
+    "region": "Alabama · Brown Chapel to the State Capitol",
+    "mode": "foot",
+    "miles": 54,
+    "art": "journeys/landmarks/selmamarchwalk",
+    "closingArt": "journeys/landmarks/selmamarchwalk-finish",
+    "intro": "Follow the 54-mile route of the 1965 voting-rights march from Brown Chapel in Selma, across the Edmund Pettus Bridge and through Lowndes County to the Alabama State Capitol.",
+    "points": [
+      [
+        "Brown Chapel A.M.E. Church",
+        0
+      ],
+      [
+        "Edmund Pettus Bridge",
+        1
+      ],
+      [
+        "Lowndes Interpretive Center",
+        25
+      ],
+      [
+        "City of St. Jude",
+        50
+      ],
+      [
+        "Alabama State Capitol",
+        54
+      ]
     ],
-    [
-      "Edmund Pettus Bridge",
-      1
+    "location": [
+      -87.0161,
+      32.4121
     ],
-    [
-      "Lowndes Interpretive Center",
-      25
-    ],
-    [
-      "City of St. Jude",
-      50
-    ],
-    [
-      "Alabama State Capitol",
-      54
+    "guide": [
+      [
+        "Five days that changed voting rights",
+        "On March 21, 1965, marchers left Brown Chapel under federal protection and reached Montgomery five days later. The route carries the story beyond the famous bridge: through Lowndes County, past campsites and gathering places, and to the Capitol steps where thousands assembled. The trail became a national historic trail in 1996."
+      ],
+      [
+        "The bridge is the beginning, not the whole story",
+        "Crossing the Edmund Pettus Bridge recalls Bloody Sunday, when peaceful marchers were attacked on March 7, 1965. The successful march later that month continued for roughly 54 miles. As the mileage grows, notice how the checkpoints shift the story from one nationally remembered image to the sustained work, endurance and local organizing that made the march possible."
+      ],
+      [
+        "Plan the real route with care",
+        "The historic trail follows U.S. Highway 80 and is not a continuous protected pedestrian trail. For an in-person attempt, use current National Park Service guidance, verify legal pedestrian access and traffic conditions for every segment, arrange support and water, and never walk an unsafe shoulder. Organized commemorative events or short public-site sections are safer ways to experience the route."
+      ]
     ]
-  ],
-  "location": [
-    -87.0161,
-    32.4121
-  ],
-  "guide": [
-    [
-      "Five days that changed voting rights",
-      "On March 21, 1965, marchers left Brown Chapel under federal protection and reached Montgomery five days later. The route carries the story beyond the famous bridge: through Lowndes County, past campsites and gathering places, and to the Capitol steps where thousands assembled. The trail became a national historic trail in 1996."
+  },
+  {
+    "id": "greatsaunter",
+    "name": "Manhattan Great Saunter",
+    "region": "New York City · 32-mile shoreline circuit",
+    "mode": "foot",
+    "miles": 32,
+    "art": "journeys/landmarks/greatsaunter",
+    "closingArt": "journeys/landmarks/greatsaunter-finish",
+    "intro": "Circle Manhattan as close to the shoreline as public paths allow, from Lower Manhattan up the Hudson, around Inwood and back down the East River.",
+    "points": [
+      [
+        "55 Water Street Plaza",
+        0
+      ],
+      [
+        "West 42nd Street waterfront",
+        4.8
+      ],
+      [
+        "Little Red Lighthouse",
+        11.5
+      ],
+      [
+        "Inwood Hill Park",
+        16
+      ],
+      [
+        "Carl Schurz Park",
+        24
+      ],
+      [
+        "Fraunces Tavern finish",
+        32
+      ]
     ],
-    [
-      "The bridge is the beginning, not the whole story",
-      "Crossing the Edmund Pettus Bridge recalls Bloody Sunday, when peaceful marchers were attacked on March 7, 1965. The successful march later that month continued for roughly 54 miles. As the mileage grows, notice how the checkpoints shift the story from one nationally remembered image to the sustained work, endurance and local organizing that made the march possible."
+    "location": [
+      -74.009,
+      40.7032
     ],
-    [
-      "Plan the real route with care",
-      "The historic trail follows U.S. Highway 80 and is not a continuous protected pedestrian trail. For an in-person attempt, use current National Park Service guidance, verify legal pedestrian access and traffic conditions for every segment, arrange support and water, and never walk an unsafe shoulder. Organized commemorative events or short public-site sections are safer ways to experience the route."
+    "guide": [
+      [
+        "An island understood from its edge",
+        "The Great Saunter has circled Manhattan since 1985. Its 32 miles connect polished esplanades, working waterfront, new parks, old seawalls and neighborhoods where the shoreline disappears behind streets or infrastructure. The route turns the familiar skyline inside out: the city becomes the backdrop while the rivers and harbor lead the way."
+      ],
+      [
+        "Halfway is the northern tip",
+        "The west side carries you beneath the George Washington Bridge and past the Little Red Lighthouse before Inwood Hill Park marks roughly half the journey. The return down the Harlem and East rivers feels different—more street connections, bridges overhead and close views across to the Bronx, Queens and Brooklyn—before Lower Manhattan reappears."
+      ],
+      [
+        "Use the current shoreline map",
+        "Waterfront construction and resiliency projects can change the legal walking line. Shorewalkers publishes the current event map and detours. Stay on marked public paths and sidewalks, obey crossings, carry water and battery power, and treat 32 miles as an endurance effort. The app’s checkpoints are stable milestones, not turn-by-turn directions."
+      ]
     ]
-  ]
-},
-{
-  "id": "greatsaunter",
-  "name": "Manhattan Great Saunter",
-  "region": "New York City · 32-mile shoreline circuit",
-  "mode": "foot",
-  "miles": 32,
-  "art": "journeys/landmarks/greatsaunter",
-  "closingArt": "journeys/landmarks/greatsaunter-finish",
-  "intro": "Circle Manhattan as close to the shoreline as public paths allow, from Lower Manhattan up the Hudson, around Inwood and back down the East River.",
-  "points": [
-    [
-      "55 Water Street Plaza",
-      0
+  },
+  {
+    "id": "battleroadgrand",
+    "name": "Revolutionary Boston to Concord",
+    "region": "Massachusetts · Beacon Hill to Old North Bridge",
+    "mode": "foot",
+    "miles": 22.8,
+    "art": "journeys/landmarks/battleroadgrand",
+    "closingArt": "journeys/landmarks/battleroadgrand-finish",
+    "intro": "Build a long revolutionary-history walk from Boston Common and Beacon Hill through Charlestown, Lexington and Minute Man National Historical Park to Concord’s Old North Bridge.",
+    "points": [
+      [
+        "Boston Common",
+        0
+      ],
+      [
+        "Beacon Hill and State House",
+        0.7
+      ],
+      [
+        "Bunker Hill Monument",
+        3.1
+      ],
+      [
+        "Lexington Battle Green",
+        13.8
+      ],
+      [
+        "Meriam’s Corner and Battle Road Trail",
+        19.3
+      ],
+      [
+        "Old North Bridge",
+        22.8
+      ]
     ],
-    [
-      "West 42nd Street waterfront",
-      4.8
+    "location": [
+      -71.0656,
+      42.355
     ],
-    [
-      "Little Red Lighthouse",
-      11.5
-    ],
-    [
-      "Inwood Hill Park",
-      16
-    ],
-    [
-      "Carl Schurz Park",
-      24
-    ],
-    [
-      "Fraunces Tavern finish",
-      32
+    "guide": [
+      [
+        "From political capital to battle road",
+        "Boston Common and Beacon Hill place the journey beside the Massachusetts State House and the city’s revolutionary core. Bunker Hill then looks back toward Boston from Charlestown. The long middle miles shift from monuments to the road network leading toward Lexington and Concord, where the fighting of April 19, 1775 unfolded across farms, villages and bridges."
+      ],
+      [
+        "The retreat became a running battle",
+        "Minute Man National Historical Park preserves sections of Battle Road between Lexington and Concord. At Meriam’s Corner, colonial militia attacked the British column as it withdrew toward Boston. The preserved trail passes stone walls, fields, wetlands and historic house sites, making the landscape—not only a single monument—part of the history."
+      ],
+      [
+        "Connect public routes, not highway shoulders",
+        "This is an Earth Odometer grand route assembled from legal urban sidewalks, public greenways and the park’s Battle Road Trail. It is not a single signed trail from Boston to Concord. Check current pedestrian routing, transit interruptions and park hours before an in-person segment; use crossings and public paths, and do not substitute shoulders or private property."
+      ]
     ]
-  ],
-  "location": [
-    -74.009,
-    40.7032
-  ],
-  "guide": [
-    [
-      "An island understood from its edge",
-      "The Great Saunter has circled Manhattan since 1985. Its 32 miles connect polished esplanades, working waterfront, new parks, old seawalls and neighborhoods where the shoreline disappears behind streets or infrastructure. The route turns the familiar skyline inside out: the city becomes the backdrop while the rivers and harbor lead the way."
+  },
+  {
+    "id": "neworleansgrand",
+    "name": "New Orleans History and Jazz Grand Walk",
+    "region": "Louisiana · Audubon to the Bywater",
+    "mode": "foot",
+    "miles": 12.4,
+    "art": "journeys/landmarks/neworleansgrand",
+    "closingArt": "journeys/landmarks/neworleansgrand-finish",
+    "intro": "Cross New Orleans on foot from Audubon Park through the Garden District, Congo Square and the French Quarter to the Mississippi River in the Bywater.",
+    "points": [
+      [
+        "Audubon Park",
+        0
+      ],
+      [
+        "Garden District",
+        3.4
+      ],
+      [
+        "Congo Square",
+        7.6
+      ],
+      [
+        "New Orleans Jazz National Historical Park",
+        9.1
+      ],
+      [
+        "Crescent Park overlook",
+        12.4
+      ]
     ],
-    [
-      "Halfway is the northern tip",
-      "The west side carries you beneath the George Washington Bridge and past the Little Red Lighthouse before Inwood Hill Park marks roughly half the journey. The return down the Harlem and East rivers feels different—more street connections, bridges overhead and close views across to the Bronx, Queens and Brooklyn—before Lower Manhattan reappears."
+    "location": [
+      -90.1228,
+      29.932
     ],
-    [
-      "Use the current shoreline map",
-      "Waterfront construction and resiliency projects can change the legal walking line. Shorewalkers publishes the current event map and detours. Stay on marked public paths and sidewalks, obey crossings, carry water and battery power, and treat 32 miles as an endurance effort. The app’s checkpoints are stable milestones, not turn-by-turn directions."
+    "guide": [
+      [
+        "A city told neighborhood by neighborhood",
+        "The route begins beneath Audubon’s live oaks, follows the long urban axis toward the Garden District and reaches Congo Square, where African and Caribbean musical traditions gathered in public. The French Quarter adds river commerce, courtyards and brass-band history before the walk finishes where Crescent Park opens a broad view of the Mississippi."
+      ],
+      [
+        "Jazz has geography",
+        "New Orleans jazz did not emerge from one room. It grew through neighborhoods, social clubs, churches, dance halls, parades and the movement of people through a port city. The national historical park interprets that living story. Use each checkpoint to connect the sound to a physical place rather than treating the French Quarter as the entire city."
+      ],
+      [
+        "Heat, storms and street conditions matter",
+        "Use public sidewalks and marked crossings, check park and riverfront hours, and avoid any closed cemetery or private courtyard. Summer heat and humidity can make 12 miles demanding; carry water, split the walk across days and monitor severe-weather alerts. The in-person line is an overview, not turn-by-turn navigation."
+      ]
     ]
-  ]
-},
-{
-  "id": "battleroadgrand",
-  "name": "Revolutionary Boston to Concord",
-  "region": "Massachusetts · Beacon Hill to Old North Bridge",
-  "mode": "foot",
-  "miles": 22.8,
-  "art": "journeys/landmarks/battleroadgrand",
-  "closingArt": "journeys/landmarks/battleroadgrand-finish",
-  "intro": "Build a long revolutionary-history walk from Boston Common and Beacon Hill through Charlestown, Lexington and Minute Man National Historical Park to Concord’s Old North Bridge.",
-  "points": [
-    [
-      "Boston Common",
-      0
+  },
+  {
+    "id": "route66grand",
+    "name": "Route 66 · Chicago to Santa Monica",
+    "region": "Eight states · The full Mother Road",
+    "mode": "road",
+    "miles": 2448,
+    "art": "journeys/landmarks/route66grand",
+    "closingArt": "journeys/landmarks/route66grand-finish",
+    "intro": "Take the full 2,448-mile Mother Road from Chicago through eight states to the Pacific at Santa Monica, collecting the cities, landscapes and roadside culture between them.",
+    "points": [
+      [
+        "Chicago",
+        0
+      ],
+      [
+        "St. Louis",
+        300
+      ],
+      [
+        "Tulsa",
+        700
+      ],
+      [
+        "Oklahoma City",
+        940
+      ],
+      [
+        "Amarillo",
+        1200
+      ],
+      [
+        "Albuquerque",
+        1490
+      ],
+      [
+        "Flagstaff",
+        1810
+      ],
+      [
+        "Santa Monica",
+        2448
+      ]
     ],
-    [
-      "Beacon Hill and State House",
-      0.7
+    "location": [
+      -87.6298,
+      41.8781
     ],
-    [
-      "Bunker Hill Monument",
-      3.1
-    ],
-    [
-      "Lexington Battle Green",
-      13.8
-    ],
-    [
-      "Meriam’s Corner and Battle Road Trail",
-      19.3
-    ],
-    [
-      "Old North Bridge",
-      22.8
+    "guide": [
+      [
+        "A road that became a national story",
+        "Designated in 1926, U.S. 66 linked Chicago with Southern California through Illinois, Missouri, Kansas, Oklahoma, Texas, New Mexico, Arizona and California. Migration, military movement and postwar tourism changed towns along the corridor. The highway was decommissioned in 1985, but its surviving alignments remain one of America’s most recognizable travel stories."
+      ],
+      [
+        "The old road is many roads now",
+        "Route 66 never had only one permanent alignment. Bypasses, business loops and later interstates changed the path, while some historic pavement became local streets or ended at closures. The checkpoint mileage follows Earth Odometer’s 2,448-mile commemorative edition, keeping the goal stable while the map traces major historic communities."
+      ],
+      [
+        "Plan each segment with current maps",
+        "Do not treat the overview line as turn-by-turn navigation. Use state and National Park Service historic-route resources, obey closures and private-property boundaries, and confirm fuel, weather and desert conditions. Some original pavement is unmaintained or inaccessible; use legal signed alignments and safe modern connectors."
+      ]
     ]
-  ],
-  "location": [
-    -71.0656,
-    42.355
-  ],
-  "guide": [
-    [
-      "From political capital to battle road",
-      "Boston Common and Beacon Hill place the journey beside the Massachusetts State House and the city’s revolutionary core. Bunker Hill then looks back toward Boston from Charlestown. The long middle miles shift from monuments to the road network leading toward Lexington and Concord, where the fighting of April 19, 1775 unfolded across farms, villages and bridges."
+  },
+  {
+    "id": "blueridgegrand",
+    "name": "Blue Ridge Parkway End to End",
+    "region": "Virginia to North Carolina · Milepost 0 to 469",
+    "mode": "road",
+    "miles": 469,
+    "art": "journeys/landmarks/blueridgegrand",
+    "closingArt": "journeys/landmarks/blueridgegrand-finish",
+    "intro": "Drive all 469 miles of the Blue Ridge Parkway from Rockfish Gap near Shenandoah to Cherokee at Great Smoky Mountains National Park.",
+    "points": [
+      [
+        "Rockfish Gap · Milepost 0",
+        0
+      ],
+      [
+        "Mabry Mill",
+        176
+      ],
+      [
+        "Linn Cove Viaduct",
+        304
+      ],
+      [
+        "Asheville",
+        384
+      ],
+      [
+        "Cherokee · Milepost 469",
+        469
+      ]
     ],
-    [
-      "The retreat became a running battle",
-      "Minute Man National Historical Park preserves sections of Battle Road between Lexington and Concord. At Meriam’s Corner, colonial militia attacked the British column as it withdrew toward Boston. The preserved trail passes stone walls, fields, wetlands and historic house sites, making the landscape—not only a single monument—part of the history."
+    "location": [
+      -78.857,
+      38.033
     ],
-    [
-      "Connect public routes, not highway shoulders",
-      "This is an Earth Odometer grand route assembled from legal urban sidewalks, public greenways and the park’s Battle Road Trail. It is not a single signed trail from Boston to Concord. Check current pedestrian routing, transit interruptions and park hours before an in-person segment; use crossings and public paths, and do not substitute shoulders or private property."
+    "guide": [
+      [
+        "A park measured by mileposts",
+        "The parkway begins at Milepost 0 in Virginia and ends at Milepost 469 in North Carolina. Its designed overlooks, stonework and gently curving road turn travel itself into the park experience. Mabry Mill, the high country near Linn Cove and the long descent toward Cherokee divide the drive into goals that can remain visible for days."
+      ],
+      [
+        "The road follows the Appalachian Highlands",
+        "Rather than crossing the mountains quickly, the parkway repeatedly returns to ridgelines, gaps and pastoral valleys. Elevation changes bring different forests, weather and seasons into one route. The Linn Cove Viaduct is a particularly visible example of designing the roadway around a sensitive mountainside."
+      ],
+      [
+        "Closures outrank the virtual route",
+        "Weather, rockfall, maintenance and winter conditions can close sections, and commercial traffic is restricted. Check the National Park Service road-status map, use signed detours, watch fuel range and never stop in travel lanes for a view. The app’s line and mileposts are a progress overview, not live navigation."
+      ]
     ]
-  ]
-},
-{
-  "id": "neworleansgrand",
-  "name": "New Orleans History and Jazz Grand Walk",
-  "region": "Louisiana · Audubon to the Bywater",
-  "mode": "foot",
-  "miles": 12.4,
-  "art": "journeys/landmarks/neworleansgrand",
-  "closingArt": "journeys/landmarks/neworleansgrand-finish",
-  "intro": "Cross New Orleans on foot from Audubon Park through the Garden District, Congo Square and the French Quarter to the Mississippi River in the Bywater.",
-  "points": [
-    [
-      "Audubon Park",
-      0
+  },
+  {
+    "id": "highway1grand",
+    "name": "California Highway 1 End to End",
+    "region": "Dana Point to Leggett · More than 650 coastal miles",
+    "mode": "road",
+    "miles": 656,
+    "art": "journeys/landmarks/highway1grand",
+    "closingArt": "journeys/landmarks/highway1grand-finish",
+    "intro": "Follow California Highway 1 for a curated 656-mile journey from Dana Point past Los Angeles, the Central Coast, Big Sur and San Francisco to the redwoods near Leggett.",
+    "points": [
+      [
+        "Dana Point",
+        0
+      ],
+      [
+        "Santa Monica",
+        70
+      ],
+      [
+        "Morro Bay",
+        235
+      ],
+      [
+        "Big Sur",
+        325
+      ],
+      [
+        "San Francisco",
+        520
+      ],
+      [
+        "Leggett",
+        656
+      ]
     ],
-    [
-      "Garden District",
-      3.4
+    "location": [
+      -117.6981,
+      33.4672
     ],
-    [
-      "Congo Square",
-      7.6
-    ],
-    [
-      "New Orleans Jazz National Historical Park",
-      9.1
-    ],
-    [
-      "Crescent Park overlook",
-      12.4
+    "guide": [
+      [
+        "One highway, many Californias",
+        "Highway 1 links surf towns, working harbors, chaparral bluffs, the cliffs of Big Sur, the Golden Gate and northern redwood country. The character changes repeatedly rather than building toward a single viewpoint. The 656-mile Earth Odometer goal uses stable curated checkpoints for a highway that Visit California describes as extending more than 650 miles."
+      ],
+      [
+        "Big Sur makes the road feel engineered into the coast",
+        "Along the Central Coast, bridges and cut slopes occupy a narrow space between mountains and the Pacific. Bixby Creek Bridge is famous, but the larger story is the continuous work required to keep a coastal road open through slides, storms and erosion. That is why a familiar segment can have a new detour on a later trip."
+      ],
+      [
+        "Check Caltrans before every coastal segment",
+        "Landslides, wildfire, storms and construction can close Highway 1 with little warning, especially through Big Sur. Never drive around barriers or rely on the overview line for navigation. Confirm current Caltrans conditions, allow large detours, use overlooks instead of road shoulders and keep extra fuel and daylight."
+      ]
     ]
-  ],
-  "location": [
-    -90.1228,
-    29.932
-  ],
-  "guide": [
-    [
-      "A city told neighborhood by neighborhood",
-      "The route begins beneath Audubon’s live oaks, follows the long urban axis toward the Garden District and reaches Congo Square, where African and Caribbean musical traditions gathered in public. The French Quarter adds river commerce, courtyards and brass-band history before the walk finishes where Crescent Park opens a broad view of the Mississippi."
+  },
+  {
+    "id": "blackhillsgrand",
+    "name": "Black Hills Grand Drive",
+    "region": "South Dakota · Rushmore, Needles and Spearfish Canyon",
+    "mode": "road",
+    "miles": 210,
+    "art": "journeys/landmarks/blackhillsgrand",
+    "closingArt": "journeys/landmarks/blackhillsgrand-finish",
+    "intro": "Cross the Black Hills from Rapid City through Mount Rushmore, Iron Mountain Road, Custer State Park, Needles Highway, Crazy Horse, Deadwood and Spearfish Canyon.",
+    "points": [
+      [
+        "Rapid City",
+        0
+      ],
+      [
+        "Mount Rushmore",
+        32
+      ],
+      [
+        "Iron Mountain Road",
+        49
+      ],
+      [
+        "Wildlife Loop Road",
+        78
+      ],
+      [
+        "Needles Highway and Sylvan Lake",
+        112
+      ],
+      [
+        "Crazy Horse area",
+        128
+      ],
+      [
+        "Deadwood",
+        174
+      ],
+      [
+        "Spearfish Canyon",
+        210
+      ]
     ],
-    [
-      "Jazz has geography",
-      "New Orleans jazz did not emerge from one room. It grew through neighborhoods, social clubs, churches, dance halls, parades and the movement of people through a port city. The national historical park interprets that living story. Use each checkpoint to connect the sound to a physical place rather than treating the French Quarter as the entire city."
+    "location": [
+      -103.231,
+      44.0805
     ],
-    [
-      "Heat, storms and street conditions matter",
-      "Use public sidewalks and marked crossings, check park and riverfront hours, and avoid any closed cemetery or private courtyard. Summer heat and humidity can make 12 miles demanding; carry water, split the walk across days and monitor severe-weather alerts. The in-person line is an overview, not turn-by-turn navigation."
+    "guide": [
+      [
+        "Granite roads built to reveal the landscape",
+        "Iron Mountain Road uses pigtail bridges and one-lane tunnels to gain elevation slowly, with carefully framed views toward Mount Rushmore. Needles Highway follows an even tighter line between granite spires. Governor Peter Norbeck promoted both roads as experiences to be driven slowly, not merely connections between destinations."
+      ],
+      [
+        "The Hills hold more than one story",
+        "The checkpoints pass memorials, park landscapes, wildlife habitat, mining-era Deadwood and the steep limestone walls of Spearfish Canyon. The Black Hills are also Pahá Sápa, sacred to the Lakota and other Indigenous peoples. Treat tribal history and living cultural connections as central to the region, not a footnote to monuments or tourism."
+      ],
+      [
+        "Tunnels, wildlife and seasons set the pace",
+        "Needles Highway closes seasonally, Iron Mountain Road can close in winter, and tunnel clearances exclude some large vehicles. Check South Dakota park and road conditions, measure the vehicle before entering, keep distance from bison and never stop in a traffic lane or approach wildlife. The 210 miles are curated checkpoint mileage, not live navigation."
+      ]
     ]
-  ]
-},
-{
-  "id": "route66grand",
-  "name": "Route 66 · Chicago to Santa Monica",
-  "region": "Eight states · The full Mother Road",
-  "mode": "road",
-  "miles": 2448,
-  "art": "journeys/landmarks/route66grand",
-  "closingArt": "journeys/landmarks/route66grand-finish",
-  "intro": "Take the full 2,448-mile Mother Road from Chicago through eight states to the Pacific at Santa Monica, collecting the cities, landscapes and roadside culture between them.",
-  "points": [
-    [
-      "Chicago",
-      0
-    ],
-    [
-      "St. Louis",
-      300
-    ],
-    [
-      "Tulsa",
-      700
-    ],
-    [
-      "Oklahoma City",
-      940
-    ],
-    [
-      "Amarillo",
-      1200
-    ],
-    [
-      "Albuquerque",
-      1490
-    ],
-    [
-      "Flagstaff",
-      1810
-    ],
-    [
-      "Santa Monica",
-      2448
-    ]
-  ],
-  "location": [
-    -87.6298,
-    41.8781
-  ],
-  "guide": [
-    [
-      "A road that became a national story",
-      "Designated in 1926, U.S. 66 linked Chicago with Southern California through Illinois, Missouri, Kansas, Oklahoma, Texas, New Mexico, Arizona and California. Migration, military movement and postwar tourism changed towns along the corridor. The highway was decommissioned in 1985, but its surviving alignments remain one of America’s most recognizable travel stories."
-    ],
-    [
-      "The old road is many roads now",
-      "Route 66 never had only one permanent alignment. Bypasses, business loops and later interstates changed the path, while some historic pavement became local streets or ended at closures. The checkpoint mileage follows Earth Odometer’s 2,448-mile commemorative edition, keeping the goal stable while the map traces major historic communities."
-    ],
-    [
-      "Plan each segment with current maps",
-      "Do not treat the overview line as turn-by-turn navigation. Use state and National Park Service historic-route resources, obey closures and private-property boundaries, and confirm fuel, weather and desert conditions. Some original pavement is unmaintained or inaccessible; use legal signed alignments and safe modern connectors."
-    ]
-  ]
-},
-{
-  "id": "blueridgegrand",
-  "name": "Blue Ridge Parkway End to End",
-  "region": "Virginia to North Carolina · Milepost 0 to 469",
-  "mode": "road",
-  "miles": 469,
-  "art": "journeys/landmarks/blueridgegrand",
-  "closingArt": "journeys/landmarks/blueridgegrand-finish",
-  "intro": "Drive all 469 miles of the Blue Ridge Parkway from Rockfish Gap near Shenandoah to Cherokee at Great Smoky Mountains National Park.",
-  "points": [
-    [
-      "Rockfish Gap · Milepost 0",
-      0
-    ],
-    [
-      "Mabry Mill",
-      176
-    ],
-    [
-      "Linn Cove Viaduct",
-      304
-    ],
-    [
-      "Asheville",
-      384
-    ],
-    [
-      "Cherokee · Milepost 469",
-      469
-    ]
-  ],
-  "location": [
-    -78.857,
-    38.033
-  ],
-  "guide": [
-    [
-      "A park measured by mileposts",
-      "The parkway begins at Milepost 0 in Virginia and ends at Milepost 469 in North Carolina. Its designed overlooks, stonework and gently curving road turn travel itself into the park experience. Mabry Mill, the high country near Linn Cove and the long descent toward Cherokee divide the drive into goals that can remain visible for days."
-    ],
-    [
-      "The road follows the Appalachian Highlands",
-      "Rather than crossing the mountains quickly, the parkway repeatedly returns to ridgelines, gaps and pastoral valleys. Elevation changes bring different forests, weather and seasons into one route. The Linn Cove Viaduct is a particularly visible example of designing the roadway around a sensitive mountainside."
-    ],
-    [
-      "Closures outrank the virtual route",
-      "Weather, rockfall, maintenance and winter conditions can close sections, and commercial traffic is restricted. Check the National Park Service road-status map, use signed detours, watch fuel range and never stop in travel lanes for a view. The app’s line and mileposts are a progress overview, not live navigation."
-    ]
-  ]
-},
-{
-  "id": "highway1grand",
-  "name": "California Highway 1 End to End",
-  "region": "Dana Point to Leggett · More than 650 coastal miles",
-  "mode": "road",
-  "miles": 656,
-  "art": "journeys/landmarks/highway1grand",
-  "closingArt": "journeys/landmarks/highway1grand-finish",
-  "intro": "Follow California Highway 1 for a curated 656-mile journey from Dana Point past Los Angeles, the Central Coast, Big Sur and San Francisco to the redwoods near Leggett.",
-  "points": [
-    [
-      "Dana Point",
-      0
-    ],
-    [
-      "Santa Monica",
-      70
-    ],
-    [
-      "Morro Bay",
-      235
-    ],
-    [
-      "Big Sur",
-      325
-    ],
-    [
-      "San Francisco",
-      520
-    ],
-    [
-      "Leggett",
-      656
-    ]
-  ],
-  "location": [
-    -117.6981,
-    33.4672
-  ],
-  "guide": [
-    [
-      "One highway, many Californias",
-      "Highway 1 links surf towns, working harbors, chaparral bluffs, the cliffs of Big Sur, the Golden Gate and northern redwood country. The character changes repeatedly rather than building toward a single viewpoint. The 656-mile Earth Odometer goal uses stable curated checkpoints for a highway that Visit California describes as extending more than 650 miles."
-    ],
-    [
-      "Big Sur makes the road feel engineered into the coast",
-      "Along the Central Coast, bridges and cut slopes occupy a narrow space between mountains and the Pacific. Bixby Creek Bridge is famous, but the larger story is the continuous work required to keep a coastal road open through slides, storms and erosion. That is why a familiar segment can have a new detour on a later trip."
-    ],
-    [
-      "Check Caltrans before every coastal segment",
-      "Landslides, wildfire, storms and construction can close Highway 1 with little warning, especially through Big Sur. Never drive around barriers or rely on the overview line for navigation. Confirm current Caltrans conditions, allow large detours, use overlooks instead of road shoulders and keep extra fuel and daylight."
-    ]
-  ]
-},
-{
-  "id": "blackhillsgrand",
-  "name": "Black Hills Grand Drive",
-  "region": "South Dakota · Rushmore, Needles and Spearfish Canyon",
-  "mode": "road",
-  "miles": 210,
-  "art": "journeys/landmarks/blackhillsgrand",
-  "closingArt": "journeys/landmarks/blackhillsgrand-finish",
-  "intro": "Cross the Black Hills from Rapid City through Mount Rushmore, Iron Mountain Road, Custer State Park, Needles Highway, Crazy Horse, Deadwood and Spearfish Canyon.",
-  "points": [
-    [
-      "Rapid City",
-      0
-    ],
-    [
-      "Mount Rushmore",
-      32
-    ],
-    [
-      "Iron Mountain Road",
-      49
-    ],
-    [
-      "Wildlife Loop Road",
-      78
-    ],
-    [
-      "Needles Highway and Sylvan Lake",
-      112
-    ],
-    [
-      "Crazy Horse area",
-      128
-    ],
-    [
-      "Deadwood",
-      174
-    ],
-    [
-      "Spearfish Canyon",
-      210
-    ]
-  ],
-  "location": [
-    -103.231,
-    44.0805
-  ],
-  "guide": [
-    [
-      "Granite roads built to reveal the landscape",
-      "Iron Mountain Road uses pigtail bridges and one-lane tunnels to gain elevation slowly, with carefully framed views toward Mount Rushmore. Needles Highway follows an even tighter line between granite spires. Governor Peter Norbeck promoted both roads as experiences to be driven slowly, not merely connections between destinations."
-    ],
-    [
-      "The Hills hold more than one story",
-      "The checkpoints pass memorials, park landscapes, wildlife habitat, mining-era Deadwood and the steep limestone walls of Spearfish Canyon. The Black Hills are also Pahá Sápa, sacred to the Lakota and other Indigenous peoples. Treat tribal history and living cultural connections as central to the region, not a footnote to monuments or tourism."
-    ],
-    [
-      "Tunnels, wildlife and seasons set the pace",
-      "Needles Highway closes seasonally, Iron Mountain Road can close in winter, and tunnel clearances exclude some large vehicles. Check South Dakota park and road conditions, measure the vehicle before entering, keep distance from bison and never stop in a traffic lane or approach wildlife. The 210 miles are curated checkpoint mileage, not live navigation."
-    ]
-  ]
-}
+  }
 ];
 for (const {id, location, ...route} of landmarkJourneys) {
  extraJourneys[id] = {

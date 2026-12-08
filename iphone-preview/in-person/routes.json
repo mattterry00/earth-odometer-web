@@ -2216,5 +2216,77 @@
     "art": "journeys/landmarks/riverway",
     "startNote": "Begin in Moab, join Utah 128 at the Colorado River and finish at authorized Fisher Towers trailhead parking.",
     "source": "Discover Moab"
+  },
+  {
+    "id": "selmamarchwalk",
+    "title": "Selma to Montgomery Voting Rights Trail",
+    "place": "Brown Chapel, Selma to Alabama State Capitol, Montgomery",
+    "walking": true,
+    "art": "journeys/landmarks/selmamarchwalk",
+    "startNote": "Begin at Brown Chapel and use only verified legal pedestrian segments or organized commemorative access along the historic U.S. 80 corridor.",
+    "source": "National Park Service"
+  },
+  {
+    "id": "greatsaunter",
+    "title": "Manhattan Great Saunter",
+    "place": "Manhattan shoreline, New York City",
+    "walking": true,
+    "art": "journeys/landmarks/greatsaunter",
+    "startNote": "Begin near 55 Water Street and follow Shorewalkers’ current public shoreline route and detours.",
+    "source": "Shorewalkers"
+  },
+  {
+    "id": "battleroadgrand",
+    "title": "Revolutionary Boston to Concord",
+    "place": "Boston, Lexington and Concord, Massachusetts",
+    "walking": true,
+    "art": "journeys/landmarks/battleroadgrand",
+    "startNote": "Begin at Boston Common and connect legal sidewalks and public paths to Minute Man National Historical Park.",
+    "source": "National Park Service"
+  },
+  {
+    "id": "neworleansgrand",
+    "title": "New Orleans History and Jazz Grand Walk",
+    "place": "Audubon Park to Crescent Park, New Orleans",
+    "walking": true,
+    "art": "journeys/landmarks/neworleansgrand",
+    "startNote": "Begin in Audubon Park and use public sidewalks and marked crossings through the city to Crescent Park.",
+    "source": "National Park Service"
+  },
+  {
+    "id": "route66grand",
+    "title": "Route 66 · Chicago to Santa Monica",
+    "place": "Historic Route 66 across eight states",
+    "walking": false,
+    "art": "journeys/landmarks/route66grand",
+    "startNote": "Begin in Chicago and use current signed historic alignments and safe modern connectors; the overview is not live navigation.",
+    "source": "National Park Service"
+  },
+  {
+    "id": "blueridgegrand",
+    "title": "Blue Ridge Parkway End to End",
+    "place": "Milepost 0, Virginia to Milepost 469, North Carolina",
+    "walking": false,
+    "art": "journeys/landmarks/blueridgegrand",
+    "startNote": "Begin at Rockfish Gap after checking National Park Service closures and current parkway conditions.",
+    "source": "National Park Service"
+  },
+  {
+    "id": "highway1grand",
+    "title": "California Highway 1 End to End",
+    "place": "Dana Point to Leggett, California",
+    "walking": false,
+    "art": "journeys/landmarks/highway1grand",
+    "startNote": "Begin in Dana Point only after checking Caltrans closures, detours and coastal weather for every segment.",
+    "source": "Visit California and Caltrans"
+  },
+  {
+    "id": "blackhillsgrand",
+    "title": "Black Hills Grand Drive",
+    "place": "Rapid City to Spearfish Canyon, South Dakota",
+    "walking": false,
+    "art": "journeys/landmarks/blackhillsgrand",
+    "startNote": "Begin in Rapid City after checking seasonal road status, tunnel clearances and Custer State Park conditions.",
+    "source": "South Dakota Game, Fish and Parks"
   }
 ]
