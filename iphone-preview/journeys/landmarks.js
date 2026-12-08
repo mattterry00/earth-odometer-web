@@ -3043,7 +3043,7 @@ const landmarkJourneys = [
   "guide": [
     [
       "Clarksdale’s depot",
-      "Start beside the Delta Blues Museum. The old freight depot once moved goods through the Delta. Today the building holds instruments and stories from musicians who made this region heard far beyond Mississippi."
+      "Start beside the Delta Blues Museum. The old freight depot once moved goods through the Delta. Today the building holds instruments and stories from musicians who made this region heard far beyond Mississippi. Look for the railroad tracks at the depot before getting back on the road. They offer another way to picture how musicians and their audiences once moved between Delta towns."
     ],
     [
       "Cleveland’s listening stop",
@@ -3088,7 +3088,7 @@ const landmarkJourneys = [
   "guide": [
     [
       "Geese in Flight",
-      "At the northern end of the route, the open sky shows through a giant flock of metal birds. From farther back the sculpture reads as one silhouette. Up close you can pick out the individual shapes."
+      "At the northern end of the route, the open sky shows through a giant flock of metal birds. From farther back the sculpture reads as one silhouette. Up close you can pick out the individual shapes. Look for the way the artist uses empty space between pieces of metal. Against an uninterrupted prairie horizon, the gaps become as important to the outline as the steel itself."
     ],
     [
       "A family by the roadside",
@@ -3133,7 +3133,7 @@ const landmarkJourneys = [
   "guide": [
     [
       "The chase begins",
-      "Washington Irving placed the end of Ichabod Crane’s ride near a real river and church. Start outside the manor and look toward the road. The landmarks fit into a surprisingly short stretch of modern village streets."
+      "Washington Irving placed the end of Ichabod Crane’s ride near a real river and church. Start outside the manor and look toward the road. The landmarks fit into a surprisingly short stretch of modern village streets. From the sidewalk you can see how the steel sculpture captures a moment in the chase. The figures stand out above passing traffic, a modern interpretation of a much older local story."
     ],
     [
       "Above the Pocantico",
@@ -3178,7 +3178,7 @@ const landmarkJourneys = [
   "guide": [
     [
       "Into the gorge",
-      "Begin near Cayuga Lake and follow the creek upstream. Lower Falls introduces the rock ledges on a smaller scale before the walls rise around the path."
+      "Begin near Cayuga Lake and follow the creek upstream. Lower Falls introduces the rock ledges on a smaller scale before the walls rise around the path. Compare the broad, nearly level creek bed near the entrance with the narrow space at the head of the gorge. The same moving water has worked on these layers of rock for thousands of years."
     ],
     [
       "Through the rock layers",
@@ -3223,7 +3223,7 @@ const landmarkJourneys = [
   "guide": [
     [
       "A bicycle workshop",
-      "Before powered flight, Wilbur and Orville Wright repaired and built bicycles in Dayton. Look at the workshop’s modest street frontage. Their early engineering work happened in the middle of a working neighborhood."
+      "Before powered flight, Wilbur and Orville Wright repaired and built bicycles in Dayton. Look at the workshop’s modest street frontage. Their early engineering work happened in the middle of a working neighborhood. Notice the short blocks as you leave the cycle shop. The street plan makes it easy to imagine a printer, a bicycle customer and a neighbor all passing the same doorway."
     ],
     [
       "Ink and machinery",
@@ -3268,7 +3268,7 @@ const landmarkJourneys = [
   "guide": [
     [
       "Leaving Deadwood",
-      "Deadwood grew around a gold rush in a narrow Black Hills gulch. As you leave town, watch how the road trades the close walls of the mining district for the more open country to the north."
+      "Deadwood grew around a gold rush in a narrow Black Hills gulch. As you leave town, watch how the road trades the close walls of the mining district for the more open country to the north. As you head toward Belle Fourche, compare the winding roads around Deadwood with the much longer sight lines beyond the hills. The change is gradual enough to follow from the passenger seat."
     ],
     [
       "Belle Fourche",
@@ -3313,7 +3313,7 @@ const landmarkJourneys = [
   "guide": [
     [
       "Clarion Alley",
-      "The first murals stretch along a narrow lane between Valencia and Mission streets. Step back where space allows. A single wall can read as an entire composition from one side of the alley."
+      "The first murals stretch along a narrow lane between Valencia and Mission streets. Step back where space allows. A single wall can read as an entire composition from one side of the alley. The entrances frame the alley like opposite ends of an outdoor gallery. Looking back from Mission Street reveals details that were harder to see while walking toward the light."
     ],
     [
       "At Mission Street",
@@ -3358,7 +3358,7 @@ const landmarkJourneys = [
   "guide": [
     [
       "A canal downtown",
-      "Richmond’s canals carried boats past a difficult stretch of the James River. From the walkway, look at how narrow the sheltered water is compared with the river just beyond the buildings."
+      "Richmond’s canals carried boats past a difficult stretch of the James River. From the walkway, look at how narrow the sheltered water is compared with the river just beyond the buildings. Along the canal, the water surface gives you a second view of bridges and buildings. Look for the point where a reflection breaks against the old stone edge of the channel."
     ],
     [
       "Water for industry",
@@ -3403,7 +3403,7 @@ const landmarkJourneys = [
   "guide": [
     [
       "Brown Chapel",
-      "Civil rights organizers gathered at Brown Chapel before marching for voting rights in 1965. Begin at the street frontage and respect the church as an active place of worship."
+      "Civil rights organizers gathered at Brown Chapel before marching for voting rights in 1965. Begin at the street frontage and respect the church as an active place of worship. The church and the bridge are close enough to connect on foot, a scale that can be easy to miss in photographs. This itinerary links the landmarks on present-day public streets."
     ],
     [
       "Water Avenue",
@@ -3448,7 +3448,7 @@ const landmarkJourneys = [
   "guide": [
     [
       "Into the refuge",
-      "Enter from Key Wallace Drive. Shallow pools, tidal marsh and woodland support different kinds of wildlife within a short distance. Watch for birds from designated pullouts."
+      "Enter from Key Wallace Drive. Shallow pools, tidal marsh and woodland support different kinds of wildlife within a short distance. Watch for birds from designated pullouts. From the road, notice how little elevation separates trees from open marsh. A small change in water level can make a large difference to the patches of dry ground you can see."
     ],
     [
       "Along the pools",
