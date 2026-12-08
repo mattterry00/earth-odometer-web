@@ -8454,7 +8454,597 @@ const landmarkJourneys = [
         "Ascend the Puʻupuaʻi side, regain Crater Rim Trail and return to the visitor center. The route is moderate to challenging and normally takes three to four hours. Stay clear of cracks, vents and closed areas, and turn back if sulfur dioxide, poor visibility or official warnings make continuation unsafe. The park's live alert is always more current than this guide."
       ]
     ]
-  }
+  },
+    {
+      "id": "dinosilence",
+      "name": "Dinosaur Sound of Silence Geology Loop",
+      "region": "Dinosaur National Monument, Utah",
+      "mode": "foot",
+      "miles": 3.2,
+      "interests": [
+        "Dinosaurs & Fossils"
+      ],
+      "art": "journeys/landmarks/dinosilence",
+      "closingArt": "journeys/landmarks/dinosilence-finish",
+      "intro": "Hike a rugged 3.2-mile loop through tilted rock layers, desert washes and Split Mountain views in Dinosaur National Monument.",
+      "points": [
+        [
+          "Sound of Silence trailhead",
+          0
+        ],
+        [
+          "Lower wash",
+          0.6
+        ],
+        [
+          "Tilted rock layers",
+          1.2
+        ],
+        [
+          "Split Mountain viewpoint",
+          1.7
+        ],
+        [
+          "Slickrock descent",
+          2.4
+        ],
+        [
+          "Trailhead return",
+          3.2
+        ]
+      ],
+      "location": [
+        -109.279,
+        40.437
+      ],
+      "guide": [
+        [
+          "Read the rocks before the fossils",
+          "Begin at the signed Sound of Silence trailhead on Cub Creek Road, about two miles east of the Quarry Visitor Center. The National Park Service rates this 3.2-mile loop moderate to difficult. It crosses an intermittent wash and exposed rock layers rather than a paved fossil exhibit, showing the geologic setting that preserved Dinosaur's world-famous remains."
+        ],
+        [
+          "Expect a desert route, not a city path",
+          "Follow the numbered posts through badlands, slickrock and a roughly 400-foot elevation change. Carry more water than the mileage suggests, use sun protection and expect sections where hands help with scrambling. There is almost no shade, pets are prohibited and the trail is not wheelchair accessible."
+        ],
+        [
+          "Treat current damage as a real condition",
+          "NPS reported the trail open on December 4, 2026, but with significant washouts, debris and missing signs after storm damage. Download the official map before leaving service, turn around if route-finding becomes uncertain and never create a shortcut across fragile desert soil. The loop finishes where it began."
+        ]
+      ]
+    },
+    {
+      "id": "hiawathatrail",
+      "name": "Route of the Hiawatha Tunnel and Trestle Walk",
+      "region": "Montana–Idaho border to Pearson, Idaho",
+      "mode": "foot",
+      "miles": 15,
+      "interests": [
+        "Railroads & Old Depots"
+      ],
+      "art": "journeys/landmarks/hiawathatrail",
+      "closingArt": "journeys/landmarks/hiawathatrail-finish",
+      "intro": "Walk 15 miles of former Milwaukee Road grade through ten tunnels and across seven high trestles from East Portal to Pearson.",
+      "points": [
+        [
+          "East Portal trailhead",
+          0
+        ],
+        [
+          "St. Paul Pass Tunnel exit",
+          1.7
+        ],
+        [
+          "Roland",
+          2.4
+        ],
+        [
+          "Moss Creek",
+          4.7
+        ],
+        [
+          "Clear Creek trestle",
+          7.4
+        ],
+        [
+          "Loop Creek trestles",
+          10.5
+        ],
+        [
+          "Pearson trailhead",
+          15
+        ]
+      ],
+      "location": [
+        -115.649,
+        47.392
+      ],
+      "guide": [
+        [
+          "Enter the railroad mountain with a light",
+          "Start at East Portal only during the official operating season and after buying the required trail pass. Visit Idaho identifies the Route of the Hiawatha as a 15-mile biking and walking trail on a former Milwaukee Road railroad. The opening St. Paul Pass tunnel is 1.6 miles long, dark, wet and cool even in summer, so a working light and warm layer are essential."
+        ],
+        [
+          "Cross the engineering story in order",
+          "Continue downhill through ten tunnels and over seven high trestles, staying right and yielding to faster cyclists. Do not stop in tunnels or block the deck of a trestle. Interpretive signs explain the 1910 forest fire, construction camps and the rail line's mountain engineering; artifacts must remain where they are."
+        ],
+        [
+          "Plan the return before taking the first step",
+          "The route normally operates from late May into September, with trailhead hours and shuttle times set by the operator. Confirm that walkers may use the return shuttle on your date, or arrange a legal pickup at Pearson. Pets are not permitted. Missing the last shuttle turns a long walk into an unsafe transportation problem, so begin early."
+        ]
+      ]
+    },
+    {
+      "id": "austinmurals",
+      "name": "Austin South Congress to Burnet Mural Drive",
+      "region": "Austin, Texas",
+      "mode": "road",
+      "miles": 10.5,
+      "interests": [
+        "Street Art & Murals"
+      ],
+      "art": "journeys/landmarks/austinmurals",
+      "closingArt": "journeys/landmarks/austinmurals-finish",
+      "intro": "Drive a 10.5-mile public-road mural route from Greetings From Austin through downtown, East Austin and the university area to Burnet Road.",
+      "points": [
+        [
+          "Greetings From Austin",
+          0
+        ],
+        [
+          "Willie for President and I Love You So Much",
+          1.2
+        ],
+        [
+          "Women Vote and Tau Ceti",
+          3.2
+        ],
+        [
+          "Selena and Lotería",
+          4.8
+        ],
+        [
+          "Rhapsody and We Rise",
+          6.2
+        ],
+        [
+          "You're My Butter Half",
+          7.4
+        ],
+        [
+          "Hi, How Are You?",
+          8.5
+        ],
+        [
+          "Kindness Is Always Fashionable",
+          10.5
+        ]
+      ],
+      "location": [
+        -97.755,
+        30.248
+      ],
+      "guide": [
+        [
+          "Start with the postcard on South First",
+          "Begin at Greetings From Austin, then use public streets and legal parking for the South Congress murals. Visit Austin's self-guided guide identifies Willie for President and I Love You So Much as active storefront artworks. Photograph from the sidewalk without blocking doors, driveways or customers."
+        ],
+        [
+          "Cross downtown into living neighborhoods",
+          "Continue past Women Vote, Tau Ceti, Selena and Lotería, Rhapsody and We Rise. These works reflect voting rights, Tejano culture and the Black and Latino history of East Austin. Murals can be repainted or obscured, and businesses set their own access rules; the checkpoint is the lawful public view, not entry or a guaranteed unchanged image."
+        ],
+        [
+          "Finish north of the university",
+          "Reach You're My Butter Half, Hi, How Are You? and the Burnet Road Kindness Is Always Fashionable mural. The route follows Visit Austin's current published sequence but does not authorize stopping in traffic. Use a passenger to navigate, or pull over before checking the app. Public art is best treated as neighborhood culture rather than a drive-by photo contest."
+        ]
+      ]
+    },
+    {
+      "id": "hburgfreedom",
+      "name": "Hattiesburg 1964 Freedom Summer Driving Tour",
+      "region": "Hattiesburg, Mississippi",
+      "mode": "road",
+      "miles": 8.6,
+      "interests": [
+        "Civil Rights Landmarks"
+      ],
+      "art": "journeys/landmarks/hburgfreedom",
+      "closingArt": "journeys/landmarks/hburgfreedom-finish",
+      "intro": "Follow Hattiesburg's official 16-stop Freedom Summer driving and audio tour from the Visitors Center to the University of Southern Mississippi.",
+      "points": [
+        [
+          "Hattiesburg Visitors Center",
+          0
+        ],
+        [
+          "Mobile Street Freedom School area",
+          1.1
+        ],
+        [
+          "Forrest County Courthouse",
+          2.4
+        ],
+        [
+          "Morning Star Baptist Church",
+          3.3
+        ],
+        [
+          "Mt. Zion Baptist Church site",
+          4.7
+        ],
+        [
+          "Palmer's Crossing community",
+          6.4
+        ],
+        [
+          "University of Southern Mississippi",
+          8.6
+        ]
+      ],
+      "location": [
+        -89.291,
+        31.328
+      ],
+      "guide": [
+        [
+          "Begin with the voices of Freedom Summer",
+          "Start at the Hattiesburg Visitors Center and use the official brochure and audio tour. VisitHATTIESBURG describes sixteen stops selected to honor local people who organized voter registration, Freedom Schools and the 1964 Freedom Day campaign. Play narration only while parked or through a passenger; never operate the phone while driving."
+        ],
+        [
+          "Move respectfully through churches and neighborhoods",
+          "The route winds through downtown, the courthouse area, Black churches and Palmer's Crossing. Several checkpoints are active congregations, community spaces or the sites of buildings that no longer stand. A marker and the public roadway complete the journey; services, private property and neighborhood life take priority over photography."
+        ],
+        [
+          "Finish at the university, not at a simplified ending",
+          "The official trail ends at the University of Southern Mississippi after connecting more than a dozen stories. Freedom Summer did not belong to a single building or famous visitor, so the guide treats the complete community route as the achievement. Follow the brochure's current turns, obey campus parking rules and allow time to listen between stops."
+        ]
+      ]
+    },
+    {
+      "id": "tomaleselk",
+      "name": "Tomales Point Tule Elk Trail",
+      "region": "Point Reyes National Seashore, California",
+      "mode": "foot",
+      "miles": 9.5,
+      "interests": [
+        "Wildlife & Refuges"
+      ],
+      "art": "journeys/landmarks/tomaleselk",
+      "closingArt": "journeys/landmarks/tomaleselk-finish",
+      "intro": "Walk up to 9.5 miles out and back from historic Pierce Ranch along the ridge of the Tomales Point tule elk reserve.",
+      "points": [
+        [
+          "Pierce Ranch trailhead",
+          0
+        ],
+        [
+          "Windy Gap",
+          1
+        ],
+        [
+          "Lower Pierce Point Ranch site",
+          3
+        ],
+        [
+          "Tomales Point turnaround",
+          4.75
+        ],
+        [
+          "Lower ranch return",
+          6.5
+        ],
+        [
+          "Windy Gap return",
+          8.5
+        ],
+        [
+          "Pierce Ranch finish",
+          9.5
+        ]
+      ],
+      "location": [
+        -122.993,
+        38.224
+      ],
+      "guide": [
+        [
+          "Enter the reserve from Pierce Ranch",
+          "Begin at the small gravel lot beside historic Pierce Ranch. The National Park Service describes the Tomales Point Trail as up to 9.5 miles round trip, following an old ranch road along a narrow peninsula. Parking can fill before 10 a.m.; use only marked spaces and leave pets at home."
+        ],
+        [
+          "Give tule elk the right of way",
+          "Stay on the official ridge trail and watch for elk from a respectful distance. Never approach, feed or come between a bull and other elk. Fog, wind and rapid weather changes are common, while the open ridge has little shelter. The route is out and back, so every mile north must still be walked south."
+        ],
+        [
+          "Know where maintenance ends",
+          "Current NPS advisories list the trail open with an asterisk: the northern 1.7 miles are unmaintained, can be overgrown and include social paths near unstable bluffs. Stay well back from cliff cracks and turn around early if navigation or footing is uncertain. A shorter safe turnaround still preserves the real-world outing, but the 9.5-mile checkpoint requires the official route."
+        ]
+      ]
+    },
+    {
+      "id": "waimeakalalau",
+      "name": "Waimea Canyon to Kalalau Lookout Drive",
+      "region": "Kauaʻi, Hawaiʻi",
+      "mode": "road",
+      "miles": 18.5,
+      "interests": [
+        "Islands & Harbors"
+      ],
+      "art": "journeys/landmarks/waimeakalalau",
+      "closingArt": "journeys/landmarks/waimeakalalau-finish",
+      "intro": "Climb 18.5 paved miles from Waimea on Route 550 through canyon overlooks and Kōkeʻe forest to Kalalau Lookout.",
+      "points": [
+        [
+          "Waimea and Route 550",
+          0
+        ],
+        [
+          "Lower Waimea Canyon overlook",
+          4.5
+        ],
+        [
+          "Waimea Canyon State Park",
+          10.2
+        ],
+        [
+          "Kōkeʻe Natural History Museum",
+          15.2
+        ],
+        [
+          "Kalalau Lookout",
+          18.5
+        ]
+      ],
+      "location": [
+        -159.672,
+        21.958
+      ],
+      "guide": [
+        [
+          "Climb from the island's west side",
+          "Start in Waimea and follow signed Route 550, Waimea Canyon Drive, as it becomes Kōkeʻe Road. Hawaiʻi's state park system identifies this as a paved scenic drive through Waimea Canyon and Kōkeʻe State Parks. The road is narrow and winding, and viewpoints must be entered only through designated parking areas."
+        ],
+        [
+          "Watch the canyon change into cloud forest",
+          "Pause at currently open lookouts, then continue toward Kōkeʻe's museum and high forest. Nonresident entry and parking fees apply at state park lots. Elevation brings cooler air, rain and fog even when the coast is sunny; drivers should expect limited parking and ongoing recovery work rather than assume every facility or side trail is open."
+        ],
+        [
+          "Finish at the legal open viewpoint",
+          "Kōkeʻe and Waimea Canyon State Parks reopened November 7, 2026, for daylight use, with reduced services. This route ends at Kalalau Lookout instead of assuming Puʻu o Kila road access during continuing work. Check the state Park Notices and highway work page that morning, obey any earlier barricade and never drive beyond a closure for a checkpoint."
+        ]
+      ]
+    },
+    {
+      "id": "newportcliff",
+      "name": "Newport Gilded Age Cliff Walk",
+      "region": "Newport, Rhode Island",
+      "mode": "foot",
+      "miles": 3.5,
+      "interests": [
+        "Architecture & Design"
+      ],
+      "art": "journeys/landmarks/newportcliff",
+      "closingArt": "journeys/landmarks/newportcliff-finish",
+      "intro": "Walk Newport's 3.5-mile National Recreation Trail between Easton's Beach and Bellevue Avenue mansion grounds, using the signed structural-damage detour.",
+      "points": [
+        [
+          "Easton's Beach entrance",
+          0
+        ],
+        [
+          "Forty Steps",
+          1.2
+        ],
+        [
+          "The Breakers exterior",
+          1.8
+        ],
+        [
+          "Marble House exterior",
+          2.5
+        ],
+        [
+          "Rough Point exterior",
+          3.1
+        ],
+        [
+          "Bellevue Avenue exit",
+          3.5
+        ]
+      ],
+      "location": [
+        -71.305,
+        41.49
+      ],
+      "guide": [
+        [
+          "Enter where shoreline meets design history",
+          "Begin near Easton's Beach and follow Newport's public Cliff Walk south. The city describes this 3.5-mile National Recreation Trail as a combination of Atlantic shoreline and Gilded Age architectural history. Mansion interiors and grounds have separate tickets; the public trail and exterior views are enough for the journey."
+        ],
+        [
+          "Expect the path to become rougher",
+          "About two-thirds of the walk is considered easy. Southern sections include uneven stone, narrow passages and exposure near the cliff. Wear sturdy shoes, keep children close and stay behind barriers. Seasonal restrooms and water do not make this a fully serviced promenade, so carry what you need."
+        ],
+        [
+          "Use the detour, not the damaged section",
+          "Newport currently requires a signed street detour between Narragansett Avenue and Webster Street after structural damage. Follow it exactly and rejoin only where posted. Do not cross fencing for a continuous shoreline trace. The in-person path represents the authorized walk plus detour; the finish is the Bellevue Avenue end, not private mansion property."
+        ]
+      ]
+    },
+    {
+      "id": "shenandoahat",
+      "name": "Shenandoah Appalachian Trail End to End",
+      "region": "Rockfish Gap to Front Royal, Virginia",
+      "mode": "foot",
+      "miles": 101,
+      "interests": [
+        "Multi-day walks"
+      ],
+      "art": "journeys/landmarks/shenandoahat",
+      "closingArt": "journeys/landmarks/shenandoahat-finish",
+      "intro": "Backpack the 101-mile Appalachian Trail corridor through Shenandoah National Park from Rockfish Gap to Front Royal.",
+      "points": [
+        [
+          "Rockfish Gap",
+          0
+        ],
+        [
+          "Loft Mountain",
+          20
+        ],
+        [
+          "Swift Run Gap",
+          34
+        ],
+        [
+          "Big Meadows",
+          52
+        ],
+        [
+          "Thornton Gap",
+          73
+        ],
+        [
+          "Elkwallow",
+          88
+        ],
+        [
+          "Front Royal boundary",
+          101
+        ]
+      ],
+      "location": [
+        -78.859,
+        38.033
+      ],
+      "guide": [
+        [
+          "Plan a backpack, not a very long day hike",
+          "Begin at Rockfish Gap with a current park map, water plan and transportation arranged for the far end. The National Park Service documents 101 miles of Appalachian Trail in Shenandoah. Terrain is generally rolling by Appalachian standards but still rocky, remote and repeatedly climbing; this journey is meant to take several days."
+        ],
+        [
+          "Camp only under the current rules",
+          "A backcountry camping permit is required for overnight travel and can be obtained through Recreation.gov up to ninety days ahead. Shelters and associated campsites remain first-come, first-served even with a permit. Carry approved food storage, identify more than one legal camp option and do not assume waysides, water taps or seasonal facilities are operating."
+        ],
+        [
+          "Walk the ridge without depending on Skyline Drive",
+          "Follow white Appalachian Trail blazes through Loft Mountain, Big Meadows, Thornton Gap and the park's northern district to Front Royal. Skyline Drive is a nearby emergency and resupply reference, not the walking route. Check alerts for fire, ice, water availability and closures before each section; a vehicle road closure does not automatically describe trail conditions."
+        ]
+      ]
+    },
+    {
+      "id": "jawsvineyard",
+      "name": "Jaws Martha's Vineyard Filming Locations Drive",
+      "region": "Edgartown to Menemsha, Massachusetts",
+      "mode": "road",
+      "miles": 31,
+      "interests": [
+        "Movie Locations"
+      ],
+      "art": "journeys/landmarks/jawsvineyard",
+      "closingArt": "journeys/landmarks/jawsvineyard-finish",
+      "intro": "Drive 31 island miles through the public Martha's Vineyard places that became Amity in Jaws, from Edgartown to Menemsha.",
+      "points": [
+        [
+          "Edgartown Amity streets",
+          0
+        ],
+        [
+          "South Beach public approach",
+          4.5
+        ],
+        [
+          "American Legion Memorial Bridge",
+          10
+        ],
+        [
+          "Oak Bluffs harbor",
+          13
+        ],
+        [
+          "Vineyard Haven",
+          18
+        ],
+        [
+          "Menemsha fishing village",
+          31
+        ]
+      ],
+      "location": [
+        -70.513,
+        41.389
+      ],
+      "guide": [
+        [
+          "Start in the town that played Amity",
+          "Begin on Edgartown's public streets, where civic buildings and storefronts became the center of fictional Amity. The Martha's Vineyard Chamber identifies the island as the film's principal backdrop and publishes a film-tourism guide. Historic buildings remain working properties; exterior views never imply access to offices, homes or sets."
+        ],
+        [
+          "Cross the bridge without copying the movie",
+          "Continue by South Beach and the American Legion Memorial Bridge, widely recognized by fans as the Jaws Bridge. Swimming, jumping and stopping on the roadway can be dangerous and may be restricted. Use only legal parking and sidewalks, then continue through Oak Bluffs and Vineyard Haven rather than treating the bridge as a stunt location."
+        ],
+        [
+          "Finish where Quint's harbor scenes found their texture",
+          "Drive west to Menemsha's working fishing village, the visual source for several harbor scenes. Docks, boats and fishing facilities are active workplaces, and some areas are private. Complete the route from public harbor access, respect posted limits and check seasonal traffic and ferry conditions before starting. No Chappaquiddick vehicle ferry is required for this itinerary."
+        ]
+      ]
+    },
+    {
+      "id": "harlemjazz",
+      "name": "Harlem Jazz Museum to Apollo Walk",
+      "region": "Harlem, New York City",
+      "mode": "foot",
+      "miles": 4.2,
+      "interests": [
+        "Music Landmarks"
+      ],
+      "art": "journeys/landmarks/harlemjazz",
+      "closingArt": "journeys/landmarks/harlemjazz-finish",
+      "intro": "Walk 4.2 Harlem miles among Duke Ellington Circle, Minton's, the National Jazz Museum, the Apollo and the Schomburg Center.",
+      "points": [
+        [
+          "Duke Ellington Circle",
+          0
+        ],
+        [
+          "Minton's Playhouse exterior",
+          1.1
+        ],
+        [
+          "National Jazz Museum in Harlem",
+          1.9
+        ],
+        [
+          "Apollo Theater",
+          2.7
+        ],
+        [
+          "Strivers' Row public streets",
+          3.4
+        ],
+        [
+          "Schomburg Center",
+          4.2
+        ]
+      ],
+      "location": [
+        -73.951,
+        40.797
+      ],
+      "guide": [
+        [
+          "Begin with the composer at the park's edge",
+          "Start at Duke Ellington Circle and follow public sidewalks north into Harlem. The route links places associated with composition, bebop, recorded history and live performance rather than claiming a single official music trail. Minton's and other venues are active businesses; an exterior checkpoint does not include a table, performance or private entry."
+        ],
+        [
+          "Use the museum as the listening room",
+          "The National Jazz Museum in Harlem lists public hours Thursday through Saturday, noon to 5 p.m., at 58 West 129th Street, with suggested-donation admission. Visiting inside is optional. Continue to the Apollo's public exterior and Walk of Fame area; its historic theater has been undergoing renovation, so check current access before expecting a tour."
+        ],
+        [
+          "Finish where Harlem's archive keeps the wider story",
+          "Pass the public streets around Strivers' Row and finish at the Schomburg Center on Malcolm X Boulevard. Library exhibitions and research rooms keep their own schedules and rules. The walk deliberately connects music to Harlem's literary and civic history, using marked crossings and ordinary sidewalks while leaving homes, rehearsals and community life undisturbed."
+        ]
+      ]
+    }
 ];
 for (const {id, location, ...route} of landmarkJourneys) {
  extraJourneys[id] = {
