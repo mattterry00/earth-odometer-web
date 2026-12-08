@@ -9267,52 +9267,63 @@ const landmarkJourneys = [
     ]
   },
   {
-    "id": "selmamarchwalk",
-    "name": "Selma to Montgomery Voting Rights Trail",
-    "region": "Alabama · Brown Chapel to the State Capitol",
+    "id": "chilkootus",
+    "name": "Chilkoot Trail to the U.S.–Canada Border",
+    "region": "Alaska · Dyea to Chilkoot Pass",
     "mode": "foot",
-    "miles": 54,
-    "art": "journeys/landmarks/selmamarchwalk",
-    "closingArt": "journeys/landmarks/selmamarchwalk-finish",
-    "intro": "Follow the 54-mile route of the 1965 voting-rights march from Brown Chapel in Selma, across the Edmund Pettus Bridge and through Lowndes County to the Alabama State Capitol.",
+    "miles": 16.5,
+    "interests": [
+      "Wild West & Gold Rush"
+    ],
+    "art": "journeys/landmarks/chilkootus",
+    "closingArt": "journeys/landmarks/chilkootus-finish",
+    "intro": "Hike the U.S. half of the historic Chilkoot Trail from Dyea through coastal rainforest and the Golden Stairs to Chilkoot Pass, then turn around at the international border.",
     "points": [
       [
-        "Brown Chapel A.M.E. Church",
+        "Dyea Chilkoot Trailhead",
         0
       ],
       [
-        "Edmund Pettus Bridge",
-        1
+        "Finnegan’s Point",
+        4.8
       ],
       [
-        "Lowndes Interpretive Center",
-        25
+        "Canyon City",
+        7.7
       ],
       [
-        "City of St. Jude",
-        50
+        "Pleasant Camp",
+        10.5
       ],
       [
-        "Alabama State Capitol",
-        54
+        "Sheep Camp",
+        13
+      ],
+      [
+        "The Scales",
+        16
+      ],
+      [
+        "Chilkoot Pass · legal U.S. turnaround",
+        16.5
       ]
     ],
     "location": [
-      -87.0161,
-      32.4121
+      -135.34663,
+      59.51185
     ],
     "guide": [
       [
-        "Five days that changed voting rights",
-        "On March 21, 1965, marchers left Brown Chapel under federal protection and reached Montgomery five days later. The route carries the story beyond the famous bridge: through Lowndes County, past campsites and gathering places, and to the Capitol steps where thousands assembled. The trail became a national historic trail in 1996."
+        "Follow the stampeders’ mountain route",
+        "The Chilkoot began as a Tlingit trade route and became a main corridor toward the Klondike during the 1897–1898 gold rush. The complete international trail is roughly 33 miles, but this journey deliberately follows only the legal U.S. half from Dyea to the international boundary at Chilkoot Pass. The checkpoint story moves from tidewater forest to the high pass where stampeders hauled a required year of supplies."
       ],
       [
-        "The bridge is the beginning, not the whole story",
-        "Crossing the Edmund Pettus Bridge recalls Bloody Sunday, when peaceful marchers were attacked on March 7, 1965. The successful march later that month continued for roughly 54 miles. As the mileage grows, notice how the checkpoints shift the story from one nationally remembered image to the sustained work, endurance and local organizing that made the march possible."
+        "Climb from rainforest to the Golden Stairs",
+        "National Park Service mile markers place Finnegan’s Point at 4.8 miles, Canyon City near 7.7, Pleasant Camp at 10.5, Sheep Camp at 13, the Scales at 16 and Chilkoot Pass at 16.5. The route gains about 3,500 feet and becomes steep, rocky and exposed above tree line. Treat it as a supported multi-day backcountry hike, not a casual day walk."
       ],
       [
-        "Plan the real route with care",
-        "The historic trail follows U.S. Highway 80 and is not a continuous protected pedestrian trail. For an in-person attempt, use current National Park Service guidance, verify legal pedestrian access and traffic conditions for every segment, arrange support and water, and never walk an unsafe shoulder. Organized commemorative events or short public-site sections are safer ways to experience the route."
+        "Turn around at the border",
+        "For the 2026 season, hikers may use the U.S. trail to the international border but must turn around; crossing into Canada is illegal while the Canadian section remains closed. Overnight travel from June 1 through September 12 requires a permit plus mandatory orientation and permit validation in Skagway. Check current National Park Service conditions for bears, snow, avalanche danger, bridge or trail damage and weather; there is no dependable cell service, and unsafe conditions should postpone the attempt."
       ]
     ]
   },

@@ -2218,13 +2218,13 @@
     "source": "Discover Moab"
   },
   {
-    "id": "selmamarchwalk",
-    "title": "Selma to Montgomery Voting Rights Trail",
-    "place": "Brown Chapel, Selma to Alabama State Capitol, Montgomery",
+    "id": "chilkootus",
+    "title": "Chilkoot Trail to the U.S.–Canada Border",
+    "place": "Dyea to Chilkoot Pass, Alaska",
     "walking": true,
-    "art": "journeys/landmarks/selmamarchwalk",
-    "startNote": "Begin at Brown Chapel and use only verified legal pedestrian segments or organized commemorative access along the historic U.S. 80 corridor.",
-    "source": "National Park Service"
+    "art": "journeys/landmarks/chilkootus",
+    "startNote": "Begin at the Chilkoot Trailhead north of Dyea and follow the U.S. trail to Chilkoot Pass; turn around at the international border.",
+    "source": "Klondike Gold Rush National Historical Park / National Park Service"
   },
   {
     "id": "greatsaunter",
