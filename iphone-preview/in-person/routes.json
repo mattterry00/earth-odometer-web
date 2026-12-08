@@ -1235,5 +1235,95 @@
     "art": "journeys/landmarks/coeurtrail",
     "startNote": "Leave the Plummer trailhead for Chatcolet Bridge. Follow the lake and river into the Silver Valley, then continue through Wallace to Mullan.",
     "source": "Idaho Department of Parks and Recreation trail GIS · https://parksandrecreation.idaho.gov/state-park/trail-of-the-coeur-dalenes/"
+  },
+  {
+    "id": "timberlinehotel",
+    "title": "The Shining Road to Timberline Lodge",
+    "place": "Government Camp to Mount Hood, Oregon",
+    "walking": false,
+    "art": "journeys/landmarks/timberlinehotel",
+    "startNote": "Start in Government Camp and take the public Timberline Road climb to the lodge arrival area. Check weather, chains, closures and parking before departure.",
+    "source": "US Forest Service Mount Hood access and Timberline Lodge visitor information · https://www.fs.usda.gov/r06/mthood · https://www.timberlinelodge.com/contact"
+  },
+  {
+    "id": "nashvillemusic",
+    "title": "Music Row to the Ryman",
+    "place": "Nashville, Tennessee",
+    "walking": true,
+    "art": "journeys/landmarks/nashvillemusic",
+    "startNote": "Begin outside Historic RCA Studio B. Stay on public sidewalks through Music Row and downtown to the Ryman exterior.",
+    "source": "Country Music Hall of Fame Historic RCA Studio B and Ryman visitor information · https://www.countrymusichalloffame.org/experiences/tours-and-events/historic-rca-studio-b · https://www.ryman.com/plan-your-visit"
+  },
+  {
+    "id": "indysports",
+    "title": "Indianapolis Sports Landmark Circuit",
+    "place": "Indianapolis, Indiana",
+    "walking": false,
+    "art": "journeys/landmarks/indysports",
+    "startNote": "Start near Lucas Oil Stadium and follow public city streets through the listed sports landmarks. Event closures and venue access vary.",
+    "source": "Visit Indy Top Ten Sports Experiences · https://www.visitindy.com/things-to-do/top-ten-lists/top-ten-sports-experiences/"
+  },
+  {
+    "id": "gettysburgtour",
+    "title": "Gettysburg Battlefield Auto Tour",
+    "place": "Gettysburg, Pennsylvania",
+    "walking": false,
+    "art": "journeys/landmarks/gettysburgtour",
+    "startNote": "Begin at the museum and visitor center and follow the National Park Service’s signed 16-stop auto tour to the National Cemetery.",
+    "source": "National Park Service Gettysburg Auto Tour · https://www.nps.gov/gett/planyourvisit/auto-tour.htm"
+  },
+  {
+    "id": "frenchquarterfood",
+    "title": "French Quarter Food Walk",
+    "place": "New Orleans, Louisiana",
+    "walking": true,
+    "art": "journeys/landmarks/frenchquarterfood",
+    "startNote": "Begin by the riverside Café du Monde entrance. Use public sidewalks through the market and French Quarter; purchases are optional.",
+    "source": "New Orleans & Company self-guided French Quarter food tour · https://www.neworleans.com/blog/post/self-guided-french-quarter-food-tour/"
+  },
+  {
+    "id": "niagaragorge",
+    "title": "Niagara Gorge Rim Trail",
+    "place": "Lewiston to Niagara Falls, New York",
+    "walking": true,
+    "art": "journeys/landmarks/niagaragorge",
+    "startNote": "Begin at the Devil’s Hole State Park trailhead and stay on marked rim trails toward Prospect Point. Obey seasonal closures and barriers.",
+    "source": "New York State Parks Niagara Gorge Trail Map · https://parks.ny.gov/documents/parks/NiagaraFallsNiagaraGorgeTrailMap.pdf"
+  },
+  {
+    "id": "daytonaviation",
+    "title": "Dayton Aviation Heritage Drive",
+    "place": "Dayton, Ohio",
+    "walking": false,
+    "art": "journeys/landmarks/daytonaviation",
+    "startNote": "Start at the Wright Cycle Company visitor area. Follow official public-road directions and avoid restricted Wright-Patterson gates.",
+    "source": "National Park Service Dayton Aviation Heritage directions · https://www.nps.gov/daav/planyourvisit/directions.htm"
+  },
+  {
+    "id": "tombstonebisbee",
+    "title": "Tombstone to Bisbee on Historic Highway 80",
+    "place": "Cochise County, Arizona",
+    "walking": false,
+    "art": "journeys/landmarks/tombstonebisbee",
+    "startNote": "Leave Tombstone on public Highway 80 and continue to historic Bisbee. Use signed parking and legal overlooks only.",
+    "source": "Arizona Department of Transportation historic and scenic roads · https://azdot.gov/about/historic-and-scenic-roads"
+  },
+  {
+    "id": "dinosaurdiamond",
+    "title": "Dinosaur Diamond Scenic Byway",
+    "place": "Colorado and Utah",
+    "walking": false,
+    "art": "journeys/landmarks/dinosaurdiamond",
+    "startNote": "Start in Grand Junction and plan the 512-mile two-state loop across multiple days. Check fuel, weather, park and quarry access.",
+    "source": "Bureau of Land Management and National Park Service Dinosaur Diamond references · https://www.blm.gov/programs/national-conservation-lands/utah/jurassic-national-monument/explore · https://www.nps.gov/subjects/geology/byways-connecting.htm"
+  },
+  {
+    "id": "selmamontgomery",
+    "title": "Selma to Montgomery Historic Trail",
+    "place": "Selma to Montgomery, Alabama",
+    "walking": false,
+    "art": "journeys/landmarks/selmamontgomery",
+    "startNote": "Begin at Brown Chapel, cross the Edmund Pettus Bridge and follow U.S. 80 and signed interpretive stops to the Alabama State Capitol.",
+    "source": "National Park Service Selma to Montgomery National Historic Trail maps · https://www.nps.gov/semo/planyourvisit/maps.htm"
   }
 ]
