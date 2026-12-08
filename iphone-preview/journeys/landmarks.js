@@ -210,6 +210,44 @@ const landmarkJourneys = [
     ]
   },
   {
+    "id": "morrobay",
+    "name": "Morro Bay to Cayucos",
+    "region": "California coast",
+    "mode": "road",
+    "miles": 8.19,
+    "art": "journeys/landmarks/morrobay",
+    "closingArt": "journeys/landmarks/morrobay-finish",
+    "intro": "Drive from Morro Rock waterfront to Cayucos Pier approach via Highway 1 at Toro Creek.",
+    "points": [
+      [
+        "Morro Rock waterfront",
+        0
+      ],
+      [
+        "Highway 1 at Toro Creek",
+        4.23
+      ],
+      [
+        "Cayucos Pier approach",
+        8.19
+      ]
+    ],
+    "location": [
+      -120.905318,
+      35.449308
+    ],
+    "guide": [
+      [
+        "A rock above the harbor",
+        "Morro Rock is a remnant of ancient volcanic activity. Low harbor buildings and the sand spit make its rounded outline especially easy to recognize from the waterfront where the route begins."
+      ],
+      [
+        "A coast road to the pier",
+        "North of Morro Bay, the highway draws close to the shore before reaching Cayucos. The pier marks a town whose early wharf gave coastal vessels a place to load local produce."
+      ]
+    ]
+  },
+  {
     "id": "columbiagorge",
     "name": "Historic Columbia River Highway",
     "region": "Oregon",
@@ -504,6 +542,44 @@ const landmarkJourneys = [
     ]
   },
   {
+    "id": "oakcreekdrive",
+    "name": "Sedona through Oak Creek Canyon",
+    "region": "Arizona",
+    "mode": "road",
+    "miles": 16.49,
+    "art": "journeys/landmarks/oakcreekdrive",
+    "closingArt": "journeys/landmarks/oakcreekdrive-finish",
+    "intro": "Head north from Sedona on State Route 89A and climb the canyon switchbacks to Oak Creek Vista.",
+    "points": [
+      [
+        "Uptown Sedona",
+        0
+      ],
+      [
+        "Slide Rock approach",
+        7.5
+      ],
+      [
+        "Oak Creek Vista parking",
+        16.49
+      ]
+    ],
+    "location": [
+      -111.733771,
+      35.02968
+    ],
+    "guide": [
+      [
+        "From red rock to creek bottom",
+        "North of Sedona the road enters a narrow corridor shared by Oak Creek. Around Slide Rock the creek runs over smooth sandstone, a former orchard setting now recognizable by its red ledges."
+      ],
+      [
+        "Looking back into the canyon",
+        "The switchbacks lift the highway from the creek bottom to the rim. At the vista the scattered views from the drive resolve into one long, wooded cut in the plateau."
+      ]
+    ]
+  },
+  {
     "id": "mauidrive",
     "name": "Pāʻia to the Keʻanae Peninsula",
     "region": "Maui, Hawaiʻi",
@@ -542,6 +618,272 @@ const landmarkJourneys = [
       [
         "A peninsula below the highway",
         "The side road descends toward a low shelf of land beside the ocean. At Keʻanae, cultivated ground and palms sit just inland from the rough black lava at the water’s edge."
+      ]
+    ]
+  },
+  {
+    "id": "palmsdrive",
+    "name": "Palm Springs to Tramway Road",
+    "region": "California",
+    "mode": "road",
+    "miles": 7.37,
+    "art": "journeys/landmarks/palmsdrive",
+    "closingArt": "journeys/landmarks/palmsdrive-finish",
+    "intro": "Drive from Downtown Palm Springs to Valley Station arrival area.",
+    "points": [
+      [
+        "Downtown Palm Springs",
+        0
+      ],
+      [
+        "Tramway Road junction",
+        2.66
+      ],
+      [
+        "Valley Station arrival area",
+        7.37
+      ]
+    ],
+    "location": [
+      -116.614339,
+      33.837355
+    ],
+    "guide": [
+      [
+        "A town on the desert floor",
+        "Central Palm Springs spreads across level desert ground at the foot of the San Jacinto Mountains. The mountains grow larger in the windshield as the drive turns onto Tramway Road."
+      ],
+      [
+        "Where the road ends",
+        "Tramway Road climbs into a narrow canyon to the lower tram station. From here the aerial tram continues up the mountain, while the driving journey ends on the valley side."
+      ]
+    ]
+  },
+  {
+    "id": "riverway",
+    "name": "Moab’s Colorado River Scenic Byway",
+    "region": "Utah",
+    "mode": "road",
+    "miles": 29.94,
+    "art": "journeys/landmarks/riverway",
+    "closingArt": "journeys/landmarks/riverway-finish",
+    "intro": "Drive from Moab Main Street to Fisher Towers trailhead parking.",
+    "points": [
+      [
+        "Moab Main Street",
+        0
+      ],
+      [
+        "Colorado River bridge approach",
+        3.41
+      ],
+      [
+        "Fisher Towers trailhead parking",
+        29.94
+      ]
+    ],
+    "location": [
+      -109.308832,
+      38.72492
+    ],
+    "guide": [
+      [
+        "Following the Colorado",
+        "From Moab the drive turns onto the river road, where the Colorado cuts between sandstone walls. The bends follow the river’s path through the rock rather than a straight line across the plateau."
+      ],
+      [
+        "The towers ahead",
+        "Near Fisher Towers the rock breaks into isolated pinnacles and fins. The finish is at the trailhead parking area, where the red formations can be seen beyond the road approach."
+      ]
+    ]
+  },
+  {
+    "id": "coquilledrive",
+    "name": "Bandon to Coquille River Lighthouse",
+    "region": "Oregon",
+    "mode": "road",
+    "miles": 9.38,
+    "art": "journeys/landmarks/coquilledrive",
+    "closingArt": "journeys/landmarks/coquilledrive-finish",
+    "intro": "Drive from Face Rock viewpoint to Coquille River Lighthouse parking.",
+    "points": [
+      [
+        "Face Rock viewpoint",
+        0
+      ],
+      [
+        "Bullards Beach park approach",
+        5.92
+      ],
+      [
+        "Coquille River Lighthouse parking",
+        9.38
+      ]
+    ],
+    "location": [
+      -124.423387,
+      43.124522
+    ],
+    "guide": [
+      [
+        "Sea stacks off Bandon",
+        "At Face Rock the surf breaks around isolated masses of stone. The road leaves that open ocean frontage and heads inland to reach the opposite bank of the Coquille River."
+      ],
+      [
+        "A light at the river mouth",
+        "The Coquille River Lighthouse stands on the north side of the entrance. Its short white tower and attached building once helped mariners identify the river mouth along this exposed stretch of coast."
+      ]
+    ]
+  },
+  {
+    "id": "capelights",
+    "name": "Cape Elizabeth Lighthouse Coast",
+    "region": "Maine",
+    "mode": "road",
+    "miles": 9.3,
+    "art": "journeys/landmarks/capelights",
+    "closingArt": "journeys/landmarks/capelights-finish",
+    "intro": "Drive from Portland Head Light parking to Two Lights State Park parking.",
+    "points": [
+      [
+        "Portland Head Light parking",
+        0
+      ],
+      [
+        "Cape Elizabeth town center",
+        6.27
+      ],
+      [
+        "Two Lights State Park parking",
+        9.3
+      ]
+    ],
+    "location": [
+      -70.20055,
+      43.565859
+    ],
+    "guide": [
+      [
+        "At Portland Head",
+        "The tower at Portland Head rises above a rocky promontory near the entrance to Portland Harbor. The keeper’s quarters and white tower form a single recognizable silhouette from the surrounding paths."
+      ],
+      [
+        "A different stretch of ledge",
+        "Two Lights State Park brings the route back to the open Atlantic. The finish is at the state park, where the rocky headlands and breaking water are the main view."
+      ]
+    ]
+  },
+  {
+    "id": "ancientcity",
+    "name": "St Augustine’s Bridge of Lions Drive",
+    "region": "Florida",
+    "mode": "road",
+    "miles": 1.73,
+    "art": "journeys/landmarks/ancientcity",
+    "closingArt": "journeys/landmarks/ancientcity-finish",
+    "intro": "Drive from Cathedral Place at the plaza to St Augustine Lighthouse approach.",
+    "points": [
+      [
+        "Cathedral Place at the plaza",
+        0
+      ],
+      [
+        "Bridge of Lions",
+        0.43
+      ],
+      [
+        "St Augustine Lighthouse approach",
+        1.73
+      ]
+    ],
+    "location": [
+      -81.289592,
+      29.885244
+    ],
+    "guide": [
+      [
+        "Across the Matanzas",
+        "The Bridge of Lions connects the old city with Anastasia Island. Looking back across the water reveals how tightly the historic waterfront fits between the downtown streets and the bay."
+      ],
+      [
+        "Finding the light",
+        "On the island the lighthouse rises in contrasting black and white stripes beneath a red lantern. The drive finishes near its base, away from the busier waterfront at the start."
+      ]
+    ]
+  },
+  {
+    "id": "gulfshore",
+    "name": "Bay St Louis to Biloxi",
+    "region": "Mississippi",
+    "mode": "road",
+    "miles": 27.69,
+    "art": "journeys/landmarks/gulfshore",
+    "closingArt": "journeys/landmarks/gulfshore-finish",
+    "intro": "Drive from Bay St Louis waterfront to Biloxi Lighthouse district.",
+    "points": [
+      [
+        "Bay St Louis waterfront",
+        0
+      ],
+      [
+        "Gulfport Beach Boulevard",
+        16.04
+      ],
+      [
+        "Biloxi Lighthouse district",
+        27.69
+      ]
+    ],
+    "location": [
+      -88.902331,
+      30.394499
+    ],
+    "guide": [
+      [
+        "A town facing the bay",
+        "Bay St Louis begins this drive with a waterfront lined by small buildings and piers. Crossing the bay opens a longer view along the Mississippi Sound toward the beach towns ahead."
+      ],
+      [
+        "A lighthouse beside the road",
+        "The white Biloxi Lighthouse stands beside the coast highway, surrounded today by beach traffic. Its position makes the relationship between the old maritime landmark and the modern shore road especially clear."
+      ]
+    ]
+  },
+  {
+    "id": "northshore",
+    "name": "Duluth to Two Harbors",
+    "region": "Minnesota",
+    "mode": "road",
+    "miles": 29,
+    "art": "journeys/landmarks/northshore",
+    "closingArt": "journeys/landmarks/northshore-finish",
+    "intro": "Drive from Duluth Aerial Lift Bridge to Two Harbors lighthouse parking.",
+    "points": [
+      [
+        "Duluth Aerial Lift Bridge",
+        0
+      ],
+      [
+        "Scenic Drive at Knife River",
+        20.03
+      ],
+      [
+        "Two Harbors lighthouse parking",
+        29
+      ]
+    ],
+    "location": [
+      -91.665093,
+      47.013938
+    ],
+    "guide": [
+      [
+        "Under the lift span",
+        "Duluth’s Aerial Lift Bridge raises its roadway to let ships through the canal. From the nearby streets you can see how closely the working port and the city meet."
+      ],
+      [
+        "Freight on Lake Superior",
+        "The rail and harbor facilities at Two Harbors grew around ore shipping. Beside the waterfront the red lighthouse provides a human-scale landmark against the much larger structures serving the lake trade."
       ]
     ]
   },
