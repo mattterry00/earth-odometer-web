@@ -3638,6 +3638,528 @@ const landmarkJourneys = [
       "Wallace and Mullan belonged to a mining economy that depended on trains to move ore and supplies. The Coeur d’Alene Tribe, Idaho and their partners helped turn that rail bed into today’s paved trail. Walkers are asked to stay on the paved surface and use designated stops because the trail also forms part of an environmental cleanup."
     ]
   ]
+},
+{
+  "id": "timberlinehotel",
+  "name": "The Shining Road to Timberline Lodge",
+  "region": "Government Camp to Mount Hood, Oregon",
+  "mode": "road",
+  "miles": 6,
+  "interests": [
+    "Movie Locations"
+  ],
+  "art": "journeys/landmarks/timberlinehotel",
+  "closingArt": "journeys/landmarks/timberlinehotel-finish",
+  "intro": "Drive the six-mile public mountain road from Government Camp to Timberline Lodge, the exterior used for the Overlook Hotel in The Shining. Check weather, traction requirements and lodge access before leaving.",
+  "points": [
+    [
+      "Government Camp",
+      0
+    ],
+    [
+      "Timberline Road forest climb",
+      3.2
+    ],
+    [
+      "Timberline Lodge public arrival",
+      6
+    ]
+  ],
+  "location": [
+    -121.711,
+    45.3311
+  ],
+  "guide": [
+    [
+      "Government Camp and the mountain road",
+      "Begin in Government Camp below Mount Hood. The road climbs from the village through dense conifer forest, gaining enough elevation that the season can change during a six-mile drive. Check Oregon road conditions before starting; snow, ice, chain requirements or temporary closures can affect access even when the highway below is clear."
+    ],
+    [
+      "A hotel that became a movie landmark",
+      "Timberline Lodge supplied the exterior image of the Overlook Hotel in Stanley Kubrick’s The Shining. The movie’s interiors were sets, so the real lodge will not match every hallway viewers remember. Its broad stone base and steep roof still make the public approach one of America’s most recognizable film-location arrivals."
+    ],
+    [
+      "Timberline Lodge",
+      "Finish in the signed public arrival area and follow current parking rules. The Works Progress Administration built the lodge in the 1930s using regional stone, timber and hand-crafted furnishings. It remains an operating hotel and ski destination, so interior access, parking and visitor services can vary with events, weather and the season."
+    ]
+  ]
+},
+{
+  "id": "nashvillemusic",
+  "name": "Music Row to the Ryman",
+  "region": "Nashville, Tennessee",
+  "mode": "foot",
+  "miles": 1.7,
+  "interests": [
+    "Music Landmarks"
+  ],
+  "art": "journeys/landmarks/nashvillemusic",
+  "closingArt": "journeys/landmarks/nashvillemusic-finish",
+  "intro": "Walk public sidewalks from Historic RCA Studio B through Music Row and downtown to the Ryman Auditorium. Indoor tours require separate tickets and hours.",
+  "points": [
+    [
+      "Historic RCA Studio B",
+      0
+    ],
+    [
+      "Music Square",
+      0.35
+    ],
+    [
+      "Broadway at Fifth Avenue",
+      1.45
+    ],
+    [
+      "Ryman Auditorium",
+      1.7
+    ]
+  ],
+  "location": [
+    -86.7785,
+    36.1612
+  ],
+  "guide": [
+    [
+      "Historic RCA Studio B",
+      "Begin outside the studio where recordings by Elvis Presley, Dolly Parton, the Everly Brothers and many others helped define the Nashville Sound. The building is an active museum site, and admission is separate from this walk. From the sidewalk, the modest scale is a reminder that influential recordings often came from surprisingly compact rooms."
+    ],
+    [
+      "Through Music Row",
+      "Follow public sidewalks past studios, publishers and industry offices clustered around Music Square. This neighborhood linked songwriters, session musicians, producers and labels within a few blocks. Watch crossings carefully as the route heads toward downtown; the walk is about musical geography, not a closed pedestrian district, and normal city traffic continues throughout the route."
+    ],
+    [
+      "The Ryman finish",
+      "The route ends at the Ryman Auditorium, a former tabernacle that became one of country music’s defining stages. Its brick exterior differs sharply from Music Row’s converted houses and offices. Public tours and performances use scheduled admission, but the outdoor finish can be reached from the surrounding downtown sidewalks without entering the building."
+    ]
+  ]
+},
+{
+  "id": "indysports",
+  "name": "Indianapolis Sports Landmark Circuit",
+  "region": "Indianapolis, Indiana",
+  "mode": "road",
+  "miles": 14.6,
+  "interests": [
+    "Sports Landmarks"
+  ],
+  "art": "journeys/landmarks/indysports",
+  "closingArt": "journeys/landmarks/indysports-finish",
+  "intro": "Drive public city streets from Lucas Oil Stadium past Victory Field, the NCAA Hall of Champions, Gainbridge Fieldhouse and Hinkle Fieldhouse to Indianapolis Motor Speedway.",
+  "points": [
+    [
+      "Lucas Oil Stadium",
+      0
+    ],
+    [
+      "Victory Field",
+      1.1
+    ],
+    [
+      "NCAA Hall of Champions",
+      1.8
+    ],
+    [
+      "Gainbridge Fieldhouse",
+      3.2
+    ],
+    [
+      "Hinkle Fieldhouse",
+      8.4
+    ],
+    [
+      "Indianapolis Motor Speedway Museum",
+      14.6
+    ]
+  ],
+  "location": [
+    -86.2349,
+    39.7954
+  ],
+  "guide": [
+    [
+      "Downtown stadium district",
+      "Start near Lucas Oil Stadium and continue past Victory Field. Football and baseball venues sit close enough to share the downtown skyline, while event-day closures can change the normal street pattern. Use designated public parking if you stop, and never treat a stadium loading zone or event lane as an ordinary pullout."
+    ],
+    [
+      "College and basketball landmarks",
+      "The NCAA Hall of Champions interprets college sports near White River State Park. Gainbridge Fieldhouse and Hinkle Fieldhouse add professional and collegiate basketball history. Hinkle also served as the championship setting in Hoosiers. Each venue has its own admission and event calendar; the virtual route does not imply interior access."
+    ],
+    [
+      "The Brickyard",
+      "Finish at the public museum entrance for Indianapolis Motor Speedway. The 2.5-mile oval opened in 1909 and became home of the Indianapolis 500. Track tours, museum admission and access to the Yard of Bricks depend on operating schedules. The public-road journey ends outside the controlled track environment rather than directing drivers onto the racing surface."
+    ]
+  ]
+},
+{
+  "id": "gettysburgtour",
+  "name": "Gettysburg Battlefield Auto Tour",
+  "region": "Gettysburg, Pennsylvania",
+  "mode": "road",
+  "miles": 24,
+  "interests": [
+    "Haunted Places & Local Legends"
+  ],
+  "art": "journeys/landmarks/gettysburgtour",
+  "closingArt": "journeys/landmarks/gettysburgtour-finish",
+  "intro": "Follow the National Park Service’s signed 24-mile, 16-stop auto tour from the museum and visitor center through the battlefield to the National Cemetery. Park roads are generally open sunrise to sunset.",
+  "points": [
+    [
+      "Museum and Visitor Center",
+      0
+    ],
+    [
+      "McPherson Ridge",
+      2.2
+    ],
+    [
+      "Oak Ridge",
+      5.1
+    ],
+    [
+      "Culp’s Hill",
+      10.6
+    ],
+    [
+      "Little Round Top",
+      16.8
+    ],
+    [
+      "High Water Mark",
+      21.3
+    ],
+    [
+      "National Cemetery",
+      24
+    ]
+  ],
+  "location": [
+    -77.2314,
+    39.8193
+  ],
+  "guide": [
+    [
+      "A signed national park route",
+      "Begin at the Gettysburg National Military Park Museum and Visitor Center, where the National Park Service’s signed auto tour starts. The full loop has sixteen official stops and generally takes two to three hours without long walks. Park roads and battlefield grounds normally follow sunrise-to-sunset access, while buildings and services keep separate hours."
+    ],
+    [
+      "Three days across one landscape",
+      "The route moves through positions associated with the battle’s three days, including McPherson Ridge, Oak Ridge, Culp’s Hill and Little Round Top. Monuments, fences and surviving terrain make troop movements easier to understand than a map alone. Use designated pullouts, obey one-way segments and treat cyclists, walkers and tour vehicles with care."
+    ],
+    [
+      "Memory, stories and the cemetery",
+      "Gettysburg has accumulated ghost stories and local legends, but this route centers the documented battlefield and the people who experienced it. Finish at the National Cemetery, where Abraham Lincoln delivered the Gettysburg Address. Keep voices and behavior respectful, remain on public paths and observe all posted rules around monuments, graves and protected historic ground."
+    ]
+  ]
+},
+{
+  "id": "frenchquarterfood",
+  "name": "French Quarter Food Walk",
+  "region": "New Orleans, Louisiana",
+  "mode": "foot",
+  "miles": 1.5,
+  "interests": [
+    "Food Trails"
+  ],
+  "art": "journeys/landmarks/frenchquarterfood",
+  "closingArt": "journeys/landmarks/frenchquarterfood-finish",
+  "intro": "Walk public French Quarter sidewalks from Café du Monde through the French Market and Decatur Street food landmarks to a Royal Street finish. Restaurant purchases and hours are optional and separate.",
+  "points": [
+    [
+      "Café du Monde riverside entrance",
+      0
+    ],
+    [
+      "French Market",
+      0.35
+    ],
+    [
+      "Central Grocery block",
+      0.62
+    ],
+    [
+      "Jackson Square",
+      0.9
+    ],
+    [
+      "Royal Street finish",
+      1.5
+    ]
+  ],
+  "location": [
+    -90.0687,
+    29.9561
+  ],
+  "guide": [
+    [
+      "Coffee, chicory and beignets",
+      "Begin near Café du Monde beside the Mississippi River. Coffee blended with chicory and powdered-sugar beignets became enduring New Orleans flavors through a mix of trade, scarcity, adaptation and tourism. The route does not require a purchase, and queues can be long. Keep the busy riverside sidewalk clear while checking your start position."
+    ],
+    [
+      "The French Market and the muffuletta",
+      "Continue through the public market district and along Decatur Street. The neighborhood’s food traditions reflect Indigenous, African, Caribbean, European and immigrant influences rather than one single cuisine. Near the Central Grocery block, the muffuletta recalls Sicilian migration through its round loaf, cured meats, cheese and olive salad. Check current business hours independently."
+    ],
+    [
+      "Creole sweets and shared streets",
+      "Finish on Royal Street after passing blocks associated with pralines, Creole restaurants and corner groceries. These are working streets with residences, deliveries and heavy pedestrian traffic. Sample only where you choose, dispose of trash responsibly and remember that an app checkpoint is not permission to enter a private courtyard, dining room or closed business."
+    ]
+  ]
+},
+{
+  "id": "niagaragorge",
+  "name": "Niagara Gorge Rim Trail",
+  "region": "Lewiston to Niagara Falls, New York",
+  "mode": "foot",
+  "miles": 5.4,
+  "interests": [
+    "Caves & Waterfalls"
+  ],
+  "art": "journeys/landmarks/niagaragorge",
+  "closingArt": "journeys/landmarks/niagaragorge-finish",
+  "intro": "Follow the marked public rim route from Devil’s Hole State Park toward Niagara Falls State Park and Prospect Point. Stay on designated trails and check gorge alerts, weather and seasonal conditions.",
+  "points": [
+    [
+      "Devil’s Hole State Park trailhead",
+      0
+    ],
+    [
+      "Whirlpool State Park overlook",
+      1.7
+    ],
+    [
+      "Niagara Gorge Discovery area",
+      3.8
+    ],
+    [
+      "Prospect Point",
+      5.4
+    ]
+  ],
+  "location": [
+    -79.0749,
+    43.086
+  ],
+  "guide": [
+    [
+      "Above the Niagara River",
+      "Start at Devil’s Hole State Park on the gorge rim. The river below has already passed over Niagara Falls and is forced through a narrow channel, producing powerful currents and whirlpools. This itinerary stays on the rim corridor; steep stone stairs and lower gorge trails are separate, more strenuous options with their own conditions."
+    ],
+    [
+      "Whirlpool and layered rock",
+      "At Whirlpool State Park, look across the bend where the river changes direction. The gorge exposes rock layers cut by water retreating upstream from the escarpment over thousands of years. Remain behind barriers and on marked paths. Wet leaves, winter ice and spray can make even the upper route slippery, and closures should always override the app map."
+    ],
+    [
+      "Prospect Point and the falls",
+      "The finish overlooks the American Falls at Prospect Point in Niagara Falls State Park. Mist, wind and crowd levels change quickly near the brink. Use official crossings and observation areas, never climb railings and expect some seasonal facilities to close. The 5.4-mile goal follows the published rim-trail scale rather than lower gorge stair mileage."
+    ]
+  ]
+},
+{
+  "id": "daytonaviation",
+  "name": "Dayton Aviation Heritage Drive",
+  "region": "Dayton, Ohio",
+  "mode": "road",
+  "miles": 10.6,
+  "interests": [
+    "Space & Aviation"
+  ],
+  "art": "journeys/landmarks/daytonaviation",
+  "closingArt": "journeys/landmarks/daytonaviation-finish",
+  "intro": "Drive public streets from the Wright Cycle Company and Paul Laurence Dunbar neighborhood to Huffman Prairie’s visitor area and the National Museum of the United States Air Force. Check site hours and base-access directions.",
+  "points": [
+    [
+      "Wright Cycle Company",
+      0
+    ],
+    [
+      "Paul Laurence Dunbar House",
+      0.5
+    ],
+    [
+      "Huffman Prairie visitor area",
+      8.1
+    ],
+    [
+      "National Museum of the U.S. Air Force",
+      10.6
+    ]
+  ],
+  "location": [
+    -84.1109,
+    39.7821
+  ],
+  "guide": [
+    [
+      "West Dayton innovators",
+      "Begin in the Wright-Dunbar neighborhood at the Wright Cycle Company building, then pass the Paul Laurence Dunbar House. Orville and Wilbur Wright developed aviation ideas while operating their bicycle business, and Dunbar built a nationally important literary career. These neighboring stories make invention, publishing and Black history part of the same landscape."
+    ],
+    [
+      "Huffman Prairie",
+      "Continue by public roads to the visitor area associated with Huffman Prairie Flying Field, where the Wright brothers learned to control practical aircraft after their first flights in North Carolina. Some nearby roads and gates serve Wright-Patterson Air Force Base. Follow official National Park Service directions because ordinary navigation apps can suggest restricted or incorrect access points."
+    ],
+    [
+      "The Air Force museum finish",
+      "Finish at the public visitor entrance for the National Museum of the United States Air Force. Its collections extend the story from early flight through military aviation and space exploration. Museum hours, security screening and parking rules apply independently. The in-person route ends in the visitor area and never directs users through a controlled base gate."
+    ]
+  ]
+},
+{
+  "id": "tombstonebisbee",
+  "name": "Tombstone to Bisbee on Historic Highway 80",
+  "region": "Cochise County, Arizona",
+  "mode": "road",
+  "miles": 24,
+  "interests": [
+    "Wild West & Gold Rush"
+  ],
+  "art": "journeys/landmarks/tombstonebisbee",
+  "closingArt": "journeys/landmarks/tombstonebisbee-finish",
+  "intro": "Drive public Highway 80 from Tombstone’s historic district through the high desert to Bisbee and the Mule Pass approach. Check Arizona road conditions and use legal overlooks only.",
+  "points": [
+    [
+      "Tombstone Courthouse district",
+      0
+    ],
+    [
+      "Highway 80 high desert",
+      8.2
+    ],
+    [
+      "Mule Pass approach",
+      20.7
+    ],
+    [
+      "Historic Bisbee",
+      24
+    ]
+  ],
+  "location": [
+    -109.9284,
+    31.4482
+  ],
+  "guide": [
+    [
+      "Tombstone beyond the legend",
+      "Begin near Tombstone’s historic courthouse district. The town grew rapidly after silver discoveries in the late 1870s, and stories of lawmen, outlaws and the O.K. Corral later became part of the national image of the Wild West. Public streets remain active, so use designated parking before exploring buildings or boardwalks on foot."
+    ],
+    [
+      "Across Cochise County",
+      "Highway 80 crosses open grassland and basin-and-range country toward the Mule Mountains. Long views make distance easy to underestimate, while wind, summer heat and monsoon storms can change driving conditions quickly. Carry water, watch the speed limit and stop only at legal pullouts. The route is a public highway, not a staged western attraction."
+    ],
+    [
+      "A mining town in a canyon",
+      "Bisbee developed around copper mining and climbs steeply into Tombstone Canyon. The town’s narrow streets, stairs and hillside buildings contrast with Tombstone’s broad desert setting. Finish at a legal public arrival point near the historic district. Mine tours, museums and private properties require their own admission or permission and are not included automatically."
+    ]
+  ]
+},
+{
+  "id": "dinosaurdiamond",
+  "name": "Dinosaur Diamond Scenic Byway",
+  "region": "Colorado and Utah",
+  "mode": "road",
+  "miles": 512,
+  "interests": [
+    "Dinosaurs & Fossils"
+  ],
+  "art": "journeys/landmarks/dinosaurdiamond",
+  "closingArt": "journeys/landmarks/dinosaurdiamond-finish",
+  "intro": "Complete the official two-state Dinosaur Diamond loop linking Grand Junction, Dinosaur, Vernal, Price and Moab. Plan multiple days, verify seasonal conditions and never enter fossil sites or parks outside posted hours.",
+  "points": [
+    [
+      "Grand Junction",
+      0
+    ],
+    [
+      "Dinosaur, Colorado",
+      103
+    ],
+    [
+      "Vernal and Dinosaur National Monument",
+      182
+    ],
+    [
+      "Price and Jurassic National Monument region",
+      296
+    ],
+    [
+      "Moab",
+      405
+    ],
+    [
+      "Grand Junction loop finish",
+      512
+    ]
+  ],
+  "location": [
+    -108.5506,
+    39.0639
+  ],
+  "guide": [
+    [
+      "A 512-mile fossil loop",
+      "The Dinosaur Diamond is a National Scenic Byway spanning western Colorado and eastern Utah. Its loop connects communities, museums, fossil quarries, rock art and red-rock landscapes over 512 miles. Treat it as a multi-day drive: fuel gaps, heat, winter storms and remote stretches require more planning than an urban sightseeing route."
+    ],
+    [
+      "Dinosaur country",
+      "Near Dinosaur and Vernal, the byway reaches the region of Dinosaur National Monument, where exposed bones and folded canyon country reveal very different chapters of geologic time. Farther south, Price and the Jurassic National Monument area connect visitors with major fossil collections and quarry landscapes. Park entrances, quarry access and tours follow separate schedules and fees."
+    ],
+    [
+      "Moab and the return to Grand Junction",
+      "The southern part of the diamond passes the canyon-and-arch country around Moab before returning toward Grand Junction and Colorado National Monument. Do not collect fossils, disturb rock art or leave established roads and trails. The app tracks the byway mileage, but each public land agency’s closures, permits and safety instructions control what is accessible in person."
+    ]
+  ]
+},
+{
+  "id": "selmamontgomery",
+  "name": "Selma to Montgomery Historic Trail",
+  "region": "Selma to Montgomery, Alabama",
+  "mode": "road",
+  "miles": 54,
+  "interests": [
+    "Civil Rights Landmarks"
+  ],
+  "art": "journeys/landmarks/selmamontgomery",
+  "closingArt": "journeys/landmarks/selmamontgomery-finish",
+  "intro": "Follow the National Park Service historic trail from Brown Chapel across the Edmund Pettus Bridge and along U.S. 80 to the Alabama State Capitol. Use official interpretive stops and respect active churches and communities.",
+  "points": [
+    [
+      "Brown Chapel AME Church",
+      0
+    ],
+    [
+      "Edmund Pettus Bridge",
+      1.2
+    ],
+    [
+      "Lowndes Interpretive Center",
+      25.6
+    ],
+    [
+      "City of St. Jude",
+      52.1
+    ],
+    [
+      "Alabama State Capitol",
+      54
+    ]
+  ],
+  "location": [
+    -86.3006,
+    32.3777
+  ],
+  "guide": [
+    [
+      "From Brown Chapel across the bridge",
+      "Begin near Brown Chapel AME Church, where voting-rights marchers gathered in 1965. The signed historic trail crosses the Edmund Pettus Bridge and follows the corridor of the Selma-to-Montgomery marches. Brown Chapel remains an active church, so exterior access, worship services and preservation work must be respected independently of the route."
+    ],
+    [
+      "U.S. 80 and Lowndes County",
+      "The drive continues along U.S. 80 through Lowndes County. The National Park Service interpretive center near the midpoint explains the march, the tent city movement and the local people who sustained the campaign. Use official entrances and parking. The highway carries normal traffic; stopping on shoulders or attempting to walk unsafe segments is not part of this driving journey."
+    ],
+    [
+      "The final approach to the Capitol",
+      "Near Montgomery, the route passes the City of St. Jude area and follows the march’s final approach toward Dexter Avenue. Finish at the Alabama State Capitol, destination of the five-day march on March 25, 1965. Nearby museums, churches and memorials have separate hours and admissions. The route should be approached as living civil-rights history, not merely scenic mileage."
+    ]
+  ]
 }
 ];
 for (const {id, location, ...route} of landmarkJourneys) {
