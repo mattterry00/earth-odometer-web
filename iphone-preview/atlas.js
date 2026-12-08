@@ -428,9 +428,7 @@ const journeyStateTags = {
   "boston": [
     "Massachusetts"
   ],
-  "selmamarchwalk": [
-    "Alabama"
-  ],
+  "chilkootus": ["Alaska"],
   "greatsaunter": [
     "New York"
   ],
