@@ -2,18 +2,18 @@
 
 Public marketing site and interactive concept demo for Earth Odometer.
 
-**Official domain (after DNS setup):** https://earthodometer.com
+**Official domain** https://earthodometer.com
 
 ## What is included
 
 - Responsive marketing homepage, features, and planned pricing
 - Interactive dashboard with simulated lifetime, today, and year mileage
 - Earth laps, Moon progress, and mileage breakdown across seven transport categories
-- 100 playable U.S. journeys across 50 walking and 50 driving routes. Ten free walking or running journeys and ten free driving journeys, with additional landmark and national park routes in Premium. One walking and one driving journey can run at the same time.
+- 133 playable U.S. journeys across 67 walking and 66 driving routes. Browse by Interest includes 17 multi-day walks of at least 10 miles. Ten free walking or running journeys and ten free driving journeys, with additional landmark and national park routes in Premium. One walking and one driving journey can run at the same time.
 - Earnable stamps and medals
 - Browser-local demo state, reset and sample controls
 
-This website does **not** track actual location, connect to the native iPhone app, create accounts, or collect payments. Route lengths and sample mileage are illustrative.
+This website does **not** track actual location, connect to the native iPhone app, create accounts, or collect payments. The demo uses the app’s journey goals, route maps and artwork. Mileage added in the browser is simulated.
 
 ## Publish on GitHub Pages
 

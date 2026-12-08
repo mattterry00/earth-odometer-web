@@ -64,3 +64,9 @@ The U.S. landmark walks and drives use ordered OpenStreetMap paths from the walk
 ## Long-distance itineraries
 
 The twenty longer routes use walking or driving geometry from the OpenStreetMap routing service at routing.openstreetmap.de. Mileage and chapter distances are measured along each ordered itinerary. The two Atlantic to Pacific journeys are original itineraries. Conditions and access can change.
+
+## Multi-day walking additions
+
+- Minuteman Bikeway uses the MassGIS bike trail centerline with OpenStreetMap pedestrian geometry at the Arlington crossing. The official bikeway brochure lists the end-to-end distance at about 10.1 miles. https://minutemanbikeway.org/wp-content/uploads/2025/04/BikewayBrochure2.pdf
+- San Francisco Crosstown Trail follows the walking line in the trail organization’s map from Candlestick Point to Lands End. The mapped line measures 18.7 miles. https://crosstowntrail.org/crosstown-trail/
+- Trail of the Coeur d’Alenes uses Idaho’s trail GIS from Plummer to Mullan and the state park’s published 73-mile goal. https://parksandrecreation.idaho.gov/state-park/trail-of-the-coeur-dalenes/
