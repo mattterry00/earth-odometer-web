@@ -1865,5 +1865,95 @@
     "art": "journeys/landmarks/palincoln",
     "startNote": "Use current drivable U.S. 30 and the Lincoln Highway Association map. Do not follow abandoned, private or non-drivable historic alignments.",
     "source": "Lincoln Highway Association Pennsylvania route and official map, plus Visit Pennsylvania roadside guidance · https://lincolnhighwayassoc.org/info/pa/ · https://www.lincolnhighwayassoc.org/map/ · https://www.visitpa.com/blog/post/roadside-attractions-pennsylvania/"
+  },
+  {
+    "id": "salemheritage",
+    "title": "Salem Witch Trials and Heritage Trail",
+    "place": "Salem, Massachusetts",
+    "walking": true,
+    "art": "journeys/landmarks/salemheritage",
+    "startNote": "Begin at the Salem Visitor Center and follow the public yellow Heritage Trail in order.",
+    "source": "Salem Heritage Trail / Destination Salem"
+  },
+  {
+    "id": "cajunboudin",
+    "title": "Lafayette Cajun Boudin Trail Loop",
+    "place": "Lafayette Parish and the Atchafalaya Basin, Louisiana",
+    "walking": false,
+    "art": "journeys/landmarks/cajunboudin",
+    "startNote": "Begin in downtown Lafayette and follow the public-road loop to the listed boudin checkpoints.",
+    "source": "Lafayette Travel"
+  },
+  {
+    "id": "keywestlights",
+    "title": "Key West Harbor to Lighthouse Walk",
+    "place": "Key West, Florida",
+    "walking": true,
+    "art": "journeys/landmarks/keywestlights",
+    "startNote": "Begin at the Historic Seaport and follow public sidewalks to the Key West Lighthouse exterior.",
+    "source": "Key West Historic Seaport / Key West Chamber"
+  },
+  {
+    "id": "silvertenfalls",
+    "title": "Silver Falls Trail of Ten Falls",
+    "place": "Silver Falls State Park, Oregon",
+    "walking": true,
+    "art": "journeys/landmarks/silvertenfalls",
+    "startNote": "Begin at South Falls Day-use Area and follow the signed Trail of Ten Falls loop.",
+    "source": "Oregon State Parks"
+  },
+  {
+    "id": "spacecoastdrive",
+    "title": "Florida Space Coast Launch History Drive",
+    "place": "Cocoa Beach to Kennedy Space Center, Florida",
+    "walking": false,
+    "art": "journeys/landmarks/spacecoastdrive",
+    "startNote": "Begin at the Kennedy Space Center Visitor Complex public entrance and follow public roads south through the Space Coast.",
+    "source": "NASA / Visit Space Coast"
+  },
+  {
+    "id": "indycultural",
+    "title": "Indianapolis Cultural Trail Grand Circuit",
+    "place": "Indianapolis, Indiana",
+    "walking": true,
+    "art": "journeys/landmarks/indycultural",
+    "startNote": "Begin at White River State Park and follow the Indianapolis Cultural Trail grand circuit.",
+    "source": "Indianapolis Cultural Trail / Visit Indy"
+  },
+  {
+    "id": "ennisbluebonnet",
+    "title": "Ennis Bluebonnet Scenic Trails Drive",
+    "place": "Ennis and Ellis County, Texas",
+    "walking": false,
+    "art": "journeys/landmarks/ennisbluebonnet",
+    "startNote": "Begin at the Ennis Welcome Center and follow the currently signed Bluebonnet Trail roads.",
+    "source": "Ennis Bluebonnet Trails"
+  },
+  {
+    "id": "cumberlandtristate",
+    "title": "Cumberland Gap Tri-State Peak Walk",
+    "place": "Kentucky, Tennessee and Virginia",
+    "walking": true,
+    "art": "journeys/landmarks/cumberlandtristate",
+    "startNote": "Begin at the Cumberland Gap National Historical Park visitor center and follow the signed Tri-State Peak route.",
+    "source": "National Park Service"
+  },
+  {
+    "id": "highway49gold",
+    "title": "California Highway 49 Gold Country Drive",
+    "place": "Oakhurst to Vinton, California",
+    "walking": false,
+    "art": "journeys/landmarks/highway49gold",
+    "startNote": "Begin in Oakhurst and follow current California Highway 49 north to Vinton.",
+    "source": "Visit California / Caltrans"
+  },
+  {
+    "id": "kilaueaiki",
+    "title": "Kilauea Iki Crater from the Visitor Center",
+    "place": "Hawaiʻi Volcanoes National Park, Hawaiʻi",
+    "walking": true,
+    "art": "journeys/landmarks/kilaueaiki",
+    "startNote": "Begin at Kilauea Visitor Center and use the signed Crater Rim and Kilauea Iki trail connection.",
+    "source": "National Park Service"
   }
 ]

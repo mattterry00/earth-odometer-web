@@ -101,3 +101,18 @@ These ten routes continue the approved Browse by Interest order after catalog 19
 - **Austin Live Music Landmarks Walk** — Visit Austin official downtown walking-tour and country-music landmark guidance · https://www.austintexas.org/things-to-do/tours/downtown-walking-tours/ · https://www.austintexas.org/iconic-austin-music/country/
 - **Muhammad Ali Louisville Footsteps Drive** — Louisville Tourism Footsteps of Greatness and Muhammad Ali visitor guidance · https://www.gotolouisville.com/things-to-do/history/famous-louisvillians/footsteps-of-greatness/ · https://www.gotolouisville.com/ali/
 - **Pennsylvania Lincoln Highway Americana Drive** — Lincoln Highway Association Pennsylvania route and official map, plus Visit Pennsylvania roadside guidance · https://lincolnhighwayassoc.org/info/pa/ · https://www.lincolnhighwayassoc.org/map/ · https://www.visitpa.com/blog/post/roadside-attractions-pennsylvania/
+
+## Journeys 204–213
+
+- Salem Witch Trials and Heritage Trail uses the public Salem Heritage Trail and Destination Salem visitor guidance: https://salemheritagetrail.org/ and https://www.salem.org/listing/salem-heritage-trail/.
+- Lafayette Cajun Boudin Trail Loop uses Lafayette Travel's official Boudin Trail: https://www.lafayettetravel.com/food-drink/food-tours/boudin/.
+- Key West Harbor to Lighthouse Walk uses Key West Historic Seaport visitor information and the Key West Chamber map: https://keywesthistoricseaport.com/general-information/ and https://www.keywestchamber.org/uploads/1/3/8/2/138254764/duval_loop_map_2025.pdf.
+- Silver Falls Trail of Ten Falls uses Oregon State Parks' official park profile and current access guidance: https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=151.
+- Florida Space Coast Launch History Drive uses NASA Kennedy Space Center launch guidance and Visit Space Coast visitor information: https://www.nasa.gov/kennedy/see-a-launch-up-close/ and https://www.visitspacecoast.com/.
+- Indianapolis Cultural Trail Grand Circuit uses the official trail map and Visit Indy route description: https://indyculturaltrail.org/map/ and https://www.visitindy.com/directory/indianapolis-cultural-trail/.
+- Ennis Bluebonnet Scenic Trails Drive uses the official Ennis Bluebonnet Trails route and map: https://www.bluebonnettrail.org/ and https://www.bluebonnettrail.org/trailmap.
+- Cumberland Gap Tri-State Peak Walk uses National Park Service hiking and overlook guidance: https://www.nps.gov/cuga/planyourvisit/hiking.htm and https://www.nps.gov/places/tri-state-peak.htm.
+- California Highway 49 Gold Country Drive uses Visit California's Highway 49 itinerary and Caltrans road conditions: https://www.visitcalifornia.com/experience/highway-49/ and https://roads.dot.ca.gov/?roadnumber=49.
+- Kilauea Iki Crater from the Visitor Center uses the National Park Service day-hike description and current alerts: https://www.nps.gov/havo/planyourvisit/hike_day_kilauea-iki.htm and https://www.nps.gov/havo/planyourvisit/conditions.htm.
+
+All paths are ordered approximations of official public routes for on-device checkpoint verification. Users must obey closures, hours, admission rules, weather alerts and local traffic controls. Private property, ticketed interiors and restricted launch or volcanic areas are never required.

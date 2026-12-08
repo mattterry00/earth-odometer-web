@@ -7856,7 +7856,605 @@ const landmarkJourneys = [
       "Continue through York to the public-road view of the Haines Shoe House near Hallam. Visit Pennsylvania identifies the five-story 1949 structure as a recognized roadside oddity near the Lincoln Highway. It can operate as private lodging, so the finish never implies entry, parking on the property or disturbing occupants; complete the checkpoint from a lawful public approach."
     ]
   ]
-}
+},
+  {
+    "id": "salemheritage",
+    "name": "Salem Witch Trials and Heritage Trail",
+    "region": "Salem, Massachusetts",
+    "mode": "foot",
+    "miles": 3,
+    "interests": [
+      "Haunted Places & Local Legends"
+    ],
+    "art": "journeys/landmarks/salemheritage",
+    "closingArt": "journeys/landmarks/salemheritage-finish",
+    "intro": "Follow three miles of Salem's yellow Heritage Trail through Witch Trials history, the Common, maritime streets and the waterfront.",
+    "points": [
+      [
+        "Salem Visitor Center",
+        0
+      ],
+      [
+        "Witch Trials Memorial",
+        0.4
+      ],
+      [
+        "Salem Common",
+        0.9
+      ],
+      [
+        "House of the Seven Gables exterior",
+        1.6
+      ],
+      [
+        "Derby Wharf",
+        2.1
+      ],
+      [
+        "McIntire District return",
+        3
+      ]
+    ],
+    "location": [
+      -70.895,
+      42.522
+    ],
+    "guide": [
+      [
+        "Begin with evidence, not the legend",
+        "Start at the Salem Visitor Center and join the city's yellow Heritage Trail on public sidewalks. The route interprets more than the 1692 trials: Indigenous history, maritime trade, abolition, immigration and industrial Salem all share the line. The Witch Trials Memorial is outdoors, but keep voices low and treat the carved names as a memorial rather than a theatrical stop."
+      ],
+      [
+        "Cross the Common to the waterfront",
+        "Continue through Salem Common toward Derby Street and the House of the Seven Gables exterior. Destination Salem describes four connected Heritage Trail loops, so turns can be explored without entering a ticketed attraction. October crowds, temporary pedestrian controls and winter weather can slow three compact miles considerably; use marked crossings and never step into active streets just to follow paint."
+      ],
+      [
+        "Return through the city Salem became",
+        "Pass Derby Wharf and follow the marked downtown connection toward Essex Street and the McIntire district before returning to the visitor center. The current trail was redesigned in 2020 to tell a broader, more inclusive story than the old red-line tour. Museum interiors are optional, public sidewalks complete the journey, and city event notices govern any detour."
+      ]
+    ]
+  },
+  {
+    "id": "cajunboudin",
+    "name": "Lafayette Cajun Boudin Trail Loop",
+    "region": "Lafayette Parish and the Atchafalaya Basin, Louisiana",
+    "mode": "road",
+    "miles": 72,
+    "interests": [
+      "Food Trails"
+    ],
+    "art": "journeys/landmarks/cajunboudin",
+    "closingArt": "journeys/landmarks/cajunboudin-finish",
+    "intro": "Drive a 72-mile public-road loop through Lafayette, Scott, Carencro, Breaux Bridge, Henderson and Broussard on the official Cajun Boudin Trail.",
+    "points": [
+      [
+        "Lafayette visitor center",
+        0
+      ],
+      [
+        "Scott boudin corridor",
+        8
+      ],
+      [
+        "Carencro",
+        22
+      ],
+      [
+        "Breaux Bridge",
+        36
+      ],
+      [
+        "Henderson and the basin",
+        47
+      ],
+      [
+        "Broussard",
+        64
+      ],
+      [
+        "Lafayette return",
+        72
+      ]
+    ],
+    "location": [
+      -92.018,
+      30.218
+    ],
+    "guide": [
+      [
+        "Leave Lafayette hungry, not hurried",
+        "Begin at the Lafayette visitor area and use the official Cajun Boudin Trail directory to choose open stops. The tourism bureau lists more than fifty participating businesses, so this playable loop samples communities rather than requiring purchases at named restaurants. Food is optional, hours vary and the driver should park fully before checking the route or handling anything."
+      ],
+      [
+        "Link the prairie towns to the basin",
+        "Travel west to Scott, north through Carencro, then east to Breaux Bridge and Henderson on public roads. These communities express different smoked, steamed and fried traditions, but businesses can sell out early. Respect private lots, never stop on a highway shoulder for a photograph and treat the fixed 72-mile loop as navigation—not a promise that every listed counter is open."
+      ],
+      [
+        "Close the loop through Broussard",
+        "Turn back through Broussard and finish in Lafayette. The Atchafalaya approaches can flood and severe weather can change road access, so check Louisiana road conditions when storms threaten. Sampling is not required for the stamp; the route recognizes the regional food tradition and its towns, while dietary decisions and safe food handling remain with the traveler."
+      ]
+    ]
+  },
+  {
+    "id": "keywestlights",
+    "name": "Key West Harbor to Lighthouse Walk",
+    "region": "Key West, Florida",
+    "mode": "foot",
+    "miles": 3.2,
+    "interests": [
+      "Lighthouses & Coastal Towns"
+    ],
+    "art": "journeys/landmarks/keywestlights",
+    "closingArt": "journeys/landmarks/keywestlights-finish",
+    "intro": "Walk 3.2 miles from the Historic Seaport and Mallory Square past Old Town landmarks to the Key West Lighthouse and Southernmost Point.",
+    "points": [
+      [
+        "Historic Seaport Harbor Walk",
+        0
+      ],
+      [
+        "Mallory Square",
+        0.9
+      ],
+      [
+        "Truman Little White House exterior",
+        1.4
+      ],
+      [
+        "Mile Marker 0",
+        1.8
+      ],
+      [
+        "Key West Lighthouse",
+        2.3
+      ],
+      [
+        "Southernmost Point",
+        3.2
+      ]
+    ],
+    "location": [
+      -81.801,
+      24.56
+    ],
+    "guide": [
+      [
+        "Start where the island met the sea",
+        "Begin on the public Harbor Walk at Key West Historic Seaport, which is open year-round even though individual shops and tours keep separate hours. Follow the waterfront toward Mallory Square. Cruise schedules and sunset gatherings can make the harbor crowded, so keep the route pedestrian, use marked crossings and stay outside working docks unless a public sign invites entry."
+      ],
+      [
+        "Cross Old Town by its public landmarks",
+        "Continue past the Truman Little White House exterior and Mile Marker 0 toward Whitehead Street. The city and chamber maps place the lighthouse on the same walkable Old Town network. Paid interiors are optional; the in-person path uses sidewalks and exterior checkpoints. Heat, sun and sudden rain are serious even on a short route, so carry water and avoid the hottest part of the day."
+      ],
+      [
+        "Finish between the lighthouse and the ocean",
+        "Reach the Key West Lighthouse exterior, then continue to the Southernmost Point marker. The buoy area can form a long photo line and remains beside active traffic; complete the checkpoint from the public sidewalk without blocking driveways. The geographic claim on the marker is cultural shorthand, while the journey's finish celebrates the coastal town and its navigation history."
+      ]
+    ]
+  },
+  {
+    "id": "silvertenfalls",
+    "name": "Silver Falls Trail of Ten Falls",
+    "region": "Silver Falls State Park, Oregon",
+    "mode": "foot",
+    "miles": 7.2,
+    "interests": [
+      "Caves & Waterfalls"
+    ],
+    "art": "journeys/landmarks/silvertenfalls",
+    "closingArt": "journeys/landmarks/silvertenfalls-finish",
+    "intro": "Hike Oregon's official 7.2-mile Canyon and Rim Trail loop past ten waterfalls, including four amphitheaters the trail passes behind.",
+    "points": [
+      [
+        "South Falls trailhead",
+        0
+      ],
+      [
+        "South Falls",
+        0.8
+      ],
+      [
+        "Lower South Falls",
+        1.9
+      ],
+      [
+        "Winter Falls junction",
+        3.3
+      ],
+      [
+        "North Falls",
+        4.7
+      ],
+      [
+        "Upper North Falls junction",
+        5.4
+      ],
+      [
+        "Rim Trail return",
+        7.2
+      ]
+    ],
+    "location": [
+      -122.655,
+      44.878
+    ],
+    "guide": [
+      [
+        "Descend behind South Falls",
+        "Start in the South Falls District after paying or displaying the current day-use permit. Oregon State Parks defines the full Trail of Ten Falls as a 7.2-mile Canyon Trail and Rim Trail loop with about 800 feet of elevation variation. Sturdy shoes matter: spray, mud, basalt steps and winter ice can make the descent slick even when the parking area feels dry."
+      ],
+      [
+        "Stay on the canyon route through ten falls",
+        "Follow signs past Lower South Falls toward Winter, Middle North and North Falls. Four falls have natural amphitheaters that the official trail passes behind, but wet rock beyond the maintained tread is not an invitation to explore. Pets and bicycles are prohibited on the Canyon Trail and its connector trails; carry water because there are no restrooms or trash cans inside the canyon."
+      ],
+      [
+        "Use the Rim Trail to complete the loop",
+        "Climb out near North Falls and follow the Rim Trail back to South Falls. Park gates close on a seasonal schedule and cell coverage is limited, so start with enough daylight and save the map offline. Current advisories override this manifest: turn around for ice, high water, falling limbs or a posted closure rather than improvising an unmarked bypass."
+      ]
+    ]
+  },
+  {
+    "id": "spacecoastdrive",
+    "name": "Florida Space Coast Launch History Drive",
+    "region": "Cocoa Beach to Kennedy Space Center, Florida",
+    "mode": "road",
+    "miles": 45,
+    "interests": [
+      "Space & Aviation"
+    ],
+    "art": "journeys/landmarks/spacecoastdrive",
+    "closingArt": "journeys/landmarks/spacecoastdrive-finish",
+    "intro": "Drive 45 public-road miles from Alan Shepard Park through Port Canaveral and Space View Park to Kennedy Space Center Visitor Complex.",
+    "points": [
+      [
+        "Alan Shepard Park",
+        0
+      ],
+      [
+        "Port Canaveral",
+        8
+      ],
+      [
+        "Banana River causeway",
+        14
+      ],
+      [
+        "Space View Park",
+        32
+      ],
+      [
+        "NASA Causeway approach",
+        38
+      ],
+      [
+        "Kennedy Space Center Visitor Complex",
+        45
+      ]
+    ],
+    "location": [
+      -80.608,
+      28.357
+    ],
+    "guide": [
+      [
+        "Begin at the astronauts' beach town",
+        "Start at Alan Shepard Park in Cocoa Beach, a public launch-viewing site named for the first American in space. Parking may charge a fee and launch days can transform ordinary traffic. Set navigation before moving, never watch a launch while driving and obey temporary law-enforcement controls around bridges, shoulders and causeways."
+      ],
+      [
+        "Trace the public side of the spaceport",
+        "Travel through Port Canaveral, cross the Banana and Indian River corridors, and stop legally at Space View Park in Titusville. NASA and local tourism guidance list the park as a public viewing site with monuments to Mercury, Gemini, Apollo and Shuttle workers. This journey never enters a military gate, badge office, restricted road or launch hazard area."
+      ],
+      [
+        "Finish at the visitor entrance",
+        "Follow SR 405 and official signs to Kennedy Space Center Visitor Complex. Admission and behind-the-gates tours are optional and follow their own schedules; the public visitor entrance completes the route. Rocket operations can close roads or change access with little notice, so use NASA and local alerts rather than trying to approach a launch pad independently."
+      ]
+    ]
+  },
+  {
+    "id": "indycultural",
+    "name": "Indianapolis Cultural Trail Grand Circuit",
+    "region": "Indianapolis, Indiana",
+    "mode": "foot",
+    "miles": 10.6,
+    "interests": [
+      "Bridges & Skylines"
+    ],
+    "art": "journeys/landmarks/indycultural",
+    "closingArt": "journeys/landmarks/indycultural-finish",
+    "intro": "Walk the expanded 10.6-mile Indianapolis Cultural Trail through all six cultural districts, White River State Park and the downtown skyline.",
+    "points": [
+      [
+        "Monument Circle",
+        0
+      ],
+      [
+        "Mass Ave",
+        1.7
+      ],
+      [
+        "Fountain Square",
+        4.2
+      ],
+      [
+        "Lucas Oil Stadium connection",
+        6.1
+      ],
+      [
+        "White River State Park",
+        8.2
+      ],
+      [
+        "Indiana Avenue",
+        9.4
+      ],
+      [
+        "Monument Circle return",
+        10.6
+      ]
+    ],
+    "location": [
+      -86.158,
+      39.768
+    ],
+    "guide": [
+      [
+        "Choose a practical start on a trail without one",
+        "Begin at Monument Circle and join the Indianapolis Cultural Trail. The trail organization says there is no official start or finish, while Visit Indy describes the expanded walking and bicycling network as 10.6 miles connecting all six cultural districts. Follow the colored pavers and current map rather than treating every downtown sidewalk as part of the route."
+      ],
+      [
+        "Share the linear park across downtown",
+        "Continue through Mass Ave and Fountain Square toward the stadium and White River connections. This is a working transportation trail used by walkers, wheelchairs and bicycles, not a closed promenade. Keep right, look across driveways and intersections, and pause clear of the travel lane for public art or skyline views. Construction detours should be followed exactly as posted."
+      ],
+      [
+        "Return by White River and Indiana Avenue",
+        "Use the expanded connections at White River State Park and Indiana Avenue before closing the circuit at Monument Circle. The 10.6-mile goal is long enough to divide across outings in virtual mode, but an in-person recording should follow the ordered path in one continuous outing or saved pause. Public trail access is free; attractions, parking and events remain optional."
+      ]
+    ]
+  },
+  {
+    "id": "ennisbluebonnet",
+    "name": "Ennis Bluebonnet Scenic Trails Drive",
+    "region": "Ennis and Ellis County, Texas",
+    "mode": "road",
+    "miles": 40,
+    "interests": [
+      "Seasonal Journeys"
+    ],
+    "art": "journeys/landmarks/ennisbluebonnet",
+    "closingArt": "journeys/landmarks/ennisbluebonnet-finish",
+    "intro": "Drive 40 miles of the Official Texas Bluebonnet Trail from downtown Ennis across public Ellis County farm roads during April bloom season.",
+    "points": [
+      [
+        "Ennis Welcome Center",
+        0
+      ],
+      [
+        "FM 1181 countryside",
+        8
+      ],
+      [
+        "Bristol",
+        16
+      ],
+      [
+        "Sugar Ridge Road area",
+        24
+      ],
+      [
+        "Palmer approach",
+        32
+      ],
+      [
+        "Downtown Ennis return",
+        40
+      ]
+    ],
+    "location": [
+      -96.626,
+      32.329
+    ],
+    "guide": [
+      [
+        "Collect the current map in Ennis",
+        "Begin at the Ennis Welcome Center. The Ennis Garden Club maps more than forty miles of official driving trails each April and reports bloom conditions weekly. Because wildflowers shift with weather and land use, the published seasonal map—not a photograph, social-media pin or last year's favorite field—decides which public roads to follow for the strongest display."
+      ],
+      [
+        "Drive the farm roads without entering the fields",
+        "Follow the current signed loop through Ellis County at rural-road speed. Bluebonnets beside the road are often on private property, and soft shoulders can be unsafe or damaging. Stop only where parking is legal, never block a gate or driveway, and keep children and pets away from traffic. The journey records the public-road circuit; it does not require stepping among flowers."
+      ],
+      [
+        "Return knowing the color is seasonal",
+        "Complete the loop in downtown Ennis. The official viewing season normally runs April 1–30, with peak bloom often near the third week, but drought, cold or early heat can move or reduce it. Outside April the roads remain a playable scenic drive, yet travelers should expect ordinary farmland rather than guaranteed blooms and should check current festival traffic plans."
+      ]
+    ]
+  },
+  {
+    "id": "cumberlandtristate",
+    "name": "Cumberland Gap Tri-State Peak Walk",
+    "region": "Kentucky, Tennessee and Virginia",
+    "mode": "foot",
+    "miles": 2.4,
+    "interests": [
+      "State Lines & Borders"
+    ],
+    "art": "journeys/landmarks/cumberlandtristate",
+    "closingArt": "journeys/landmarks/cumberlandtristate-finish",
+    "intro": "Hike 2.4 miles round trip from Thomas Walker parking through the historic Cumberland Gap to Tri-State Peak.",
+    "points": [
+      [
+        "Thomas Walker parking area",
+        0
+      ],
+      [
+        "Object Lesson Road Trail",
+        0.4
+      ],
+      [
+        "Historic Cumberland Gap",
+        0.7
+      ],
+      [
+        "Tri-State Peak",
+        1.2
+      ],
+      [
+        "Cumberland Gap return",
+        1.7
+      ],
+      [
+        "Thomas Walker finish",
+        2.4
+      ]
+    ],
+    "location": [
+      -83.677,
+      36.604
+    ],
+    "guide": [
+      [
+        "Enter the gap on the historic approach",
+        "Start at the Thomas Walker parking area and follow Object Lesson Road Trail into Wilderness Road Trail. National Park Service directions measure the complete parking-to-peak-and-back hike at 2.4 miles. The gravel approach is moderate rather than fully accessible; carry water and use the signed trail even when an unofficial shortcut appears more direct."
+      ],
+      [
+        "Climb from the Gap to three states",
+        "At the historic Cumberland Gap, turn onto Tri-State Peak Trail for the final 0.6-mile climb. The summit marks the meeting of Kentucky, Tennessee and Virginia and overlooks Middlesboro. Boundaries are interpreted on public park land; do not leave the maintained route to chase a phone's coordinate reading or climb monuments for a three-state photograph."
+      ],
+      [
+        "Retrace the route before conditions change",
+        "Return by the same marked trails to Thomas Walker parking. Rain, leaves, ice and summer humidity can make the short elevation gain more demanding than its mileage suggests. Check park alerts and daylight before starting, keep food secured, and remember that winter weather can affect nearby roads even when the lower trail is open."
+      ]
+    ]
+  },
+  {
+    "id": "highway49gold",
+    "name": "California Highway 49 Gold Country Drive",
+    "region": "Oakhurst to Vinton, California",
+    "mode": "road",
+    "miles": 300,
+    "interests": [
+      "Wild West & Gold Rush"
+    ],
+    "art": "journeys/landmarks/highway49gold",
+    "closingArt": "journeys/landmarks/highway49gold-finish",
+    "intro": "Follow 300 miles of California State Route 49 from Oakhurst through Gold Rush towns and Sierra foothills to Vinton.",
+    "points": [
+      [
+        "Oakhurst",
+        0
+      ],
+      [
+        "Mariposa",
+        28
+      ],
+      [
+        "Sonora",
+        82
+      ],
+      [
+        "Angels Camp",
+        98
+      ],
+      [
+        "Jackson",
+        137
+      ],
+      [
+        "Placerville",
+        177
+      ],
+      [
+        "Auburn",
+        204
+      ],
+      [
+        "Nevada City",
+        232
+      ],
+      [
+        "Downieville",
+        274
+      ],
+      [
+        "Vinton",
+        300
+      ]
+    ],
+    "location": [
+      -119.65,
+      37.329
+    ],
+    "guide": [
+      [
+        "Begin where Highway 49 meets the southern mines",
+        "Start in Oakhurst and follow signed California State Route 49 north through Mariposa and the Mother Lode. Visit California describes the Gold Rush road as a 300-plus-mile journey through mining towns and Sierra foothills. Historic districts are active communities, not museum sets; use public parking and treat mine property, ruins and unmarked roads as private or hazardous."
+      ],
+      [
+        "Follow the state highway through changing country",
+        "Continue through Sonora, Angels Camp, Jackson, Placerville, Auburn and Nevada City. The route becomes winding, steep and seasonally challenging as it moves north. Caltrans conditions are authoritative: chain controls, wildfire closures, rock work and one-way traffic can appear after this manifest was published. Fuel early, avoid fatigued night driving and never bypass a closure on a forest road."
+      ],
+      [
+        "Finish beyond the famous mining towns",
+        "Continue through Downieville and Sierra Valley to the northern end near Vinton. The 300-mile goal is intentionally a long road journey that can span several days; pause only in legal locations and arrange lodging before mountain segments. Museums and state historic parks enrich the story but are optional. The stamp recognizes completion of the public highway corridor, not entry to abandoned mines."
+      ]
+    ]
+  },
+  {
+    "id": "kilaueaiki",
+    "name": "Kilauea Iki Crater from the Visitor Center",
+    "region": "Hawaiʻi Volcanoes National Park, Hawaiʻi",
+    "mode": "foot",
+    "miles": 5.3,
+    "interests": [
+      "Volcanoes & Hot Springs"
+    ],
+    "art": "journeys/landmarks/kilaueaiki",
+    "closingArt": "journeys/landmarks/kilaueaiki-finish",
+    "intro": "Hike the official 5.3-mile visitor-center approach and Kīlauea Iki loop through rainforest and across the 1959 lava lake.",
+    "points": [
+      [
+        "Kīlauea Visitor Center",
+        0
+      ],
+      [
+        "Kūpinaʻi Pali",
+        0.9
+      ],
+      [
+        "Kīlauea Iki rim",
+        1.7
+      ],
+      [
+        "Crater floor",
+        2.8
+      ],
+      [
+        "Puʻupuaʻi side",
+        3.8
+      ],
+      [
+        "Crater Rim Trail return",
+        5.3
+      ]
+    ],
+    "location": [
+      -155.257,
+      19.429
+    ],
+    "guide": [
+      [
+        "Use the visitor-center approach",
+        "Begin at Kīlauea Visitor Center and follow Crater Rim Trail toward Kūpinaʻi Pali before joining Kīlauea Iki Trail. The National Park Service measures this approach and loop at 5.3 miles and recommends it when overlook parking is limited or closed. Check volcanic, air-quality and trail alerts immediately before starting; an eruption can change access without notice."
+      ],
+      [
+        "Cross the 1959 lava lake with respect",
+        "Descend roughly 400 feet through rainforest and cross the solidified crater floor on the marked route. Steam, sun, wind and heavy rain can occur in the same outing. Carry water, food and rain protection, leave rocks in place and do not build stone stacks; NPS notes that moving or stacking rocks can be culturally offensive, misleading and unlawful."
+      ],
+      [
+        "Climb back to the rim and visitor center",
+        "Ascend the Puʻupuaʻi side, regain Crater Rim Trail and return to the visitor center. The route is moderate to challenging and normally takes three to four hours. Stay clear of cracks, vents and closed areas, and turn back if sulfur dioxide, poor visibility or official warnings make continuation unsafe. The park's live alert is always more current than this guide."
+      ]
+    ]
+  }
 ];
 for (const {id, location, ...route} of landmarkJourneys) {
  extraJourneys[id] = {
