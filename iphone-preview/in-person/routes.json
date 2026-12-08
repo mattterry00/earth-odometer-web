@@ -1118,5 +1118,95 @@
     "art": "journeys/landmarks/huntsvillerocket",
     "startNote": "Start beside Big Spring Park and follow the mapped drive to the Space & Rocket Center visitor area. Check museum hours and ticket requirements for exhibits.",
     "source": "© OpenStreetMap contributors · ODbL 1.0 · https://www.rocketcenter.com/"
+  },
+  {
+    "id": "deltablues",
+    "title": "Delta Blues Museum to Highway 61 Blues Museum",
+    "place": "Clarksdale to Leland, Mississippi",
+    "walking": false,
+    "art": "journeys/landmarks/deltablues",
+    "startNote": "Drive between three museum neighborhoods via Cleveland. Check each museum separately for tickets and opening times. The mileage covers the roads between them.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0 · https://msbluestrail.org/museums"
+  },
+  {
+    "id": "enchantednd",
+    "title": "Enchanted Highway to Regent",
+    "place": "Southwestern North Dakota",
+    "walking": false,
+    "art": "journeys/landmarks/enchantednd",
+    "startNote": "Drive south from the Geese in Flight visitor pullout to Regent. View the sculptures from designated pullouts. Check local road conditions before setting out.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0 · https://www.ndtourism.com/regent/attractions-entertainment/family-fun/enchanted-highway"
+  },
+  {
+    "id": "sleepybridge",
+    "title": "Sleepy Hollow’s Horseman Bridge",
+    "place": "Sleepy Hollow, New York",
+    "walking": true,
+    "art": "journeys/landmarks/sleepybridge",
+    "startNote": "Follow the public pedestrian approach along North Broadway. View the steel Horseman from the sidewalk. Check churchyard and manor hours separately.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0 · https://visitsleepyhollow.com/guides/legend-landmarks/"
+  },
+  {
+    "id": "taughgorge",
+    "title": "Taughannock Gorge to the Falls",
+    "place": "Finger Lakes, New York",
+    "walking": true,
+    "art": "journeys/landmarks/taughgorge",
+    "startNote": "Walk the signed Gorge Trail one way to the base viewing area. Allow the same distance to return. Check park alerts and stay on the established path.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0 · https://ithacatrails.org/trail/taughannock-falls-gorge-trail/"
+  },
+  {
+    "id": "daytonwright",
+    "title": "West Dayton’s Bicycle Shop and Poet’s Home",
+    "place": "Dayton, Ohio",
+    "walking": true,
+    "art": "journeys/landmarks/daytonwright",
+    "startNote": "Walk the neighborhood streets between the cycle shop and Dunbar’s home. The route connects the exteriors. Check National Park Service tour times for interior visits.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0 · https://www.nps.gov/daav/planyourvisit/directions.htm"
+  },
+  {
+    "id": "deadwoodtower",
+    "title": "Deadwood to Devils Tower via Belle Fourche",
+    "place": "South Dakota to Wyoming",
+    "walking": false,
+    "art": "journeys/landmarks/deadwoodtower",
+    "startNote": "Drive via Belle Fourche to the monument visitor area. Check road conditions, the entrance fee and parking availability. The tower trail is a separate walk.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0 · https://www.nps.gov/deto/planyourvisit/basicinfo.htm"
+  },
+  {
+    "id": "missionmurals",
+    "title": "Clarion Alley to Balmy Alley",
+    "place": "Mission District, San Francisco",
+    "walking": true,
+    "art": "journeys/landmarks/missionmurals",
+    "startNote": "Walk both alleys and the neighborhood between them. These are residential streets. Keep doorways, garages and vehicle access clear while viewing the paintings.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0 · https://www.sftravel.com/article/guide-to-san-franciscos-mission-district-murals"
+  },
+  {
+    "id": "rvacanal",
+    "title": "Richmond’s Canal Walk and Mural District",
+    "place": "Richmond, Virginia",
+    "walking": true,
+    "art": "journeys/landmarks/rvacanal",
+    "startNote": "Follow the downtown riverfront paths toward the Haxall Canal mural district. Use posted pedestrian crossings and follow local signs around construction.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0 · https://venturerichmond.com/outdoors/riverfront-canal-walk/"
+  },
+  {
+    "id": "selmabridge",
+    "title": "Brown Chapel to the Edmund Pettus Bridge",
+    "place": "Selma, Alabama",
+    "walking": true,
+    "art": "journeys/landmarks/selmabridge",
+    "startNote": "Follow a present-day pedestrian connection from the church across the bridge. Use the bridge sidewalk. Check museum and church access before planning indoor visits.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0 · https://www.nps.gov/places/alabama-the-edmund-pettus-bridge.htm"
+  },
+  {
+    "id": "blackwatermd",
+    "title": "Blackwater Wildlife Drive to the Visitor Center",
+    "place": "Eastern Shore, Maryland",
+    "walking": false,
+    "art": "journeys/landmarks/blackwatermd",
+    "startNote": "Drive the eastern portion of Wildlife Drive and take the Key Wallace Road exit to the visitor center. A pass is required. Check refuge closures before departure, especially on hunt days.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0 · https://www.fws.gov/locations/blackwater-national-wildlife-refuge/auto-tour"
   }
 ]

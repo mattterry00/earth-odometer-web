@@ -3009,6 +3009,456 @@ const landmarkJourneys = [
       "The upright rocket outside is a full-scale replica. The museum also displays a historic Saturn V test vehicle indoors, where visitors can see the stages arranged horizontally. Those two views offer very different ways to appreciate the length of the launch vehicle."
     ]
   ]
+},
+{
+  "id": "deltablues",
+  "name": "Delta Blues Museum to Highway 61 Blues Museum",
+  "region": "Clarksdale to Leland, Mississippi",
+  "mode": "road",
+  "miles": 64.8,
+  "interests": [
+    "Music Landmarks"
+  ],
+  "art": "journeys/landmarks/deltablues",
+  "closingArt": "journeys/landmarks/deltablues-finish",
+  "intro": "Drive between three museum neighborhoods via Cleveland. Check each museum separately for tickets and opening times. The mileage covers the roads between them.",
+  "points": [
+    [
+      "Delta Blues Museum approach",
+      0
+    ],
+    [
+      "GRAMMY Museum Mississippi",
+      37.37
+    ],
+    [
+      "North Broad Street in Leland",
+      64.8
+    ]
+  ],
+  "location": [
+    -90.89737,
+    33.405721
+  ],
+  "guide": [
+    [
+      "Clarksdale’s depot",
+      "Start beside the Delta Blues Museum. The old freight depot once moved goods through the Delta. Today the building holds instruments and stories from musicians who made this region heard far beyond Mississippi."
+    ],
+    [
+      "Cleveland’s listening stop",
+      "The GRAMMY Museum shifts the story from a single region to recorded music. If you go inside, listen for what changes when a live performance becomes a recording that can travel without the performer."
+    ],
+    [
+      "North Broad Street",
+      "Leland’s Highway 61 Blues Museum takes its name from the road that linked Delta towns and their musicians. Finish along North Broad Street, where the scale changes from open highway to storefronts just a few steps apart."
+    ]
+  ]
+},
+{
+  "id": "enchantednd",
+  "name": "Enchanted Highway to Regent",
+  "region": "Southwestern North Dakota",
+  "mode": "road",
+  "miles": 32.55,
+  "interests": [
+    "Roadside Americana"
+  ],
+  "art": "journeys/landmarks/enchantednd",
+  "closingArt": "journeys/landmarks/enchantednd-finish",
+  "intro": "Drive south from the Geese in Flight visitor pullout to Regent. View the sculptures from designated pullouts. Check local road conditions before setting out.",
+  "points": [
+    [
+      "Geese in Flight pullout",
+      0
+    ],
+    [
+      "Tin Family pullout",
+      30.38
+    ],
+    [
+      "Regent town center",
+      32.55
+    ]
+  ],
+  "location": [
+    -102.557066,
+    46.421911
+  ],
+  "guide": [
+    [
+      "Geese in Flight",
+      "At the northern end of the route, the open sky shows through a giant flock of metal birds. From farther back the sculpture reads as one silhouette. Up close you can pick out the individual shapes."
+    ],
+    [
+      "A family by the roadside",
+      "The Tin Family was the first sculpture made for the highway. The long approach lets visitors see the figures from a distance before their size becomes clear beside a parked car."
+    ],
+    [
+      "Arrival in Regent",
+      "The sculptures lead travelers into Regent, the town that inspired the project. Once you arrive, look back at the scale of the main street. The metal figures along the drive dwarf many of its buildings."
+    ]
+  ]
+},
+{
+  "id": "sleepybridge",
+  "name": "Sleepy Hollow’s Horseman Bridge",
+  "region": "Sleepy Hollow, New York",
+  "mode": "foot",
+  "miles": 0.19,
+  "interests": [
+    "Haunted Places & Local Legends"
+  ],
+  "art": "journeys/landmarks/sleepybridge",
+  "closingArt": "journeys/landmarks/sleepybridge-finish",
+  "intro": "Follow the public pedestrian approach along North Broadway. View the steel Horseman from the sidewalk. Check churchyard and manor hours separately.",
+  "points": [
+    [
+      "Philipsburg Manor roadside approach",
+      0
+    ],
+    [
+      "Pocantico River crossing",
+      0.13
+    ],
+    [
+      "Old Dutch Church approach",
+      0.19
+    ]
+  ],
+  "location": [
+    -73.86202,
+    41.09042
+  ],
+  "guide": [
+    [
+      "The chase begins",
+      "Washington Irving placed the end of Ichabod Crane’s ride near a real river and church. Start outside the manor and look toward the road. The landmarks fit into a surprisingly short stretch of modern village streets."
+    ],
+    [
+      "Above the Pocantico",
+      "Today’s crossing occupies the setting associated with Irving’s story. Look down at the river, then toward the churchyard. In the tale, reaching the bridge was supposed to put the rider beyond the Horseman’s reach."
+    ],
+    [
+      "The church by the river",
+      "The Old Dutch Church gives the story a landmark that readers can still find. The route finishes at the approach. Visitors can appreciate the church from outside when services or gate hours limit entry."
+    ]
+  ]
+},
+{
+  "id": "taughgorge",
+  "name": "Taughannock Gorge to the Falls",
+  "region": "Finger Lakes, New York",
+  "mode": "foot",
+  "miles": 0.99,
+  "interests": [
+    "Caves & Waterfalls"
+  ],
+  "art": "journeys/landmarks/taughgorge",
+  "closingArt": "journeys/landmarks/taughgorge-finish",
+  "intro": "Walk the signed Gorge Trail one way to the base viewing area. Allow the same distance to return. Check park alerts and stay on the established path.",
+  "points": [
+    [
+      "Lower Gorge Trail entrance",
+      0
+    ],
+    [
+      "Gorge Trail beside the creek",
+      0.55
+    ],
+    [
+      "Falls viewing area",
+      0.99
+    ]
+  ],
+  "location": [
+    -76.610052,
+    42.536564
+  ],
+  "guide": [
+    [
+      "Into the gorge",
+      "Begin near Cayuga Lake and follow the creek upstream. Lower Falls introduces the rock ledges on a smaller scale before the walls rise around the path."
+    ],
+    [
+      "Through the rock layers",
+      "Look across the creek for horizontal bands in the gorge walls. The path follows the bottom of the gorge, so the angle changes as you walk. Stay on the trail even where the streambed appears dry."
+    ],
+    [
+      "The final drop",
+      "At the viewing area, the creek falls 215 feet into the basin. The distant rim helps give the drop its scale. Retrace the Gorge Trail to return to the lower entrance."
+    ]
+  ]
+},
+{
+  "id": "daytonwright",
+  "name": "West Dayton’s Bicycle Shop and Poet’s Home",
+  "region": "Dayton, Ohio",
+  "mode": "foot",
+  "miles": 0.58,
+  "interests": [
+    "Space & Aviation"
+  ],
+  "art": "journeys/landmarks/daytonwright",
+  "closingArt": "journeys/landmarks/daytonwright-finish",
+  "intro": "Walk the neighborhood streets between the cycle shop and Dunbar’s home. The route connects the exteriors. Check National Park Service tour times for interior visits.",
+  "points": [
+    [
+      "Wright Cycle Company building",
+      0
+    ],
+    [
+      "Wright-Dunbar district paths",
+      0.06
+    ],
+    [
+      "Paul Laurence Dunbar House frontage",
+      0.58
+    ]
+  ],
+  "location": [
+    -84.218734,
+    39.757716
+  ],
+  "guide": [
+    [
+      "A bicycle workshop",
+      "Before powered flight, Wilbur and Orville Wright repaired and built bicycles in Dayton. Look at the workshop’s modest street frontage. Their early engineering work happened in the middle of a working neighborhood."
+    ],
+    [
+      "Ink and machinery",
+      "The brothers also ran a printing business. Their friend Paul Laurence Dunbar published a newspaper that they printed. The walk between these sites follows a neighborhood shared by writers, printers and mechanics."
+    ],
+    [
+      "Dunbar’s home",
+      "Dunbar lived here with his mother late in his life. From the street, the house looks domestic in scale after the workshop. A scheduled interior tour gives visitors a closer view of the poet’s surroundings."
+    ]
+  ]
+},
+{
+  "id": "deadwoodtower",
+  "name": "Deadwood to Devils Tower via Belle Fourche",
+  "region": "South Dakota to Wyoming",
+  "mode": "road",
+  "miles": 82.57,
+  "interests": [
+    "Wild West & Gold Rush"
+  ],
+  "art": "journeys/landmarks/deadwoodtower",
+  "closingArt": "journeys/landmarks/deadwoodtower-finish",
+  "intro": "Drive via Belle Fourche to the monument visitor area. Check road conditions, the entrance fee and parking availability. The tower trail is a separate walk.",
+  "points": [
+    [
+      "Downtown Deadwood",
+      0
+    ],
+    [
+      "Tri-State Museum approach",
+      27.11
+    ],
+    [
+      "Devils Tower visitor parking",
+      82.57
+    ]
+  ],
+  "location": [
+    -104.720314,
+    44.590297
+  ],
+  "guide": [
+    [
+      "Leaving Deadwood",
+      "Deadwood grew around a gold rush in a narrow Black Hills gulch. As you leave town, watch how the road trades the close walls of the mining district for the more open country to the north."
+    ],
+    [
+      "Belle Fourche",
+      "At Belle Fourche, the drive turns west toward Wyoming. The Tri-State Museum makes a natural stop to explore the ranching communities that developed beyond the Black Hills mining towns."
+    ],
+    [
+      "At the Tower",
+      "The approach winds up to the visitor area beneath the Tower. Its long rock columns look different at each turn. The site is sacred to many Indigenous nations. Use an official parking area before exploring on foot."
+    ]
+  ]
+},
+{
+  "id": "missionmurals",
+  "name": "Clarion Alley to Balmy Alley",
+  "region": "Mission District, San Francisco",
+  "mode": "foot",
+  "miles": 1.31,
+  "interests": [
+    "Street Art & Murals"
+  ],
+  "art": "journeys/landmarks/missionmurals",
+  "closingArt": "journeys/landmarks/missionmurals-finish",
+  "intro": "Walk both alleys and the neighborhood between them. These are residential streets. Keep doorways, garages and vehicle access clear while viewing the paintings.",
+  "points": [
+    [
+      "Clarion Alley at Valencia Street",
+      0
+    ],
+    [
+      "Mission Street end of Clarion Alley",
+      0.12
+    ],
+    [
+      "Balmy Alley near 25th Street",
+      1.31
+    ]
+  ],
+  "location": [
+    -122.412401,
+    37.751699
+  ],
+  "guide": [
+    [
+      "Clarion Alley",
+      "The first murals stretch along a narrow lane between Valencia and Mission streets. Step back where space allows. A single wall can read as an entire composition from one side of the alley."
+    ],
+    [
+      "At Mission Street",
+      "Outside the alley, look back at the change in scale between a painted lane and a busy commercial street. Continue south through the Mission toward 24th Street and the northern entrance to Balmy Alley."
+    ],
+    [
+      "Balmy Alley",
+      "Garage doors and fences form the surfaces here. Artists have used them to tell stories about migration, community and political life. Painted panels change, so look for the artists’ names beside the works on view today."
+    ]
+  ]
+},
+{
+  "id": "rvacanal",
+  "name": "Richmond’s Canal Walk and Mural District",
+  "region": "Richmond, Virginia",
+  "mode": "foot",
+  "miles": 0.24,
+  "interests": [
+    "Street Art & Murals"
+  ],
+  "art": "journeys/landmarks/rvacanal",
+  "closingArt": "journeys/landmarks/rvacanal-finish",
+  "intro": "Follow the downtown riverfront paths toward the Haxall Canal mural district. Use posted pedestrian crossings and follow local signs around construction.",
+  "points": [
+    [
+      "Eastern Canal Walk approach",
+      0
+    ],
+    [
+      "Haxall Canal walkway",
+      0.16
+    ],
+    [
+      "Canal Walk near the power plant murals",
+      0.24
+    ]
+  ],
+  "location": [
+    -77.43619,
+    37.533735
+  ],
+  "guide": [
+    [
+      "A canal downtown",
+      "Richmond’s canals carried boats past a difficult stretch of the James River. From the walkway, look at how narrow the sheltered water is compared with the river just beyond the buildings."
+    ],
+    [
+      "Water for industry",
+      "The Haxall Canal began as a millrace. Its controlled flow made the water useful for industry. The canal walls and changes of level still make that purpose visible along a short walk."
+    ],
+    [
+      "Walls for painters",
+      "The former power plant district became a canvas for Richmond muralists. Large wall panels let artists work on a scale that is hard to take in from close up. View them from the public canal path."
+    ]
+  ]
+},
+{
+  "id": "selmabridge",
+  "name": "Brown Chapel to the Edmund Pettus Bridge",
+  "region": "Selma, Alabama",
+  "mode": "foot",
+  "miles": 0.96,
+  "interests": [
+    "Civil Rights Landmarks"
+  ],
+  "art": "journeys/landmarks/selmabridge",
+  "closingArt": "journeys/landmarks/selmabridge-finish",
+  "intro": "Follow a present-day pedestrian connection from the church across the bridge. Use the bridge sidewalk. Check museum and church access before planning indoor visits.",
+  "points": [
+    [
+      "Brown Chapel street frontage",
+      0
+    ],
+    [
+      "Water Avenue at the bridge",
+      0.6
+    ],
+    [
+      "National Voting Rights Museum approach",
+      0.96
+    ]
+  ],
+  "location": [
+    -87.017317,
+    32.402287
+  ],
+  "guide": [
+    [
+      "Brown Chapel",
+      "Civil rights organizers gathered at Brown Chapel before marching for voting rights in 1965. Begin at the street frontage and respect the church as an active place of worship."
+    ],
+    [
+      "Water Avenue",
+      "The city streets meet the bridge at the Alabama River. On March 7, 1965, roughly 600 marchers set out from Selma. The rise of the bridge limited what those in front could see on the far side."
+    ],
+    [
+      "Across the river",
+      "Troopers and local lawmen attacked the marchers on Bloody Sunday. The route finishes on the far side near the National Voting Rights Museum, where visitors can learn about the people who organized the campaign."
+    ]
+  ]
+},
+{
+  "id": "blackwatermd",
+  "name": "Blackwater Wildlife Drive to the Visitor Center",
+  "region": "Eastern Shore, Maryland",
+  "mode": "road",
+  "miles": 3.12,
+  "interests": [
+    "Wildlife & Refuges"
+  ],
+  "art": "journeys/landmarks/blackwatermd",
+  "closingArt": "journeys/landmarks/blackwatermd-finish",
+  "intro": "Drive the eastern portion of Wildlife Drive and take the Key Wallace Road exit to the visitor center. A pass is required. Check refuge closures before departure, especially on hunt days.",
+  "points": [
+    [
+      "Wildlife Drive entrance",
+      0
+    ],
+    [
+      "Marsh pools on Wildlife Drive",
+      1.26
+    ],
+    [
+      "Refuge visitor center parking",
+      3.12
+    ]
+  ],
+  "location": [
+    -76.119444,
+    38.444982
+  ],
+  "guide": [
+    [
+      "Into the refuge",
+      "Enter from Key Wallace Drive. Shallow pools, tidal marsh and woodland support different kinds of wildlife within a short distance. Watch for birds from designated pullouts."
+    ],
+    [
+      "Along the pools",
+      "Scan the open water first, then the edges where reeds break the surface. The same pool can look very different as water levels and migrating flocks change through the seasons."
+    ],
+    [
+      "Visitor center",
+      "Leave Wildlife Drive at the signed exit and finish at the visitor area. The visitor center and the drive have separate hours. Stop here to compare the habitats you passed with the refuge map."
+    ]
+  ]
 }
 ];
 for (const {id, location, ...route} of landmarkJourneys) {
