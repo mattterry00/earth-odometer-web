@@ -1955,5 +1955,95 @@
     "art": "journeys/landmarks/kilaueaiki",
     "startNote": "Begin at Kilauea Visitor Center and use the signed Crater Rim and Kilauea Iki trail connection.",
     "source": "National Park Service"
-  }
+  },
+    {
+      "id": "dinosilence",
+      "title": "Dinosaur Sound of Silence Geology Loop",
+      "place": "Dinosaur National Monument, Utah",
+      "walking": true,
+      "art": "journeys/landmarks/dinosilence",
+      "startNote": "Begin at the signed Sound of Silence trailhead on Cub Creek Road and follow numbered posts around the loop.",
+      "source": "National Park Service"
+    },
+    {
+      "id": "hiawathatrail",
+      "title": "Route of the Hiawatha Tunnel and Trestle Walk",
+      "place": "Idaho–Montana border",
+      "walking": true,
+      "art": "journeys/landmarks/hiawathatrail",
+      "startNote": "Begin at the East Portal after confirming the trail is open and your pass, tunnel light and return plan are ready.",
+      "source": "Visit Idaho / Route of the Hiawatha"
+    },
+    {
+      "id": "austinmurals",
+      "title": "Austin South Congress to Burnet Mural Drive",
+      "place": "Austin, Texas",
+      "walking": false,
+      "art": "journeys/landmarks/austinmurals",
+      "startNote": "Begin on South First Street and use public streets and legal parking while following the mural checkpoints north.",
+      "source": "Visit Austin"
+    },
+    {
+      "id": "hburgfreedom",
+      "title": "Hattiesburg 1964 Freedom Summer Driving Tour",
+      "place": "Hattiesburg, Mississippi",
+      "walking": false,
+      "art": "journeys/landmarks/hburgfreedom",
+      "startNote": "Begin at the official Freedom Summer Trail introduction and follow the public 16-stop audio-tour corridor.",
+      "source": "VisitHBURG"
+    },
+    {
+      "id": "tomaleselk",
+      "title": "Tomales Point Tule Elk Trail",
+      "place": "Point Reyes National Seashore, California",
+      "walking": true,
+      "art": "journeys/landmarks/tomaleselk",
+      "startNote": "Begin at Pierce Point Ranch and follow Tomales Point Trail only as far as current conditions safely allow.",
+      "source": "National Park Service"
+    },
+    {
+      "id": "waimeakalalau",
+      "title": "Waimea Canyon to Kalalau Lookout Drive",
+      "place": "Kauaʻi, Hawaiʻi",
+      "walking": false,
+      "art": "journeys/landmarks/waimeakalalau",
+      "startNote": "Begin in Waimea town and use Waimea Canyon Drive and Kōkeʻe Road to the open Kalalau Lookout.",
+      "source": "Hawaiʻi State Parks / HDOT"
+    },
+    {
+      "id": "newportcliff",
+      "title": "Newport Gilded Age Cliff Walk",
+      "place": "Newport, Rhode Island",
+      "walking": true,
+      "art": "journeys/landmarks/newportcliff",
+      "startNote": "Begin at Easton's Beach and follow the public Cliff Walk plus the signed Narragansett-to-Webster detour.",
+      "source": "City of Newport"
+    },
+    {
+      "id": "shenandoahat",
+      "title": "Shenandoah Appalachian Trail End to End",
+      "place": "Shenandoah National Park, Virginia",
+      "walking": true,
+      "art": "journeys/landmarks/shenandoahat",
+      "startNote": "Begin at the Appalachian Trail's Rockfish Gap boundary after obtaining the required backcountry permit and arranging support.",
+      "source": "National Park Service / Appalachian Trail Conservancy"
+    },
+    {
+      "id": "jawsvineyard",
+      "title": "Jaws Martha's Vineyard Filming Locations Drive",
+      "place": "Martha's Vineyard, Massachusetts",
+      "walking": false,
+      "art": "journeys/landmarks/jawsvineyard",
+      "startNote": "Begin in Edgartown and follow public island roads between the official filming-location communities and beaches.",
+      "source": "Martha's Vineyard Chamber of Commerce"
+    },
+    {
+      "id": "harlemjazz",
+      "title": "Harlem Jazz Museum to Apollo Walk",
+      "place": "Harlem, New York City",
+      "walking": true,
+      "art": "journeys/landmarks/harlemjazz",
+      "startNote": "Begin at the National Jazz Museum in Harlem and follow public sidewalks through the heritage checkpoints to the Apollo area.",
+      "source": "National Jazz Museum in Harlem / Apollo Theater"
+    }
 ]
