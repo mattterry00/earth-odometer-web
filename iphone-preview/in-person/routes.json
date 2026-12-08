@@ -1775,5 +1775,95 @@
     "art": "journeys/landmarks/gaprailtrail",
     "startNote": "Treat this as a multi-day walk and verify Big Savage Tunnel status before departure. The tunnel's winter closure has no easy trail detour.",
     "source": "Maryland DNR Great Allegheny Passage and GAP trail rules · https://dnr.maryland.gov/mdtrails/Pages/Greater-Allegheny-Passage.aspx · https://gaptrail.org/plan-a-visit/trail-rules/"
+  },
+  {
+    "id": "wynwoodwalk",
+    "title": "Wynwood Murals and Warehouse Walk",
+    "place": "Miami, Florida",
+    "walking": true,
+    "art": "journeys/landmarks/wynwoodwalk",
+    "startNote": "Walk only on public sidewalks. Wynwood Walls admission is optional; never enter closed courtyards, rooftops, loading zones or private lots.",
+    "source": "Greater Miami & Miami Beach official Wynwood neighborhood and arts guides · https://www.miamiandbeaches.com/neighborhoods/wynwood · https://www.miamiandbeaches.com/things-to-do/art-and-culture/wynwoods-thriving-arts-culture-scene"
+  },
+  {
+    "id": "atlantaking",
+    "title": "Atlanta King District and Sweet Auburn Walk",
+    "place": "Atlanta, Georgia",
+    "walking": true,
+    "art": "journeys/landmarks/atlantaking",
+    "startNote": "Start at the current NPS visitor contact point, use public sidewalks and treat Birth Home presentations and interiors as optional, capacity-limited visits.",
+    "source": "National Park Service Martin Luther King Jr. National Historical Park visitor, map and self-guided guidance · https://www.nps.gov/malu/planyourvisit/index.htm · https://www.nps.gov/malu/planyourvisit/maps.htm"
+  },
+  {
+    "id": "wichitawildlife",
+    "title": "Wichita Mountains Wildlife Byway",
+    "place": "Wichita Mountains Wildlife Refuge, Oklahoma",
+    "walking": false,
+    "art": "journeys/landmarks/wichitawildlife",
+    "startNote": "Check refuge alerts before entering. Roads are generally sunrise to sunset; the Mount Scott spur can close independently. Stay inside the vehicle near bison and longhorn.",
+    "source": "U.S. Fish & Wildlife Service Wichita Mountains Wildlife Refuge and scenic-drive guidance · https://www.fws.gov/locations/wichita-mountains-wildlife-refuge · https://www.fws.gov/story/great-drives-national-wildlife-refuges"
+  },
+  {
+    "id": "sanjuanbyway",
+    "title": "San Juan Island Scenic Byway Loop",
+    "place": "San Juan Island, Washington",
+    "walking": false,
+    "art": "journeys/landmarks/sanjuanbyway",
+    "startNote": "Confirm ferry schedules and vehicle loading, then follow the island's public Scenic Byway. Use legal pullouts and share narrow roads with cyclists and wildlife.",
+    "source": "Visit San Juans official Scenic Byway and San Juan Island day-trip guidance · https://www.visitsanjuans.com/getting-here · https://www.visitsanjuans.com/day-trip-to-san-juan-island"
+  },
+  {
+    "id": "buffalowright",
+    "title": "Buffalo Wright Lakeshore Architecture Drive",
+    "place": "Buffalo to Derby, New York",
+    "walking": false,
+    "art": "journeys/landmarks/buffalowright",
+    "startNote": "View each site from its public approach unless you hold a timed ticket. Never use neighborhood driveways or enter museum grounds outside posted hours.",
+    "source": "Visit Buffalo Wright road trip and official Martin House and Graycliff visitor guidance · https://visitbuffalo.com/wright-road-trip/ · https://martinhouse.org/visit/prepare/ · https://experiencegraycliff.org/visit/plan-your-visit/"
+  },
+  {
+    "id": "canalharpers",
+    "title": "C&O Canal Georgetown to Harpers Ferry",
+    "place": "Washington, D.C. to Harpers Ferry, West Virginia",
+    "walking": true,
+    "art": "journeys/landmarks/canalharpers",
+    "startNote": "Treat this as a multi-day towpath walk, verify current NPS conditions and camping, and use only the signed bridge connection at Harpers Ferry when open.",
+    "source": "National Park Service C&O Canal basic information and current conditions · https://www.nps.gov/choh/planyourvisit/basicinfo.htm · https://www.nps.gov/choh/planyourvisit/conditions.htm"
+  },
+  {
+    "id": "ferrischicago",
+    "title": "Ferris Bueller Chicago Day Off Walk",
+    "place": "Chicago, Illinois",
+    "walking": true,
+    "art": "journeys/landmarks/ferrischicago",
+    "startNote": "Use downtown public sidewalks and marked crossings. Museum, tower and garage interiors are optional and never implied by the exterior checkpoints.",
+    "source": "Choose Chicago and Enjoy Illinois official Ferris Bueller and Chicago screen-location guides · https://www.choosechicago.com/blog/family/your-chicago-location-guide-to-ferris-buellers-day-off/ · https://www.enjoyillinois.com/plan-your-trip/road-trip-itineraries/ferris-buellers-chicago/"
+  },
+  {
+    "id": "austinmusic",
+    "title": "Austin Live Music Landmarks Walk",
+    "place": "Austin, Texas",
+    "walking": true,
+    "art": "journeys/landmarks/austinmusic",
+    "startNote": "Walk public sidewalks in daylight or early evening. Venues remain active businesses; admission, performances and food are optional.",
+    "source": "Visit Austin official downtown walking-tour and country-music landmark guidance · https://www.austintexas.org/things-to-do/tours/downtown-walking-tours/ · https://www.austintexas.org/iconic-austin-music/country/"
+  },
+  {
+    "id": "alilouisville",
+    "title": "Muhammad Ali Louisville Footsteps Drive",
+    "place": "Louisville, Kentucky",
+    "walking": false,
+    "art": "journeys/landmarks/alilouisville",
+    "startNote": "View the childhood home and active schools only from public space. Follow museum, arena and cemetery parking and opening rules.",
+    "source": "Louisville Tourism Footsteps of Greatness and Muhammad Ali visitor guidance · https://www.gotolouisville.com/things-to-do/history/famous-louisvillians/footsteps-of-greatness/ · https://www.gotolouisville.com/ali/"
+  },
+  {
+    "id": "palincoln",
+    "title": "Pennsylvania Lincoln Highway Americana Drive",
+    "place": "Bedford to York, Pennsylvania",
+    "walking": false,
+    "art": "journeys/landmarks/palincoln",
+    "startNote": "Use current drivable U.S. 30 and the Lincoln Highway Association map. Do not follow abandoned, private or non-drivable historic alignments.",
+    "source": "Lincoln Highway Association Pennsylvania route and official map, plus Visit Pennsylvania roadside guidance · https://lincolnhighwayassoc.org/info/pa/ · https://www.lincolnhighwayassoc.org/map/ · https://www.visitpa.com/blog/post/roadside-attractions-pennsylvania/"
   }
 ]

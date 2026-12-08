@@ -9,7 +9,7 @@ Public marketing site and interactive concept demo for Earth Odometer.
 - Responsive marketing homepage, features, and planned pricing
 - Interactive dashboard with simulated lifetime, today, and year mileage
 - Earth laps, Moon progress, and mileage breakdown for walking, running, cycling, driving and flying
-- 193 playable U.S. journeys across 99 walking and 94 driving routes. Browse by Interest includes 24 multi-day walks of at least 10 miles. Ten free walking or running journeys and ten free driving journeys, with additional landmark and national park routes in Premium. One walking and one driving journey can run at the same time.
+- 203 playable U.S. journeys across 104 walking and 99 driving routes. Browse by Interest includes 25 multi-day walks of at least 10 miles. Ten free walking or running journeys and ten free driving journeys, with additional landmark and national park routes in Premium. One walking and one driving journey can run at the same time.
 - Earnable stamps and medals
 - Browser-local demo state, reset and sample controls
 
