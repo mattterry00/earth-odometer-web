@@ -85,3 +85,19 @@ The ten routes below use ordered checkpoint geometry along the cited public road
 - **Newberry Volcano Lava Lands to Caldera Drive** — U.S. Forest Service Newberry National Volcanic Monument map and access guidance · https://www.fs.usda.gov/sites/nfs/files/r06/deschutes/publication/Volcanic%20Vistas%202025.pdf · https://www.fs.usda.gov/r06/deschutes/recreation/newberry-national-volcanic-monument
 - **Fossil Freeway: Scotts Bluff to Hot Springs** — Discover Northwest Nebraska Fossil Freeway and NPS Agate directions · https://discovernwnebraska.com/transportation/ · https://www.nps.gov/agfo/planyourvisit/directions.htm
 - **Great Allegheny Passage End to End** — Maryland DNR Great Allegheny Passage and GAP trail rules · https://dnr.maryland.gov/mdtrails/Pages/Greater-Allegheny-Passage.aspx · https://gaptrail.org/plan-a-visit/trail-rules/
+
+
+## Journeys 194–203
+
+These ten routes continue the approved Browse by Interest order after catalog 193. Ordered geometry follows the cited public sidewalks, roads and towpath. Mileage is a playable goal checked against official mileposts, byway descriptions and public-road itineraries; current closures, ferry schedules and venue hours still govern in-person travel.
+
+- **Wynwood Murals and Warehouse Walk** — Greater Miami & Miami Beach official Wynwood neighborhood and arts guides · https://www.miamiandbeaches.com/neighborhoods/wynwood · https://www.miamiandbeaches.com/things-to-do/art-and-culture/wynwoods-thriving-arts-culture-scene
+- **Atlanta King District and Sweet Auburn Walk** — National Park Service Martin Luther King Jr. National Historical Park visitor, map and self-guided guidance · https://www.nps.gov/malu/planyourvisit/index.htm · https://www.nps.gov/malu/planyourvisit/maps.htm
+- **Wichita Mountains Wildlife Byway** — U.S. Fish & Wildlife Service Wichita Mountains Wildlife Refuge and scenic-drive guidance · https://www.fws.gov/locations/wichita-mountains-wildlife-refuge · https://www.fws.gov/story/great-drives-national-wildlife-refuges
+- **San Juan Island Scenic Byway Loop** — Visit San Juans official Scenic Byway and San Juan Island day-trip guidance · https://www.visitsanjuans.com/getting-here · https://www.visitsanjuans.com/day-trip-to-san-juan-island
+- **Buffalo Wright Lakeshore Architecture Drive** — Visit Buffalo Wright road trip and official Martin House and Graycliff visitor guidance · https://visitbuffalo.com/wright-road-trip/ · https://martinhouse.org/visit/prepare/ · https://experiencegraycliff.org/visit/plan-your-visit/
+- **C&O Canal Georgetown to Harpers Ferry** — National Park Service C&O Canal basic information and current conditions · https://www.nps.gov/choh/planyourvisit/basicinfo.htm · https://www.nps.gov/choh/planyourvisit/conditions.htm
+- **Ferris Bueller Chicago Day Off Walk** — Choose Chicago and Enjoy Illinois official Ferris Bueller and Chicago screen-location guides · https://www.choosechicago.com/blog/family/your-chicago-location-guide-to-ferris-buellers-day-off/ · https://www.enjoyillinois.com/plan-your-trip/road-trip-itineraries/ferris-buellers-chicago/
+- **Austin Live Music Landmarks Walk** — Visit Austin official downtown walking-tour and country-music landmark guidance · https://www.austintexas.org/things-to-do/tours/downtown-walking-tours/ · https://www.austintexas.org/iconic-austin-music/country/
+- **Muhammad Ali Louisville Footsteps Drive** — Louisville Tourism Footsteps of Greatness and Muhammad Ali visitor guidance · https://www.gotolouisville.com/things-to-do/history/famous-louisvillians/footsteps-of-greatness/ · https://www.gotolouisville.com/ali/
+- **Pennsylvania Lincoln Highway Americana Drive** — Lincoln Highway Association Pennsylvania route and official map, plus Visit Pennsylvania roadside guidance · https://lincolnhighwayassoc.org/info/pa/ · https://www.lincolnhighwayassoc.org/map/ · https://www.visitpa.com/blog/post/roadside-attractions-pennsylvania/

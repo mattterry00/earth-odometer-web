@@ -7266,6 +7266,597 @@ const landmarkJourneys = [
       ]
     ]
   }
+,
+  {
+  "id": "wynwoodwalk",
+  "name": "Wynwood Murals and Warehouse Walk",
+  "region": "Miami, Florida",
+  "mode": "foot",
+  "miles": 3.2,
+  "interests": [
+    "Street Art & Murals"
+  ],
+  "art": "journeys/landmarks/wynwoodwalk",
+  "closingArt": "journeys/landmarks/wynwoodwalk-finish",
+  "intro": "Walk 3.2 public-sidewalk miles through Wynwood's mural-covered warehouse district and outdoor art blocks.",
+  "points": [
+    [
+      "Wynwood Walls visitor entrance",
+      0
+    ],
+    [
+      "NW Second Avenue murals",
+      0.6
+    ],
+    [
+      "NW 29th Street galleries",
+      1.2
+    ],
+    [
+      "Wynwood Marketplace area",
+      2
+    ],
+    [
+      "Museum of Graffiti exterior",
+      2.6
+    ],
+    [
+      "Wynwood district finish",
+      3.2
+    ]
+  ],
+  "location": [
+    -80.1992,
+    25.801
+  ],
+  "guide": [
+    [
+      "Begin with the district's public face",
+      "Start outside the Wynwood Walls visitor entrance and use public sidewalks along NW Second Avenue. Greater Miami's official guide describes Wynwood as a former warehouse district where nearly every block became a canvas. Admission to the ticketed Walls complex is optional; the journey's checkpoints remain on public streets and never require entering a gallery or business."
+    ],
+    [
+      "Read change across the warehouse blocks",
+      "Continue north through the legal mural district, noticing how loading doors, windows and old industrial walls shape each composition. Paint changes frequently, so this route treats the neighborhood itself—not one temporary image—as the landmark. Cross only at marked intersections, avoid active loading zones and photograph working studios without blocking their entrances."
+    ],
+    [
+      "Close the loop without claiming private art",
+      "Return through NW Fifth Avenue and the southern warehouse blocks. Murals visible from the sidewalk are the finish experience; fenced lots, rooftops and closed courtyards are never implied public access. Daylight is best for traffic visibility, and event closures or construction should be followed with the nearest legal sidewalk detour."
+    ]
+  ]
+},
+  {
+  "id": "atlantaking",
+  "name": "Atlanta King District and Sweet Auburn Walk",
+  "region": "Atlanta, Georgia",
+  "mode": "foot",
+  "miles": 3.1,
+  "interests": [
+    "Civil Rights Landmarks"
+  ],
+  "art": "journeys/landmarks/atlantaking",
+  "closingArt": "journeys/landmarks/atlantaking-finish",
+  "intro": "Walk 3.1 public-sidewalk miles through Sweet Auburn and the Martin Luther King Jr. National Historical Park district.",
+  "points": [
+    [
+      "Temporary park visitor center",
+      0
+    ],
+    [
+      "Historic Ebenezer Baptist Church",
+      0.4
+    ],
+    [
+      "King Center and reflection pool",
+      0.8
+    ],
+    [
+      "Birth Home block",
+      1.2
+    ],
+    [
+      "APEX Museum exterior",
+      2.1
+    ],
+    [
+      "International Civil Rights Walk of Fame",
+      3.1
+    ]
+  ],
+  "location": [
+    -84.3726,
+    33.7568
+  ],
+  "guide": [
+    [
+      "Start with current park information",
+      "Begin at the park's current visitor contact point at Historic Fire Station No. 6 while the main visitor center is under renovation. The National Park Service publishes current hours, tour availability and maps. Public sidewalks and outdoor memorials make the route playable even when an interior program is full, but never bypass a closure or enter staff-only space."
+    ],
+    [
+      "Walk the places that shaped King's life",
+      "Continue to Historic Ebenezer Baptist Church, the King Center grounds and the Birth Home block. Ranger-led Birth Home presentations are free but capacity-limited and are not required checkpoints. Move quietly through the residential block, view homes from the sidewalk and use the waysides to distinguish preserved historic buildings from active private residences."
+    ],
+    [
+      "Connect Sweet Auburn's wider story",
+      "Extend west toward the APEX Museum exterior before returning to the promenade, Gandhi statue and International Civil Rights Walk of Fame. Businesses and museums keep separate hours, while the outdoor route follows ordinary city crossings. Finish with the district's connected story of worship, organizing, family life and public memory rather than reducing it to a single building."
+    ]
+  ]
+},
+  {
+  "id": "wichitawildlife",
+  "name": "Wichita Mountains Wildlife Byway",
+  "region": "Wichita Mountains Wildlife Refuge, Oklahoma",
+  "mode": "road",
+  "miles": 30,
+  "interests": [
+    "Wildlife & Refuges"
+  ],
+  "art": "journeys/landmarks/wichitawildlife",
+  "closingArt": "journeys/landmarks/wichitawildlife-finish",
+  "intro": "Drive 30 public-road miles across Wichita Mountains prairie, including the open Mount Scott summit spur.",
+  "points": [
+    [
+      "Eastern Highway 49 refuge gate",
+      0
+    ],
+    [
+      "Mount Scott road junction",
+      6
+    ],
+    [
+      "Mount Scott summit",
+      9
+    ],
+    [
+      "Refuge Visitor Center",
+      17
+    ],
+    [
+      "Prairie Dog Town area",
+      21
+    ],
+    [
+      "Holy City area",
+      26
+    ],
+    [
+      "Western refuge gate",
+      30
+    ]
+  ],
+  "location": [
+    -98.49,
+    34.733
+  ],
+  "guide": [
+    [
+      "Enter a working wildlife refuge",
+      "Begin at the eastern Highway 49 gate after checking refuge alerts. The U.S. Fish and Wildlife Service keeps refuge lands and roads generally open sunrise to sunset and warns that cell service is spotty. Bison, longhorn and elk roam freely: remain inside the vehicle near animals, never feed them and be prepared to stop without blocking traffic."
+    ],
+    [
+      "Use the summit spur only when open",
+      "Take the three-mile public road to Mount Scott's summit when gates and weather permit, then return to Highway 49. The Fish and Wildlife Service identifies Highway 49's roughly twenty refuge miles and the summit road as scenic drives. High wind, ice, fire or crowding can close the spur independently; a closure never authorizes walking around the gate."
+    ],
+    [
+      "Cross the prairie on legal roads",
+      "Continue past the visitor center, prairie dog viewing area and Holy City approach toward the western gate. Pull over only in signed parking areas, bring drinking water because potable water is unavailable, and keep a long distance from wildlife. The thirty-mile goal includes the summit out-and-back; if that road is closed, complete the main corridor and return for the spur later."
+    ]
+  ]
+},
+  {
+  "id": "sanjuanbyway",
+  "name": "San Juan Island Scenic Byway Loop",
+  "region": "San Juan Island, Washington",
+  "mode": "road",
+  "miles": 45,
+  "interests": [
+    "Islands & Harbors"
+  ],
+  "art": "journeys/landmarks/sanjuanbyway",
+  "closingArt": "journeys/landmarks/sanjuanbyway-finish",
+  "intro": "Drive a 45-mile public-road loop from Friday Harbor to American Camp, Cattle Point, Lime Kiln and Roche Harbor.",
+  "points": [
+    [
+      "Friday Harbor ferry landing",
+      0
+    ],
+    [
+      "American Camp",
+      9
+    ],
+    [
+      "Cattle Point",
+      14
+    ],
+    [
+      "Lime Kiln Point",
+      26
+    ],
+    [
+      "English Camp",
+      34
+    ],
+    [
+      "Roche Harbor",
+      39
+    ],
+    [
+      "Friday Harbor return",
+      45
+    ]
+  ],
+  "location": [
+    -123.015,
+    48.535
+  ],
+  "guide": [
+    [
+      "Leave the ferry on the island route",
+      "Begin at Friday Harbor after confirming Washington State Ferries schedules and vehicle-loading requirements. Visit San Juans recommends the Scenic Byway for a day trip and identifies the national historical parks, Roche Harbor and Lime Kiln among its stops. Ferry mileage is not part of this forty-five-mile island loop."
+    ],
+    [
+      "Circle the public southern and western roads",
+      "Follow the byway toward American Camp, South Beach, Cattle Point and Lime Kiln Point. Park units, lighthouse grounds and shore access have their own hours, fees and seasonal rules. Stay on paved public roads, use signed pullouts, and never stop in a travel lane for wildlife or water views."
+    ],
+    [
+      "Return through the north end",
+      "Continue through English Camp and Roche Harbor before returning to Friday Harbor. Interior visits, whale tours and businesses are optional; every checkpoint can be completed from an open public approach. Island roads are narrow and shared with cyclists, so drive slowly, expect deer and preserve enough time to meet the return ferry without rushing."
+    ]
+  ]
+},
+  {
+  "id": "buffalowright",
+  "name": "Buffalo Wright Lakeshore Architecture Drive",
+  "region": "Buffalo to Derby, New York",
+  "mode": "road",
+  "miles": 27,
+  "interests": [
+    "Architecture & Design"
+  ],
+  "art": "journeys/landmarks/buffalowright",
+  "closingArt": "journeys/landmarks/buffalowright-finish",
+  "intro": "Drive 27 public-road miles from Frank Lloyd Wright's Martin House through Buffalo to Graycliff above Lake Erie.",
+  "points": [
+    [
+      "Martin House public approach",
+      0
+    ],
+    [
+      "Buffalo AKG district",
+      2
+    ],
+    [
+      "Fontana Boathouse exterior",
+      6
+    ],
+    [
+      "Downtown Buffalo",
+      9
+    ],
+    [
+      "Lake Shore Road",
+      17
+    ],
+    [
+      "Graycliff visitor entrance",
+      27
+    ]
+  ],
+  "location": [
+    -78.848,
+    42.935
+  ],
+  "guide": [
+    [
+      "Begin with the Prairie house in the city",
+      "Start from the public approach to the Martin House in Buffalo's Parkside neighborhood. Visit Buffalo's Wright road-trip guidance connects the region's Wright sites, while the Martin House publishes current tour and pavilion hours. Tickets are optional for this journey; view private neighboring homes only from public streets and never use residential driveways for photographs."
+    ],
+    [
+      "Trace Wright's work toward the waterfront",
+      "Continue past Buffalo's museum district and the public exterior approach to the Fontana Boathouse, then use legal city streets toward NY 5. Wright's regional story includes completed historic buildings and later constructions from his designs. Each site has separate ownership and access, so the route claims only the roadway and signed visitor entrances."
+    ],
+    [
+      "Finish at the lake estate",
+      "Follow Lake Shore Road to Graycliff in Derby, roughly thirty minutes south of Buffalo. Graycliff is a public museum but operates on posted tour days and hours; reaching the visitor entrance completes the checkpoint when it is closed. Do not enter the grounds outside permitted times, and use the lakeside architecture as a contrast with the Martin House's dense urban setting."
+    ]
+  ]
+},
+  {
+  "id": "canalharpers",
+  "name": "C&O Canal Georgetown to Harpers Ferry",
+  "region": "Washington, D.C. to Harpers Ferry, West Virginia",
+  "mode": "foot",
+  "miles": 60.8,
+  "interests": [
+    "Multi-day walks"
+  ],
+  "art": "journeys/landmarks/canalharpers",
+  "closingArt": "journeys/landmarks/canalharpers-finish",
+  "intro": "Walk 60.8 towpath miles from Georgetown's canal mile zero to Lock 33 and the Harpers Ferry connection.",
+  "points": [
+    [
+      "Georgetown mile zero",
+      0
+    ],
+    [
+      "Great Falls",
+      14.3
+    ],
+    [
+      "Edwards Ferry",
+      30.8
+    ],
+    [
+      "Monocacy Aqueduct",
+      42.2
+    ],
+    [
+      "Point of Rocks",
+      48.2
+    ],
+    [
+      "Brunswick",
+      55
+    ],
+    [
+      "Lock 33 and Harpers Ferry connection",
+      60.8
+    ]
+  ],
+  "location": [
+    -77.058,
+    38.903
+  ],
+  "guide": [
+    [
+      "Start a real multi-day towpath walk",
+      "Begin at canal mile zero in Georgetown and treat the route as a multi-day backcountry-style journey, not a sixty-mile day hike. The National Park Service lists the towpath as 184.5 miles overall and publishes a recreation guide by milepost. Plan legal lodging or hiker-biker camping, carry water treatment and check the live conditions page before departure."
+    ],
+    [
+      "Use the canal's numbered landmarks",
+      "Progress through Great Falls, Edwards Ferry, Monocacy Aqueduct, Point of Rocks and Brunswick using the official mileposts. Surface conditions range from compacted stone to mud, and services can be far apart. Stay on the towpath or signed detours, cross roads cautiously and never walk active railroad tracks even when they appear to parallel the canal."
+    ],
+    [
+      "Finish at the reopened Harpers Ferry connection",
+      "Reach Lock 33 at mile 60.8 and use the Goodloe Byron Memorial Footbridge connection only if currently open. The NPS conditions page reported the stairway reopened November 20, 2026, but floods or construction can change access again. If the connection closes, finish safely on the Maryland towpath side; crossing into historic Harpers Ferry is optional."
+    ]
+  ]
+},
+  {
+  "id": "ferrischicago",
+  "name": "Ferris Bueller Chicago Day Off Walk",
+  "region": "Chicago, Illinois",
+  "mode": "foot",
+  "miles": 4.2,
+  "interests": [
+    "Movie Locations"
+  ],
+  "art": "journeys/landmarks/ferrischicago",
+  "closingArt": "journeys/landmarks/ferrischicago-finish",
+  "intro": "Walk 4.2 public-sidewalk miles through downtown Chicago locations seen in Ferris Bueller's Day Off.",
+  "points": [
+    [
+      "Art Institute exterior",
+      0
+    ],
+    [
+      "Grant Park",
+      0.5
+    ],
+    [
+      "Chicago Board of Trade",
+      1.3
+    ],
+    [
+      "Willis Tower exterior",
+      1.8
+    ],
+    [
+      "Daley Plaza",
+      2.8
+    ],
+    [
+      "Dearborn parade corridor",
+      3.4
+    ],
+    [
+      "Federal Plaza and Flamingo",
+      4.2
+    ]
+  ],
+  "location": [
+    -87.6237,
+    41.8796
+  ],
+  "guide": [
+    [
+      "Begin with the museum day out",
+      "Start outside the Art Institute of Chicago, which Choose Chicago highlights in its Ferris Bueller locations guide. A museum ticket and the film-inspired interior art tour are optional. Use Michigan Avenue and Grant Park's public paths, respect event closures and avoid recreating scenes in traffic or on stairways needed by other visitors."
+    ],
+    [
+      "Cross the Loop's screen geography",
+      "Continue to the Board of Trade canyon, Willis Tower exterior and Daley Plaza. The movie compresses locations and time, so this journey uses a safe sidewalk order rather than pretending the screen sequence is a literal route. Building interiors, observation decks and garages have separate admission or business access and are not required."
+    ],
+    [
+      "Finish where public art meets the parade corridor",
+      "Follow the public Dearborn Street area and return to Federal Plaza near Calder's Flamingo. Choose Chicago and Enjoy Illinois document these downtown locations as visitable film landmarks. Complete the walk in daylight, use marked crossings and remember that this is a celebration of public locations—not permission to enter sets, offices or restricted lower-road spaces."
+    ]
+  ]
+},
+  {
+  "id": "austinmusic",
+  "name": "Austin Live Music Landmarks Walk",
+  "region": "Austin, Texas",
+  "mode": "foot",
+  "miles": 4.3,
+  "interests": [
+    "Music Landmarks"
+  ],
+  "art": "journeys/landmarks/austinmusic",
+  "closingArt": "journeys/landmarks/austinmusic-finish",
+  "intro": "Walk 4.3 public-sidewalk miles from the Willie Nelson statue and Sixth Street through East Austin to South Congress.",
+  "points": [
+    [
+      "Willie Nelson statue and Moody Theater",
+      0
+    ],
+    [
+      "Paramount Theatre exterior",
+      0.8
+    ],
+    [
+      "Sixth Street and Congress",
+      1.2
+    ],
+    [
+      "Victory Grill exterior",
+      2.3
+    ],
+    [
+      "Texas Music Museum exterior",
+      2.7
+    ],
+    [
+      "Continental Club exterior",
+      4.3
+    ]
+  ],
+  "location": [
+    -97.747,
+    30.265
+  ],
+  "guide": [
+    [
+      "Start with Austin's televised music landmark",
+      "Begin outside the Moody Theater area and Willie Nelson statue on Willie Nelson Boulevard. Austin's official visitor guide identifies the statue and the city's country-music lineage. The venue interior and any performance require separate tickets; the route starts on the public plaza and counts the exterior landmark in every operating season."
+    ],
+    [
+      "Cross downtown into East Austin history",
+      "Walk past the Paramount exterior and Sixth Street before continuing to the Victory Grill and Texas Music Museum approaches. Clubs are active businesses, and neighborhoods are homes as well as entertainment districts. Use daytime sidewalks for the virtual checkpoint, do not block doors or photograph through private windows, and follow event-related pedestrian controls."
+    ],
+    [
+      "Finish south of the river",
+      "Use a legal Colorado River crossing and public sidewalks to reach the Continental Club exterior on South Congress. This point-to-point walk connects different eras and neighborhoods rather than claiming every important venue. Shows and food are optional, while heat, construction and nightlife crowds can materially change conditions; carry water and choose a time when crossings remain comfortable."
+    ]
+  ]
+},
+  {
+  "id": "alilouisville",
+  "name": "Muhammad Ali Louisville Footsteps Drive",
+  "region": "Louisville, Kentucky",
+  "mode": "road",
+  "miles": 17,
+  "interests": [
+    "Sports Landmarks"
+  ],
+  "art": "journeys/landmarks/alilouisville",
+  "closingArt": "journeys/landmarks/alilouisville-finish",
+  "intro": "Drive 17 public-road miles among Louisville landmarks that shaped Muhammad Ali's life, sport and civic legacy.",
+  "points": [
+    [
+      "Ali Childhood Home exterior",
+      0
+    ],
+    [
+      "Central High School exterior",
+      3
+    ],
+    [
+      "Muhammad Ali Center",
+      6
+    ],
+    [
+      "Columbia Gym exterior",
+      7
+    ],
+    [
+      "Freedom Hall public approach",
+      12
+    ],
+    [
+      "Cave Hill Cemetery visitor route",
+      17
+    ]
+  ],
+  "location": [
+    -85.805,
+    38.253
+  ],
+  "guide": [
+    [
+      "Begin where Cassius Clay grew up",
+      "Start with the public-street view of Ali's childhood home. Louisville Tourism's Footsteps of Greatness guide states that outside photographs are available but there is no inside admittance. Remain on the sidewalk or in a legal parking space, respect the surrounding residential block and never approach the house as if it were an open museum."
+    ],
+    [
+      "Connect school, training and public achievement",
+      "Continue past Central High School, the Muhammad Ali Center and the former Columbia Gym location. The school and university spaces are active institutions; exterior checkpoints do not grant entry. The Ali Center is a ticketed museum with its own hours. Use public roads and legal parking, making the route about the connected places rather than a race between them."
+    ],
+    [
+      "Finish with arena history and reflection",
+      "Drive by the public approach to Freedom Hall, where Ali made his professional debut, then finish via Cave Hill Cemetery's permitted visitor route. The cemetery publishes its own open hours and rules; follow the marked route and leave before closing. This final checkpoint honors Ali as athlete and humanitarian without turning a burial place into a spectacle."
+    ]
+  ]
+},
+  {
+  "id": "palincoln",
+  "name": "Pennsylvania Lincoln Highway Americana Drive",
+  "region": "Bedford to York, Pennsylvania",
+  "mode": "road",
+  "miles": 112,
+  "interests": [
+    "Roadside Americana"
+  ],
+  "art": "journeys/landmarks/palincoln",
+  "closingArt": "journeys/landmarks/palincoln-finish",
+  "intro": "Drive 112 public-road miles from Bedford's giant Coffee Pot along U.S. 30 to the Haines Shoe House near York.",
+  "points": [
+    [
+      "Bedford Coffee Pot",
+      0
+    ],
+    [
+      "Grand View Point",
+      17
+    ],
+    [
+      "Breezewood",
+      31
+    ],
+    [
+      "Chambersburg",
+      63
+    ],
+    [
+      "Gettysburg Lincoln Square",
+      88
+    ],
+    [
+      "York",
+      106
+    ],
+    [
+      "Haines Shoe House public approach",
+      112
+    ]
+  ],
+  "location": [
+    -78.503,
+    40.018
+  ],
+  "guide": [
+    [
+      "Start with a preserved roadside advertisement",
+      "Begin at Bedford's eighteen-foot Coffee Pot, documented by Visit Pennsylvania as a 1927 Lincoln Highway attraction. Use the legal public approach and continue on current drivable roads. The Lincoln Highway Association's map distinguishes surviving alignments from sections that are gone, private or unsuitable, so never follow an abandoned historic line merely for authenticity."
+    ],
+    [
+      "Follow the marked south-central corridor",
+      "Use the U.S. 30 corridor through Breezewood, Chambersburg and Gettysburg. The Lincoln Highway Association describes roughly two hundred marked heritage miles across south-central Pennsylvania; this journey uses a 112-mile playable section. Historic businesses and museums set their own hours, and roadside photographs must be taken only from safe parking areas—not shoulders or travel lanes."
+    ],
+    [
+      "Finish at the house shaped like a shoe",
+      "Continue through York to the public-road view of the Haines Shoe House near Hallam. Visit Pennsylvania identifies the five-story 1949 structure as a recognized roadside oddity near the Lincoln Highway. It can operate as private lodging, so the finish never implies entry, parking on the property or disturbing occupants; complete the checkpoint from a lawful public approach."
+    ]
+  ]
+}
 ];
 for (const {id, location, ...route} of landmarkJourneys) {
  extraJourneys[id] = {
