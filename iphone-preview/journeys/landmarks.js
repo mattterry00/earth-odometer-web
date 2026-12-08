@@ -1,4 +1,5 @@
 const landmarkJourneys = [
+
   {
     "id": "brooklyn",
     "name": "Brooklyn Bridge Promenade",
@@ -565,7 +566,7 @@ const landmarkJourneys = [
     "miles": 1.07,
     "art": "journeys/landmarks/savannah",
     "closingArt": "journeys/landmarks/savannah-finish",
-    "intro": "Walk from Forsyth Fountain to River Street at the Cotton Exchange.",
+    "intro": "Walk from Forsyth Fountain to River Street via Chippewa Square, where the bus stop scenes in Forrest Gump were filmed.",
     "points": [
       [
         "Forsyth Fountain",
@@ -2109,7 +2110,456 @@ const landmarkJourneys = [
     ["Ports facing inland", "At Wilmington, ships reach the city by traveling up the Cape Fear River. Savannah and Charleston also owe their waterfronts to sheltered approaches from the sea. Nags Head puts the Atlantic itself in front of you. That final shift explains a distinction easy to miss on a road map: being a coastal city and having an ocean beach at your front door are different things."],
     ["Onto the Outer Banks", "Beyond Wilmington the final leg reaches Nags Head. Sand, dunes and the open Atlantic give the journey a distinctly different finish from the riverfront streets of Savannah."]
   ]
-  }
+  },
+{
+  "id": "hooverwalk",
+  "name": "Hoover Dam State Line Walk",
+  "region": "Nevada to Arizona",
+  "mode": "foot",
+  "miles": 0.2,
+  "art": "journeys/landmarks/hooverdrive-finish",
+  "closingArt": "journeys/landmarks/hooverdrive",
+  "intro": "Daylight only · One way. From the Nevada end of the crest, follow the open public sidewalk across to Arizona. The map follows the center of the dam. Start on foot after reaching the crest from visitor parking. Check posted access hours and closures.",
+  "location": [
+    -114.737204,
+    36.016176
+  ],
+  "points": [
+    [
+      "Nevada approach",
+      0
+    ],
+    [
+      "Center of the crest",
+      0.12
+    ],
+    [
+      "Arizona approach",
+      0.2
+    ]
+  ],
+  "guide": [
+    [
+      "Nevada approach",
+      "From the Nevada end, trace the curve of the crest with your eye. The dam bows toward Lake Mead. Water presses on that curved wall, and part of the force travels sideways into the rock walls of Black Canyon."
+    ],
+    [
+      "Two states on one sidewalk",
+      "The Colorado River marks the state boundary here. Near the middle of the crossing, look for the state markers and the intake towers rising from the reservoir. Water entering those towers can travel down to the turbines in the power plant below."
+    ],
+    [
+      "Arizona approach",
+      "Look back from the Arizona end to see how closely the concrete fits the canyon walls. Downstream, the high arch of the bypass bridge carries through traffic. This walk ends on the dam itself. Allow time to retrace your steps if you parked in Nevada."
+    ]
+  ]
+},
+{
+  "id": "ferncanyon",
+  "name": "The Lost World · Fern Canyon Loop",
+  "region": "Prairie Creek Redwoods State Park, California",
+  "mode": "foot",
+  "miles": 1.15,
+  "points": [
+    [
+      "Fern Canyon trailhead",
+      0
+    ],
+    [
+      "Upper trail junction",
+      0.62
+    ],
+    [
+      "Return to the trailhead",
+      1.15
+    ]
+  ],
+  "guide": [
+    [
+      "Enter the film location",
+      "From the Gold Bluffs Beach side of the park, the approach begins on an ordinary woodland path. The view changes where Home Creek turns between two nearly vertical green walls. This stretch of Fern Canyon appears in The Lost World: Jurassic Park."
+    ],
+    [
+      "Follow Home Creek",
+      "Look at the walls as well as the creek. Water seeps through the sediment and keeps the banks damp enough for ferns to grow in dense mats. Seasonal footbridges can make creek crossings easier. When they are out, conditions can change the route through the canyon."
+    ],
+    [
+      "Take the upper trail",
+      "At the upper junction, follow the signed return above the canyon. From higher ground you can see the forest that was hidden when the walls filled your view. The approach path leads back to the same trailhead where your walk began."
+    ]
+  ],
+  "art": "journeys/landmarks/ferncanyon",
+  "closingArt": "journeys/landmarks/ferncanyon-finish",
+  "intro": "Begin at the signed Fern Canyon trailhead near Gold Bluffs Beach. Follow the canyon loop along Home Creek and return by the upper trail. Check current road and creek conditions and seasonal reservation requirements with Redwood National and State Parks.",
+  "location": [
+    -124.0655516,
+    41.4006371
+  ],
+  "interests": [
+    "Movie Locations"
+  ]
+},
+{
+  "id": "topgunsd",
+  "name": "Top Gun · San Diego Filming Locations",
+  "region": "San Diego, California",
+  "mode": "road",
+  "miles": 4.59,
+  "points": [
+    [
+      "Kansas City Barbeque",
+      0
+    ],
+    [
+      "Barnett Avenue approach",
+      3.24
+    ],
+    [
+      "Liberty Station",
+      4.59
+    ]
+  ],
+  "guide": [
+    [
+      "The piano scene",
+      "Begin near Kansas City Barbeque on West Harbor Drive. In the original Top Gun, this is where Goose sits down at the piano and plays Great Balls of Fire with Maverick joining in. The present restaurant occupies the same downtown location."
+    ],
+    [
+      "From downtown to the training center",
+      "Leave the waterfront and follow the mapped drive north along Pacific Highway before turning toward Point Loma. This stretch connects the two filming locations. The street layout around Liberty Station still reflects its years as a naval training center."
+    ],
+    [
+      "Charlie and Maverick",
+      "At Liberty Station, park and walk to Roosevelt Road near Solare. Look down the street toward the entrance sign. The area appears in the original film when Charlie follows Maverick after class and again when she drops him off after Goose’s death."
+    ]
+  ],
+  "art": "journeys/landmarks/topgunsd",
+  "closingArt": "journeys/landmarks/topgunsd-finish",
+  "intro": "Begin on West Harbor Drive by Kansas City Barbeque. The mapped drive follows Pacific Highway and Barnett Avenue to Liberty Station. Finish on Historic Decatur Road near Roosevelt Road. Use legal visitor parking to explore the filming locations on foot.",
+  "location": [
+    -117.213775,
+    32.737216
+  ],
+  "interests": [
+    "Movie Locations"
+  ]
+},
+{
+  "id": "district12",
+  "name": "The Hunger Games · Shelby to District 12",
+  "region": "North Carolina",
+  "mode": "road",
+  "miles": 32.58,
+  "art": "journeys/landmarks/district12",
+  "closingArt": "journeys/landmarks/district12-finish",
+  "interests": [
+    "Movie Locations"
+  ],
+  "intro": "Start on the public street at Shelby’s historic courthouse square. Drive to the village visitor entrance. The Shelby warehouse sets are private. Check village admission and hours before visiting.",
+  "points": [
+    [
+      "Uptown Shelby courthouse square",
+      0
+    ],
+    [
+      "Old Shelby Road",
+      21.71
+    ],
+    [
+      "Henry River Mill Village",
+      32.58
+    ]
+  ],
+  "location": [
+    -81.428958,
+    35.695811
+  ],
+  "guide": [
+    [
+      "A real town behind the reaping",
+      "Shelby gave the first Hunger Games film some of its most unsettling public spaces. The reaping and Hob sequences used warehouse spaces near downtown. The courthouse square makes a recognizable public starting point for this drive. The warehouses themselves are private."
+    ],
+    [
+      "The road to District 12",
+      "The journey links two places that editing made into a single fictional district. As you leave Shelby, picture how the filmmakers pieced together the crowd scenes in one town and the homes and shopfront in another. The road between them belongs to present-day North Carolina."
+    ],
+    [
+      "A company town on camera",
+      "At Henry River Mill Village, the houses were already here long before the cameras arrived. Families lived here while the mill produced cotton yarn. The company store and rows of workers’ homes helped establish District 12 on screen. Use the visitor entrance for access to the historic property."
+    ]
+  ]
+},
+{
+  "id": "rockysteps",
+  "name": "Rocky · City Hall to the Museum Steps",
+  "region": "Philadelphia, Pennsylvania",
+  "mode": "foot",
+  "miles": 1.32,
+  "art": "journeys/landmarks/rockysteps",
+  "closingArt": "journeys/landmarks/rockysteps-finish",
+  "interests": [
+    "Movie Locations",
+    "Sports Landmarks"
+  ],
+  "intro": "Start on the northwest side of City Hall and follow the mapped sidewalks to the foot of the Philadelphia Museum of Art steps. The optional climb is beyond the mapped finish.",
+  "points": [
+    [
+      "Philadelphia City Hall",
+      0
+    ],
+    [
+      "Benjamin Franklin Parkway",
+      0.75
+    ],
+    [
+      "Rocky Steps approach",
+      1.32
+    ]
+  ],
+  "location": [
+    -75.180311,
+    39.965117
+  ],
+  "guide": [
+    [
+      "City Hall at street level",
+      "Start near the northwest side of City Hall. The tall central tower makes a useful reference point on this walk. When you approach the art museum later, turn around and look for that same tower framed by the long view down the boulevard."
+    ],
+    [
+      "A walk to a movie finish",
+      "Rocky’s training sequence brought far-flung Philadelphia streets together through editing. This walk gives you a continuous route between two landmarks in the real city. Watch how the street grid opens as the diagonal Benjamin Franklin Parkway brings the museum into view."
+    ],
+    [
+      "The famous staircase",
+      "The route finishes at the base of the museum’s broad east steps. If you choose to climb the seventy-two steps, turn to face the skyline at the top. That change of direction gives the famous moment its view back over Philadelphia."
+    ]
+  ]
+},
+{
+  "id": "memphissound",
+  "name": "Memphis Music · Sun Studio to Stax",
+  "region": "Memphis, Tennessee",
+  "mode": "road",
+  "miles": 3.05,
+  "art": "journeys/landmarks/memphissound",
+  "closingArt": "journeys/landmarks/memphissound-finish",
+  "interests": [
+    "Music Landmarks"
+  ],
+  "intro": "Begin by Sun Studio on Union Avenue and finish by the Stax Museum on East McLemore Avenue. Museum visits and studio tours are separate from the drive.",
+  "points": [
+    [
+      "Sun Studio",
+      0
+    ],
+    [
+      "South Bellevue Boulevard",
+      0.99
+    ],
+    [
+      "Stax Museum",
+      3.05
+    ]
+  ],
+  "location": [
+    -90.031184,
+    35.115512
+  ],
+  "guide": [
+    [
+      "A small room on Union Avenue",
+      "Sun Studio sits close to the street in a modest brick building. Think of a group of musicians playing within earshot of one another in a compact recording room. That working scale is part of the story behind the records that came out of Memphis."
+    ],
+    [
+      "Across the city",
+      "This drive takes you from the edge of downtown into South Memphis. The distance between the studios is short enough to hear a few songs along the way. Each address anchors a different part of the city’s recording history."
+    ],
+    [
+      "Soulsville at the finish",
+      "The Stax Museum occupies the site of the studio where musicians shaped the Memphis soul sound. The marquee recalls the movie theater that once housed the recording operation. Look for the change in neighborhood and building scale around this second landmark."
+    ]
+  ]
+},
+{
+  "id": "detroitmusic",
+  "name": "Detroit Music · Hitsville to Baker’s",
+  "region": "Detroit, Michigan",
+  "mode": "road",
+  "miles": 7.63,
+  "art": "journeys/landmarks/detroitmusic",
+  "closingArt": "journeys/landmarks/detroitmusic-finish",
+  "interests": [
+    "Music Landmarks"
+  ],
+  "intro": "Begin near Hitsville U.S.A. on West Grand Boulevard. Finish on Livernois Avenue at Baker’s Keyboard Lounge. Check each venue separately for tours, performances, and admission.",
+  "points": [
+    [
+      "Motown Museum",
+      0
+    ],
+    [
+      "Livernois Avenue",
+      4.84
+    ],
+    [
+      "Baker’s Keyboard Lounge",
+      7.63
+    ]
+  ],
+  "location": [
+    -83.141628,
+    42.445486
+  ],
+  "guide": [
+    [
+      "The house on West Grand Boulevard",
+      "Hitsville U.S.A. looks strikingly domestic from the street. That scale is part of what makes the Motown story memorable. Records heard around the world started with people working close together in a building that still fits into its neighborhood."
+    ],
+    [
+      "Two kinds of musical work",
+      "The drive connects a recording landmark with a place built around live performance. A studio preserves a particular take that listeners can play again. In a club, the room, the audience and the musicians all contribute to an evening that happens only once."
+    ],
+    [
+      "A jazz address on Livernois",
+      "Baker’s Keyboard Lounge is the destination on Livernois Avenue. Picture the difference between hearing a band from the back of a small club and hearing the same music through speakers at home. Check the performance calendar if you want to hear that difference firsthand."
+    ]
+  ]
+},
+{
+  "id": "cooperstownball",
+  "name": "Cooperstown · Hall of Fame to Doubleday Field",
+  "region": "Cooperstown, New York",
+  "mode": "foot",
+  "miles": 0.16,
+  "art": "journeys/landmarks/cooperstownball",
+  "closingArt": "journeys/landmarks/cooperstownball-finish",
+  "interests": [
+    "Sports Landmarks"
+  ],
+  "intro": "Begin outside the Baseball Hall of Fame on Main Street and follow the mapped walking route to the ballpark approach on Doubleday Court. Check the field schedule for access to the stands.",
+  "points": [
+    [
+      "National Baseball Hall of Fame",
+      0
+    ],
+    [
+      "Main Street at Doubleday Court",
+      0.14
+    ],
+    [
+      "Doubleday Court ballpark approach",
+      0.16
+    ]
+  ],
+  "location": [
+    -74.925733,
+    42.700449
+  ],
+  "guide": [
+    [
+      "Start on Main Street",
+      "The National Baseball Hall of Fame fronts the main street of a small lakeside village. Even from outside, the contrast is striking. Players spent careers traveling between major cities, yet the place that honors them stands among shops and everyday village traffic."
+    ],
+    [
+      "A short village walk",
+      "Follow the streets toward Doubleday Field and watch for the turn away from the storefronts. Part of the charm is how quickly the scene changes. A full baseball diamond sits behind the buildings you pass on this short walk."
+    ],
+    [
+      "A working ballpark",
+      "From the end of Doubleday Court, look for the grandstand and the shape of the grounds beyond it. The museum preserves baseball through objects and stories. Here the dimensions of the playing field let visitors picture a game taking place in front of them."
+    ]
+  ]
+},
+{
+  "id": "iowafield",
+  "name": "Field of Dreams · Dyersville to the Diamond",
+  "region": "Dyersville, Iowa",
+  "mode": "road",
+  "miles": 4.38,
+  "art": "journeys/landmarks/iowafield",
+  "closingArt": "journeys/landmarks/iowafield-finish",
+  "interests": [
+    "Movie Locations",
+    "Sports Landmarks"
+  ],
+  "intro": "Leave downtown Dyersville and follow the mapped roads to the movie site on Lansing Road. Check the site calendar for weather closures, events and visitor access.",
+  "points": [
+    [
+      "Downtown Dyersville",
+      0
+    ],
+    [
+      "Lansing Road",
+      3.7
+    ],
+    [
+      "Field of Dreams Movie Site approach",
+      4.38
+    ]
+  ],
+  "location": [
+    -91.054944,
+    42.497423
+  ],
+  "guide": [
+    [
+      "Leave town for the farm",
+      "Begin in downtown Dyersville, then follow the road out into the surrounding farm country. The change from storefronts to open fields makes a fitting introduction to a movie in which the setting is as recognizable as any individual character."
+    ],
+    [
+      "The approach on Lansing Road",
+      "The final approach leads toward the property where the movie’s baseball diamond and farmhouse became a familiar pair. The look of the landscape changes with the farming season. A winter visit offers a very different view from the tall summer corn seen on screen."
+    ],
+    [
+      "The original movie site",
+      "Finish at the visitor approach and use the designated parking area if you plan to explore. The original movie field and farmhouse belong to the same site. Events, private bookings and weather can affect access, so check the visitor calendar before making the drive."
+    ]
+  ]
+},
+{
+  "id": "fourcorners",
+  "name": "Four Corners · Bluff to the Monument",
+  "region": "Utah, Colorado, New Mexico and Arizona",
+  "mode": "road",
+  "miles": 127.2,
+  "interests": [
+    "State Lines & Borders"
+  ],
+  "art": "journeys/landmarks/fourcorners",
+  "closingArt": "journeys/landmarks/fourcorners-finish",
+  "intro": "Start in Bluff, Utah. Drive through Cortez, Colorado, continue across northwestern New Mexico to Teec Nos Pos, Arizona, then return to the Four Corners Monument visitor area. The monument is a Navajo tribal park with admission and seasonal hours. Check access before setting out.",
+  "location": [
+    -109.04548,
+    36.998639
+  ],
+  "points": [
+    [
+      "Bluff, Utah",
+      0
+    ],
+    [
+      "Cortez, Colorado",
+      75.49
+    ],
+    [
+      "Four Corners Monument visitor area",
+      127.2
+    ]
+  ],
+  "guide": [
+    [
+      "The bluffs above town",
+      "Start among the sandstone cliffs that give Bluff its name. From the road, look for the low corridor traced by the San Juan River. The visible landmarks here are rock, water and long ridgelines. The state boundaries that define this journey are much harder to see."
+    ],
+    [
+      "Through Cortez",
+      "Cortez is the turning point of this drive. The next stretch takes you southwest toward the Four Corners area. On a map the state lines look simple, but the roads cross them at different points. This route continues to Teec Nos Pos in Arizona before doubling back to the monument."
+    ],
+    [
+      "Four states on foot",
+      "The drive ends in the visitor area. Park and continue on foot to the plaza if the tribal park is open. The lines in the paving meet at a single marker. A few steps here take you across the same state boundaries you spent much of the drive approaching."
+    ]
+  ]
+}
 ];
 for (const {id, location, ...route} of landmarkJourneys) {
  extraJourneys[id] = {

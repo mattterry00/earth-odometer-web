@@ -938,5 +938,95 @@
     "art": "journeys/landmarks/drivecarolina",
     "startNote": "Begin at Savannah riverfront and follow the mapped itinerary to Nags Head oceanfront.",
     "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "hooverwalk",
+    "title": "Hoover Dam State Line Walk",
+    "place": "Nevada and Arizona",
+    "walking": true,
+    "art": "journeys/landmarks/hooverdrive-finish",
+    "startNote": "Daylight only · One way. From the Nevada end of the crest, follow the open public sidewalk across to Arizona. The map follows the center of the dam. Start on foot after reaching the crest from visitor parking. Check posted access hours and closures.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0"
+  },
+  {
+    "id": "ferncanyon",
+    "title": "The Lost World · Fern Canyon Loop",
+    "place": "Prairie Creek Redwoods State Park, California",
+    "walking": true,
+    "art": "journeys/landmarks/ferncanyon",
+    "startNote": "Begin at the signed Fern Canyon trailhead near Gold Bluffs Beach. Follow the canyon loop along Home Creek and return by the upper trail. Check current road and creek conditions and seasonal reservation requirements with Redwood National and State Parks.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0 · https://www.nps.gov/thingstodo/ferncanyon.htm"
+  },
+  {
+    "id": "topgunsd",
+    "title": "Top Gun · San Diego Filming Locations",
+    "place": "San Diego, California",
+    "walking": false,
+    "art": "journeys/landmarks/topgunsd",
+    "startNote": "Begin on West Harbor Drive by Kansas City Barbeque. The mapped drive follows Pacific Highway and Barnett Avenue to Liberty Station. Finish on Historic Decatur Road near Roosevelt Road. Use legal visitor parking to explore the filming locations on foot.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0 · https://www.sdmts.com/rider-info/rider-insider/let-mts-be-your-wingman-these-top-gun-filming-locations"
+  },
+  {
+    "id": "district12",
+    "title": "The Hunger Games · Shelby to District 12",
+    "place": "North Carolina",
+    "walking": false,
+    "art": "journeys/landmarks/district12",
+    "startNote": "Start on the public street at Shelby’s historic courthouse square. Drive to the village visitor entrance. The Shelby warehouse sets are private. Check village admission and hours before visiting.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0 · https://www.visitnc.com/itinerary/go-behind-scenes-hunger-games"
+  },
+  {
+    "id": "rockysteps",
+    "title": "Rocky · City Hall to the Museum Steps",
+    "place": "Philadelphia, Pennsylvania",
+    "walking": true,
+    "art": "journeys/landmarks/rockysteps",
+    "startNote": "Start on the northwest side of City Hall and follow the mapped sidewalks to the foot of the Philadelphia Museum of Art steps. The optional climb is beyond the mapped finish.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0 · https://www.visitphilly.com/things-to-do/attractions/the-rocky-statue-and-the-rocky-steps/"
+  },
+  {
+    "id": "memphissound",
+    "title": "Memphis Music · Sun Studio to Stax",
+    "place": "Memphis, Tennessee",
+    "walking": false,
+    "art": "journeys/landmarks/memphissound",
+    "startNote": "Begin by Sun Studio on Union Avenue and finish by the Stax Museum on East McLemore Avenue. Museum visits and studio tours are separate from the drive.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0 · https://staxmuseum.com/visit/memphis/"
+  },
+  {
+    "id": "detroitmusic",
+    "title": "Detroit Music · Hitsville to Baker’s",
+    "place": "Detroit, Michigan",
+    "walking": false,
+    "art": "journeys/landmarks/detroitmusic",
+    "startNote": "Begin near Hitsville U.S.A. on West Grand Boulevard. Finish on Livernois Avenue at Baker’s Keyboard Lounge. Check each venue separately for tours, performances, and admission.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0 · https://www.motownmuseum.org/"
+  },
+  {
+    "id": "cooperstownball",
+    "title": "Cooperstown · Hall of Fame to Doubleday Field",
+    "place": "Cooperstown, New York",
+    "walking": true,
+    "art": "journeys/landmarks/cooperstownball",
+    "startNote": "Begin outside the Baseball Hall of Fame on Main Street and follow the mapped walking route to the ballpark approach on Doubleday Court. Check the field schedule for access to the stands.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0 · https://www.doubledayfield.com/"
+  },
+  {
+    "id": "iowafield",
+    "title": "Field of Dreams · Dyersville to the Diamond",
+    "place": "Dyersville, Iowa",
+    "walking": false,
+    "art": "journeys/landmarks/iowafield",
+    "startNote": "Leave downtown Dyersville and follow the mapped roads to the movie site on Lansing Road. Check the site calendar for weather closures, events and visitor access.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0 · https://www.fieldofdreamsmoviesite.com/"
+  },
+  {
+    "id": "fourcorners",
+    "title": "Four Corners · Bluff to the Monument",
+    "place": "Utah, Colorado, New Mexico and Arizona",
+    "walking": false,
+    "art": "journeys/landmarks/fourcorners",
+    "startNote": "Start in Bluff, Utah. Drive through Cortez, Colorado, continue across northwestern New Mexico to Teec Nos Pos, Arizona, then return to the Four Corners Monument visitor area. The monument is a Navajo tribal park with admission and seasonal hours. Check access before setting out.",
+    "source": "© OpenStreetMap contributors · ODbL 1.0 · https://navajonationparks.org/permits/four-corners-monument/"
   }
 ]

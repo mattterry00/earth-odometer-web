@@ -31,6 +31,90 @@ const destinations = {
  route66: {name:'Route 66',region:'Chicago to Santa Monica',art:'atlas/desert',thumb:'atlas/desert',stamp:'checkpoints/santa-monica',map:'RouteMap',miles:2448,start:842,chapter:'Oklahoma City',chapterArt:'OklahomaStamp'},
 };
 const placeArt=(file,alt='',cls='')=>`<img class="${cls}" src="assets/${file}.jpg" alt="${alt}">`;
+const journeyInterests = {
+  "Movie Locations": [
+    "savannah"
+  ],
+  "Music Landmarks": [],
+  "Sports Landmarks": [
+    "boston"
+  ],
+  "Roadside Americana": [
+    "route66",
+    "prairieroad",
+    "oklahomaroad",
+    "panhandleroad",
+    "pacificroad"
+  ],
+  "Haunted Places & Local Legends": [],
+  "Food Trails": [],
+  "Lighthouses & Coastal Towns": [
+    "monterey",
+    "walkmaine",
+    "drivemaine",
+    "driveoregon"
+  ],
+  "Caves & Waterfalls": [
+    "columbiagorge"
+  ],
+  "Space & Aviation": [],
+  "Bridges & Skylines": [
+    "brooklyn",
+    "goldengate",
+    "chicagoriver",
+    "highline"
+  ],
+  "Seasonal Journeys": [
+    "tunneltrees",
+    "skylinedrive"
+  ],
+  "State Lines & Borders": [
+    "hooverdrive",
+    "hooverwalk"
+  ],
+  "Wild West & Gold Rush": [],
+  "Volcanoes & Hot Springs": [
+    "walklavo",
+    "eolassen",
+    "walkcrla",
+    "craterdrive",
+    "walkyell"
+  ],
+  "Dinosaurs & Fossils": [
+    "walkpefo"
+  ],
+  "Railroads & Old Depots": [
+    "highline"
+  ],
+  "Street Art & Murals": [],
+  "Civil Rights Landmarks": [],
+  "Wildlife & Refuges": [
+    "cadescove"
+  ],
+  "Islands & Harbors": [
+    "floridakeys",
+    "mauidrive"
+  ],
+  "Architecture & Design": [
+    "hooverwalk",
+    "hooverdrive",
+    "brooklyn",
+    "chicagoriver",
+    "savannah"
+  ]
+};
+let selectedInterest = '';
+function matchesInterest(key, interest = selectedInterest) {
+ return !interest || journeyInterests[interest].includes(key) || Boolean(destinations[key].interests?.includes(interest));
+}
+function interestPicker(entries) {
+ const options = ['', ...Object.keys(journeyInterests)].map(name => {
+  const count = entries.filter(([key]) => matchesInterest(key,name)).length;
+  const label = name.replaceAll('&','&amp;');
+  return count ? '<option value="'+label+'"'+(selectedInterest===name?' selected':'')+'>'+(label||'All journeys')+' ('+count+')</option>' : '';
+ }).join('');
+ return '<label for="journey-interest"><strong>Browse by Interest</strong></label><select class="pill wide" style="display:block;width:100%;font-size:16px;margin:8px 0 16px" id="journey-interest">'+options+'</select>';
+}
 const modes = ['foot','road'];
 const modeLabel = {foot:'Walking & Running',road:'By road'};
 const modeFor = key => destinations[key]?.mode || (key==='route66'?'road':'foot');
@@ -278,10 +362,11 @@ function inPersonJourneyAction(key){
 function journeyGroup(id, label, count, content, expanded=false){
  return '<details class="journey-group" data-journey-group="'+id+'"'+(expanded?' open':'')+'><summary>'+label+' <span class="group-count">('+count+')</span></summary>'+content+'</details>';
 }
-function inPersonJourneySection(){
- const routes=Object.entries(destinations).filter(([,route])=>route.miles>0&&!route.archived).sort(byJourneyDistance);
+function inPersonJourneySection(interest=""){
+ const routes=Object.entries(destinations).filter(([key,route])=>route.miles>0&&!route.archived&&matchesInterest(key,interest)).sort(byJourneyDistance);
  const groups=modes.map(mode=>{
   const matching=routes.filter(([key])=>modeFor(key)===mode);
+  if(!matching.length)return "";
   const links=matching.map(entry=>destinationCard(entry,'in-person')).join('');
   return journeyGroup('in-person-'+mode,mode==='foot'?'Walking &amp; Running':'Driving',matching.length,links);
  }).join('');
@@ -373,6 +458,12 @@ function catalogSection(entries, starter){
  }).join('');
  return journeyGroup(tier,title,available.length,groups,true);
 }
+document.addEventListener('change',event=>{
+ if(event.target.id!=='journey-interest')return;
+ selectedInterest=event.target.value;
+ render();
+ document.getElementById('journey-interest')?.focus({preventScroll:true});
+});
 function atlasJourneys(){
  const current=modes.map(mode=>{
   const run=activeRuns[mode];
@@ -384,8 +475,9 @@ function atlasJourneys(){
  }).join('');
  const available=Object.entries(destinations).filter(([,d])=>d.miles&&!d.archived).sort(byJourneyDistance);
  const paused=pausedJourneyEntries();
+ const filtered=available.filter(([key])=>matchesInterest(key));
  const pausedSection=paused.length?'<section><h2>Paused journeys ('+paused.length+')</h2>'+paused.map(destinationCard).join('')+'</section>':'';
- return mark()+'<h1>Journeys</h1>'+journeyChoices()+pausedSection+current+journeyGroupControls()+catalogSection(available,true)+catalogSection(available,false)+inPersonJourneySection();
+ return mark()+'<h1>Journeys</h1>'+journeyChoices()+pausedSection+current+interestPicker(available)+journeyGroupControls()+catalogSection(filtered,true)+catalogSection(filtered,false)+inPersonJourneySection(selectedInterest);
 }
 function completedJourneyRecords(){
  const records=Object.keys(bestMiles).map(key=>[key,destinations[key]]).filter(([key,d])=>d?.miles&&bestMiles[key]>=d.miles);
