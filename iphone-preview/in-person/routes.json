@@ -1595,5 +1595,95 @@
     "art": "journeys/landmarks/detroitmurals",
     "startNote": "Use public Eastern Market streets and the Dequindre Cut. Keep loading areas clear, respect artwork and share the path with cyclists.",
     "source": "City of Detroit and Visit Detroit Eastern Market mural guidance · https://detroitmi.gov/departments/planning-and-development-department/neighborhood-plans/central-design-region/eastern-market · https://visitdetroit.com/destinations/downtown-detroit/eastern-market/"
+  },
+  {
+    "id": "nashvillesitins",
+    "title": "Nashville Sit-Ins to Fisk Civil Rights Walk",
+    "place": "Nashville, Tennessee",
+    "walking": true,
+    "art": "journeys/landmarks/nashvillesitins",
+    "startNote": "Start at the Nashville Public Library and use public sidewalks through downtown, Jefferson Street and Fisk. Active churches, campuses and interiors have separate access.",
+    "source": "Visit Nashville Civil Rights Trail and Nashville Sites walking tour · https://www.visitmusiccity.com/nashville-trip-ideas/us-civil-rights-trail-nashville · https://www.visitmusiccity.com/nashville-trip-ideas/ways-to-explore-black-history-nashville"
+  },
+  {
+    "id": "creolenature",
+    "title": "Creole Nature Trail All-American Road",
+    "place": "Southwest Louisiana",
+    "walking": false,
+    "art": "journeys/landmarks/creolenature",
+    "startNote": "Begin at the signed Sulphur gateway with downloaded maps. Check Louisiana 511, refuge alerts and Cameron ferry status before entering the coastal loop.",
+    "source": "Federal Highway Administration Creole Nature Trail and U.S. Fish & Wildlife Service Sabine refuge · https://fhwaapps.fhwa.dot.gov/bywaysp/StateMaps/Show/byway/2454 · https://www.fws.gov/refuge/sabine/visit-us"
+  },
+  {
+    "id": "bostonharborend",
+    "title": "Boston Harborwalk End to End",
+    "place": "Boston, Massachusetts",
+    "walking": true,
+    "art": "journeys/landmarks/bostonharborend",
+    "startNote": "Complete the Harborwalk as daylight stages, using the official public-access map and legal inland connectors wherever waterfront construction creates a gap.",
+    "source": "Boston Harbor Now official Harborwalk access map and overview · https://www.bostonharborwalk.org/about-the-boston-harborwalk/"
+  },
+  {
+    "id": "oakparkwright",
+    "title": "Oak Park Wright and Prairie Architecture Loop",
+    "place": "Oak Park, Illinois",
+    "walking": true,
+    "art": "journeys/landmarks/oakparkwright",
+    "startNote": "View Wright-designed private homes only from public sidewalks. Home and Studio or Unity Temple interiors are optional, ticketed visits.",
+    "source": "Frank Lloyd Wright Trust Oak Park neighborhood tour and access guidance · https://www.flwright.org/tour/wright-around-oak-park · https://www.flwright.org/visit/plan-your-visit"
+  },
+  {
+    "id": "twistersok",
+    "title": "Twisters Oklahoma Filming Locations Drive",
+    "place": "Central Oklahoma",
+    "walking": false,
+    "art": "journeys/landmarks/twistersok",
+    "startNote": "Use only public-facing stops on Oklahoma's official film map. Do not enter private property, disturb residents or travel during severe-weather watches.",
+    "source": "Oklahoma Film + Music Office official Twisters filming map · https://www.okfilmmusic.org/news/oklahoma-film-music-office-publishes-new-map-highlighting-oklahoma-filming-sites-for-twisters · https://www.okfilmmusic.org/wp-content/uploads/2024/07/Twisters-Locations-Map.pdf"
+  },
+  {
+    "id": "misscountrymusic",
+    "title": "Mississippi Country Music Roots Drive",
+    "place": "Meridian to Philadelphia, Mississippi",
+    "walking": false,
+    "art": "journeys/landmarks/misscountrymusic",
+    "startNote": "Begin at the public Jimmie Rodgers visitor area and finish at Philadelphia's lawful trail-marker and Ellis Theater approaches. Verify museum hours separately.",
+    "source": "Visit Mississippi Country Music Trail · https://visitmississippi.org/things-to-do/country-music-trail/mississippi-country-music-trail-jimmie-rodgers/ · https://visitmississippi.org/things-to-do/country-music-trail/mississippi-country-music-trail-marty-stuart/"
+  },
+  {
+    "id": "packersheritage",
+    "title": "Green Bay Packers Heritage City Walk",
+    "place": "Green Bay, Wisconsin",
+    "walking": true,
+    "art": "journeys/landmarks/packersheritage",
+    "startNote": "Download the official map because plaques do not provide directions to the next stop. The free City Walk has no public restrooms along the route.",
+    "source": "Packers Heritage Trail official route and FAQ · https://www.greenbay.com/listing/packers-heritage-trail/3477/ · https://cms145.packershofandtours.com/explore/heritage-trail/trail-tips"
+  },
+  {
+    "id": "nebraskalincoln",
+    "title": "Nebraska Lincoln Highway Cross-State Drive",
+    "place": "Blair to Kimball, Nebraska",
+    "walking": false,
+    "art": "journeys/landmarks/nebraskalincoln",
+    "startNote": "Stay on signed U.S. 30 rather than accepting an interstate shortcut. Treat the 450-mile cross-state goal as a multi-day drive.",
+    "source": "Nebraska DOT and Visit Nebraska Lincoln Highway byway guidance · https://dot.nebraska.gov/travel/scenic-byways/ · https://visitnebraska.com/lincoln-highway-national-scenic-historic-byway"
+  },
+  {
+    "id": "charlestonlegends",
+    "title": "Charleston Historic District Legends Walk",
+    "place": "Charleston, South Carolina",
+    "walking": true,
+    "art": "journeys/landmarks/charlestonlegends",
+    "startNote": "Use public streets and enter churchyards only when posted open. No checkpoint requires nighttime, a paid tour or entry into a building.",
+    "source": "Charleston Area CVB and Preservation Society self-guided historic routes · https://www.charlestoncvb.com/plan-your-trip/tours-attractions~204/walking-tours~1160/charleston-ghost-graveyard-walking-tour~14388.html · https://www.preservationsociety.org/events-tours/self-guided-walking-tours/"
+  },
+  {
+    "id": "newhavenpizza",
+    "title": "New Haven Apizza and Wooster Square Walk",
+    "place": "New Haven, Connecticut",
+    "walking": true,
+    "art": "journeys/landmarks/newhavenpizza",
+    "startNote": "Walk public sidewalks from Chapel Street to Wooster Square. Food purchases are optional and restaurant queues must not block homes or entrances.",
+    "source": "Discover New Haven and Visit New Haven Wooster Square guidance · https://discovernewhaven.org/day.html · https://visitnewhaven.com/places/wooster-square/"
   }
 ]

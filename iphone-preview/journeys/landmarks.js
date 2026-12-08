@@ -6101,6 +6101,596 @@ const landmarkJourneys = [
         "Continue south through the sunken corridor, noticing how legal murals, older graffiti layers and railroad infrastructure share the walls. The mapped 4.3 miles include an Eastern Market mural circuit plus the greenway connection. Art is protected creative work: enjoy and photograph it without touching, tagging or presenting it as your own. Finish on the public Detroit RiverWalk."
       ]
     ]
+  },
+  {
+    "id": "nashvillesitins",
+    "name": "Nashville Sit-Ins to Fisk Civil Rights Walk",
+    "region": "Nashville, Tennessee",
+    "mode": "foot",
+    "miles": 4.8,
+    "interests": [
+      "Civil Rights Landmarks"
+    ],
+    "art": "journeys/landmarks/nashvillesitins",
+    "closingArt": "journeys/landmarks/nashvillesitins-finish",
+    "intro": "Walk 4.8 public-sidewalk miles from Nashville's downtown sit-in landmarks to Jefferson Street, Clark Memorial Church and Fisk University's Jubilee Hall.",
+    "points": [
+      [
+        "Nashville Public Library Civil Rights Room",
+        0
+      ],
+      [
+        "Woolworth Fifth Avenue",
+        0.4
+      ],
+      [
+        "Witness Walls",
+        1.1
+      ],
+      [
+        "Jefferson Street corridor",
+        2.5
+      ],
+      [
+        "Clark Memorial Church",
+        3.6
+      ],
+      [
+        "Fisk University Jubilee Hall exterior",
+        4.8
+      ]
+    ],
+    "location": [
+      -86.7816,
+      36.1624
+    ],
+    "guide": [
+      [
+        "Start where students took a seat",
+        "Begin at the Nashville Public Library and follow public downtown sidewalks toward Fifth Avenue. Visit Music City identifies the library's Civil Rights Room and the former Woolworth lunch counter as key places in the city's nonviolent desegregation campaign. Interior galleries and businesses keep separate hours; every checkpoint can be completed from legal public access when a building is closed."
+      ],
+      [
+        "Follow the movement beyond downtown",
+        "Continue past Witness Walls and the courthouse area toward Jefferson Street. Nashville's campaign was built through workshops, churches, historically Black colleges and disciplined student organizing, not by one famous confrontation. Use marked crossings on the busy downtown-to-north-Nashville connection and never treat active congregations, campuses or memorials as sets for staged photographs."
+      ],
+      [
+        "Finish at the schools and churches that trained leaders",
+        "Reach Clark Memorial and Fisk University's Jubilee Hall after about 4.8 miles. Visit Nashville notes Clark Memorial's nonviolence workshops and Fisk's central place in Black education. Remain on open campus walks or the public sidewalk, respect services and events, and complete the finish outside if access rules or hours prevent entry."
+      ]
+    ]
+  },
+  {
+    "id": "creolenature",
+    "name": "Creole Nature Trail All-American Road",
+    "region": "Southwest Louisiana",
+    "mode": "road",
+    "miles": 180,
+    "interests": [
+      "Wildlife & Refuges"
+    ],
+    "art": "journeys/landmarks/creolenature",
+    "closingArt": "journeys/landmarks/creolenature-finish",
+    "intro": "Drive the official 180-mile Creole Nature Trail through Louisiana marshes, wildlife refuges, Gulf beaches and Cameron Parish communities.",
+    "points": [
+      [
+        "Sulphur western gateway",
+        0
+      ],
+      [
+        "Sabine National Wildlife Refuge",
+        35
+      ],
+      [
+        "Holly Beach",
+        67
+      ],
+      [
+        "Cameron ferry",
+        82
+      ],
+      [
+        "Cameron Prairie refuge",
+        112
+      ],
+      [
+        "Lake Charles eastern gateway",
+        180
+      ]
+    ],
+    "location": [
+      -93.3774,
+      30.2366
+    ],
+    "guide": [
+      [
+        "Louisiana's 180-mile outback",
+        "Enter from the signed Sulphur gateway and follow the official Creole Nature Trail route on Louisiana highways. The Federal Highway Administration lists the All-American Road at 180 miles and recommends at least four to five driving hours; refuge, beach and food stops can easily turn it into a full day or two. Download navigation before entering low-service marsh country."
+      ],
+      [
+        "Wildlife belongs off the pavement",
+        "Sabine and Cameron Prairie refuges provide legal overlooks and signed side trips. U.S. Fish and Wildlife Service guidance places Sabine's public areas on current posted hours, generally sunrise to sunset. Never stop in a travel lane for an alligator or bird, approach wildlife, feed animals, enter a closed levee road or walk onto marsh shoulder that only looks solid."
+      ],
+      [
+        "Plan around water, weather and the ferry",
+        "The loop uses coastal roads where tropical weather, flooding, road work and ferry operations can interrupt the mapped route. The Cameron ferry may charge a vehicle fee and can suspend service. Check Louisiana 511, refuge alerts and ferry status the same day; turn around rather than cross water over the road. Finish at the legal Lake Charles gateway after the full loop."
+      ]
+    ]
+  },
+  {
+    "id": "bostonharborend",
+    "name": "Boston Harborwalk End to End",
+    "region": "Boston, Massachusetts",
+    "mode": "foot",
+    "miles": 39,
+    "interests": [
+      "Islands & Harbors"
+    ],
+    "art": "journeys/landmarks/bostonharborend",
+    "closingArt": "journeys/landmarks/bostonharborend-finish",
+    "intro": "Build a multi-day 39-mile walking goal across Boston's nearly 40-mile public Harborwalk system from Chelsea Creek to the Neponset River.",
+    "points": [
+      [
+        "Chelsea Creek waterfront",
+        0
+      ],
+      [
+        "Charlestown Navy Yard",
+        8
+      ],
+      [
+        "North End wharves",
+        13
+      ],
+      [
+        "Downtown and Fort Point",
+        19
+      ],
+      [
+        "South Boston waterfront",
+        25
+      ],
+      [
+        "Dorchester shoreline",
+        32
+      ],
+      [
+        "Neponset River finish",
+        39
+      ]
+    ],
+    "location": [
+      -71.0278,
+      42.3875
+    ],
+    "guide": [
+      [
+        "A waterfront system, not one unbroken boardwalk",
+        "Boston Harbor Now describes the Harborwalk as nearly 40 miles of public waterfront access from Chelsea Creek to the Neponset River. Complete this as a multi-day urban journey, using the official web map for current public segments and ordinary sidewalks for signed gaps. Private marinas, construction zones and locked gates are not shortcuts."
+      ],
+      [
+        "Walk neighborhood by neighborhood",
+        "The route moves through East Boston connections, Charlestown, the North End, downtown, Fort Point, South Boston and Dorchester. Tides, snow, special events and waterfront construction can force inland detours, so the mapped 39 miles is a playable goal rather than a promise that every edge follows the water. Carry transit backup and divide the walk into daylight stages."
+      ],
+      [
+        "Public access still has rules",
+        "Chapter 91 access areas mix parks, wharves, residential edges and working maritime property. Follow posted hours, keep emergency and loading areas open, and avoid professional equipment where property rules require permission. Finish near the Neponset River only on the open public path; if a segment closes, use the official detour and preserve the mileage across stages."
+      ]
+    ]
+  },
+  {
+    "id": "oakparkwright",
+    "name": "Oak Park Wright and Prairie Architecture Loop",
+    "region": "Oak Park, Illinois",
+    "mode": "foot",
+    "miles": 3.7,
+    "interests": [
+      "Architecture & Design"
+    ],
+    "art": "journeys/landmarks/oakparkwright",
+    "closingArt": "journeys/landmarks/oakparkwright-finish",
+    "intro": "Walk a 3.7-mile public-sidewalk loop linking Frank Lloyd Wright's Home and Studio, Prairie School houses and Unity Temple in Oak Park.",
+    "points": [
+      [
+        "Frank Lloyd Wright Home and Studio",
+        0
+      ],
+      [
+        "Thomas Gale House",
+        0.7
+      ],
+      [
+        "Arthur Heurtley House",
+        1.4
+      ],
+      [
+        "Moore-Dugal residence area",
+        2.1
+      ],
+      [
+        "Oak Park historic district",
+        2.8
+      ],
+      [
+        "Unity Temple exterior",
+        3.7
+      ]
+    ],
+    "location": [
+      -87.7994,
+      41.8941
+    ],
+    "guide": [
+      [
+        "Architecture from the sidewalk",
+        "Start at the Frank Lloyd Wright Home and Studio, then use accessible public sidewalks through the surrounding historic district. The Frank Lloyd Wright Trust's neighborhood tour covers Wright-designed exteriors and identifies the Home and Studio as the birthplace of the Prairie style. Interior access is optional, ticketed and limited to published hours."
+      ],
+      [
+        "Homes are not museum props",
+        "Many celebrated houses on this loop remain private residences. View facades from the sidewalk, do not step onto lawns or porches, avoid blocking driveways and keep voices low. The 3.7-mile loop expands beyond the Trust's shorter guided circuit so the journey can include several streets and a meaningful walking goal without implying access to interiors."
+      ],
+      [
+        "Finish at Unity Temple",
+        "Reach Unity Temple from the public sidewalk after returning through Oak Park's commercial center. The building has its own tour schedule and accessibility procedures, but the in-person checkpoint does not require admission. Cross Lake Street only at signals and obey temporary construction routing around the active historic site."
+      ]
+    ]
+  },
+  {
+    "id": "twistersok",
+    "name": "Twisters Oklahoma Filming Locations Drive",
+    "region": "Central Oklahoma",
+    "mode": "road",
+    "miles": 145,
+    "interests": [
+      "Movie Locations"
+    ],
+    "art": "journeys/landmarks/twistersok",
+    "closingArt": "journeys/landmarks/twistersok-finish",
+    "intro": "Drive 145 miles among public-facing locations on Oklahoma's official Twisters filming map, from Oklahoma City through Spencer, El Reno and Chickasha.",
+    "points": [
+      [
+        "First National Center, Oklahoma City",
+        0
+      ],
+      [
+        "J&J Trailer area",
+        8
+      ],
+      [
+        "Spencer and Midwest City",
+        24
+      ],
+      [
+        "El Reno Centre Theatre",
+        63
+      ],
+      [
+        "Chickasha 17th Street public approach",
+        108
+      ],
+      [
+        "Oklahoma City return",
+        145
+      ]
+    ],
+    "location": [
+      -97.5164,
+      35.4685
+    ],
+    "guide": [
+      [
+        "Use the official film map, not a storm map",
+        "The Oklahoma Film + Music Office published a Twisters location map after filming across multiple communities. Begin with the public-facing downtown Oklahoma City stop and follow ordinary highways to listed towns. This route celebrates filmmaking; it is never permission to chase severe weather, imitate stunts or enter production land."
+      ],
+      [
+        "Businesses and homes remain real places",
+        "The official map includes operating businesses, a motel, private land and residential streets. View only from lawful public parking or the roadway, confirm business hours before visiting and never enter Brewer Field or another private parcel. Do not idle in front of homes, fly a drone, recreate damage or interfere with local customers."
+      ],
+      [
+        "Historic theatres make safer checkpoints",
+        "Use El Reno's Centre Theatre exterior as the strongest mid-route checkpoint and continue to Chickasha on public streets. The Film Office specifically asks visitors not to disturb private property and to confirm availability. Complete the 145-mile loop back in Oklahoma City; if weather watches are active, postpone rather than turning the journey into a storm chase."
+      ]
+    ]
+  },
+  {
+    "id": "misscountrymusic",
+    "name": "Mississippi Country Music Roots Drive",
+    "region": "Meridian to Philadelphia, Mississippi",
+    "mode": "road",
+    "miles": 40,
+    "interests": [
+      "Music Landmarks"
+    ],
+    "art": "journeys/landmarks/misscountrymusic",
+    "closingArt": "journeys/landmarks/misscountrymusic-finish",
+    "intro": "Drive 40 public-road miles from Jimmie Rodgers landmarks in Meridian to Marty Stuart's country-music trail marker and Congress of Country Music in Philadelphia.",
+    "points": [
+      [
+        "Jimmie Rodgers Museum area",
+        0
+      ],
+      [
+        "Meridian railroad district",
+        3
+      ],
+      [
+        "U.S. 19 north",
+        12
+      ],
+      [
+        "Neshoba County line",
+        28
+      ],
+      [
+        "Marty Stuart trail marker",
+        39
+      ],
+      [
+        "Ellis Theater exterior",
+        40
+      ]
+    ],
+    "location": [
+      -88.701,
+      32.3643
+    ],
+    "guide": [
+      [
+        "Begin with the Singing Brakeman",
+        "Visit Mississippi identifies Meridian native Jimmie Rodgers as a defining founder of country music and places his trail stop near the museum at Highland Park. Museum admission and hours are separate from the drive; use legal public parking and complete the checkpoint outside when closed. Railroad property beyond marked visitor areas remains off limits."
+      ],
+      [
+        "Forty miles between two musical stories",
+        "Follow current navigation north toward Philadelphia on public highways. Rural Mississippi roads may have limited lighting, wildlife and changing work zones, so avoid distracted driving and let a passenger handle audio or route notes. The journey distance includes the city approaches rather than promising a museum-to-marker straight line."
+      ],
+      [
+        "Finish with a living tradition",
+        "Visit Mississippi's Country Music Trail recognizes Philadelphia native Marty Stuart, and the Congress of Country Music is developing around the restored Ellis Theater. Buildings and performances keep current schedules and may require tickets. Finish at the lawful public arrival point without assuming every planned museum space is open."
+      ]
+    ]
+  },
+  {
+    "id": "packersheritage",
+    "name": "Green Bay Packers Heritage City Walk",
+    "region": "Green Bay, Wisconsin",
+    "mode": "foot",
+    "miles": 2.8,
+    "interests": [
+      "Sports Landmarks"
+    ],
+    "art": "journeys/landmarks/packersheritage",
+    "closingArt": "journeys/landmarks/packersheritage-finish",
+    "intro": "Follow the official less-than-three-mile Packers Heritage Trail City Walk past downtown plaques, team birthplace sites and old City Stadium history.",
+    "points": [
+      [
+        "Neville Public Museum entrance",
+        0
+      ],
+      [
+        "Packers birthplace plaque",
+        0.5
+      ],
+      [
+        "Historic train depot",
+        1
+      ],
+      [
+        "Curly Lambeau childhood area",
+        1.6
+      ],
+      [
+        "Old City Stadium site",
+        2.3
+      ],
+      [
+        "Downtown trail finish",
+        2.8
+      ]
+    ],
+    "location": [
+      -88.0174,
+      44.5184
+    ],
+    "guide": [
+      [
+        "Carry the map because the plaques do not lead you",
+        "Destination Greater Green Bay describes the official City Walk as less than three miles with commemorative plaques beginning near the Neville Public Museum. The trail's own guidance warns that there are no directional signs between plaques, so download the current map before starting rather than wandering onto private property."
+      ],
+      [
+        "A team history spread through a working city",
+        "Use sidewalks and marked crossings to connect downtown sites, the train-depot story and old City Stadium history. Some related spur plaques are better reached by bike or car and are not required for this 2.8-mile walking route. Game days, winter snow and downtown events can change crossings and parking."
+      ],
+      [
+        "Free to walk, but plan basic needs",
+        "The official FAQ says the City Walk is free and has no public restrooms along the route. Carry water, use open facilities before departure and keep plaques clear for other visitors. Complete the last downtown checkpoint without entering a school, residence or ticketed stadium area."
+      ]
+    ]
+  },
+  {
+    "id": "nebraskalincoln",
+    "name": "Nebraska Lincoln Highway Cross-State Drive",
+    "region": "Blair to Kimball, Nebraska",
+    "mode": "road",
+    "miles": 450,
+    "interests": [
+      "Roadside Americana"
+    ],
+    "art": "journeys/landmarks/nebraskalincoln",
+    "closingArt": "journeys/landmarks/nebraskalincoln-finish",
+    "intro": "Cross Nebraska on approximately 450 miles of historic U.S. 30, America's first coast-to-coast highway, from Blair to Kimball.",
+    "points": [
+      [
+        "Blair eastern gateway",
+        0
+      ],
+      [
+        "Fremont",
+        24
+      ],
+      [
+        "Columbus",
+        73
+      ],
+      [
+        "Grand Island",
+        136
+      ],
+      [
+        "Kearney",
+        188
+      ],
+      [
+        "Gothenburg Pony Express Station",
+        248
+      ],
+      [
+        "North Platte",
+        298
+      ],
+      [
+        "Ogallala",
+        353
+      ],
+      [
+        "Sidney",
+        425
+      ],
+      [
+        "Kimball",
+        450
+      ]
+    ],
+    "location": [
+      -96.125,
+      41.5444
+    ],
+    "guide": [
+      [
+        "Choose U.S. 30 over the interstate",
+        "Nebraska tourism maps the Lincoln Highway National Scenic and Historic Byway across the state on U.S. 30, while Nebraska DOT describes the designated corridor at roughly 400 miles and the tourism itinerary totals about 450 miles with gateway approaches. Follow signed U.S. 30 and current navigation rather than allowing an app to reroute the journey onto I-80."
+      ],
+      [
+        "A cross-state goal deserves more than one day",
+        "Plan this as a long-form drive through Fremont, Columbus, Grand Island, Kearney, Gothenburg, North Platte, Ogallala and Sidney. Fuel early, schedule sleep, expect trains and farm traffic, and stop only at public museums, parks or businesses. Weather on the plains can change visibility and road conditions over hundreds of miles."
+      ],
+      [
+        "History shares the road with present-day towns",
+        "The byway follows the story of early transcontinental motoring, but U.S. 30 is still a working local highway. Respect speed changes through communities, railroad crossings and private roadside relics. Finish in Kimball after about 450 app miles; if construction requires a signed detour, keep the legal route and allow the odometer to absorb the small difference."
+      ]
+    ]
+  },
+  {
+    "id": "charlestonlegends",
+    "name": "Charleston Historic District Legends Walk",
+    "region": "Charleston, South Carolina",
+    "mode": "foot",
+    "miles": 3.6,
+    "interests": [
+      "Haunted Places & Local Legends"
+    ],
+    "art": "journeys/landmarks/charlestonlegends",
+    "closingArt": "journeys/landmarks/charlestonlegends-finish",
+    "intro": "Walk 3.6 miles of public Charleston streets linking old wharves, churchyards, historic markers and the Battery behind the city's enduring legends.",
+    "points": [
+      [
+        "Old Exchange exterior",
+        0
+      ],
+      [
+        "Powder Magazine area",
+        0.7
+      ],
+      [
+        "St. Philip's churchyard exterior",
+        1.2
+      ],
+      [
+        "Circular Church area",
+        1.8
+      ],
+      [
+        "Unitarian churchyard exterior",
+        2.4
+      ],
+      [
+        "The Battery",
+        3.6
+      ]
+    ],
+    "location": [
+      -79.927,
+      32.7778
+    ],
+    "guide": [
+      [
+        "Legends live beside documented history",
+        "Begin at the Old Exchange exterior and use public sidewalks through the historic district. Charleston's official visitor resources promote ghost and graveyard stories, while preservation organizations provide researched marker and cemetery tours. Treat folklore as storytelling rather than proof and do not invent tragedy where people lived, worshipped or were buried."
+      ],
+      [
+        "Churchyards have gates and hours",
+        "Several atmospheric burial grounds are owned by active congregations. Enter only when signs explicitly allow it, stay on paths, never touch stones and complete exterior checkpoints from the sidewalk when gates are closed. A paid guide may have access that an independent visitor does not. Nighttime is not permission to trespass."
+      ],
+      [
+        "Finish at the harbor before conditions turn unsafe",
+        "Continue south to the Battery on lit public streets, using crosswalks over uneven historic paving. Heat, thunderstorms and tidal flooding can change a short route quickly. The 3.6-mile journey is fully playable during daylight; no checkpoint requires darkness, paranormal equipment or entry into a building."
+      ]
+    ]
+  },
+  {
+    "id": "newhavenpizza",
+    "name": "New Haven Apizza and Wooster Square Walk",
+    "region": "New Haven, Connecticut",
+    "mode": "foot",
+    "miles": 3.2,
+    "interests": [
+      "Food Trails"
+    ],
+    "art": "journeys/landmarks/newhavenpizza",
+    "closingArt": "journeys/landmarks/newhavenpizza-finish",
+    "intro": "Walk 3.2 miles from Chapel Street and the New Haven Green through downtown pizza landmarks to Wooster Street and Wooster Square.",
+    "points": [
+      [
+        "Chapel Street",
+        0
+      ],
+      [
+        "New Haven Green",
+        0.6
+      ],
+      [
+        "Downtown apizza stop",
+        1.1
+      ],
+      [
+        "State Street crossing",
+        1.7
+      ],
+      [
+        "Wooster Street",
+        2.4
+      ],
+      [
+        "Wooster Square Park loop",
+        3.2
+      ]
+    ],
+    "location": [
+      -72.9292,
+      41.3058
+    ],
+    "guide": [
+      [
+        "Walk from campus streets toward the ovens",
+        "Discover New Haven recommends crossing from Chapel Street and the Green toward Wooster Square, where the city's coal-fired pizza tradition is concentrated. This route uses public sidewalks and does not require buying food. Restaurants have independent hours, lines, accessibility and reservation rules, so one closed dining room never blocks the journey."
+      ],
+      [
+        "Taste without turning the sidewalk into a queue",
+        "Downtown and Wooster Street pizzerias can draw long waits. Stand only where staff direct, keep entrances and residential stoops clear, and use crosswalks on Chapel and State streets. The 3.2-mile loop adds downtown and park mileage to a food trail that many commercial tours cover in a much shorter distance."
+      ],
+      [
+        "Finish in a living Italian-American neighborhood",
+        "Loop through Wooster Square Park and finish near the public green space. Local visitor resources describe the district's Italian roots, historic row houses and world-famous restaurants, but it remains a residential neighborhood. Carry out trash, avoid loud late-night groups and photograph homes only from public space."
+      ]
+    ]
   }
 ];
 for (const {id, location, ...route} of landmarkJourneys) {
