@@ -1208,5 +1208,32 @@
     "art": "journeys/landmarks/blackwatermd",
     "startNote": "Drive the eastern portion of Wildlife Drive and take the Key Wallace Road exit to the visitor center. A pass is required. Check refuge closures before departure, especially on hunt days.",
     "source": "© OpenStreetMap contributors · ODbL 1.0 · https://www.fws.gov/locations/blackwater-national-wildlife-refuge/auto-tour"
+  },
+  {
+    "id": "minuteman",
+    "title": "Minuteman Bikeway",
+    "place": "Cambridge to Bedford, Massachusetts",
+    "walking": true,
+    "art": "journeys/landmarks/minuteman",
+    "startNote": "Start at Alewife Station and follow the former railroad past Spy Pond and Lexington Depot to Bedford Depot Park.",
+    "source": "MassGIS Bike Trails and © OpenStreetMap contributors (ODbL 1.0), Arlington crossing · https://minutemanbikeway.org/"
+  },
+  {
+    "id": "sfcrosstown",
+    "title": "San Francisco Crosstown Trail",
+    "place": "Candlestick Point to Lands End, California",
+    "walking": true,
+    "art": "journeys/landmarks/sfcrosstown",
+    "startNote": "Begin at Candlestick Point on San Francisco Bay. Cross the city through McLaren Park, Glen Canyon and Golden Gate Park to reach the Pacific at Lands End.",
+    "source": "SF Crosstown Trail official walking map · https://crosstowntrail.org/crosstown-trail/"
+  },
+  {
+    "id": "coeurtrail",
+    "title": "Trail of the Coeur d’Alenes",
+    "place": "Plummer to Mullan, Idaho",
+    "walking": true,
+    "art": "journeys/landmarks/coeurtrail",
+    "startNote": "Leave the Plummer trailhead for Chatcolet Bridge. Follow the lake and river into the Silver Valley, then continue through Wallace to Mullan.",
+    "source": "Idaho Department of Parks and Recreation trail GIS · https://parksandrecreation.idaho.gov/state-park/trail-of-the-coeur-dalenes/"
   }
 ]

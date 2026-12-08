@@ -3459,6 +3459,185 @@ const landmarkJourneys = [
       "Leave Wildlife Drive at the signed exit and finish at the visitor area. The visitor center and the drive have separate hours. Stop here to compare the habitats you passed with the refuge map."
     ]
   ]
+},
+{
+  "id": "minuteman",
+  "name": "Minuteman Bikeway",
+  "region": "Cambridge to Bedford, Massachusetts",
+  "mode": "foot",
+  "miles": 10.1,
+  "interests": [
+    "Railroads & Old Depots"
+  ],
+  "art": "journeys/landmarks/minuteman",
+  "closingArt": "journeys/landmarks/minuteman-finish",
+  "checkpointArt": [
+    "journeys/landmarks/minuteman-pond",
+    "journeys/landmarks/minuteman-lexington",
+    "journeys/landmarks/minuteman-finish"
+  ],
+  "intro": "Start at Alewife Station and follow the former railroad past Spy Pond and Lexington Depot to Bedford Depot Park.",
+  "points": [
+    [
+      "Alewife Station",
+      0.0
+    ],
+    [
+      "Spy Pond",
+      1.2
+    ],
+    [
+      "Lexington Depot",
+      6.3
+    ],
+    [
+      "Bedford Depot Park",
+      10.1
+    ]
+  ],
+  "location": [
+    -71.277276,
+    42.485812
+  ],
+  "guide": [
+    [
+      "A railway out of Cambridge",
+      "Start at Alewife, where the Red Line ends and the old railroad right-of-way continues northwest. Near Spy Pond the water opens up beside the trail. The gentle grade that made sense for trains also makes this a natural place to settle into a walking rhythm."
+    ],
+    [
+      "Lexington Depot",
+      "The trail leads straight into Lexington Center beside the depot. The Battle Green is a short detour from here. The fighting of April 1775 and the railroad belong to different chapters of the town’s history, close enough together to explore on foot."
+    ],
+    [
+      "Bedford Depot Park",
+      "At South Road, look for the surviving freight house. Freight once finished its journey here and went the rest of the way by local roads. This is the end of the Minuteman Bikeway, even though other trails carry on beyond the depot."
+    ]
+  ]
+},
+{
+  "id": "sfcrosstown",
+  "name": "San Francisco Crosstown Trail",
+  "region": "Candlestick Point to Lands End, California",
+  "mode": "foot",
+  "miles": 18.7,
+  "interests": [
+    "Islands & Harbors"
+  ],
+  "art": "journeys/landmarks/sfcrosstown",
+  "closingArt": "journeys/landmarks/sfcrosstown-finish",
+  "checkpointArt": [
+    "journeys/landmarks/sfcrosstown-mclaren",
+    "journeys/landmarks/sfcrosstown-canyon",
+    "journeys/landmarks/sfcrosstown-park",
+    "journeys/landmarks/sfcrosstown-finish"
+  ],
+  "intro": "Begin at Candlestick Point on San Francisco Bay. Cross the city through McLaren Park, Glen Canyon and Golden Gate Park to reach the Pacific at Lands End.",
+  "points": [
+    [
+      "Candlestick Point",
+      0.0
+    ],
+    [
+      "McLaren Park",
+      4.3
+    ],
+    [
+      "Glen Canyon",
+      7.5
+    ],
+    [
+      "Golden Gate Park",
+      13.0
+    ],
+    [
+      "Lands End Lookout",
+      18.7
+    ]
+  ],
+  "location": [
+    -122.511637,
+    37.779454
+  ],
+  "guide": [
+    [
+      "The bay shore and McLaren Park",
+      "At Candlestick Point the water is San Francisco Bay. The route turns inland, and by McLaren Park you can look back from the hills toward the shore where you started. Between the two, ordinary neighborhood streets link paths that are easy to miss on a conventional city tour."
+    ],
+    [
+      "Glen Canyon",
+      "Past the Glen Park neighborhood, the route slips into a canyon surrounded by city blocks. Rock and scrub rise on either side. The stairways on the next stretches make the shape of San Francisco’s hills especially clear underfoot."
+    ],
+    [
+      "Across the city to the Pacific",
+      "Golden Gate Park provides another change of scenery before the final stretch through the northwest corner of the city. At Lands End Lookout the water ahead is the Pacific Ocean. Crossing from one shore to the other gives this diagonal journey its unmistakable finish."
+    ]
+  ]
+},
+{
+  "id": "coeurtrail",
+  "name": "Trail of the Coeur d’Alenes",
+  "region": "Plummer to Mullan, Idaho",
+  "mode": "foot",
+  "miles": 73,
+  "interests": [
+    "Railroads & Old Depots",
+    "Bridges & Skylines",
+    "Wildlife & Refuges"
+  ],
+  "art": "journeys/landmarks/coeurtrail",
+  "closingArt": "journeys/landmarks/coeurtrail-finish",
+  "checkpointArt": [
+    "journeys/landmarks/coeurtrail",
+    "journeys/landmarks/coeurtrail-harrison",
+    "journeys/landmarks/coeurtrail-cataldo",
+    "journeys/landmarks/coeurtrail-wallace",
+    "journeys/landmarks/coeurtrail-finish"
+  ],
+  "intro": "Leave the Plummer trailhead for Chatcolet Bridge. Follow the lake and river into the Silver Valley, then continue through Wallace to Mullan.",
+  "points": [
+    [
+      "Plummer trailhead",
+      0.0
+    ],
+    [
+      "Chatcolet Bridge",
+      8.6
+    ],
+    [
+      "Harrison",
+      16.0
+    ],
+    [
+      "Cataldo",
+      43.2
+    ],
+    [
+      "Wallace",
+      66.0
+    ],
+    [
+      "Mullan trailhead",
+      73.0
+    ]
+  ],
+  "location": [
+    -115.79979,
+    47.469776
+  ],
+  "guide": [
+    [
+      "From the reservation to the lake",
+      "The western end begins in Plummer on the Coeur d’Alene Reservation. The path descends through forest until Lake Coeur d’Alene comes into view. Chatcolet Bridge carries the old railway out across the water, with open views that feel very different from the shaded approach."
+    ],
+    [
+      "Harrison and the river country",
+      "At Harrison, the lakeshore gives way to the long river portion of the journey. Wetlands, quiet backwaters and wooded banks mark the approach to Cataldo. The shallow railroad grades make the change from lake basin to mountain valley surprisingly gradual."
+    ],
+    [
+      "Wallace to Mullan",
+      "Wallace and Mullan belonged to a mining economy that depended on trains to move ore and supplies. The Coeur d’Alene Tribe, Idaho and their partners helped turn that rail bed into today’s paved trail. Walkers are asked to stay on the paved surface and use designated stops because the trail also forms part of an environmental cleanup."
+    ]
+  ]
 }
 ];
 for (const {id, location, ...route} of landmarkJourneys) {

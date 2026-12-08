@@ -31,7 +31,9 @@ const destinations = {
  route66: {name:'Route 66',region:'Chicago to Santa Monica',art:'atlas/desert',thumb:'atlas/desert',stamp:'checkpoints/santa-monica',map:'RouteMap',miles:2448,start:842,chapter:'Oklahoma City',chapterArt:'OklahomaStamp'},
 };
 const placeArt=(file,alt='',cls='')=>`<img class="${cls}" src="assets/${file}.jpg" alt="${alt}">`;
+const multiDayWalks = "Multi-day walks";
 const journeyInterests = {
+  [multiDayWalks]: [],
   "Movie Locations": [
     "savannah"
   ],
@@ -105,6 +107,7 @@ const journeyInterests = {
 };
 let selectedInterest = '';
 function matchesInterest(key, interest = selectedInterest) {
+ if (interest === multiDayWalks) return modeFor(key) === "foot" && destinations[key].miles >= 10;
  return !interest || journeyInterests[interest].includes(key) || Boolean(destinations[key].interests?.includes(interest));
 }
 function interestPicker(entries) {
