@@ -2378,5 +2378,24 @@
     "art": "journeys/landmarks/zydecobyway",
     "startNote": "Begin in Opelousas and follow current navigation through the official byway’s loops and spur; plan the 283 miles across one or two days.",
     "source": "Louisiana Byways"
+  },
+  {
+    "id": "delawarebayshore",
+    "title": "Delaware Bayshore Byway End to End",
+    "place": "Historic New Castle to the Lewes gateway, Delaware",
+    "walking": false,
+    "art": "journeys/landmarks/delawarebayshore",
+    "startNote": "Begin at New Castle Court House Museum only after checking DelDOT advisories and wildlife-area access; follow current navigation along the official byway and finish at the Lewes gateway.",
+    "source": "Delaware Department of Transportation"
+  },
+  {
+    "id": "northbendrail",
+    "title": "North Bend Rail Trail End to End",
+    "place": "Happy Valley to Wolf Summit, West Virginia",
+    "walking": true,
+    "art": "journeys/landmarks/northbendrail",
+    "startNote": "Begin at the Happy Valley trailhead only after checking the current State Parks trail update; plan water, overnight stops, return transport and a headlamp for tunnels.",
+    "source": "West Virginia State Parks"
   }
 ]
+

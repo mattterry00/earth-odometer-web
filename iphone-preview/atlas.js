@@ -123,13 +123,14 @@ function matchesInterest(key, interest = selectedInterest) {
  if (interest === multiDayWalks) return modeFor(key) === "foot" && destinations[key].miles >= 10;
  return !interest || journeyInterests[interest].includes(key) || Boolean(destinations[key].interests?.includes(interest));
 }
+const journeyFilterLabel = value => value || 'All journeys';
+const journeyFilterButton = (kind, title, value) =>
+ '<section class="journey-filter-card"><small>'+title+'</small>'+
+ atlasButton('filter-'+kind,'Choose '+title.toLowerCase(),
+  '<span><strong>'+journeyFilterLabel(value).replaceAll('&','&amp;')+'</strong><small>'+(value?'Tap to change or clear':'No filter selected')+'</small></span><b aria-hidden="true">›</b>',
+  'journey-filter-trigger')+'</section>';
 function interestPicker(entries) {
- const options = ['', ...Object.keys(journeyInterests)].map(name => {
-  const count = entries.filter(([key]) => matchesInterest(key,name)).length;
-  const label = name.replaceAll('&','&amp;');
-  return count ? '<option value="'+label+'"'+(selectedInterest===name?' selected':'')+'>'+(label||'All journeys')+' ('+count+')</option>' : '';
- }).join('');
- return '<label for="journey-interest"><strong>Browse by Interest</strong></label><select class="pill wide" style="display:block;width:100%;font-size:16px;margin:8px 0 16px" id="journey-interest">'+options+'</select>';
+ return journeyFilterButton('interest','Browse by Interest',selectedInterest);
 }
 const stateNames = ["Alabama","Alaska","Arizona","Arkansas","California","Colorado","Connecticut","Delaware","Florida","Georgia","Hawaii","Idaho","Illinois","Indiana","Iowa","Kansas","Kentucky","Louisiana","Maine","Maryland","Massachusetts","Michigan","Minnesota","Mississippi","Missouri","Montana","Nebraska","Nevada","New Hampshire","New Jersey","New Mexico","New York","North Carolina","North Dakota","Ohio","Oklahoma","Oregon","Pennsylvania","Rhode Island","South Carolina","South Dakota","Tennessee","Texas","Utah","Vermont","Virginia","Washington","West Virginia","Wisconsin","Wyoming"];
 const journeyStateTags = {
@@ -470,7 +471,9 @@ const journeyStateTags = {
   "blockislandgreen": ["Rhode Island"],
   "wrightwisconsin": ["Wisconsin"],
   "ghostbusterswalk": ["New York"],
-  "zydecobyway": ["Louisiana"]
+  "zydecobyway": ["Louisiana"],
+  "delawarebayshore": ["Delaware"],
+  "northbendrail": ["West Virginia"]
 };
 const multiStateLabel = "Multi-state / Cross-country";
 let selectedState = "";
@@ -499,15 +502,31 @@ function matchesState(key, state = selectedState) {
  return tags.length === 1 && tags[0] === state;
 }
 function statePicker(entries) {
- const covered = new Set(entries.flatMap(([key])=>statesFor(key)).filter(state=>stateNames.includes(state)));
+ const covered = new Set(stateNames.filter(state=>entries.some(([key])=>matchesState(key,state))));
  const missing = stateNames.filter(state=>!covered.has(state));
- const stateOptions = stateNames.map(state => {
-  const count = entries.filter(([key])=>matchesState(key,state)).length;
-  return '<option value="'+state+'"'+(selectedState===state?' selected':'')+(count?'':' disabled')+'>'+state+(count?' ('+count+')':' — no journeys yet')+'</option>';
- }).join("");
- const multiCount = entries.filter(([key])=>matchesState(key,multiStateLabel)).length;
- const multiOption = '<option value="'+multiStateLabel+'"'+(selectedState===multiStateLabel?' selected':'')+'>'+multiStateLabel+' ('+multiCount+')</option>';
- return '<label for="journey-state"><strong>Browse by State</strong></label><select class="pill wide" style="display:block;width:100%;font-size:16px;margin:8px 0 6px" id="journey-state"><option value="">All journeys ('+entries.length+')</option>'+stateOptions+multiOption+'</select><small style="display:block;margin:0 0 16px;color:var(--muted,#5d716d)">'+covered.size+' of 50 states represented'+(missing.length?' · Still open: '+missing.join(", "):' · All 50 covered')+'. Multi-state routes are kept in one section so cards are never duplicated.</small>';
+ return journeyFilterButton('state','Browse by State',selectedState)+
+  '<small class="journey-filter-note">'+covered.size+' of 50 states represented'+(missing.length?' · Still open: '+missing.join(", "):' · All 50 covered')+'. Multi-state routes are kept in one section so cards are never duplicated.</small>';
+}
+function journeyFilterMenu(kind, entries) {
+ const interest = kind==='interest';
+ const values = interest ? Object.keys(journeyInterests) : [...stateNames,multiStateLabel];
+ const selected = interest ? selectedInterest : selectedState;
+ const matches = interest ? matchesInterest : matchesState;
+ const rows = ['',...values].map(value=>{
+  const count = value ? entries.filter(([key])=>matches(key,value)).length : entries.length;
+  if(value && !count)return '';
+  const encoded=encodeURIComponent(value);
+  const label=(value||'All journeys').replaceAll('&','&amp;');
+  return '<button class="journey-filter-option'+(selected===value?' selected':'')+'" data-journey-filter="'+kind+'" data-filter-value="'+encoded+'" role="option" aria-selected="'+(selected===value)+'"><span><strong>'+label+'</strong><small>'+count+' '+(count===1?'journey':'journeys')+'</small></span><b aria-hidden="true">'+(selected===value?'✓':'›')+'</b></button>';
+ }).join('');
+ return '<div class="journey-filter-popout"><p>Choose one '+(interest?'interest':'state')+'. Selecting it clears the other filter.</p><div class="journey-filter-options" role="listbox" aria-label="'+(interest?'Journey interests':'Journey states')+'">'+rows+'</div></div>';
+}
+function selectJourneyFilter(kind,value) {
+ if(kind==='interest'){selectedInterest=value;selectedState='';}
+ else if(kind==='state'){selectedState=value;selectedInterest='';}
+ else return;
+ if(typeof dialog!=='undefined'&&dialog.open)dialog.close();
+ render();
 }
 const modes = ['foot','road'];
 const modeLabel = {foot:'Walking & Running',road:'By road'};
@@ -516,9 +535,12 @@ const byJourneyDistance=([,a],[,b])=>(a.miles??Infinity)-(b.miles??Infinity);
 // Keep the original starter catalog stable as new routes join the atlas.
 const starterJourneyKeys = [
  'vegas', 'freedom', 'centralpark', 'bostoncommon', 'northendwalk', 'landsendwalk',
- 'walkmanhattan', 'stonyman', 'lanternwalk', 'teapartywalk', 'stripdrive', 'oklahomaroad',
+ 'walkmanhattan', 'stonyman', 'lanternwalk', 'teapartywalk',
+ 'brooklyn', 'sanantonio', 'hollywoodwalk', 'ferrischicago', 'ghostbusterswalk',
+ 'stripdrive', 'oklahomaroad',
  'panhandleroad', 'cadescove', 'skylinedrive', 'artistsdrive', 'redrockdrive',
- 'brycedrive', 'archesdrive', 'craterdrive'
+ 'brycedrive', 'archesdrive', 'craterdrive',
+ 'drivearizona', 'district12', 'gooniesastoria', 'muscleshoals', 'blueridgegrand'
 ];
 for (const key of starterJourneyKeys) destinations[key].starter = true;
 const activeRuns = {};
@@ -860,14 +882,6 @@ function catalogSection(entries, starter){
  }).join('');
  return journeyGroup(tier,title,available.length,groups,true);
 }
-document.addEventListener('change',event=>{
- if(event.target.id==='journey-interest')selectedInterest=event.target.value;
- else if(event.target.id==='journey-state')selectedState=event.target.value;
- else return;
- const focusID=event.target.id;
- render();
- document.getElementById(focusID)?.focus({preventScroll:true});
-});
 function atlasJourneys(){
  const current=modes.map(mode=>{
   const run=activeRuns[mode];
@@ -925,7 +939,7 @@ function atlasPassport(){
 }
 const medalDistance = goal => goal.target.toLocaleString('en-US',{maximumFractionDigits:1});
 function medalImagePath(goal){
- return 'assets/medals/'+goal.title.toLowerCase().replaceAll(',','').replaceAll(' ','-')+'.png?v=3';
+ return 'assets/medals/'+goal.title.toLowerCase().replaceAll(',','').replaceAll(' ','-')+'.png';
 }
 function medalArt(goal){
  return '<img class="specimen" src="'+medalImagePath(goal)+'" alt="'+goal.title+' medal">';
@@ -1031,8 +1045,18 @@ function go(n){dialog.close();tab=n;render()}
 function bostonDetail(){open('Marathon finish stamp',completedBostonMap()+'<div class="field-heading"><h3>Virtual Boston Marathon</h3>'+inkMark('Completed')+'</div>'+contextShare('finish-boston','Share journey')+fieldNote('Boston')+'<p>You completed the 26.2-mile virtual journey on Nov 2, 2026. Your next journey began at mile zero of Route 66 in Chicago.</p>')}
 document.addEventListener('click',event=>{
  const b=event.target.closest('button');if(!b)return;
+ if(b.dataset.journeyFilter){
+  selectJourneyFilter(b.dataset.journeyFilter,decodeURIComponent(b.dataset.filterValue||''));
+  return;
+ }
  const action=b.dataset.atlas||'';
  if(b.dataset.card){share(b.dataset.card);return}
+ if(action==='filter-interest'||action==='filter-state'){
+  const available=Object.entries(destinations).filter(([,d])=>d.miles&&!d.archived).sort(byJourneyDistance);
+  const kind=action.slice(7);
+  open(kind==='interest'?'Browse by Interest':'Browse by State',journeyFilterMenu(kind,available));
+  return;
+ }
  if(action==='expand-groups'||action==='collapse-groups'){
   const scope=b.closest('.journey-picker')||main;
   for(const group of scope.querySelectorAll('[data-journey-group]'))group.open=action==='expand-groups';
@@ -1131,4 +1155,5 @@ window.addEventListener('storage',event=>{
  restoreJourneyState();
  dialog.close();render();
 });
+
 
