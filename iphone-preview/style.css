@@ -162,4 +162,6 @@ button.account-chevron {
 .passport-city{fill:#304944;stroke:#faf9f1;paint-order:stroke;font-family:system-ui,sans-serif;font-weight:600}
 .passport-map-key{font-size:12px;line-height:1.45;color:#435a52}
 
-
+/* Keep the primary journey-filter headings readable at normal iPhone scale. */
+.journey-filter-card{margin:14px 0 10px}
+.journey-filter-card>small{margin-bottom:9px;font-size:15px;line-height:1.3;font-weight:850;letter-spacing:1.35px}
