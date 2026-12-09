@@ -447,7 +447,17 @@ const journeyStateTags = {
   ],
   "blackhillsgrand": [
     "South Dakota"
-  ]
+  ],
+  "loowitloop": ["Washington"],
+  "bigbonefalls": ["Kentucky","Ohio","Indiana"],
+  "cumbresdepots": ["New Mexico","Colorado"],
+  "rinomurals": ["Colorado"],
+  "littlerockcivil": ["Arkansas"],
+  "bearriverbirds": ["Utah"],
+  "blockislandgreen": ["Rhode Island"],
+  "wrightwisconsin": ["Wisconsin"],
+  "ghostbusterswalk": ["New York"],
+  "zydecobyway": ["Louisiana"]
 };
 const multiStateLabel = "Multi-state / Cross-country";
 let selectedState = "";

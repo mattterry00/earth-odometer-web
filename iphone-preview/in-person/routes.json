@@ -2288,5 +2288,95 @@
     "art": "journeys/landmarks/blackhillsgrand",
     "startNote": "Begin in Rapid City after checking seasonal road status, tunnel clearances and Custer State Park conditions.",
     "source": "South Dakota Game, Fish and Parks"
+  },
+  {
+    "id": "loowitloop",
+    "title": "Mount St. Helens Loowit Trail Circuit",
+    "place": "Mount St. Helens, Washington",
+    "walking": true,
+    "art": "journeys/landmarks/loowitloop",
+    "startNote": "Begin at Climbers Bivouac only after checking Forest Service access-trail restrictions, snow, fire and river conditions.",
+    "source": "U.S. Forest Service / Washington Trails Association"
+  },
+  {
+    "id": "bigbonefalls",
+    "title": "Big Bone Lick to Falls of the Ohio Fossil Drive",
+    "place": "Kentucky, Ohio and Indiana",
+    "walking": false,
+    "art": "journeys/landmarks/bigbonefalls",
+    "startNote": "Begin at Big Bone Lick and use current public roads to the Falls of the Ohio; confirm river level and never collect fossils from the protected beds.",
+    "source": "Kentucky State Parks / Indiana DNR"
+  },
+  {
+    "id": "cumbresdepots",
+    "title": "Cumbres & Toltec Depot-to-Depot Drive",
+    "place": "Chama, New Mexico to Antonito, Colorado",
+    "walking": false,
+    "art": "journeys/landmarks/cumbresdepots",
+    "startNote": "Begin at the public Chama depot area, follow current highways over Cumbres Pass and finish at authorized Antonito depot parking.",
+    "source": "Cumbres & Toltec Scenic Railroad"
+  },
+  {
+    "id": "rinomurals",
+    "title": "Denver RiNo Mural District Grand Walk",
+    "place": "River North Art District, Denver",
+    "walking": true,
+    "art": "journeys/landmarks/rinomurals",
+    "startNote": "Begin at RiNo ArtPark and use public sidewalks, the pedestrian bridge and marked crossings; murals and construction change.",
+    "source": "RiNo Art District"
+  },
+  {
+    "id": "littlerockcivil",
+    "title": "Little Rock Civil Rights Trail",
+    "place": "Little Rock, Arkansas",
+    "walking": true,
+    "art": "journeys/landmarks/littlerockcivil",
+    "startNote": "Begin at the Central High visitor center, respect the active school and private residences, and follow public sidewalks toward downtown.",
+    "source": "National Park Service / Little Rock Convention & Visitors Bureau"
+  },
+  {
+    "id": "bearriverbirds",
+    "title": "Bear River Migratory Bird Refuge Auto Tour",
+    "place": "Brigham City, Utah",
+    "walking": false,
+    "art": "journeys/landmarks/bearriverbirds",
+    "startNote": "Begin at the visitor center, follow the signed 12-mile access road and one-way auto loop, then return; open sunrise to sunset when conditions permit.",
+    "source": "U.S. Fish and Wildlife Service"
+  },
+  {
+    "id": "blockislandgreen",
+    "title": "Block Island Greenway Grand Loop",
+    "place": "Block Island, Rhode Island",
+    "walking": true,
+    "art": "journeys/landmarks/blockislandgreen",
+    "startNote": "Begin at Old Harbor and connect only posted public Greenway trails and public roads; carry the current Conservancy map.",
+    "source": "Block Island Tourism Council / Block Island Conservancy"
+  },
+  {
+    "id": "wrightwisconsin",
+    "title": "Wright’s Wisconsin · Monona Terrace to Taliesin",
+    "place": "Madison to Spring Green, Wisconsin",
+    "walking": false,
+    "art": "journeys/landmarks/wrightwisconsin",
+    "startNote": "Begin at Monona Terrace, use public roads and finish at the Taliesin Visitor Center; reserve any interior tours separately.",
+    "source": "Monona Terrace / Taliesin Preservation"
+  },
+  {
+    "id": "ghostbusterswalk",
+    "title": "Ghostbusters New York Filming Locations Walk",
+    "place": "Morningside Heights to Tribeca, New York City",
+    "walking": true,
+    "art": "journeys/landmarks/ghostbusterswalk",
+    "startNote": "Begin outside Columbia’s Low Library and stay on public sidewalks; finish outside active Hook & Ladder 8 without entering or blocking operations.",
+    "source": "Columbia University / New York Public Library / NYC Tourism"
+  },
+  {
+    "id": "zydecobyway",
+    "title": "Zydeco Cajun Prairie Scenic Byway",
+    "place": "Southwest Louisiana",
+    "walking": false,
+    "art": "journeys/landmarks/zydecobyway",
+    "startNote": "Begin in Opelousas and follow current navigation through the official byway’s loops and spur; plan the 283 miles across one or two days.",
+    "source": "Louisiana Byways"
   }
 ]
