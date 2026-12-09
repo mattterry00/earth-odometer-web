@@ -17,7 +17,7 @@ const extraJourneys = {
  vegas: {
   checkpointArt:['checkpoints/vegas-bellagio','checkpoints/vegas-venetian','checkpoints/vegas-strat'],
   name:'Las Vegas Strip',region:'Mandalay Bay to The STRAT',miles:4.5,
-  art:'journeys/vegas',stamp:'checkpoints/vegas-strat',spotlight:'Las Vegas Strip',
+  art:'journeys/vegas',closingArt:'journeys/closing/vegas-finish',stamp:'checkpoints/vegas-strat',spotlight:'Las Vegas Strip',
   intro:'Travel a 4.5-mile virtual Strip journey past fountains, Venetian-inspired towers and neon skylines. The total follows Visit Las Vegas’s approximate end-to-end walk; checkpoint mileage is curated for this virtual journey.',
   note:{title:'A world along one boulevard',text:'Visit Las Vegas describes the walk between Mandalay Bay and The STRAT as about 4.5 miles. Along the way, the boulevard brings together fountains, a pyramid and skylines inspired by cities around the world.',source:'Visit Las Vegas',url:'https://www.visitlasvegas.com/experience/post/walking-the-las-vegas-strip/'},
   points:[['Mandalay Bay',0,215,385],['Bellagio Fountains',1.5,215,270],['The Venetian',2.2,235,210],['The STRAT',4.5,280,45]],terrain:'city'
@@ -463,3 +463,4 @@ function journeyRouteMap(d,value){
 function journeyFieldNote(d){
  return `<aside class="field-note"><small>FIELD NOTE</small><strong>${d.note.title}</strong><p>${d.note.text}</p><cite>${d.note.source}</cite></aside>`;
 }
+
