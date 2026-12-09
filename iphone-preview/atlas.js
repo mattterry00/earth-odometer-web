@@ -457,7 +457,17 @@ const journeyStateTags = {
   "blockislandgreen": ["Rhode Island"],
   "wrightwisconsin": ["Wisconsin"],
   "ghostbusterswalk": ["New York"],
-  "zydecobyway": ["Louisiana"]
+  "zydecobyway": ["Louisiana"],
+  "lakeplacidolympic": ["New York"],
+  "caseybigthings": ["Illinois"],
+  "chicagofirelegends": ["Illinois"],
+  "vermontcheese": ["Vermont"],
+  "thumbcoastlights": ["Michigan"],
+  "carlsbadgrand": ["New Mexico"],
+  "nmspacetrail": ["New Mexico"],
+  "phillytworivers": ["Pennsylvania","New Jersey"],
+  "m22fall": ["Michigan"],
+  "frisselltristate": ["Massachusetts","Connecticut","New York"]
 };
 const multiStateLabel = "Multi-state / Cross-country";
 let selectedState = "";

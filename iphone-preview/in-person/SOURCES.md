@@ -116,3 +116,47 @@ These ten routes continue the approved Browse by Interest order after catalog 19
 - Kilauea Iki Crater from the Visitor Center uses the National Park Service day-hike description and current alerts: https://www.nps.gov/havo/planyourvisit/hike_day_kilauea-iki.htm and https://www.nps.gov/havo/planyourvisit/conditions.htm.
 
 All paths are ordered approximations of official public routes for on-device checkpoint verification. Users must obey closures, hours, admission rules, weather alerts and local traffic controls. Private property, ticketed interiors and restricted launch or volcanic areas are never required.
+
+
+## Journeys 243–250
+
+- **Chilkoot Trail to the U.S.–Canada Border** — National Park Service route planning, 2026 border-turnaround rule, permit/orientation requirements and current trail conditions · https://www.nps.gov/klgo/planyourvisit/planning-your-hike.htm · https://www.nps.gov/klgo/planyourvisit/trail-conditions.htm
+- **Manhattan Great Saunter** — Shorewalkers official 32-mile shoreline route and current map · https://shorewalkers.org/great-saunter/
+- **Revolutionary Boston to Concord** — National Park Service Battle Road Trail and Minute Man National Historical Park guidance · https://www.nps.gov/thingstodo/hike-the-battle-road-trail.htm · https://www.nps.gov/mima/
+- **New Orleans History and Jazz Grand Walk** — New Orleans Jazz National Historical Park visitor and interpretation guidance · https://www.nps.gov/jazz/
+- **Route 66 · Chicago to Santa Monica** — National Park Service Route 66 overview and corridor history · https://www.nps.gov/articles/route-66-overview.htm · https://www.nps.gov/articles/000/route66.htm
+- **Blue Ridge Parkway End to End** — National Park Service mileposts, directions and closure guidance · https://www.nps.gov/blri/ · https://www.nps.gov/blri/planyourvisit/directions.htm
+- **California Highway 1 End to End** — Visit California Highway 1 overview and Caltrans current road conditions · https://www.visitcalifornia.com/experience/highway-ones-most-scenic-stops/ · https://roads.dot.ca.gov/
+- **Black Hills Grand Drive** — South Dakota Game, Fish and Parks official Custer State Park scenic-drive guidance and federal Spearfish Canyon overview · https://gfp.sd.gov/pages/csp-scenic-drives/ · https://www.recreation.gov/gateways/13857
+
+All paths are ordered route overviews for on-device checkpoint verification, not turn-by-turn navigation. Users must obey closures, hours, admission rules, seasonal road restrictions, tunnel clearances, weather alerts and local traffic controls. Private property and unsafe road shoulders are never required.
+
+## Journeys 251–260
+
+- **Mount St. Helens Loowit Trail Circuit** — U.S. Forest Service Loowit Trail information and current Mount St. Helens closure notices; Washington Trails Association mileage and field conditions · https://www.fs.usda.gov/recarea/giffordpinchot/recarea/?recid=41624 · https://www.fs.usda.gov/alerts/giffordpinchot/alerts-notices · https://www.wta.org/go-hiking/hikes/loowit
+- **Big Bone Lick to Falls of the Ohio Fossil Drive** — Kentucky State Parks and National Park Service Big Bone Lick history; Indiana DNR Falls of the Ohio access and collecting rules · https://parks.ky.gov/explore/big-bone-lick-state-historic-site-7812 · https://www.nps.gov/places/big-bone-lick-state-historic-site.htm · https://www.in.gov/dnr/state-parks/parks-lakes/falls-of-the-ohio-state-park/
+- **Cumbres & Toltec Depot-to-Depot Drive** — Cumbres & Toltec official 64-mile rail line, depot locations and visitor guidance; the public-road connection is approximately 48 miles · https://cumbrestoltec.com/
+- **Denver RiNo Mural District Grand Walk** — RiNo Art District official art map and district information · https://rinoartdistrict.org/art/murals · https://rinoartdistrict.org/
+- **Little Rock Civil Rights Trail** — National Park Service Central High visitor guidance and Little Rock’s official nine-mile civil-rights route · https://www.nps.gov/chsc/planyourvisit/index.htm · https://www.littlerock.com/civil-rights/
+- **Bear River Migratory Bird Refuge Auto Tour** — U.S. Fish and Wildlife Service official 12-mile access, 12-mile one-way auto loop, hours and vehicle rules · https://www.fws.gov/refuge/bear-river-migratory-bird
+- **Block Island Greenway Grand Loop** — Block Island Tourism Council and Conservancy public Greenway network and maps; the 13.8-mile circuit is a curated connection of official public segments · https://www.blockislandinfo.com/things-to-do/greenway-trails/ · https://www.biconservancy.org/
+- **Wright’s Wisconsin · Monona Terrace to Taliesin** — Monona Terrace public access and tour guidance; Taliesin Preservation current tour and reservation guidance · https://www.mononaterrace.com/experience-monona-terrace/tours/ · https://www.taliesinpreservation.org/
+- **Ghostbusters New York Filming Locations Walk** — Columbia University visitor guidance, New York Public Library visitor information and NYC Tourism’s Hook & Ladder 8 listing; private residences and the active firehouse remain exterior-only · https://visit.columbia.edu/ · https://www.nypl.org/locations/schwarzman · https://www.nyctourism.com/attractions-tours/hook-and-ladder-8/
+- **Zydeco Cajun Prairie Scenic Byway** — Louisiana Byways official 283-mile, three-loop-and-spur route and one-to-two-day guidance · https://byways.louisianatravel.com/byway/zydeco-cajun-prairie-scenic-byway/
+
+All paths are ordered approximations of public routes for on-device checkpoint verification, not turn-by-turn navigation. Users must obey current closures, hours, reservations, private-property boundaries, weather, wildlife and traffic controls.
+
+## Journeys 261–270
+
+- **Lake Placid Olympic Legacy Circuit** — NYS Olympic Regional Development Authority visitor, accessibility and direction guidance · https://orda.org/visit-us/olympic-sites/ · https://orda.org/venue-accessibility/ · https://mtvanhoevenberg.com/plan-your-visit/directions/
+- **Casey Big Things Small Town Walk** — City of Casey tourism and official Big Things access guidance · https://www.cityofcaseyil.org/tourism/where-to-visit · https://www.bigthingssmalltown.com/faq
+- **Chicago Fire & Eternal Silence Grand Walk** — City landmark history, Great Fire site, Graceland rules and Chicago History Museum monument history · https://webapps1.chicago.gov/landmarksweb/web/districtdetails.htm?disId=23 · https://www.choosechicago.com/listing/site-of-the-great-chicago-fire/ · https://gracelandcemetery.org/visit/ · https://www.chicagohistory.org/graceland-cemetery/
+- **Vermont Cheese Trail Grand Drive** — Vermont Cheese Council trail map and public/call-ahead access key · https://vtcheese.com/trail/
+- **Michigan Thumbcoast Lighthouse Road Trip** — official 140-mile itinerary and Fort Gratiot access · https://www.thumbcoast.org/lighthouse-road-trip-michigans-140-mile-thumbcoast/ · https://www.stclaircounty.org/Offices/178
+- **Carlsbad Cavern Natural Entrance & Big Room** — National Park Service trail lengths, reservations, difficulty and accessibility · https://www.nps.gov/places/carlsbad-cavern.htm
+- **New Mexico Space Trail Grand Drive** — New Mexico Museum of Space History 52-site trail and Spaceport America restricted-access guidance · https://www.nmspacemuseum.dca.nm.gov/new-mexico-space-trail/ · https://www.spaceportamerica.com/visit/
+- **Philadelphia Two Rivers & Ben Franklin Bridge Walk** — DRPA walkway entrances, hours and closure, plus Schuylkill Banks guidance · https://benfranklinbridge.com/walkway/ · https://www.visitphilly.com/things-to-do/attractions/schuylkill-banks/
+- **M-22 Lake Michigan Fall Color Byway** — Michigan DOT byway guide and M-22 trip planning · https://www.michigan.gov/-/media/Project/Websites/MDOT/Travel/Tourists/Byways/Pure-Michigan-Byways-Driving-Guide.pdf · https://www.m22byway.org/plan-your-trip
+- **Mount Frissell Tri-State Border Walk** — Massachusetts DCR extended hike and managed trail/access guidance · https://www.mass.gov/files/documents/2016/12/ua/mt-washington-hikes.pdf · https://berkshiresoutside.org/place/mount-frissell-mount-washington-ma/
+
+All in-person paths are ordered approximations for progress and checkpoint verification, not turn-by-turn navigation. Current hours, closures, reservations, private-property limits, weather, road conditions and official signage always control.

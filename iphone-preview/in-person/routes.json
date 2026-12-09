@@ -2378,5 +2378,95 @@
     "art": "journeys/landmarks/zydecobyway",
     "startNote": "Begin in Opelousas and follow current navigation through the official byway’s loops and spur; plan the 283 miles across one or two days.",
     "source": "Louisiana Byways"
+  },
+  {
+    "id": "lakeplacidolympic",
+    "title": "Lake Placid Olympic Legacy Circuit",
+    "place": "New York · Four Olympic legacy venues",
+    "walking": false,
+    "art": "journeys/landmarks/lakeplacidolympic",
+    "startNote": "Begin at the Olympic Center and use current public roads and designated parking at each working venue.",
+    "source": "NYS Olympic Regional Development Authority"
+  },
+  {
+    "id": "caseybigthings",
+    "title": "Casey Big Things Small Town Walk",
+    "place": "Casey, Illinois · Downtown giant attractions",
+    "walking": true,
+    "art": "journeys/landmarks/caseybigthings",
+    "startNote": "Begin at the public downtown parking area and stay on sidewalks and marked crossings around the Big Things collection.",
+    "source": "City of Casey / Big Things Small Town"
+  },
+  {
+    "id": "chicagofirelegends",
+    "title": "Chicago Fire & Eternal Silence Grand Walk",
+    "place": "Chicago, Illinois · DeKoven Street to Graceland",
+    "walking": true,
+    "art": "journeys/landmarks/chicagofirelegends",
+    "startNote": "Begin outside the Fire Academy memorial, use public streets, and enter Graceland only during posted gate hours.",
+    "source": "City of Chicago / Graceland Cemetery"
+  },
+  {
+    "id": "vermontcheese",
+    "title": "Vermont Cheese Trail Grand Drive",
+    "place": "Vermont · Brattleboro to Montpelier",
+    "walking": false,
+    "art": "journeys/landmarks/vermontcheese",
+    "startNote": "Begin in Brattleboro and use the current Cheese Trail map to confirm which farms welcome visitors or require an appointment.",
+    "source": "Vermont Cheese Council"
+  },
+  {
+    "id": "thumbcoastlights",
+    "title": "Michigan Thumbcoast Lighthouse Road Trip",
+    "place": "Michigan · Clay Township to Port Austin",
+    "walking": false,
+    "art": "journeys/landmarks/thumbcoastlights",
+    "startNote": "Begin on the official Thumbcoast itinerary and use current public-road navigation; tower and boat access are optional and seasonal.",
+    "source": "Michigan’s Thumbcoast"
+  },
+  {
+    "id": "carlsbadgrand",
+    "title": "Carlsbad Cavern Natural Entrance & Big Room",
+    "place": "New Mexico · Carlsbad Caverns National Park",
+    "walking": true,
+    "art": "journeys/landmarks/carlsbadgrand",
+    "startNote": "Enter only with a timed cavern reservation, descend the Natural Entrance when open, then complete the full Big Room loop.",
+    "source": "National Park Service"
+  },
+  {
+    "id": "nmspacetrail",
+    "title": "New Mexico Space Trail Grand Drive",
+    "place": "New Mexico · Alamogordo to Albuquerque",
+    "walking": false,
+    "art": "journeys/landmarks/nmspacetrail",
+    "startNote": "Begin at the Museum of Space History; use only public visitor sites and do not approach restricted Spaceport or military facilities.",
+    "source": "New Mexico Museum of Space History / Spaceport America"
+  },
+  {
+    "id": "phillytworivers",
+    "title": "Philadelphia Two Rivers & Ben Franklin Bridge Walk",
+    "place": "Pennsylvania and New Jersey · Schuylkill to Camden",
+    "walking": true,
+    "art": "journeys/landmarks/phillytworivers",
+    "startNote": "Begin at the Philadelphia Museum of Art, use open river trails and only the Ben Franklin Bridge north walkway during posted hours.",
+    "source": "DRPA / Schuylkill Banks"
+  },
+  {
+    "id": "m22fall",
+    "title": "M-22 Lake Michigan Fall Color Byway",
+    "place": "Michigan · Manistee to Traverse City",
+    "walking": false,
+    "art": "journeys/landmarks/m22fall",
+    "startNote": "Begin in Manistee and follow the signed M-22 byway after checking weather, construction, park alerts and current color reports.",
+    "source": "Michigan DOT / M-22 Pure Michigan Byway"
+  },
+  {
+    "id": "frisselltristate",
+    "title": "Mount Frissell Tri-State Border Walk",
+    "place": "Massachusetts, Connecticut and New York",
+    "walking": true,
+    "art": "journeys/landmarks/frisselltristate",
+    "startNote": "Begin at the tiny East Street pull-off only when the seasonal road and rocky trail are safely open.",
+    "source": "Massachusetts DCR / Mount Washington State Forest"
   }
 ]

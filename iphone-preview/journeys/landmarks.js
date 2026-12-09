@@ -10294,7 +10294,577 @@ const landmarkJourneys = [
         "Music venues, museums, markets and restaurants keep their own schedules; a building exterior is not a promise of a performance. Confirm official byway guidance and event calendars, expect dark rural highways and changing weather, and designate a sober driver. Follow current navigation and signed roads rather than the app’s overview line."
       ]
     ]
-  }
+  },
+{
+  "id": "lakeplacidolympic",
+  "name": "Lake Placid Olympic Legacy Circuit",
+  "region": "New York · Four Olympic legacy venues",
+  "mode": "road",
+  "miles": 47,
+  "art": "journeys/landmarks/lakeplacidolympic",
+  "closingArt": "journeys/landmarks/lakeplacidolympic-finish",
+  "interests": [
+    "Sports Landmarks"
+  ],
+  "intro": "Drive a 47-mile circuit from Lake Placid’s Olympic Center to the ski jumps, Mt Van Hoevenberg and Whiteface Mountain, linking the public legacy venues of the 1932 and 1980 Winter Games.",
+  "points": [
+    [
+      "Lake Placid Olympic Center",
+      0
+    ],
+    [
+      "Olympic Jumping Complex",
+      2.4
+    ],
+    [
+      "Mt Van Hoevenberg",
+      9.5
+    ],
+    [
+      "Whiteface Mountain",
+      35
+    ],
+    [
+      "Olympic Center finish",
+      47
+    ]
+  ],
+  "location": [
+    -73.985,
+    44.283
+  ],
+  "guide": [
+    [
+      "Two Winter Games in one mountain town",
+      "Lake Placid hosted the Winter Olympics in 1932 and 1980. The downtown Olympic Center preserves skating and hockey history, while the ski jumps, sliding and Nordic complex at Mt Van Hoevenberg, and Whiteface alpine venue spread the story across the surrounding Adirondacks."
+    ],
+    [
+      "A public-road circuit between working venues",
+      "This journey links the four Olympic Legacy Sites with NY 73 and NY 86 rather than tracing a competition course. Each venue still hosts training and events, so public areas, parking, exhibits and activities can change by season or competition schedule."
+    ],
+    [
+      "Check hours before driving the mountain loop",
+      "Museum and attraction admission is optional; outdoor viewpoints do not guarantee interior access. Check ORDA venue calendars, road and winter weather conditions, use designated parking, and never enter athlete, operations or closed competition areas."
+    ]
+  ]
+},
+{
+  "id": "caseybigthings",
+  "name": "Casey Big Things Small Town Walk",
+  "region": "Casey, Illinois · Downtown giant attractions",
+  "mode": "foot",
+  "miles": 4.2,
+  "art": "journeys/landmarks/caseybigthings",
+  "closingArt": "journeys/landmarks/caseybigthings-finish",
+  "interests": [
+    "Roadside Americana"
+  ],
+  "intro": "Walk a 4.2-mile public-sidewalk loop through Casey’s downtown collection of enormous everyday objects, from the giant mailbox and rocking chair to the wind chime and birdcage.",
+  "points": [
+    [
+      "World’s Largest Mailbox",
+      0
+    ],
+    [
+      "World’s Largest Rocking Chair",
+      0.3
+    ],
+    [
+      "World’s Largest Wind Chime",
+      0.7
+    ],
+    [
+      "Big Pencil and Bookworm",
+      1.8
+    ],
+    [
+      "Giant Birdcage",
+      2.7
+    ],
+    [
+      "Downtown finish",
+      4.2
+    ]
+  ],
+  "location": [
+    -87.993,
+    39.299
+  ],
+  "guide": [
+    [
+      "A highway stop remade larger",
+      "Casey turned reused pipe, telephone poles and industrial material into a cluster of record-size objects. Their familiar shapes make the scale readable immediately: a mailbox becomes a viewing platform and a rocking chair towers above Main Street."
+    ],
+    [
+      "The walk stays with the downtown collection",
+      "Most Big Things sit near Main Street and Central Avenue and can be visited from public sidewalks and parking areas. The golf tee and pitchfork are outside this walking circuit; the route keeps one continuous downtown goal instead of adding unsafe roadside connectors."
+    ],
+    [
+      "Free to view does not mean always open to climb",
+      "Most outdoor objects can be viewed around the clock, but shops, interiors and interactive access keep their own hours. Follow posted rules, avoid climbing unless explicitly allowed, use crossings, and keep doorways and traffic lanes clear."
+    ]
+  ]
+},
+{
+  "id": "chicagofirelegends",
+  "name": "Chicago Fire & Eternal Silence Grand Walk",
+  "region": "Chicago, Illinois · DeKoven Street to Graceland",
+  "mode": "foot",
+  "miles": 10.4,
+  "art": "journeys/landmarks/chicagofirelegends",
+  "closingArt": "journeys/landmarks/chicagofirelegends-finish",
+  "interests": [
+    "Haunted Places & Local Legends"
+  ],
+  "intro": "Follow 10.4 miles of public streets from the Great Chicago Fire memorial site through the surviving Water Tower and Lincoln Park to Graceland Cemetery’s famous monuments and legends.",
+  "points": [
+    [
+      "Pillar of Fire on DeKoven Street",
+      0
+    ],
+    [
+      "Chicago Water Tower",
+      3.1
+    ],
+    [
+      "Couch Tomb in Lincoln Park",
+      5.6
+    ],
+    [
+      "Graceland Cemetery entrance",
+      8.1
+    ],
+    [
+      "Eternal Silence",
+      9
+    ],
+    [
+      "Graceland finish",
+      10.4
+    ]
+  ],
+  "location": [
+    -87.642,
+    41.869
+  ],
+  "guide": [
+    [
+      "A disaster became a city legend",
+      "The 1871 fire began near DeKoven Street, though the famous cow story was never established as fact. The Pillar of Fire marks the former O’Leary property, while the Water Tower and Pumping Station survive as rare public buildings from the burned district."
+    ],
+    [
+      "North through memorial landscapes",
+      "The route continues through Lincoln Park past the Couch Tomb, a remnant of the former city cemetery, and reaches Graceland Cemetery. There, Lorado Taft’s shrouded Eternal Silence and the glass-protected Inez monument carry stories that mix sculpture, grief and Chicago folklore."
+    ],
+    [
+      "A cemetery is not a haunted attraction",
+      "Graceland is an active cemetery and arboretum with posted gate hours and rules. Enter only while open, keep voices low, yield to services, never touch or climb monuments, and use the official map. Large groups require advance approval; finish before the gates close."
+    ]
+  ]
+},
+{
+  "id": "vermontcheese",
+  "name": "Vermont Cheese Trail Grand Drive",
+  "region": "Vermont · Brattleboro to Montpelier",
+  "mode": "road",
+  "miles": 198,
+  "art": "journeys/landmarks/vermontcheese",
+  "closingArt": "journeys/landmarks/vermontcheese-finish",
+  "interests": [
+    "Food Trails"
+  ],
+  "intro": "Drive a 198-mile south-to-north Vermont Cheese Trail sampler from Brattleboro through Grafton, Woodstock, Greensboro and Cabot to Montpelier.",
+  "points": [
+    [
+      "Brattleboro",
+      0
+    ],
+    [
+      "Grafton",
+      32
+    ],
+    [
+      "Woodstock and Billings Farm",
+      67
+    ],
+    [
+      "Greensboro",
+      137
+    ],
+    [
+      "Cabot",
+      165
+    ],
+    [
+      "Montpelier finish",
+      198
+    ]
+  ],
+  "location": [
+    -72.557,
+    42.85
+  ],
+  "guide": [
+    [
+      "Cheese maps a working landscape",
+      "Vermont’s artisan cheese tradition connects dairy farms, aging rooms, village stores and educational farms. The official Cheese Trail identifies makers across the state and distinguishes sites open to visitors from farms that require a call or do not welcome drop-ins."
+    ],
+    [
+      "A playable route through several cheese regions",
+      "This 198-mile itinerary is a curated public-road connection among visitor-ready areas in southeastern and northern Vermont. It is not a single signed highway and no purchase is required; the journey uses the council map to turn a statewide network into an ordered goal."
+    ],
+    [
+      "Farm access is permission, not assumption",
+      "Confirm every stop on the current interactive map. Some farms are appointment-only, seasonal or self-service and many production areas are never public. Stay on signed roads and customer areas, bring cash where advised, avoid blocking farm equipment, and plan for snow, mud and rural gaps in service."
+    ]
+  ]
+},
+{
+  "id": "thumbcoastlights",
+  "name": "Michigan Thumbcoast Lighthouse Road Trip",
+  "region": "Michigan · Clay Township to Port Austin",
+  "mode": "road",
+  "miles": 140,
+  "art": "journeys/landmarks/thumbcoastlights",
+  "closingArt": "journeys/landmarks/thumbcoastlights-finish",
+  "interests": [
+    "Lighthouses & Coastal Towns"
+  ],
+  "intro": "Follow Michigan’s official 140-mile Thumbcoast lighthouse road trip from the St. Clair River to Port Austin, including Fort Gratiot, Harbor Beach and Pointe aux Barques.",
+  "points": [
+    [
+      "Clay Township range lights",
+      0
+    ],
+    [
+      "Fort Gratiot Light Station",
+      32
+    ],
+    [
+      "Port Sanilac Lighthouse",
+      67
+    ],
+    [
+      "Harbor Beach Lighthouse overlook",
+      101
+    ],
+    [
+      "Pointe aux Barques",
+      123
+    ],
+    [
+      "Port Austin finish",
+      140
+    ]
+  ],
+  "location": [
+    -82.5,
+    42.62
+  ],
+  "guide": [
+    [
+      "Beacons follow the sunrise side",
+      "The route climbs Michigan’s Thumb beside the St. Clair River and Lake Huron. Fort Gratiot is Michigan’s oldest lighthouse, Harbor Beach stands offshore behind its breakwater, and Pointe aux Barques recalls the shoals and shipwrecks that made a light essential."
+    ],
+    [
+      "The published road trip sets the distance",
+      "Michigan’s Thumbcoast publishes the self-guided route as 140 miles. The checkpoints follow public shoreline communities in driving order, but the app is an overview rather than turn-by-turn navigation; use the current official itinerary and road guidance."
+    ],
+    [
+      "Views are more reliable than tower access",
+      "Grounds, museums, boat tours and tower climbs have different seasons, fees and reservations. Harbor Beach is normally viewed from shore unless a scheduled boat tour is operating; Pointe aux Barques has limited tour dates. Respect Coast Guard and private areas, breakwall closures, weather and lake conditions."
+    ]
+  ]
+},
+{
+  "id": "carlsbadgrand",
+  "name": "Carlsbad Cavern Natural Entrance & Big Room",
+  "region": "New Mexico · Carlsbad Caverns National Park",
+  "mode": "foot",
+  "miles": 2.5,
+  "art": "journeys/landmarks/carlsbadgrand",
+  "closingArt": "journeys/landmarks/carlsbadgrand-finish",
+  "interests": [
+    "Caves & Waterfalls"
+  ],
+  "intro": "Descend the 1.25-mile Natural Entrance Trail and complete the full 1.25-mile Big Room circuit for a 2.5-mile underground journey through Carlsbad Cavern.",
+  "points": [
+    [
+      "Natural Entrance amphitheater",
+      0
+    ],
+    [
+      "Devil’s Spring",
+      0.4
+    ],
+    [
+      "Whale’s Mouth",
+      0.8
+    ],
+    [
+      "Big Room junction",
+      1.25
+    ],
+    [
+      "Hall of Giants",
+      1.8
+    ],
+    [
+      "Big Room finish",
+      2.5
+    ]
+  ],
+  "location": [
+    -104.445,
+    32.175
+  ],
+  "guide": [
+    [
+      "A 75-story descent into the cavern",
+      "The Natural Entrance Trail drops roughly 750 feet in 1.25 miles. The grade is steep and the National Park Service warns that the descent can be difficult for knees, ankles, backs and people with heart or respiratory conditions."
+    ],
+    [
+      "The largest chamber becomes a walking circuit",
+      "At the bottom, the 1.25-mile Big Room Trail circles vast columns, draperies and pools in North America’s largest single cave chamber by volume. A shorter accessible portion is available, but this virtual goal uses the complete published trail lengths."
+    ],
+    [
+      "Timed entry and cavern rules govern the route",
+      "A timed entry reservation and park admission are required. Check current trail closing times, elevator status and alerts before descending; elevators can be used after the Big Room when operating. Stay on paved trails, do not touch formations, keep food out of the cavern and follow ranger instructions."
+    ]
+  ]
+},
+{
+  "id": "nmspacetrail",
+  "name": "New Mexico Space Trail Grand Drive",
+  "region": "New Mexico · Alamogordo to Albuquerque",
+  "mode": "road",
+  "miles": 304,
+  "art": "journeys/landmarks/nmspacetrail",
+  "closingArt": "journeys/landmarks/nmspacetrail-finish",
+  "interests": [
+    "Space & Aviation"
+  ],
+  "intro": "Connect public highlights of New Mexico’s statewide Space Trail across 304 miles, from Alamogordo through White Sands, Las Cruces and Truth or Consequences to Albuquerque.",
+  "points": [
+    [
+      "New Mexico Museum of Space History",
+      0
+    ],
+    [
+      "White Sands Missile Range Museum",
+      52
+    ],
+    [
+      "Las Cruces",
+      78
+    ],
+    [
+      "Geronimo Trail Visitor Center",
+      155
+    ],
+    [
+      "National Museum of Nuclear Science",
+      304
+    ]
+  ],
+  "location": [
+    -105.96,
+    32.9
+  ],
+  "guide": [
+    [
+      "Fifty-two sites tell more than one space story",
+      "The New Mexico Museum of Space History’s Space Trail recognizes museums, laboratories, archaeological sites and modern facilities across the state. The route begins where high-desert rocketry and space medicine are interpreted in Alamogordo and ends with nuclear and aerospace history in Albuquerque."
+    ],
+    [
+      "A public-road sampler of a statewide network",
+      "This 304-mile journey selects visitor-accessible anchors on U.S. 70 and I-25. It is not the only way to experience all 52 Space Trail sites, and military or research facilities may impose identification, security and schedule requirements."
+    ],
+    [
+      "Spaceport America is closed without authorization",
+      "The public checkpoint is the free Geronimo Trail Visitor Center in Truth or Consequences. Spaceport America is an active closed facility; entry requires an authorized advance tour and launches are not public viewing events. Do not drive restricted county roads or approach gates without permission; fuel up and follow current highway conditions."
+    ]
+  ]
+},
+{
+  "id": "phillytworivers",
+  "name": "Philadelphia Two Rivers & Ben Franklin Bridge Walk",
+  "region": "Pennsylvania and New Jersey · Schuylkill to Camden",
+  "mode": "foot",
+  "miles": 12.8,
+  "art": "journeys/landmarks/phillytworivers",
+  "closingArt": "journeys/landmarks/phillytworivers-finish",
+  "interests": [
+    "Bridges & Skylines"
+  ],
+  "intro": "Walk 12.8 miles from the Schuylkill Banks and boardwalk across Center City to the Delaware River, then cross the Ben Franklin Bridge to Camden and return.",
+  "points": [
+    [
+      "Philadelphia Museum of Art",
+      0
+    ],
+    [
+      "Schuylkill Banks Boardwalk",
+      2.2
+    ],
+    [
+      "South Street river-to-river crossing",
+      4.8
+    ],
+    [
+      "Penn’s Landing",
+      7.1
+    ],
+    [
+      "Ben Franklin Bridge summit",
+      9.4
+    ],
+    [
+      "Camden waterfront",
+      10.3
+    ],
+    [
+      "Philadelphia finish",
+      12.8
+    ]
+  ],
+  "location": [
+    -75.181,
+    39.965
+  ],
+  "guide": [
+    [
+      "One city faces two rivers",
+      "The Schuylkill Banks trail and 2,000-foot boardwalk carry the route along Philadelphia’s western river before a public-street crossing reaches the Delaware waterfront. Skyline views change from close-up towers to the long suspension profile of the Ben Franklin Bridge."
+    ],
+    [
+      "The bridge makes the walk two-state",
+      "The north pedestrian walkway connects Philadelphia at Fifth and Race streets with Camden at Fourth and Pearl. Crossing and returning turns the bridge into both a landmark and a practical state-line passage; the south walkway remains closed for construction."
+    ],
+    [
+      "Hours and conditions can close the high crossing",
+      "The bridge walkway has posted seasonal daily hours and can close for severe weather, maintenance or security. Use only the open north walkway, yield to cyclists, keep pets leashed, and do not attempt the route after closing. Waterfront construction may require signed detours; use current trail notices and marked crossings."
+    ]
+  ]
+},
+{
+  "id": "m22fall",
+  "name": "M-22 Lake Michigan Fall Color Byway",
+  "region": "Michigan · Manistee to Traverse City",
+  "mode": "road",
+  "miles": 116,
+  "art": "journeys/landmarks/m22fall",
+  "closingArt": "journeys/landmarks/m22fall-finish",
+  "interests": [
+    "Seasonal Journeys"
+  ],
+  "intro": "Drive the official 116-mile M-22 Pure Michigan Byway past Lake Michigan bluffs, Sleeping Bear Dunes, orchards and harbor towns, with fall color as the seasonal highlight.",
+  "points": [
+    [
+      "Manistee",
+      0
+    ],
+    [
+      "Onekama",
+      15
+    ],
+    [
+      "Arcadia Overlook",
+      30
+    ],
+    [
+      "Frankfort",
+      45
+    ],
+    [
+      "Sleeping Bear Dunes",
+      72
+    ],
+    [
+      "Leland",
+      92
+    ],
+    [
+      "Traverse City finish",
+      116
+    ]
+  ],
+  "location": [
+    -86.324,
+    44.244
+  ],
+  "guide": [
+    [
+      "Color arrives in more than one wave",
+      "M-22 moves between inland hills and the Lake Michigan shore, so peak leaves can differ by elevation and proximity to the water. Orchards, hardwood forest, dune overlooks and harbor towns give the byway several distinct autumn landscapes."
+    ],
+    [
+      "Michigan publishes the route at 116 miles",
+      "The state byway guide lists a 116-mile drive and suggests far more than the minimum 3.5-hour wheel time. Earth Odometer uses that official distance, with checkpoints in public communities and overlooks rather than promising a particular color date."
+    ],
+    [
+      "The road is year-round; the experience is seasonal",
+      "Check weekly color reports, weather, Sleeping Bear Dunes alerts and local construction. Pull off only at designated overlooks, never stop in a travel lane for photographs, and expect busy weekends. Some park roads, businesses and facilities reduce hours outside the main season."
+    ]
+  ]
+},
+{
+  "id": "frisselltristate",
+  "name": "Mount Frissell Tri-State Border Walk",
+  "region": "Massachusetts, Connecticut and New York",
+  "mode": "foot",
+  "miles": 3.2,
+  "art": "journeys/landmarks/frisselltristate",
+  "closingArt": "journeys/landmarks/frisselltristate-finish",
+  "interests": [
+    "State Lines & Borders"
+  ],
+  "intro": "Climb from the Massachusetts–Connecticut line over Round Mountain and Mount Frissell’s shoulder to Connecticut’s high point and the stone marker where three states meet.",
+  "points": [
+    [
+      "East Street trailhead",
+      0
+    ],
+    [
+      "Round Mountain",
+      0.6
+    ],
+    [
+      "Mount Frissell summit area",
+      1
+    ],
+    [
+      "Connecticut high point",
+      1.3
+    ],
+    [
+      "Tri-state marker",
+      1.6
+    ],
+    [
+      "Trailhead finish",
+      3.2
+    ]
+  ],
+  "location": [
+    -73.467,
+    42.05
+  ],
+  "guide": [
+    [
+      "The highest point in Connecticut is not a summit",
+      "The red-blazed route crosses Round Mountain and Mount Frissell in Massachusetts before reaching the high point of Connecticut on Frissell’s south slope. Continuing west reaches the 1896 stone marker shared by Connecticut, Massachusetts and New York."
+    ],
+    [
+      "A short mileage with real mountain difficulty",
+      "The out-and-back distance to the tri-state marker is about 3.2 miles, but steep rocky scrambles, elevation change and a slippery descent make it much harder than the number suggests. The stone boundary is a destination, not permission to leave the marked trail."
+    ],
+    [
+      "Limited parking and a seasonal gravel approach",
+      "The East Street/Mount Washington Road trailhead has a very small unpaved pull-off and no accessible features. Roads may be rough or unmaintained in winter and mud season. Check Mount Washington State Forest conditions, obey parking signs, avoid wet or icy rock and carry offline navigation because cell service is unreliable."
+    ]
+  ]
+}
 ];
 for (const {id, location, ...route} of landmarkJourneys) {
  extraJourneys[id] = {
