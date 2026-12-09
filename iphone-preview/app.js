@@ -26,9 +26,9 @@ const medalGoals = [
   {title: 'First Mile', target: 1, mark: '1'},
   {title: '5 Miles', target: 5, mark: '5'},
   {title: '10 Miles', target: 10, mark: '10'},
-  {title: 'Half Marathon', target: 21097.5 / 1609.344, mark: '13.1'},
-  {title: 'Marathon', target: 42195 / 1609.344, mark: '26.2'},
-  {title: 'Ultramarathon', target: 50000 / 1609.344, mark: '31.1 MI'},
+  {title: 'Half Marathon', target: 21097.5 / 1609.344, mark: '13.1', metric: 'foot'},
+  {title: 'Marathon', target: 42195 / 1609.344, mark: '26.2', metric: 'foot'},
+  {title: 'Ultramarathon', target: 50000 / 1609.344, mark: '31.1 MI', metric: 'foot'},
   {title: '50 Miles', target: 50, mark: '50'},
   {title: '100 Miles', target: 100, mark: '100'},
   {title: '500 Miles', target: 500, mark: '500'},
@@ -51,7 +51,7 @@ const medalGoals = [
 medalGoals.sort((a,b)=>a.target-b.target);
 
 function medalsEntry() {
-  const count = medalGoals.filter(goal => miles >= goal.target).length;
+  const count = medalGoals.filter(goal => medalMilesFor(goal) >= goal.target).length;
   return `<button class="medals-entry" data-action="medals">
     <span aria-hidden="true">🏅</span><b>Medals</b>
     <small>${count} of ${medalGoals.length} earned</small><span aria-hidden="true">›</span>
@@ -63,13 +63,13 @@ function medalBadge(goal) {
 }
 
 function showMedals() {
-  const earned = medalGoals.filter(goal => miles >= goal.target);
-  const upcoming = medalGoals.filter(goal => miles < goal.target);
+  const earned = medalGoals.filter(goal => medalMilesFor(goal) >= goal.target);
+  const upcoming = medalGoals.filter(goal => medalMilesFor(goal) < goal.target);
   const tiles = earned.map(goal => `<li>${medalBadge(goal)}<strong>${goal.title}</strong>
-    <small>${goal.target.toLocaleString()} mi</small></li>`).join('');
+    <small>${goal.target.toLocaleString()} mi ${goal.metric==='foot'?'on foot':'traveled'}</small></li>`).join('');
   const rows = upcoming.map(goal => `<li>${medalBadge(goal)}<div><strong>${goal.title}</strong>
-    <small>${miles.toLocaleString()} / ${goal.target.toLocaleString()} mi</small>
-    <progress aria-label="${goal.title} progress" value="${miles}" max="${goal.target}"></progress></div></li>`).join('');
+    <small>${medalMilesFor(goal).toLocaleString()} / ${goal.target.toLocaleString()} mi</small>
+    <progress aria-label="${goal.title} progress" value="${medalMilesFor(goal)}" max="${goal.target}"></progress></div></li>`).join('');
   open('Medals', `<div class="medals-collection"><h3>Every mile counts.</h3>
     <p>Demo collection · ${earned.length} of ${medalGoals.length} earned</p>
     <h4>Earned</h4>${tiles ? `<ul class="earned-medals">${tiles}</ul>` : '<p>Your first medal unlocks at one mile.</p>'}

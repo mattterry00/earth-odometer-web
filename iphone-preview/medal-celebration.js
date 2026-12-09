@@ -1,15 +1,24 @@
-// Track the highest medal actually presented on this device.
-const medalReceiptKey = 'earth-odometer.celebrated-medal.v1';
-let celebratedThrough = 0;
-try { celebratedThrough = Number(localStorage.getItem(medalReceiptKey)) || 0; } catch {}
+// Track the medal celebrations actually presented on this device.
+const medalReceiptKey = 'earth-odometer.celebrated-medals.v2';
+let celebratedMedals = new Set();
+try {
+  const stored = JSON.parse(localStorage.getItem(medalReceiptKey) || '[]');
+  if (Array.isArray(stored)) celebratedMedals = new Set(stored);
+  if (!celebratedMedals.size) {
+    const legacy = Number(localStorage.getItem('earth-odometer.celebrated-medal.v1')) || 0;
+    for (const goal of medalGoals) {
+      if (goal.target <= legacy && medalMilesFor(goal) >= goal.target) celebratedMedals.add(goal.title);
+    }
+  }
+} catch {}
 function celebrateMedals(earned, preview = false) {
   const goal = earned.reduce((highest, item) => item.target > highest.target ? item : highest);
   const others = earned.filter(item => item !== goal);
   const label = preview ? goal.title + ' preview' : 'You earned ' + goal.title;
-  const share = !preview || medalMiles() >= goal.target
+  const share = !preview || medalMilesFor(goal) >= goal.target
     ? contextShare('medal-' + medalGoals.indexOf(goal), 'Share medal') : '';
   open(label, '<div class="award-scene"><div class="award-stage">' + medalArt(goal) +
-    '</div><div class="award-caption"><p>' + distanceText(goal.target) + ' of lifetime travel</p>' +
+    '</div><div class="award-caption"><p>' + distanceText(goal.target) + ' of ' + medalScopeText(goal) + '</p>' +
     (others.length ? '<details><summary>Also earned · ' + others.length + ' more</summary><p>' +
       others.map(item => item.title).join(' · ') + '</p></details>' : '') + share + '</div></div>');
   const stage = dialog.querySelector('.award-stage');
@@ -36,11 +45,11 @@ function celebrateMedals(earned, preview = false) {
 function checkMedalAwards() {
   if (document.hidden || dialog.open || !recordedTotals()) return;
   if(pendingFinishes.length){showCompletion(pendingFinishes[0]);return;}
-  const earned = medalGoals.filter(g => g.target > celebratedThrough && g.target <= medalMiles());
+  const earned = medalGoals.filter(goal => !celebratedMedals.has(goal.title) && medalMilesFor(goal) >= goal.target);
   if (!earned.length) return;
   celebrateMedals(earned);
-  celebratedThrough = Math.max(...earned.map(g => g.target));
-  try { localStorage.setItem(medalReceiptKey, String(celebratedThrough)); } catch {}
+  earned.forEach(goal => celebratedMedals.add(goal.title));
+  try { localStorage.setItem(medalReceiptKey, JSON.stringify([...celebratedMedals])); } catch {}
 }
 document.addEventListener('visibilitychange', checkMedalAwards);
 dialog.addEventListener('close', () => requestAnimationFrame(checkMedalAwards));
