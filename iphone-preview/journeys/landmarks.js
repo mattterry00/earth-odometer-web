@@ -9712,6 +9712,588 @@ const landmarkJourneys = [
         "Needles Highway closes seasonally, Iron Mountain Road can close in winter, and tunnel clearances exclude some large vehicles. Check South Dakota park and road conditions, measure the vehicle before entering, keep distance from bison and never stop in a traffic lane or approach wildlife. The 210 miles are curated checkpoint mileage, not live navigation."
       ]
     ]
+  },
+  {
+    "id": "loowitloop",
+    "name": "Mount St. Helens Loowit Trail Circuit",
+    "region": "Washington · Around Mount St. Helens",
+    "mode": "foot",
+    "miles": 32,
+    "art": "journeys/landmarks/loowitloop",
+    "closingArt": "journeys/landmarks/loowitloop-finish",
+    "interests": [
+      "Volcanoes & Hot Springs"
+    ],
+    "intro": "Circle Mount St. Helens on a demanding 32-mile backcountry trail through blast-zone pumice, lava plains, forested gullies and the Toutle River crossing.",
+    "points": [
+      [
+        "Climbers Bivouac",
+        0
+      ],
+      [
+        "June Lake Trail junction",
+        4.4
+      ],
+      [
+        "Toutle River crossing",
+        10.2
+      ],
+      [
+        "Windy Pass",
+        16.3
+      ],
+      [
+        "Plains of Abraham",
+        21.5
+      ],
+      [
+        "Ape Canyon junction",
+        27.2
+      ],
+      [
+        "Climbers Bivouac finish",
+        32
+      ]
+    ],
+    "location": [
+      -122.184,
+      46.146
+    ],
+    "guide": [
+      [
+        "A volcano revealed from every side",
+        "The Loowit Trail circles Mount St. Helens beneath the summit permit zone. The west side crosses the 1980 blast landscape and the North Fork Toutle drainage; the east side reaches the broad Plains of Abraham before forest and old lava return. The loop’s appeal is the continuous change, not a single summit viewpoint."
+      ],
+      [
+        "Thirty-two miles here is a serious multi-day goal",
+        "Washington Trails Association lists roughly 32 miles and about 6,000 feet of cumulative gain. Loose pumice, steep gullies, exposed traverses, lingering snow and a potentially difficult Toutle River crossing make the progress line a long-form challenge. Carry a current map, water treatment and the equipment and judgment to turn around."
+      ],
+      [
+        "Check the access trail and closure calendar",
+        "The Loowit Trail itself remains open, but U.S. Forest Service restoration work restricts the Willow Springs, Windy Ridge and Abraham access trails on weekdays from May 15 through October 31 through 2027; weekends and federal holidays remain open. A summit climbing permit is separate from this route, while trailhead parking requirements, fire closures, snow and washouts can still change. Confirm current Forest Service notices before leaving."
+      ]
+    ]
+  },
+  {
+    "id": "bigbonefalls",
+    "name": "Big Bone Lick to Falls of the Ohio Fossil Drive",
+    "region": "Kentucky, Ohio and Indiana · Ice Age to Devonian sea",
+    "mode": "road",
+    "miles": 118,
+    "art": "journeys/landmarks/bigbonefalls",
+    "closingArt": "journeys/landmarks/bigbonefalls-finish",
+    "interests": [
+      "Dinosaurs & Fossils"
+    ],
+    "intro": "Drive a curated 118-mile fossil story from Kentucky’s Ice Age salt lick through Cincinnati-area geology to the exposed Devonian beds at the Falls of the Ohio.",
+    "points": [
+      [
+        "Big Bone Lick State Historic Site",
+        0
+      ],
+      [
+        "Cincinnati Museum Center",
+        32
+      ],
+      [
+        "Trammel Fossil Park",
+        45
+      ],
+      [
+        "Louisville waterfront",
+        112
+      ],
+      [
+        "Falls of the Ohio State Park",
+        118
+      ]
+    ],
+    "location": [
+      -84.746,
+      38.885
+    ],
+    "guide": [
+      [
+        "Two fossil worlds, millions of years apart",
+        "Big Bone Lick preserves the story of mammoths, mastodons and other Ice Age animals drawn to mineral springs. At the Ohio River’s falls, much older Devonian reef fossils appear when river levels expose the beds. The drive connects those chapters without pretending they belong to the same era."
+      ],
+      [
+        "Museums and public fossil sites make the geology readable",
+        "The Big Bone Lick museum and grounds interpret the salt lick and the history of American paleontology. Cincinnati Museum Center and Trammel Fossil Park provide optional context before the route reaches the Falls of the Ohio interpretive center. Check each location’s current hours; some indoor stops may require admission even when outdoor grounds are free."
+      ],
+      [
+        "Low water controls the finish",
+        "The Falls fossil beds are most often accessible from August through October, but river level, weather and construction decide actual access. Fossil collecting from the beds is prohibited. Stay on public roads and legal parking, keep off wet or submerged rock, obey barriers and never enter the river channel based on the app’s overview line."
+      ]
+    ]
+  },
+  {
+    "id": "cumbresdepots",
+    "name": "Cumbres & Toltec Depot-to-Depot Drive",
+    "region": "New Mexico and Colorado · Chama to Antonito",
+    "mode": "road",
+    "miles": 48,
+    "art": "journeys/landmarks/cumbresdepots",
+    "closingArt": "journeys/landmarks/cumbresdepots-finish",
+    "interests": [
+      "Railroads & Old Depots"
+    ],
+    "intro": "Follow the 48-mile mountain corridor from the historic Chama depot over Cumbres Pass to the Antonito terminal of the Cumbres & Toltec Scenic Railroad.",
+    "points": [
+      [
+        "Chama Depot",
+        0
+      ],
+      [
+        "Cumbres Pass",
+        14
+      ],
+      [
+        "Los Pinos valley overlook",
+        25
+      ],
+      [
+        "La Jara",
+        42
+      ],
+      [
+        "Antonito Depot",
+        48
+      ]
+    ],
+    "location": [
+      -106.584,
+      36.895
+    ],
+    "guide": [
+      [
+        "A narrow-gauge railroad across a broad landscape",
+        "The Cumbres & Toltec Scenic Railroad preserves part of the Denver & Rio Grande’s 1880 narrow-gauge line. Chama’s yard, Cumbres Pass and the Antonito terminal reveal how locomotives, water, grade and snow shaped mountain railroading on both sides of the state line."
+      ],
+      [
+        "The highway tells a parallel story",
+        "The public-road journey uses U.S. 64 and Colorado 17 between Chama and Antonito. It parallels portions of the rail corridor but is not the train’s exact alignment, and many tracks, yards and structures are operational property. Use signed public overlooks and crossings; never walk the rails or enter yards without authorization."
+      ],
+      [
+        "Pass weather can rewrite the day",
+        "The route climbs above 10,000 feet at Cumbres Pass. Snow, ice, wildfire and road work can affect access even when depot areas are open, while train operations are seasonal. Check state road conditions and the railroad’s current schedule, allow for mountain weather and park only in authorized public areas."
+      ]
+    ]
+  },
+  {
+    "id": "rinomurals",
+    "name": "Denver RiNo Mural District Grand Walk",
+    "region": "Denver, Colorado · ArtPark and warehouse streets",
+    "mode": "foot",
+    "miles": 5.2,
+    "art": "journeys/landmarks/rinomurals",
+    "closingArt": "journeys/landmarks/rinomurals-finish",
+    "interests": [
+      "Street Art & Murals"
+    ],
+    "intro": "Make a 5.2-mile public-sidewalk circuit through RiNo Art District, linking ArtPark, the 38th Street pedestrian bridge, Larimer murals and Brighton Boulevard.",
+    "points": [
+      [
+        "RiNo ArtPark",
+        0
+      ],
+      [
+        "38th Street pedestrian bridge",
+        0.8
+      ],
+      [
+        "Denver Central Market",
+        2
+      ],
+      [
+        "Larimer mural alleys",
+        2.8
+      ],
+      [
+        "Brighton Boulevard",
+        4.1
+      ],
+      [
+        "RiNo ArtPark finish",
+        5.2
+      ]
+    ],
+    "location": [
+      -104.987,
+      39.772
+    ],
+    "guide": [
+      [
+        "An outdoor gallery that never stays finished",
+        "RiNo’s murals grow from annual festivals, commissioned walls and independent work across a former industrial district. Artists and businesses repaint surfaces, so a wall pictured last year may carry an entirely different piece today. That change is part of the route rather than an error."
+      ],
+      [
+        "The circuit connects both sides of the rail corridor",
+        "The walk starts at RiNo ArtPark, uses the public 38th Street pedestrian bridge and continues through the Larimer and Walnut street mural core before returning along Brighton Boulevard. The official RiNo map is the best current companion; the app’s checkpoints describe a stable circuit, not a promise that any single artwork remains."
+      ],
+      [
+        "Look without treating the neighborhood as a set",
+        "Use sidewalks and marked crossings, keep clear of loading docks and active rail infrastructure, and do not enter fenced lots or private alleys. Photograph from public space without touching work or blocking residents and businesses. Construction, events and new paint can require a safe detour."
+      ]
+    ]
+  },
+  {
+    "id": "littlerockcivil",
+    "name": "Little Rock Civil Rights Trail",
+    "region": "Little Rock, Arkansas · Central High to the river",
+    "mode": "foot",
+    "miles": 9,
+    "art": "journeys/landmarks/littlerockcivil",
+    "closingArt": "journeys/landmarks/littlerockcivil-finish",
+    "interests": [
+      "Civil Rights Landmarks"
+    ],
+    "intro": "Follow Little Rock’s official nine-mile civil-rights story from Central High through the West Ninth Street corridor and state landmarks to the Arkansas River.",
+    "points": [
+      [
+        "Little Rock Central High School",
+        0
+      ],
+      [
+        "Daisy Bates House exterior",
+        1.2
+      ],
+      [
+        "Philander Smith University",
+        2.4
+      ],
+      [
+        "Mosaic Templars Cultural Center",
+        3.6
+      ],
+      [
+        "State Capitol and Testament",
+        5
+      ],
+      [
+        "Old State House",
+        7.2
+      ],
+      [
+        "River Market and Clinton area",
+        9
+      ]
+    ],
+    "location": [
+      -92.298,
+      34.737
+    ],
+    "guide": [
+      [
+        "The 1957 crisis is a beginning, not the whole trail",
+        "Central High anchors the story of the Little Rock Nine and the struggle to enforce school desegregation. The route then reaches institutions and neighborhoods that sustained Black education, business, organizing and public life before and after 1957."
+      ],
+      [
+        "Nine miles connect six national trail sites",
+        "Little Rock’s official civil-rights route links Central High, the Daisy Bates House, Philander Smith University, the Mosaic Templars Cultural Center, the State Capitol grounds and downtown river landmarks. Testament, on the Capitol grounds, depicts the Little Rock Nine approaching school and makes the constitutional conflict tangible."
+      ],
+      [
+        "Respect working schools and private homes",
+        "Central High remains an active school; visitor-center hours and tour access are limited, and current paving work may affect parking. View the Daisy Bates House only from public space unless an authorized program says otherwise. Use sidewalks and marked crossings, split the nine miles when heat or traffic demands it, and verify museum hours before setting out."
+      ]
+    ]
+  },
+  {
+    "id": "bearriverbirds",
+    "name": "Bear River Migratory Bird Refuge Auto Tour",
+    "region": "Brigham City, Utah · Great Salt Lake wetlands",
+    "mode": "road",
+    "miles": 36,
+    "art": "journeys/landmarks/bearriverbirds",
+    "closingArt": "journeys/landmarks/bearriverbirds-finish",
+    "interests": [
+      "Wildlife & Refuges"
+    ],
+    "intro": "Travel 12 miles from the refuge visitor center to a 12-mile one-way wetland loop, then return for a 36-mile Great Salt Lake birding journey.",
+    "points": [
+      [
+        "Bear River Refuge Visitor Center",
+        0
+      ],
+      [
+        "Forest Street wetland access",
+        12
+      ],
+      [
+        "Auto Tour entrance",
+        12.2
+      ],
+      [
+        "Observation deck",
+        16
+      ],
+      [
+        "Marsh channels",
+        22
+      ],
+      [
+        "Loop return junction",
+        24
+      ],
+      [
+        "Visitor Center finish",
+        36
+      ]
+    ],
+    "location": [
+      -112.064,
+      41.506
+    ],
+    "guide": [
+      [
+        "Fresh water meets the Great Salt Lake",
+        "Bear River’s delta creates one of the lake’s largest freshwater wetland complexes. Managed pools, mudflats and open water support huge migrations of waterfowl and shorebirds, while seasons and water levels completely change what the loop looks and sounds like."
+      ],
+      [
+        "The official mileage explains the 36-mile goal",
+        "The U.S. Fish and Wildlife Service places the auto-tour loop about 12 miles west of the visitor center. The loop itself is 12 miles; adding the signed access road out and back creates the 36-mile Earth Odometer route. Stop only at legal pullouts and let wildlife set the pace."
+      ],
+      [
+        "Sunrise to sunset, one way and weather permitting",
+        "The loop is one-way with a 25 mph limit and is open to street-legal vehicles from sunrise to sunset when conditions allow. Flooding, snow, maintenance or wildlife management can change the route. Check refuge alerts, remain on designated roads, give birds space and never use the progress map as turn-by-turn navigation."
+      ]
+    ]
+  },
+  {
+    "id": "blockislandgreen",
+    "name": "Block Island Greenway Grand Loop",
+    "region": "Rhode Island · Old Harbor, Clay Head and Mohegan Bluffs",
+    "mode": "foot",
+    "miles": 13.8,
+    "art": "journeys/landmarks/blockislandgreen",
+    "closingArt": "journeys/landmarks/blockislandgreen-finish",
+    "interests": [
+      "Islands & Harbors"
+    ],
+    "intro": "Link public Greenway trails and island roads into a 13.8-mile grand circuit from Old Harbor to Clay Head, Sachem Pond, Rodman’s Hollow and Mohegan Bluffs.",
+    "points": [
+      [
+        "Old Harbor",
+        0
+      ],
+      [
+        "Clay Head Preserve",
+        3.4
+      ],
+      [
+        "Sachem Pond",
+        5.3
+      ],
+      [
+        "Rodman’s Hollow",
+        9.3
+      ],
+      [
+        "Mohegan Bluffs",
+        11.8
+      ],
+      [
+        "Old Harbor finish",
+        13.8
+      ]
+    ],
+    "location": [
+      -71.557,
+      41.173
+    ],
+    "guide": [
+      [
+        "A preserved island beyond the harbor streets",
+        "Block Island’s Greenway includes roughly 28 miles of public trails across dunes, headlands, fields and maritime shrubland. This grand loop connects several signature preserves so the journey reads as an island cross-section rather than a single short beach walk."
+      ],
+      [
+        "The loop is curated from public pieces",
+        "There is no single signed 13.8-mile Greenway Grand Loop. Earth Odometer links official preserve trails with public-road connectors from Old Harbor through Clay Head, Sachem Pond, Rodman’s Hollow and Mohegan Bluffs. Carry the Block Island Conservancy map and follow posted easements; never shortcut across private property."
+      ],
+      [
+        "Ferry timing and exposed terrain matter",
+        "Confirm ferry service, current trail notices and hunting-season guidance. Some public roads have narrow shoulders, ticks are common, storms can flood low trails, and bluff edges and stairs can be hazardous. Use daylight, yield on shared roads and turn back when weather or erosion closes a section."
+      ]
+    ]
+  },
+  {
+    "id": "wrightwisconsin",
+    "name": "Wright’s Wisconsin · Monona Terrace to Taliesin",
+    "region": "Wisconsin · Madison to Spring Green",
+    "mode": "road",
+    "miles": 52,
+    "art": "journeys/landmarks/wrightwisconsin",
+    "closingArt": "journeys/landmarks/wrightwisconsin-finish",
+    "interests": [
+      "Architecture & Design"
+    ],
+    "intro": "Drive 52 miles from Frank Lloyd Wright’s civic terrace on Lake Monona through the Wisconsin landscape to his Taliesin home and studio near Spring Green.",
+    "points": [
+      [
+        "Monona Terrace",
+        0
+      ],
+      [
+        "First Unitarian Meeting House",
+        6
+      ],
+      [
+        "Middleton",
+        15
+      ],
+      [
+        "Black Earth",
+        27
+      ],
+      [
+        "Spring Green",
+        49
+      ],
+      [
+        "Taliesin Visitor Center",
+        52
+      ]
+    ],
+    "location": [
+      -89.381,
+      43.071
+    ],
+    "guide": [
+      [
+        "Two Wright visions bookend the road",
+        "Monona Terrace began with Wright’s 1930s civic-center designs and was completed decades after his death. Taliesin was his home, studio and evolving laboratory. Together they show architecture at a city scale and as a deeply personal response to the Wisconsin landscape."
+      ],
+      [
+        "The land between the buildings is part of the lesson",
+        "The drive west leaves Madison for rolling farm country, river valleys and the Driftless edge near Spring Green. Wright’s idea of organic architecture depended on those landforms, materials and long horizontal views. Public-road checkpoints keep the landscape present instead of treating the trip as two disconnected buildings."
+      ],
+      [
+        "Interiors require current plans",
+        "Monona Terrace’s public building hours and rooftop access can change with events and weather. Taliesin tours are seasonal, timed and commonly require advance reservations; the estate is not open for unsupervised wandering. Use authorized parking and public roads, respect private property and confirm each site’s current accessibility before departure."
+      ]
+    ]
+  },
+  {
+    "id": "ghostbusterswalk",
+    "name": "Ghostbusters New York Filming Locations Walk",
+    "region": "New York City · Morningside Heights to Tribeca",
+    "mode": "foot",
+    "miles": 10.2,
+    "art": "journeys/landmarks/ghostbusterswalk",
+    "closingArt": "journeys/landmarks/ghostbusterswalk-finish",
+    "interests": [
+      "Movie Locations"
+    ],
+    "intro": "Walk 10.2 miles through real New York architecture used in Ghostbusters, from Columbia University and Central Park West to the public library and Hook & Ladder 8.",
+    "points": [
+      [
+        "Columbia University Low Library",
+        0
+      ],
+      [
+        "55 Central Park West",
+        2.4
+      ],
+      [
+        "Tavern on the Green",
+        3.1
+      ],
+      [
+        "New York Public Library",
+        6.2
+      ],
+      [
+        "Hook & Ladder 8 exterior",
+        10.2
+      ]
+    ],
+    "location": [
+      -73.963,
+      40.808
+    ],
+    "guide": [
+      [
+        "The movie rearranged a real city",
+        "Columbia University stood in for the scholars’ academic world, 55 Central Park West became the apartment tower, the New York Public Library supplied the opening scare and Hook & Ladder 8 became the firehouse exterior. Walking between them reveals both the filmmakers’ geography and the actual neighborhoods."
+      ],
+      [
+        "Architecture does more than identify a scene",
+        "The route moves from Morningside Heights institutions through Central Park West’s towers, Midtown’s Beaux-Arts library and Tribeca’s cast-iron streets. The buildings work as recognizable characters even when the movie cuts the distances and directions into a fictional map."
+      ],
+      [
+        "Every stop still has a real job",
+        "Columbia has posted visitor rules, 55 Central Park West is a private residence, the library is a working public institution and Hook & Ladder 8 is an active firehouse. View the firehouse only from the public sidewalk, never enter or block doors, and keep groups clear of residents and emergency operations. Use marked crossings and split the ten miles if needed."
+      ]
+    ]
+  },
+  {
+    "id": "zydecobyway",
+    "name": "Zydeco Cajun Prairie Scenic Byway",
+    "region": "Louisiana · Three loops and a prairie spur",
+    "mode": "road",
+    "miles": 283,
+    "art": "journeys/landmarks/zydecobyway",
+    "closingArt": "journeys/landmarks/zydecobyway-finish",
+    "interests": [
+      "Music Landmarks"
+    ],
+    "intro": "Drive Louisiana’s official 283-mile network of three loops and a spur through Opelousas, Mamou, Eunice, Crowley and the living landscapes of Cajun and zydeco music.",
+    "points": [
+      [
+        "Opelousas",
+        0
+      ],
+      [
+        "Washington",
+        18
+      ],
+      [
+        "Grand Coteau",
+        42
+      ],
+      [
+        "Krotz Springs",
+        78
+      ],
+      [
+        "Mamou",
+        133
+      ],
+      [
+        "Ville Platte",
+        151
+      ],
+      [
+        "Eunice",
+        183
+      ],
+      [
+        "Crowley",
+        218
+      ],
+      [
+        "Opelousas finish",
+        283
+      ]
+    ],
+    "location": [
+      -92.081,
+      30.533
+    ],
+    "guide": [
+      [
+        "Music grew from communities, not a playlist",
+        "Zydeco and Cajun traditions developed through family gatherings, dance halls, churches, radio and working communities across southwest Louisiana. The byway links towns where those traditions remain active, while Creole, Acadian, African American and Indigenous histories resist being reduced to one label."
+      ],
+      [
+        "Three loops and a spur make a multi-day goal",
+        "Louisiana Byways lists 283 miles and recommends one to two days. The network reaches prairie towns including Opelousas, Washington, Mamou, Ville Platte, Eunice and Crowley, with a spur toward Krotz Springs. Earth Odometer’s ordered checkpoints create one continuous goal from a branching official route."
+      ],
+      [
+        "Plan around events, hours and rural roads",
+        "Music venues, museums, markets and restaurants keep their own schedules; a building exterior is not a promise of a performance. Confirm official byway guidance and event calendars, expect dark rural highways and changing weather, and designate a sober driver. Follow current navigation and signed roads rather than the app’s overview line."
+      ]
+    ]
   }
 ];
 for (const {id, location, ...route} of landmarkJourneys) {
