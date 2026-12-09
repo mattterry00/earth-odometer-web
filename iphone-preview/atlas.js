@@ -4,19 +4,31 @@ const atlasButton = (action, label, contents, cls = '') => `<button data-atlas="
 const tabs = ['Home','Journeys','Passport','Medals'];
 let passportMode = 'map';
 const rewardReceipts = new Map();
+const earnedMedalGoals=()=>medalGoals.filter(goal=>medalMilesFor(goal)>=goal.target);
+const rewardReceiptKey=()=> 'earth-odometer.home-rewards.v2.'+dataMode;
+function acknowledgedRewardTitles(){
+ const key=rewardReceiptKey();
+ if(rewardReceipts.has(key))return rewardReceipts.get(key);
+ let titles=[];
+ try{titles=JSON.parse(localStorage.getItem(key)||'[]')}catch{}
+ if(!Array.isArray(titles)||!titles.length){
+  let legacy=0;
+  try{legacy=Number(localStorage.getItem('earth-odometer.home-rewards.'+dataMode))||0}catch{}
+  titles=medalGoals.filter(goal=>goal.target<=legacy && medalMilesFor(goal)>=goal.target).map(goal=>goal.title);
+ }
+ const seen=new Set(titles);rewardReceipts.set(key,seen);return seen;
+}
+const pendingRewardGoals=()=>earnedMedalGoals().filter(goal=>!acknowledgedRewardTitles().has(goal.title));
 function latestRewardNotice(dismiss = false){
- const earned=medalGoals.filter(goal=>goal.target<=medalMiles());
+ const earned=earnedMedalGoals();
  if(!earned.length)return false;
- const target=earned[earned.length-1].target;
- const key='earth-odometer.home-rewards.'+dataMode;
  if(dismiss){
-  rewardReceipts.set(key,target);
-  try{localStorage.setItem(key,String(target));}catch{}
+  const key=rewardReceiptKey(),seen=new Set(earned.map(goal=>goal.title));
+  rewardReceipts.set(key,seen);
+  try{localStorage.setItem(key,JSON.stringify([...seen]))}catch{}
   return false;
  }
- let seen=rewardReceipts.get(key)||0;
- try{seen=Math.max(seen,Number(localStorage.getItem(key))||0);}catch{}
- return target>seen;
+ return pendingRewardGoals().length>0;
 }
 miles = 0;
 const brandHeader = (home=false) => `<div class="brand-lockup ${home?'brand-home':'brand-small'}"><img src="assets/brand.png" alt="Earth Odometer globe and odometer logo"><span>Earth Odometer</span></div>`;
@@ -918,25 +930,24 @@ function medalArt(goal){
  return '<img class="specimen" src="'+medalImagePath(goal)+'" alt="'+goal.title+' medal">';
 }
 function medalPortrait(goal){
- const earned=medalMiles()>=goal.target;
+ const earned=medalMilesFor(goal)>=goal.target;
  return '<figure class="medal-portrait">'+medalArt(goal)+'<figcaption>'+(earned?'Earned medal':'Locked milestone')+'</figcaption></figure>';
 }
 function earnedTile(goal){
- return `<button class="case-tile" data-medal="${medalGoals.indexOf(goal)}" aria-label="${goal.title}">${medalArt(goal)}<span class="nameplate"><b>${goal.title}</b><small>${distanceText(goal.target)} traveled</small></span></button>`;
+ const distanceRule=goal.metric==='foot'?'on foot':'traveled';
+ return `<button class="case-tile" data-medal="${medalGoals.indexOf(goal)}" aria-label="${goal.title}">${medalArt(goal)}<span class="nameplate"><b>${goal.title}</b><small>${distanceText(goal.target)} ${distanceRule}</small></span></button>`;
 }
 function milestoneShelf(title,action){
- const miles=medalMiles();
- const goal=medalGoals.find(g=>g.title===title), earned=miles>=goal.target;
+ const goal=medalGoals.find(g=>g.title===title),miles=medalMilesFor(goal),earned=miles>=goal.target;
  return `<button class="horizon-medal" ${action?`data-atlas="${action}"`:`data-medal="${medalGoals.indexOf(goal)}"`} aria-label="${title} progress">${medalArt(goal)}<span><small>${earned?'EARNED':'UPCOMING'}</small><strong>${title}</strong><span>${displayNumber(miles)} / ${distanceText(goal.target)}</span>${line(miles,goal.target)}</span></button>`;
 }
 function fullMedalCase(){
- const miles=medalMiles();
- const earned=medalGoals.filter(g=>miles>=g.target);
- open('Earned medal case',`<p class="case-intro">${earned.length} earned · Lifetime travel distance</p><div class="case-grid" tabindex="0" aria-label="Scrollable earned medals">${earned.map(earnedTile).join('')}</div>`);
+ const earned=earnedMedalGoals();
+ open('Earned medal case',`<p class="case-intro">${earned.length} earned · Cumulative distance by medal rule</p><div class="case-grid" tabindex="0" aria-label="Scrollable earned medals">${earned.map(earnedTile).join('')}</div>`);
 }
 function atlasMedals(){
  const miles=medalMiles();
- const earned=medalGoals.filter(g=>miles>=g.target);
+ const earned=earnedMedalGoals();
  const totals=window.recordedMiles || recordedTotals();
  const activity=totals?.activityMiles||{};
  const running=activity.running?.lifetime||0;
@@ -946,10 +957,11 @@ function atlasMedals(){
  const mileage=totals&&breakdown.length?breakdown.map(([label,value])=>distanceText(value)+' '+label).join(' + '):
   distanceText(miles)+(!totals&&dataMode==='sample'?' · Sample progress':' total');
  return mark()+atlasAsset('laurels','Medals · Every mile counts.','laurels')+'<p class="medal-explainer">'+earned.length+' of '+medalGoals.length+' medals earned · '+mileage+'.</p>'+
+ '<p class="journey-sequence"><b>On-foot medals:</b> Half Marathon, Marathon, and Ultramarathon use cumulative walking + running miles only. Other medals use lifetime travel.</p>'+
  (earned.length?`<section class="collection"><div class="rail-heading"><button data-slide="-1" aria-label="Previous earned medals">‹</button><h2>Earned</h2><button data-slide="1" aria-label="Next earned medals">›</button></div>
  <div class="medal-rail" tabindex="0" aria-label="Swipe earned medals">${earned.map(earnedTile).join('')}</div>
  ${atlasButton('fullCase','View all earned medals','View all earned ('+earned.length+')　›','case-open')}</section>`:'<p class="journey-sequence">Your first medal unlocks at 1 recorded mile.</p>')+
- ` <section class="horizons"><h2>Distance milestones</h2>${medalGoals.filter(g=>miles<g.target).map(g=>milestoneShelf(g.title,g.title==='Earth Lap'?'earth':g.title==='Moon Landing'?'moon':null)).join('')||'<p>Every medal earned. Your odometer keeps counting.</p>'}</section>`;
+ ` <section class="horizons"><h2>Distance milestones</h2>${medalGoals.filter(g=>medalMilesFor(g)<g.target).map(g=>milestoneShelf(g.title,g.title==='Earth Lap'?'earth':g.title==='Moon Landing'?'moon':null)).join('')||'<p>Every medal earned. Your odometer keeps counting.</p>'}</section>`;
 }
 // A slow, gently damped ribbon swing follows actual carousel movement, including touch momentum.
 let cleanUpMedalSwing=()=>{};
@@ -1061,7 +1073,7 @@ document.addEventListener('click',event=>{
  if(b.dataset.slide){const rail=main.querySelector('.medal-rail');rail.scrollBy({left:Number(b.dataset.slide)*rail.clientWidth,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});return}
  if(action==='fullCase'){fullMedalCase();return}
  if(action==='backToCase'){fullMedalCase();return}
- if(b.dataset.medal!==undefined){const miles=medalMiles();const goal=medalGoals[Number(b.dataset.medal)];open(goal.title,medalPortrait(goal)+contextShare('medal-'+medalGoals.indexOf(goal),'Share medal')+'<p>'+distanceText(goal.target)+' of lifetime travel</p><p>Earned across all travel modes. This is a cumulative distance milestone, not a verified race finish.</p>'+(miles<goal.target?'<p>'+(100*miles/goal.target).toFixed(1)+'% complete · '+Math.ceil(goal.target-miles).toLocaleString()+' mi to go</p>'+line(miles,goal.target):'')+(b.closest('.case-grid')?atlasButton('backToCase','Back to medal case','← Back to medal case','outline'):''));return}
+ if(b.dataset.medal!==undefined){const goal=medalGoals[Number(b.dataset.medal)],miles=medalMilesFor(goal),onFoot=goal.metric==='foot';open(goal.title,medalPortrait(goal)+contextShare('medal-'+medalGoals.indexOf(goal),'Share medal')+'<p>'+distanceText(goal.target)+' of '+medalScopeText(goal)+'</p><p>'+(onFoot?'Earned from cumulative walking and running miles only. Driving, cycling, flying, and other travel do not count. It does not need to be completed in one outing and is not a verified race finish.':'Earned across all travel modes. This is a cumulative distance milestone.')+'</p>'+(miles<goal.target?'<p>'+(100*miles/goal.target).toFixed(1)+'% complete · '+Math.ceil(goal.target-miles).toLocaleString()+' mi to go</p>'+line(miles,goal.target):'')+(b.closest('.case-grid')?atlasButton('backToCase','Back to medal case','← Back to medal case','outline'):''));return}
  switch(b.dataset.atlas){
  case 'local-stamps':{
   window.webkit?.messageHandlers?.driveTest?.postMessage({section:'in-person',route:''});
@@ -1077,11 +1089,11 @@ document.addEventListener('click',event=>{
  case 'bostonStamp':bostonDetail();break;
  case 'route66':destinationDetail('route66');break;
  case 'rewards':{
-  const recent=medalGoals.filter(g=>medalMiles()>=g.target).slice(-2);
+  const recent=pendingRewardGoals().slice(-2);
   latestRewardNotice(true);go('Medals');
   const shelf=main.querySelector('.medal-rail');
-  shelf.scrollLeft=shelf.scrollWidth;
-  toast('Latest medals: '+recent.map(g=>g.title).join(' and ')+'.');
+  if(shelf)shelf.scrollLeft=shelf.scrollWidth;
+  toast(recent.length?'Latest medals: '+recent.map(g=>g.title).join(' and ')+'.':'Your medals are up to date.');
   break;
  }
  case 'later':latestRewardNotice(true);render();toast('Your rewards are saved in Medals.');break;

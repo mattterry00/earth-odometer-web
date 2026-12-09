@@ -19,6 +19,9 @@ function savePreferences(){try{localStorage.setItem(preferenceKey,JSON.stringify
 const recordedTotals=()=>dataMode==='fresh'?window.recordedMiles:null;
 const lifetimeMiles=()=>recordedTotals()?.lifetime??miles;
 const medalMiles=()=>Math.max(0,Number(window.recordedMiles?.lifetime ?? lifetimeMiles()) || 0);
+const footMedalMiles=()=>Math.max(0,Number(window.recordedMiles?.footLifetime ?? previewTotals?.foot ?? 0) || 0);
+const medalMilesFor=goal=>goal?.metric==='foot'?footMedalMiles():medalMiles();
+const medalScopeText=goal=>goal?.metric==='foot'?'walking + running':'lifetime travel';
 const yearMiles=()=>recordedTotals()?.year??miles;
 const displayNumber=n=>(preferences.units==='km'?n*1.609344:n).toLocaleString('en-US',{maximumFractionDigits:recordedTotals()?2:1});
 const distanceText=n=>displayNumber(n)+' '+preferences.units;
@@ -53,7 +56,7 @@ function canTravel(key){return destinations[key]?.starter||hasPremium();}
 function showOnboarding(step=0){
  onboardingStep=step;
  const pages=[
-  ['Every mile is part of your story.','Walking, running, cycling, driving, and flying all add to one lifetime odometer.','Medals recognize cumulative travel distance across all modes—not a single run or a race finish.'],
+  ['Every mile is part of your story.','Walking, running, cycling, driving, and flying all add to one lifetime odometer.','Most medals recognize cumulative travel across all modes. Half Marathon, Marathon, and Ultramarathon count walking and running miles only; none requires a single outing or verified race.'],
   ['Everyday travel. Extraordinary places.','Choose one walking or running journey and one road journey. Matching travel advances each route and unlocks checkpoint stamps. You do not need to visit the destination.','Pause anytime. Your progress and stamps stay saved. With no active journey, miles still count toward your totals. Extra miles beyond a finish stay in your totals and are not carried into your next journey.'],
   ['Your first journey starts here.','Ten walking or running journeys and ten driving journeys are free. Start short, collect your first stamp, and build from there.',window.webkit?.messageHandlers?.driveTest ? 'You control tracking in Profile & settings. Walking and running tracking uses Motion & Fitness or Apple Health. Drive tracking uses location when enabled, including in the background for automatic drives.' : 'This is an interactive preview. Automatic tracking, iPhone permissions and purchases are not connected. No location is collected.']
  ];

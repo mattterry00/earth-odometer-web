@@ -60,8 +60,8 @@ function cardContent(kind) {
   return ['VIRTUAL JOURNEY',d.name,d.miles?distanceText(value):'Coming up',d.miles?(d.miles===value?'Journey completed':'of '+distanceText(d.miles)):d.spotlight,d.region];
  }
  if(kind.startsWith('medal-')){
-  const g=medalGoals[Number(kind.slice(6))],miles=medalMiles(),earned=miles>=g.target;
-  return ['MEDAL CASE',g.title,earned?'Earned':(100*miles/g.target).toFixed(1)+'%',distanceText(g.target)+' milestone',earned?'Lifetime travel distance':distanceText(miles)+' traveled so far'];
+  const g=medalGoals[Number(kind.slice(6))],miles=medalMilesFor(g),earned=miles>=g.target,onFoot=g.metric==='foot';
+  return ['MEDAL CASE',g.title,earned?'Earned':(100*miles/g.target).toFixed(1)+'%',distanceText(g.target)+' milestone',earned?(onFoot?'Walking + running distance':'Lifetime travel distance'):distanceText(miles)+(onFoot?' on foot so far':' traveled so far')];
  }
  if(kind==='year')return [new Date().getFullYear()+'   /   YEAR IN REVIEW','My year in '+unitName,displayNumber(yearMiles()),(yearMiles()/24901).toFixed(2)+' Earth laps',distanceText(onFootMiles('year'))+' walking & running'];
  return ['FIELD NOTES   /   TODAY','My '+unitName+' today',displayNumber(todayMiles()),distanceText(onFootMiles('today'))+' walking & running','Walking, riding and everything between.'];
@@ -226,9 +226,9 @@ async function share(kind='today',format='story',mode='All modes') {
  if(kind==='lifetime'){
   Object.assign(card,{layout:'counter',unit:preferences.units==='km'?'kilometers':'miles',detail:lifetimeMiles()>=24901?stat:distanceText(24901-lifetimeMiles())+' to first Earth lap'});
  }else if(medal){
-  const earned=medalMiles()>=medal.target;
+  const medalProgress=medalMilesFor(medal),earned=medalProgress>=medal.target,onFoot=medal.metric==='foot';
   Object.assign(card,{layout:'medal',title:medal.title,status:earned?'EARNED MEDAL':'MILESTONE PROGRESS',
-   detail:earned?distanceText(medal.target)+' milestone':distanceText(medalMiles())+' of '+distanceText(medal.target)});
+   detail:earned?distanceText(medal.target)+(onFoot?' walking + running':' milestone'):distanceText(medalProgress)+' of '+distanceText(medal.target)+(onFoot?' on foot':'')});
  }else if(journey||checkpoint){
   const finish=kind.startsWith('finish-'), progress=journey?.miles?(finish?1:journeyMiles(journey)/journey.miles):null;
   Object.assign(card,{layout:'postcard',status:finish?'VIRTUAL JOURNEY  ·  FINISH STAMP':eyebrow,
