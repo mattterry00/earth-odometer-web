@@ -975,6 +975,7 @@ function milestoneShelf(title,action){
 function fullMedalCase(){
  const earned=earnedMedalGoals();
  open('Earned medal case',`<p class="case-intro">${earned.length} earned · Cumulative distance by medal rule</p><div class="case-grid" tabindex="0" aria-label="Scrollable earned medals">${earned.map(earnedTile).join('')}</div>`);
+ requestAnimationFrame(bindMedalSwing);
 }
 function atlasMedals(){
  const miles=medalMiles();
@@ -994,33 +995,43 @@ function atlasMedals(){
  ${atlasButton('fullCase','View all earned medals','View all earned ('+earned.length+')　›','case-open')}</section>`:'<p class="journey-sequence">Your first medal unlocks at 1 recorded mile.</p>')+
  ` <section class="horizons"><h2>Distance milestones</h2>${medalGoals.filter(g=>medalMilesFor(g)<g.target).map(g=>milestoneShelf(g.title,g.title==='Earth Lap'?'earth':g.title==='Moon Landing'?'moon':null)).join('')||'<p>Every medal earned. Your odometer keeps counting.</p>'}</section>`;
 }
-// A slow, gently damped ribbon swing follows actual carousel movement, including touch momentum.
+// Hanging medals react to the same gesture that moves their surface, then settle
+// with a short damped swing. Nothing moves on its own.
 let cleanUpMedalSwing=()=>{};
 function bindMedalSwing(){
  cleanUpMedalSwing();
- const rail=main.querySelector('.medal-rail');if(!rail)return;
  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
- let frame=0,lastLeft=rail.scrollLeft,lastScroll=0,lastFrame=0,angle=0,velocity=0,target=0;
- const stop=()=>{cancelAnimationFrame(frame);frame=0;angle=0;velocity=0;target=0;rail.style.removeProperty('--medal-swing');};
- const tick=now=>{
-  if(!rail.isConnected||reduced.matches){stop();return;}
-  const dt=Math.min(2,Math.max(.25,(now-lastFrame)/16.667));lastFrame=now;
-  const pull=now-lastScroll<110?target:0;
-  velocity+=(pull-angle)*.028*dt;velocity*=Math.pow(.955,dt);
-  angle=Math.max(-12,Math.min(12,angle+velocity*dt));
-  rail.style.setProperty('--medal-swing',angle.toFixed(3)+'deg');
-  if(now-lastScroll<110||Math.abs(angle)>.025||Math.abs(velocity)>.025)frame=requestAnimationFrame(tick);
-  else stop();
+ const bindings=[];
+ const attach=(scroller,axis,receiver,sensitivity)=>{
+  if(!scroller||!receiver)return;
+  let frame=0,lastPosition=scroller[axis],lastScroll=0,lastFrame=0,angle=0,velocity=0,target=0;
+  const stop=()=>{cancelAnimationFrame(frame);frame=0;angle=0;velocity=0;target=0;receiver.style.removeProperty('--medal-swing');};
+  const tick=now=>{
+   if(!scroller.isConnected||!receiver.isConnected||reduced.matches){stop();return;}
+   const dt=Math.min(2,Math.max(.25,(now-lastFrame)/16.667));lastFrame=now;
+   const pull=now-lastScroll<110?target:0;
+   velocity+=(pull-angle)*.028*dt;velocity*=Math.pow(.955,dt);
+   angle=Math.max(-12,Math.min(12,angle+velocity*dt));
+   receiver.style.setProperty('--medal-swing',angle.toFixed(3)+'deg');
+   if(now-lastScroll<110||Math.abs(angle)>.025||Math.abs(velocity)>.025)frame=requestAnimationFrame(tick);
+   else stop();
+  };
+  const scroll=()=>{
+   const position=scroller[axis],delta=position-lastPosition;lastPosition=position;
+   if(reduced.matches||Math.abs(delta)<.1)return;
+   target=Math.max(-10,Math.min(10,-delta*sensitivity));lastScroll=performance.now();
+   if(!frame){lastFrame=lastScroll;frame=requestAnimationFrame(tick);}
+  };
+  scroller.addEventListener('scroll',scroll,{passive:true});
+  bindings.push({stop,remove:()=>scroller.removeEventListener('scroll',scroll)});
  };
- const scroll=()=>{
-  const delta=rail.scrollLeft-lastLeft;lastLeft=rail.scrollLeft;
-  if(reduced.matches||Math.abs(delta)<.1)return;
-  target=Math.max(-10,Math.min(10,-delta*.5));lastScroll=performance.now();
-  if(!frame){lastFrame=lastScroll;frame=requestAnimationFrame(tick);}
- };
- const change=()=>{if(reduced.matches)stop();};
- rail.addEventListener('scroll',scroll,{passive:true});reduced.addEventListener('change',change);
- cleanUpMedalSwing=()=>{stop();rail.removeEventListener('scroll',scroll);reduced.removeEventListener('change',change);};
+ attach(main.querySelector('.medal-rail'),'scrollLeft',main.querySelector('.medal-rail'),.5);
+ attach(main,'scrollTop',main.querySelector('.horizons'),.28);
+ const caseGrid=dialog.querySelector('.case-grid');
+ attach(caseGrid,'scrollTop',caseGrid,.45);
+ const change=()=>{if(reduced.matches)bindings.forEach(binding=>binding.stop());};
+ reduced.addEventListener('change',change);
+ cleanUpMedalSwing=()=>{bindings.forEach(binding=>{binding.stop();binding.remove();});reduced.removeEventListener('change',change);};
 }
 // Let the app own vertical scrolling so the stamp book never traps its final
 // lines behind the bottom navigation. The bundled passport is same-origin.
