@@ -10294,6 +10294,89 @@ const landmarkJourneys = [
         "Music venues, museums, markets and restaurants keep their own schedules; a building exterior is not a promise of a performance. Confirm official byway guidance and event calendars, expect dark rural highways and changing weather, and designate a sober driver. Follow current navigation and signed roads rather than the app’s overview line."
       ]
     ]
+  },
+  {
+    "id": "delawarebayshore",
+    "name": "Delaware Bayshore Byway End to End",
+    "region": "Delaware · Historic New Castle to Lewes",
+    "mode": "road",
+    "miles": 157,
+    "art": "journeys/landmarks/delawarebayshore",
+    "closingArt": "journeys/landmarks/delawarebayshore-finish",
+    "interests": [
+      "Lighthouses & Coastal Towns",
+      "Wildlife & Refuges",
+      "Seasonal Journeys"
+    ],
+    "intro": "Drive Delaware’s official 157-mile Bayshore Byway from historic New Castle through tidal-marsh towns and wildlife refuges to the Lewes gateway.",
+    "points": [
+      ["New Castle Court House", 0],
+      ["Delaware City", 15],
+      ["Odessa and Port Penn", 30],
+      ["Bombay Hook and Leipsic", 51],
+      ["Kitts Hummock", 77],
+      ["Bowers Beach", 95],
+      ["Milford and Slaughter Beach", 120],
+      ["Prime Hook and Broadkill", 140],
+      ["Lewes gateway", 157]
+    ],
+    "location": [-75.563677, 39.659523],
+    "guide": [
+      [
+        "A byway shaped by the Delaware River and Bay",
+        "Delaware’s transportation department describes this official route as a 157-mile journey from historic New Castle toward Lewes, following communities and landscapes tied to the Delaware River and Bay. Colonial streets give way to working waterfronts, tidal marshes and broad horizons where land and water continually trade places."
+      ],
+      [
+        "Refuges, beaches and small towns set the pace",
+        "Bombay Hook, Little Creek, Kitts Hummock, Bowers, Slaughter Beach, Prime Hook and Broadkill make this much more than a straight drive south. Earth Odometer’s checkpoints turn the official byway into one continuous goal while leaving room for wildlife viewing, town stops and changing seasonal conditions."
+      ],
+      [
+        "Treat the overview line as a guide, not turn-by-turn navigation",
+        "The byway uses public roads, but storms, flooding, refuge hours and maintenance can change access. Check DelDOT travel advisories and each refuge or beach before departure, use current navigation, obey posted closures and never stop in a traffic lane for wildlife or photographs. Split the 157 miles across a day or weekend if needed."
+      ]
+    ]
+  },
+  {
+    "id": "northbendrail",
+    "name": "North Bend Rail Trail End to End",
+    "region": "West Virginia · Happy Valley to Wolf Summit",
+    "mode": "foot",
+    "miles": 72,
+    "art": "journeys/landmarks/northbendrail",
+    "closingArt": "journeys/landmarks/northbendrail-finish",
+    "interests": [
+      "Railroads & Old Depots",
+      "Haunted Places & Local Legends",
+      "Multi-day walks"
+    ],
+    "intro": "Walk West Virginia’s fully open 72-mile North Bend Rail Trail across Appalachian towns, 36 bridges and 10 historic railroad tunnels.",
+    "points": [
+      ["Happy Valley trailhead", 0],
+      ["Walker", 11.8],
+      ["Petroleum", 18.8],
+      ["Cairo", 26],
+      ["North Bend State Park", 28.9],
+      ["Pennsboro", 38.7],
+      ["West Union", 51.5],
+      ["Smithburg", 54.2],
+      ["Salem Depot", 65],
+      ["Wolf Summit", 72]
+    ],
+    "location": [-81.49, 39.27],
+    "guide": [
+      [
+        "A Baltimore and Ohio corridor became a long public trail",
+        "The North Bend Rail Trail follows a former railroad grade across north-central and western West Virginia. State Parks lists 72 miles, 36 bridges and 10 tunnels, including the long tunnel near West Union and the famously atmospheric Silver Run Tunnel. The gentle railroad profile makes distance, not steep climbing, the central challenge."
+      ],
+      [
+        "Trail towns make a multi-day walk possible",
+        "Walker, Petroleum, Cairo, Pennsboro, West Union, Smithburg and Salem break the route into understandable sections. Public access points appear throughout the corridor, and North Bend State Park sits near the midpoint. A full end-to-end walk still requires deliberate planning for lodging, water, food, transport and daylight."
+      ],
+      [
+        "Carry light and verify conditions before every section",
+        "West Virginia State Parks currently reports the trail fully open from 6 a.m. to 10 p.m., but conditions can change. Bring a headlamp for tunnels, reflective gear, offline navigation, water and a backup pickup plan. Confirm the official trail update before starting, respect horses and cyclists, and never enter a closed bridge or tunnel."
+      ]
+    ]
   }
 ];
 for (const {id, location, ...route} of landmarkJourneys) {
