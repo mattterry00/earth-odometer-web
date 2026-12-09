@@ -4,6 +4,10 @@ let celebratedMedals = new Set();
 try {
   const stored = JSON.parse(localStorage.getItem(medalReceiptKey) || '[]');
   if (Array.isArray(stored)) celebratedMedals = new Set(stored);
+  if (celebratedMedals.delete('Ultramarathon')) {
+    celebratedMedals.add('50K Endurance');
+    localStorage.setItem(medalReceiptKey, JSON.stringify([...celebratedMedals]));
+  }
   if (!celebratedMedals.size) {
     const legacy = Number(localStorage.getItem('earth-odometer.celebrated-medal.v1')) || 0;
     for (const goal of medalGoals) {
