@@ -915,13 +915,29 @@ function personalJourneyMap(){
  for(const key of keys){
   if(!passportRouteStarts[key] || !destinations[key]?.miles)continue;
   const [x,y,hawaii]=passportRouteStarts[key];
-  places.push({key,x,y,hawaii});
+  places.push({key,x,y,hawaii,complete:routeFinished(key)});
  }
  if(!places.length)return '<p class="journey-sequence">Start a journey to add its location to your map.</p>';
  const inset=places.some(p=>p.hawaii)?'<rect x="12" y="266" width="90" height="58" rx="5" fill="#edf4f1" stroke="#70958f"/><text x="55" y="318" text-anchor="middle" font-size="11">Hawaiʻi</text>':'';
- const links=places.map(({key,x,y})=>`<button class="outline" data-map-progress="${journeyMiles(destinations[key])}" data-map-key="${key}" data-x="${x}" data-y="${y}" data-atlas="destination-${key}">${destinations[key].name}</button>`).join('');
- return '<section class="passport-map"><div class="passport-map-frame" role="group" aria-label="Locations of your virtual journeys"><svg viewBox="0 0 610 330" aria-hidden="true"><image href="assets/journey-map.svg" width="610" height="330"/>'+inset+'</svg><div class="passport-pins"></div></div><div class="passport-map-controls"><button class="outline" data-map-scale="0.5" aria-label="Zoom out">−</button><button class="outline" data-map-scale="2" aria-label="Zoom in">+</button><button class="outline" data-map-scale="0">Reset map</button></div><p class="passport-map-key" hidden>Solid lines show journey progress. Dotted lines show the rest of each mapped route. Map detail: Natural Earth.</p><details><summary>Journeys on the map ('+places.length+')</summary><div class="journey-map-legend">'+links+'</div></details></section>';
+ const links=places.map(({key,x,y,complete})=>`<button class="outline" data-map-progress="${journeyMiles(destinations[key])}" data-map-key="${key}" data-map-complete="${complete}" data-x="${x}" data-y="${y}" data-atlas="destination-${key}">${destinations[key].name}</button>`).join('');
+ return '<section class="passport-map"><div class="passport-map-frame" role="group" aria-label="Interactive map of the contiguous United States with state boundaries and journey locations"><svg viewBox="0 0 610 330" aria-hidden="true"><image href="assets/journey-map.svg" width="610" height="330"/>'+inset+'</svg><div class="passport-pins"></div></div><div class="passport-map-controls"><button class="outline" data-map-scale="0.5" aria-label="Zoom out">−</button><button class="outline" data-map-scale="2" aria-label="Zoom in">+</button><button class="outline" data-map-scale="0">Reset map</button></div><p class="passport-map-key">This vintage field-atlas view keeps the accurate state boundaries clean and readable. Green pins mark completed journeys; dark teal pins are still in progress. Pin numbers group nearby journeys.</p><details><summary>Journeys on the map ('+places.length+')</summary><div class="journey-map-legend">'+links+'</div></details></section>';
 
+}
+function markCompletedPassportPins(){
+ const entries=[...main.querySelectorAll('.journey-map-legend [data-map-key]')].map(button=>({
+  key:button.dataset.mapKey,x:Number(button.dataset.x),y:Number(button.dataset.y),complete:button.dataset.mapComplete==='true'
+ }));
+ for(const pin of main.querySelectorAll('.passport-pin')){
+  const direct=(pin.dataset.mapKeys||pin.dataset.mapKey||pin.dataset.key||'').split(',').filter(Boolean);
+  let related=direct.length?entries.filter(entry=>direct.includes(entry.key)):[];
+  if(!related.length){
+   let x=Number(pin.dataset.x),y=Number(pin.dataset.y);
+   if(!Number.isFinite(x)&&pin.style.left.endsWith('%'))x=parseFloat(pin.style.left)*6.1;
+   if(!Number.isFinite(y)&&pin.style.top.endsWith('%'))y=parseFloat(pin.style.top)*3.3;
+   if(Number.isFinite(x)&&Number.isFinite(y))related=entries.filter(entry=>Math.hypot(entry.x-x,entry.y-y)<24);
+  }
+  pin.classList.toggle('is-complete',related.length>0&&related.every(entry=>entry.complete));
+ }
 }
 function atlasPassport(){
  const map=passportMode==='map';
@@ -933,7 +949,7 @@ function atlasPassport(){
  (map?completedJourneyRecords()+
  (Object.values(activeRuns).map(activeRun=>'<p class="journey-sequence"><b>Active · '+destinations[activeRun.key].name+'</b><br>'+journeyMiles(destinations[activeRun.key]).toLocaleString()+' / '+destinations[activeRun.key].miles.toLocaleString()+' virtual miles</p>').join('')||'<p class="journey-sequence">Choose your next journey from Journeys.</p>')+
  atlasButton('book','View stamp book','View stamp book　›','pill wide'):
- `<iframe class="field-book" title="Journey stamp book" src="passport/book.html?mi=${bestMiles.route66||0}&progress=${encodeURIComponent(JSON.stringify(bestMiles))}&active=${Object.values(activeRuns).map(run=>run.key).join(',')}&paused=${encodeURIComponent(JSON.stringify(Object.keys(pausedRuns)))}&units=${preferences.units}"></iframe>`);
+ `<iframe class="field-book" title="Journey stamp book" scrolling="no" src="passport/book.html?mi=${bestMiles.route66||0}&progress=${encodeURIComponent(JSON.stringify(bestMiles))}&active=${Object.values(activeRuns).map(run=>run.key).join(',')}&paused=${encodeURIComponent(JSON.stringify(Object.keys(pausedRuns)))}&units=${preferences.units}"></iframe>`);
 
 
 }
@@ -1006,6 +1022,32 @@ function bindMedalSwing(){
  rail.addEventListener('scroll',scroll,{passive:true});reduced.addEventListener('change',change);
  cleanUpMedalSwing=()=>{stop();rail.removeEventListener('scroll',scroll);reduced.removeEventListener('change',change);};
 }
+// Let the app own vertical scrolling so the stamp book never traps its final
+// lines behind the bottom navigation. The bundled passport is same-origin.
+let cleanUpFieldBookFit=()=>{};
+function bindFieldBookFit(){
+ cleanUpFieldBookFit();
+ const book=main.querySelector('.field-book');if(!book)return;
+ let observer;
+ const fit=()=>{
+  try{
+   const page=book.contentDocument?.querySelector('.book');
+   if(!page)return;
+   const height=Math.ceil(page.offsetTop+page.scrollHeight+14);
+   if(height>0)book.style.height=height+'px';
+  }catch{ /* The fixed-height fallback remains available outside the bundled origin. */ }
+ };
+ const watch=()=>{
+  observer?.disconnect();fit();
+  const page=book.contentDocument?.querySelector('.book');
+  if(page&&typeof ResizeObserver==='function'){
+   observer=new ResizeObserver(fit);observer.observe(page);
+  }
+ };
+ book.addEventListener('load',watch);
+ if(book.contentDocument?.readyState==='complete')watch();
+ cleanUpFieldBookFit=()=>{book.removeEventListener('load',watch);observer?.disconnect();};
+}
 let profileOrigin = 'Home';
 const journeyGroupState = new Map();
 let lastJourneyMarkup = null;
@@ -1035,10 +1077,10 @@ function render(){
  for (const group of main.querySelectorAll('[data-journey-group]')) {
   if (journeyGroupState.has(group.dataset.journeyGroup)) group.open=journeyGroupState.get(group.dataset.journeyGroup);
  }
- bindPassportMap();
+ bindPassportMap();markCompletedPassportPins();requestAnimationFrame(markCompletedPassportPins);
  localizeDistances(main);
  main.scrollTop = scrollOffset;
- const tracking=document.querySelector('#tracking-demo');if(tracking)tracking.value=preferences.trackingDemo;bindMedalSwing();
+ const tracking=document.querySelector('#tracking-demo');if(tracking)tracking.value=preferences.trackingDemo;bindMedalSwing();bindFieldBookFit();
 }
 icons.Medals='m8 3 4 6 4-6M7 3h10l-2 7m-6 0L7 3m5 5a6 6 0 1 0 0 12 6 6 0 0 0 0-12m-2 11-1 3 3-1 3 1-1-3';
 function go(n){dialog.close();tab=n;render()}
