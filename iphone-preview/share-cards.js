@@ -147,12 +147,22 @@ function drawTravelCard(canvas, card, art) {
   x.fillStyle=glow;x.beginPath();x.arc(540,centerY,radius,0,Math.PI*2);x.fill();
   x.strokeStyle=gold;x.lineWidth=8;x.stroke();
   x.strokeStyle='#f8f2e355';x.lineWidth=2;x.beginPath();x.arc(540,centerY,radius-18,0,Math.PI*2);x.stroke();
-  x.font='bold '+Math.min(230,h*.125)+'px Georgia';
+  const digitFont='bold '+Math.min(230,h*.125)+'px Georgia';
+  const unitFont='600 '+Math.round(radius*.14)+'px sans-serif';
+  const unit=card.value==='1'?'DAY':'DAYS';
+  x.textAlign='center';x.textBaseline='alphabetic';
+  x.font=digitFont;
   const digits=x.measureText(card.value);
-  const baseline=centerY+(digits.actualBoundingBoxAscent-digits.actualBoundingBoxDescent)/2;
-  x.textAlign='center';x.fillStyle=paper;
-  x.fillText(card.value,540,baseline,radius*1.6);
-  label(card.value==='1'?'DAY':'DAYS',(centerY+radius*.68)/h,37,false,gold);
+  x.font=unitFont;
+  const unitInk=x.measureText(unit);
+  const gap=radius*.09;
+  const blockHeight=digits.actualBoundingBoxAscent+digits.actualBoundingBoxDescent+
+    gap+unitInk.actualBoundingBoxAscent+unitInk.actualBoundingBoxDescent;
+  const top=centerY-blockHeight/2;
+  x.font=digitFont;x.fillStyle=paper;
+  x.fillText(card.value,540,top+digits.actualBoundingBoxAscent,radius*1.6);
+  x.font=unitFont;x.fillStyle=gold;
+  x.fillText(unit,540,top+blockHeight-unitInk.actualBoundingBoxDescent);
   label(card.status,.69,67,true);
   rule(.75,120,960);
   label(card.today,.81,35,false,paper);
