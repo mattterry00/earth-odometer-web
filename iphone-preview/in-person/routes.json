@@ -2396,6 +2396,23 @@
     "art": "journeys/landmarks/northbendrail",
     "startNote": "Begin at the Happy Valley trailhead only after checking the current State Parks trail update; plan water, overnight stops, return transport and a headlamp for tunnels.",
     "source": "West Virginia State Parks"
+  },
+  {
+    "id": "hotspringscruise",
+    "title": "Cruising Main Street",
+    "place": "Hot Springs, South Dakota",
+    "walking": false,
+    "art": "journeys/landmarks/hotspringscruise",
+    "startNote": "Begin at the public Taco John’s location on Jensen Highway, use current navigation to Evans Plunge on North River Street, make only a legal turnaround, and return to Taco John’s to complete one lap.",
+    "source": "Taco John’s / Evans Plunge / City of Hot Springs"
+  },
+  {
+    "id": "fallriverfreedom",
+    "title": "Fall River Freedom Trail Walk",
+    "place": "Hot Springs, South Dakota",
+    "walking": true,
+    "art": "journeys/landmarks/fallriverfreedom",
+    "startNote": "Begin at Veterans Memorial Plaza beside Mueller Civic Center, follow the marked paved trail along Fall River, and finish at Chautauqua Park after checking current city park and trail conditions.",
+    "source": "City of Hot Springs / Visit Hot Springs SD"
   }
 ]
-
