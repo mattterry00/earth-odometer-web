@@ -473,7 +473,9 @@ const journeyStateTags = {
   "ghostbusterswalk": ["New York"],
   "zydecobyway": ["Louisiana"],
   "delawarebayshore": ["Delaware"],
-  "northbendrail": ["West Virginia"]
+  "northbendrail": ["West Virginia"],
+  "hotspringscruise": ["South Dakota"],
+  "fallriverfreedom": ["South Dakota"]
 };
 const multiStateLabel = "Multi-state / Cross-country";
 let selectedState = "";
@@ -838,6 +840,34 @@ function journeyChoices(){
  const hint=modes.some(mode=>activeRuns[mode])?'':'<p class="subtitle">Choose either journey or both. With tracking enabled, your walks, runs, and drives count automatically.</p>';
  return hint+'<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:.5rem">'+cards+'</div>';
 }
+function movementStreakSummary(){
+ const native=recordedTotals()?.footStreak;
+ if(native)return {
+  current:Math.max(0,Number(native.current)||0),
+  longest:Math.max(0,Number(native.longest)||0),
+  todayMiles:Math.max(0,Number(native.todayMiles)||0),
+  goalMiles:Math.max(0.01,Number(native.goalMiles)||1)
+ };
+ if(dataMode==='sample')return {current:6,longest:14,todayMiles:1.4,goalMiles:1};
+ return {current:0,longest:0,todayMiles:0,goalMiles:1};
+}
+function movementStreakCard(){
+ const streak=movementStreakSummary(),complete=streak.todayMiles>=streak.goalMiles;
+ const remaining=Math.max(0,streak.goalMiles-streak.todayMiles);
+ const headline=streak.current?streak.current+'-day movement streak':'Start your movement streak';
+ const status=complete?'Today’s mile is complete':distanceText(remaining)+' to keep it going';
+ return `<button class="movement-streak" data-atlas="streak" aria-label="Open walking and running streak details">
+  <span class="streak-seal" aria-hidden="true"><b>${streak.current}</b><small>DAYS</small></span>
+  <span class="streak-copy"><small>WALKING + RUNNING</small><strong>${headline}</strong><span>${status}</span>${line(Math.min(streak.todayMiles,streak.goalMiles),streak.goalMiles)}</span>
+  <b class="streak-chevron" aria-hidden="true">›</b>
+ </button>`;
+}
+function movementStreakDetail(){
+ const streak=movementStreakSummary(),complete=streak.todayMiles>=streak.goalMiles;
+ const remaining=Math.max(0,streak.goalMiles-streak.todayMiles);
+ const today=complete?'You reached today’s one-mile goal.':distanceText(remaining)+' remains before local midnight to keep the streak going.';
+ open('Movement streak',`<div class="streak-detail"><span class="streak-seal"><b>${streak.current}</b><small>DAYS</small></span><h3>${streak.current?streak.current+' consecutive days':'Your next streak starts today'}</h3><p>${today}</p>${contextShare("streak","Share movement streak")}<div class="streak-facts"><span><small>Today</small><strong>${distanceText(streak.todayMiles)} / ${distanceText(streak.goalMiles)}</strong></span><span><small>Longest</small><strong>${streak.longest} ${streak.longest===1?'day':'days'}</strong></span></div>${line(Math.min(streak.todayMiles,streak.goalMiles),streak.goalMiles)}<p class="muted">A day qualifies when your corrected Walking and Running total reaches at least one mile. Driving, cycling and other travel never count. If yesterday qualified, the streak stays active while you work toward today’s mile.</p></div>`);
+}
 function atlasHome(){
  const miles=lifetimeMiles();
  const lap=earthLapProgress();
@@ -847,6 +877,7 @@ function atlasHome(){
  `<p class="odometer-label">LIFETIME ${preferences.units==='km'?'KILOMETERS':'MILES'}</p><div class="counter" aria-label="Lifetime odometer ${miles} miles"><div>${rollers}</div></div>
  <div class="card-actions home-share">${atlasButton('share','Share lifetime miles',inkIcon('share')+' Share my miles','context-share')}</div>
  <div class="pair"><button data-atlas="today-modes">${inkIcon('sunrise')}<span>Today<b>${todayMiles().toLocaleString(undefined,{maximumFractionDigits:2})} mi</b><small>See breakdown</small></span></button><button data-atlas="year-modes">${inkIcon('calendar')}<span>This Year<b>${yearMiles().toLocaleString(undefined,{maximumFractionDigits:2})} mi</b><small>See breakdown</small></span></button></div>
+ ${movementStreakCard()}
  <button class="earth-link" data-atlas="earth" aria-label="Earth lap progress"><span class="orb">${atlasAsset('globe','Teal globe with orbital ring')}<span class="earth-lap-total">Earth laps<b>${(miles/24901).toFixed(2)}</b><small>View progress　›</small></span></span><span class="earth-lap-remaining">${earthLapRemaining(lap)}</span><progress value="${lap.current}" max="24901" aria-label="Progress toward your ${lap.label} Earth lap"></progress></button>`+
  pausedJourneyBanner()+
  (miles===0?'<div class="empty-note"><strong>A lifetime of miles starts here.</strong><p>Choose a free journey to start collecting stamps. Your first medal unlocks at 1 mile.</p></div>':'')+
@@ -1179,6 +1210,7 @@ document.addEventListener('click',event=>{
  case 'moon':open('Moon Landing',medalPortrait(medalGoals.find(g=>g.title==='Moon Landing'))+contextShare('medal-'+medalGoals.findIndex(g=>g.title==='Moon Landing'),'Share Moon progress')+'<h3>238,855 miles</h3><p>'+lifetimeMiles().toLocaleString()+' lifetime miles · '+(lifetimeMiles()/238855*100).toFixed(1)+'% of the way to the Moon</p>');break;
  case 'recap':recap();break;
  case 'share':share('lifetime');break;
+ case 'streak':movementStreakDetail();break;
  case 'today-modes':showModes('today');break;
  case 'year-modes':showModes('year');break;
  case 'more':open('More',atlasButton('history','Travel history','Travel history','pill wide')+atlasButton('profile','Profile and demo controls','Profile & demo controls','outline wide'));break;
@@ -1197,6 +1229,15 @@ checkMedalAwards();
 window.addEventListener('message',event=>{
  const book=document.querySelector('.field-book');
  if(!book||event.source!==book.contentWindow)return;
+ const passportHeight=Number(event.data?.passportHeight);
+ if(Number.isFinite(passportHeight)&&passportHeight>0){
+  book.style.height=Math.min(12000,Math.max(350,Math.ceil(passportHeight)+4))+'px';
+  if(event.data?.passportPageChanged)requestAnimationFrame(()=>{
+   const top=main.scrollTop+book.getBoundingClientRect().top-main.getBoundingClientRect().top-12;
+   main.scrollTo({top:Math.max(0,top),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+  });
+  return;
+ }
  const index=event.data?.shareStamp;
  if(!Number.isInteger(index)||!stops[index])return;
  const stop=stops[index];
