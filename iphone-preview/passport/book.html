@@ -31,6 +31,16 @@ const leaf=document.querySelector('#leaf');
 const indexPanel=document.querySelector('#stamp-index');
 const toggle=document.querySelector('#index-toggle');
 const search=document.querySelector('#stamp-search');
+let lastReportedHeight=0;
+function reportPassportHeight(pageChanged=false){
+ requestAnimationFrame(()=>{
+  const book=document.querySelector('.book');
+  const height=Math.ceil(book.getBoundingClientRect().height+12);
+  if(height>0&&(height!==lastReportedHeight||pageChanged)){lastReportedHeight=height;parent.postMessage({passportHeight:height,passportPageChanged:pageChanged},'*');}
+ });
+}
+if(typeof ResizeObserver==='function')new ResizeObserver(()=>reportPassportHeight()).observe(document.querySelector('.book'));
+addEventListener('load',reportPassportHeight);
 const bookmarkKey=sampleBook?'earth-odometer.passport.sample-stamp':'earth-odometer.passport.last-stamp';
 function stampKey(stop){return (stop.journey||(stop.completed?'boston-marathon':'route66'))+'/'+stop.city;}
 try{
@@ -45,7 +55,7 @@ function showPage(next){
  try{sessionStorage.setItem(bookmarkKey,stampKey(stops[page]));}catch{}
  indexPanel.hidden=true;leaf.hidden=false;
  toggle.textContent='Stamp index';toggle.setAttribute('aria-expanded','false');
- draw(direction);leaf.focus({preventScroll:true});
+ draw(direction);leaf.focus({preventScroll:true});reportPassportHeight(direction!==0);
 }
 function stampJourney(s){
  return s.journey?extraJourneys[s.journey].name:s.completed?'Virtual Boston Marathon':'Route 66';
@@ -80,7 +90,7 @@ function renderIndex(){
 toggle.onclick=()=>{
  if(!indexPanel.hidden){showPage(page);return;}
  leaf.hidden=true;indexPanel.hidden=false;renderIndex();
- toggle.textContent='Back to page';toggle.setAttribute('aria-expanded','true');search.focus({preventScroll:true});
+ toggle.textContent='Back to page';toggle.setAttribute('aria-expanded','true');search.focus({preventScroll:true});reportPassportHeight();
 };
 search.oninput=renderIndex;
 indexPanel.onclick=e=>{const row=e.target.closest('[data-page]');if(row)showPage(Number(row.dataset.page));};
@@ -128,7 +138,7 @@ function draw(direction){
  const footer=leaf.querySelector('.registry')||leaf.querySelector('.folio-nav');
  if(!earned&&!detail) footer.insertAdjacentHTML('beforebegin','<button class="action" data-open>Read about this place</button>');
  if(detail) footer.insertAdjacentHTML('beforebegin',journeyGuide(journeyKey));
- window.scrollTo(0,0);
+ window.scrollTo(0,0);reportPassportHeight();
  if(sampleBook){
   leaf.querySelector('.folio span').textContent='Sample stamp · Preview only';
   const status=leaf.querySelector('.field-heading');

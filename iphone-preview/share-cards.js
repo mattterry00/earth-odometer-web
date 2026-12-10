@@ -51,6 +51,10 @@ function cardContent(kind) {
  const unitName=preferences.units==='km'?'kilometers':'miles';
  if(kind==='lifetime')return ['LIFETIME ODOMETER','My lifetime '+unitName,displayNumber(miles),(miles/24901).toFixed(2)+' Earth laps','All modes of travel · '+preferences.units];
  if(kind==='earth')return ['EARTH LAP PROGRESS','Around the Earth',earthLapProgress().percent+'%','toward your '+earthLapProgress().label+' Earth lap',distanceText(miles)+' traveled · '+distanceText(24901)+' per lap'];
+ if(kind==='streak'){
+  const streak=movementStreakSummary();
+  return ['MOVEMENT STREAK','Walking + running',String(streak.current),streak.current===1?'consecutive day':'consecutive days','Longest streak · '+streak.longest+' '+(streak.longest===1?'day':'days')];
+ }
  if(kind.startsWith('checkpoint-')){
   const stop=stops[Number(kind.slice(11))];
   return ['VIRTUAL CHECKPOINT',stop.city,distanceText(stop.mile),stop.mile?'Checkpoint reached':'Journey started',destinations[stop.completed?'boston':stop.journey||'route66'].name+' · '+stop.state];
@@ -93,7 +97,7 @@ async function loadCardArtwork(path) {
 // The app export and the marketing samples share this canvas layout.
 function drawTravelCard(canvas, card, art) {
  const x=canvas.getContext('2d'), h=canvas.height;
- const dark=card.layout==='counter'||card.layout==='medal';
+ const dark=card.layout==='counter'||card.layout==='medal'||card.layout==='streak';
  const paper='#f8f2e3', ink='#103d3d', gold='#c4a36a', fg=dark?paper:ink;
  x.save();
  x.fillStyle=dark?'#103233':paper; x.fillRect(0,0,1080,h);
@@ -134,6 +138,21 @@ function drawTravelCard(canvas, card, art) {
   });
   x.textBaseline='alphabetic';label('Lifetime '+card.unit,.444,63,true);
   picture(.47,.845);rule(.86);label(card.detail,.907,44,true);
+ }else if(card.layout==='streak'){
+  label('E A R T H   O D O M E T E R',.082,38,true);
+  label('WALKING + RUNNING',.148,29,false,gold);
+  const centerY=h*.42,radius=Math.min(265,h*.19);
+  const glow=x.createRadialGradient(540,centerY-radius*.35,15,540,centerY,radius);
+  glow.addColorStop(0,'#2d756d');glow.addColorStop(.7,'#174b47');glow.addColorStop(1,'#0d302f');
+  x.fillStyle=glow;x.beginPath();x.arc(540,centerY,radius,0,Math.PI*2);x.fill();
+  x.strokeStyle=gold;x.lineWidth=8;x.stroke();
+  x.strokeStyle='#f8f2e355';x.lineWidth=2;x.beginPath();x.arc(540,centerY,radius-18,0,Math.PI*2);x.stroke();
+  label(card.value,.405,Math.min(230,h*.125),true,paper,600);
+  label(card.value==='1'?'DAY':'DAYS',.485,37,false,gold);
+  label(card.status,.69,67,true);
+  rule(.75,120,960);
+  label(card.today,.81,35,false,paper);
+  label(card.detail,.865,38,true,gold);
  }else if(card.layout==='medal'){
   label('E A R T H   O D O M E T E R',.092,38,true);
   label(card.status,.175,31,false,gold);picture(.215,.69);
@@ -206,7 +225,7 @@ async function share(kind='today',format='story',mode='All modes') {
  const journey=kind.startsWith('journey-')||kind.startsWith('finish-')?destinations[kind.split('-')[1]]:null;
  const checkpoint=kind.startsWith('checkpoint-')?stops[Number(kind.slice(11))]:null;
  const routeArt=journey&&(kind.startsWith('finish-')?journey.stamp:journey.art);
- const artPath=medal?medalImagePath(medal):kind==='lifetime'?'assets/share/odometer-map.jpg':rows?'assets/share/globe.jpg':
+ const artPath=medal?medalImagePath(medal):kind==='lifetime'?'assets/share/odometer-map.jpg':(rows||kind==='streak')?'assets/share/globe.jpg':
   'assets/'+(checkpoint?.image||routeArt||'atlas/globe')+'.jpg';
  let art;
  try{
@@ -225,6 +244,12 @@ async function share(kind='today',format='story',mode='All modes') {
  const card={title,value,detail,footer:recordedTotals()?'EARTH ODOMETER  ·  RECORDED DISTANCE':'EARTH ODOMETER  ·  SAMPLE DISTANCE'};
  if(kind==='lifetime'){
   Object.assign(card,{layout:'counter',unit:preferences.units==='km'?'kilometers':'miles',detail:lifetimeMiles()>=24901?stat:distanceText(24901-lifetimeMiles())+' to first Earth lap'});
+ }else if(kind==='streak'){
+  const streak=movementStreakSummary(),complete=streak.todayMiles>=streak.goalMiles;
+  Object.assign(card,{layout:'streak',status:streak.current?stat:'START YOUR STREAK',value:String(streak.current),
+   today:complete?'TODAY’S MILE COMPLETE':distanceText(Math.max(0,streak.goalMiles-streak.todayMiles))+' TO TODAY’S GOAL',
+   detail:'Longest streak · '+streak.longest+' '+(streak.longest===1?'day':'days'),
+   footer:'EARTH ODOMETER  ·  1 MILE WALKING OR RUNNING EACH DAY'});
  }else if(medal){
   const medalProgress=medalMilesFor(medal),earned=medalProgress>=medal.target,onFoot=medal.metric==='foot';
   Object.assign(card,{layout:'medal',title:medal.title,status:earned?'EARNED MEDAL':'MILESTONE PROGRESS',
