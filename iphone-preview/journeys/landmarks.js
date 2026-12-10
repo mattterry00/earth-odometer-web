@@ -975,7 +975,7 @@ const landmarkJourneys = [
     "closingArt": "journeys/landmarks/walkcontinent-finish",
     "checkpointArt": [
       "journeys/landmarks/walkhudson",
-      "journeys/landmarks/threewaters-finish",
+      "journeys/landmarks/pittsburghrivers",
       "atlas/compass",
       "StLouisStamp",
       "journeys/landmarks/kansascity",
@@ -1558,7 +1558,7 @@ const landmarkJourneys = [
     "art": "journeys/landmarks/drivecontinent",
     "closingArt": "journeys/landmarks/drivecontinent-finish",
     "checkpointArt": [
-      "journeys/landmarks/reflectingpool",
+      "journeys/landmarks/walkcapital-finish",
       "StLouisStamp",
       "journeys/landmarks/kansascity",
       "journeys/landmarks/denver",
