@@ -10377,7 +10377,133 @@ const landmarkJourneys = [
         "West Virginia State Parks currently reports the trail fully open from 6 a.m. to 10 p.m., but conditions can change. Bring a headlamp for tunnels, reflective gear, offline navigation, water and a backup pickup plan. Confirm the official trail update before starting, respect horses and cyclists, and never enter a closed bridge or tunnel."
       ]
     ]
+  },
+  {
+    "id": "hotspringscruise",
+    "name": "Cruising Main Street",
+    "region": "Hot Springs, South Dakota · Taco John’s to Evans Plunge and back",
+    "mode": "road",
+    "miles": 3.2,
+    "art": "journeys/landmarks/hotspringscruise",
+    "closingArt": "journeys/landmarks/hotspringscruise-finish",
+    "checkpointArt": [
+      "journeys/landmarks/hotspringscruise-centennial",
+      "journeys/landmarks/hotspringscruise-depot",
+      "journeys/landmarks/hotspringscruise-evans",
+      "journeys/landmarks/hotspringscruise-return",
+      "journeys/landmarks/hotspringscruise-finish"
+    ],
+    "interests": [
+      "Roadside Americana",
+      "Volcanoes & Hot Springs"
+    ],
+    "intro": "Cruise a 3.2-mile hometown lap from Taco John’s at the south end of Hot Springs to Evans Plunge at the north end, then turn around and come back. One out-and-back is one lap—the way locals did it.",
+    "points": [
+      [
+        "Taco John’s south-end start",
+        0
+      ],
+      [
+        "Centennial Park and Fall River",
+        0.8
+      ],
+      [
+        "Historic Union Depot",
+        1.3
+      ],
+      [
+        "Evans Plunge turnaround",
+        1.6
+      ],
+      [
+        "Downtown return",
+        2.4
+      ],
+      [
+        "Taco John’s lap finish",
+        3.2
+      ]
+    ],
+    "location": [
+      -103.462566,
+      43.422131
+    ],
+    "guide": [
+      [
+        "A hometown ritual becomes the route",
+        "This journey comes from a real Hot Springs tradition: start at Taco John’s on Jensen Highway, cruise north through town to Evans Plunge, turn around and finish where you started. The attractions are landmarks, but the point is the lap itself—the familiar road, the same faces passing twice, and the feeling that a small town can make an ordinary drive into shared memory."
+      ],
+      [
+        "Hot Springs grew around water and sandstone",
+        "The route threads past Fall River, the pink-sandstone downtown and the historic Union Depot before reaching Evans Plunge. The plunge was built in 1890 over warm mineral springs and remains owned by the City of Hot Springs. Its 87-degree water and long history explain why the north end feels like a natural turnaround rather than an arbitrary mileage marker."
+      ],
+      [
+        "Drive the memory safely",
+        "The 3.2 miles represent a current public-road out-and-back between the official Taco John’s and Evans Plunge addresses. Use live navigation, obey every speed limit and signal, and make the turnaround only where legal. The checkpoints are progress markers, not instructions to stop in traffic. Business hours, construction and road access can change, so confirm current conditions before an in-person lap."
+      ]
+    ]
+  },
+  {
+    "id": "fallriverfreedom",
+    "name": "Fall River Freedom Trail Walk",
+    "region": "Hot Springs, South Dakota · Mueller Civic Center to Chautauqua Park",
+    "mode": "foot",
+    "miles": 2.3,
+    "art": "journeys/landmarks/fallriverfreedom",
+    "closingArt": "journeys/landmarks/fallriverfreedom-finish",
+    "checkpointArt": [
+      "journeys/landmarks/fallriverfreedom-brookside",
+      "journeys/landmarks/fallriverfreedom-centennial",
+      "journeys/landmarks/fallriverfreedom-depot",
+      "journeys/landmarks/fallriverfreedom-finish"
+    ],
+    "interests": [
+      "Volcanoes & Hot Springs",
+      "Railroads & Old Depots"
+    ],
+    "intro": "Walk 2.3 paved riverside miles through Hot Springs on the Fall River Freedom Trail, linking Veterans Memorial Plaza, neighborhood parks, the downtown waterfall, Kidney Springs, the historic depot and Chautauqua Park.",
+    "points": [
+      [
+        "Veterans Memorial Plaza at Mueller Civic Center",
+        0
+      ],
+      [
+        "Brookside Park",
+        0.5
+      ],
+      [
+        "Centennial Park and Fall River waterfall",
+        1
+      ],
+      [
+        "Kidney Springs and historic Union Depot",
+        1.3
+      ],
+      [
+        "Chautauqua Park finish",
+        2.3
+      ]
+    ],
+    "location": [
+      -103.48745,
+      43.44344
+    ],
+    "guide": [
+      [
+        "A river path through the middle of town",
+        "The Fall River Freedom Trail is Hot Springs’ public river walk. The current city description connects Mueller Civic Center with Chautauqua Park, while the visitor center documents the 1.3-mile southern segment linking Veterans Memorial Plaza, Brookside Park, Centennial Park, Kidney Springs and the historic Union Depot. Together those sections form this 2.3-mile point-to-point journey through town."
+      ],
+      [
+        "Warm water shaped the landscape and the town",
+        "Fall River carries the story behind the name Hot Springs. Along the walk, natural springs, a small downtown waterfall, locally quarried pink sandstone and railroad-era buildings sit unusually close together. Kidney Springs and the depot make the middle of the route feel like an outdoor history room; Chautauqua Park shifts the finish into a shaded canyon of trees, water and red rock."
+      ],
+      [
+        "A paved public walk still needs a plan",
+        "The trail is generally paved and used for walking and bicycling, but street crossings, seasonal maintenance, weather and river conditions can affect access. Start at the public plaza near Mueller Civic Center, stay on the marked trail, yield appropriately, supervise children near water and arrange a return ride or walk. Confirm City of Hot Springs park information and posted conditions before starting."
+      ]
+    ]
   }
+
 ];
 for (const {id, location, ...route} of landmarkJourneys) {
  extraJourneys[id] = {
