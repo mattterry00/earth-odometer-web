@@ -853,10 +853,11 @@ function movementStreakSummary(){
 }
 function movementStreakCard(){
  const streak=movementStreakSummary(),complete=streak.todayMiles>=streak.goalMiles;
+ const progress=displayNumber(streak.todayMiles)+' / '+distanceText(streak.goalMiles);
  const remaining=Math.max(0,streak.goalMiles-streak.todayMiles);
  const status=complete?'Today’s mile is complete':distanceText(remaining)+' to keep it going';
- return `<div class="pair streak-row"><button class="movement-streak" data-atlas="streak" aria-label="Open walking and running streak details">
-  ${inkIcon('calendar')}<span>Movement streak<b>${streak.current} ${streak.current===1?'day':'days'}</b><small>Walking + running · ${status}</small></span>
+ return `<div class="pair streak-row"><button class="movement-streak" data-atlas="streak">
+  ${inkIcon('calendar')}<span>Movement streak<b>${streak.current} ${streak.current===1?'day':'days'}</b><small>Walking + running today · ${progress}</small><small>${status}</small></span>
  </button></div>`;
 }
 function movementStreakDetail(){
