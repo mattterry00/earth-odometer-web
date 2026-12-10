@@ -801,3 +801,20 @@ a.app-store-coming,a.hero-store-cta{cursor:pointer;text-decoration:none}
 .watch-steps li::marker{color:#d6f49c;font-weight:bold}
 .watch-steps p{margin:5px 0}
 @media(max-width:760px){.walkthrough,.watch-layout{grid-template-columns:1fr}.walkthrough{gap:16px}}
+
+/* Use the same forest, paper and muted gold as the iPhone controls. */
+:root{--action-forest:#184d48;--action-deep:#0f3533;--action-gold:#c4aa72;--action-paper:#faf8f1}
+.button,.nav-cta,.hero-store-cta,.app-store-coming,.share-style-option{border-radius:14px}
+.button-primary,.hero-store-cta,.app-store-coming,.nav-cta,.share-style-option.active{
+  background:linear-gradient(135deg,var(--action-forest),var(--action-deep));
+  color:#fff8e8;border:1px solid var(--action-gold);box-shadow:0 3px 9px #173d3524
+}
+.button-primary:hover,.hero-store-cta:hover,.app-store-coming:hover,.nav-cta:hover{background:var(--action-forest);color:#fff8e8}
+.button-outline,.button-outline-dark,.share-style-option:not(.active){
+  background:var(--action-paper);color:var(--action-deep);border:1px solid var(--action-gold)
+}
+.button-outline:hover,.button-outline-dark:hover{background:#f3eddd;color:var(--action-deep)}
+.hero-store-cta span,.app-store-coming span,.nav-cta span{color:inherit}
+.feature-journeys,.milestone-feature-card,.active-journey-card,.launch-section,.share-float-tag{background:var(--action-paper);color:var(--action-deep)}
+.feature-journeys,.milestone-feature-card,.active-journey-card{border:1px solid #e1dbcb;border-radius:14px;box-shadow:0 3px 9px #173d3514}
+.button:focus-visible,.app-store-coming:focus-visible,.share-style-option:focus-visible{outline:3px solid var(--action-gold);outline-offset:3px}
