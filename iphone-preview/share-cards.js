@@ -137,7 +137,8 @@ function drawTravelCard(canvas, card, art) {
    x.textBaseline='middle';x.fillText(ch,start+unit/2,top+height/2,unit*.94);
   });
   x.textBaseline='alphabetic';label('Lifetime '+card.unit,.444,63,true);
-  picture(.47,.845);rule(.86);label(card.detail,.907,44,true);
+  if(card.firstMile)label(card.firstMile,.482,30,false,gold);
+  picture(card.firstMile ? .51 : .47,.845);rule(.86);label(card.detail,.907,44,true);
  }else if(card.layout==='streak'){
   label('E A R T H   O D O M E T E R',.082,38,true);
   label('WALKING + RUNNING',.148,29,false,gold);
@@ -257,7 +258,7 @@ async function share(kind='today',format='story',mode='All modes') {
  if(!c.isConnected)return;
  const card={title,value,detail,footer:recordedTotals()?'EARTH ODOMETER  ·  RECORDED DISTANCE':'EARTH ODOMETER  ·  SAMPLE DISTANCE'};
  if(kind==='lifetime'){
-  Object.assign(card,{layout:'counter',unit:preferences.units==='km'?'kilometers':'miles',detail:lifetimeMiles()>=24901?stat:distanceText(24901-lifetimeMiles())+' to first Earth lap'});
+  Object.assign(card,{layout:'counter',firstMile:firstMileCaption(),unit:preferences.units==='km'?'kilometers':'miles',detail:lifetimeMiles()>=24901?stat:distanceText(24901-lifetimeMiles())+' to first Earth lap'});
  }else if(kind==='streak'){
   const streak=movementStreakSummary(),complete=streak.todayMiles>=streak.goalMiles;
   Object.assign(card,{layout:'streak',status:streak.current?stat:'START YOUR STREAK',value:String(streak.current),
