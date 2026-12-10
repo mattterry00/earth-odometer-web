@@ -854,19 +854,16 @@ function movementStreakSummary(){
 function movementStreakCard(){
  const streak=movementStreakSummary(),complete=streak.todayMiles>=streak.goalMiles;
  const remaining=Math.max(0,streak.goalMiles-streak.todayMiles);
- const headline=streak.current?streak.current+'-day movement streak':'Start your movement streak';
  const status=complete?'Today’s mile is complete':distanceText(remaining)+' to keep it going';
- return `<button class="movement-streak" data-atlas="streak" aria-label="Open walking and running streak details">
-  <span class="streak-seal" aria-hidden="true"><b>${streak.current}</b><small>DAYS</small></span>
-  <span class="streak-copy"><small>WALKING + RUNNING</small><strong>${headline}</strong><span>${status}</span>${line(Math.min(streak.todayMiles,streak.goalMiles),streak.goalMiles)}</span>
-  <b class="streak-chevron" aria-hidden="true">›</b>
- </button>`;
+ return `<div class="pair streak-row"><button class="movement-streak" data-atlas="streak" aria-label="Open walking and running streak details">
+  ${inkIcon('calendar')}<span>Movement streak<b>${streak.current} ${streak.current===1?'day':'days'}</b><small>Walking + running · ${status}</small></span>
+ </button></div>`;
 }
 function movementStreakDetail(){
  const streak=movementStreakSummary(),complete=streak.todayMiles>=streak.goalMiles;
  const remaining=Math.max(0,streak.goalMiles-streak.todayMiles);
  const today=complete?'You reached today’s one-mile goal.':distanceText(remaining)+' remains before local midnight to keep the streak going.';
- open('Movement streak',`<div class="streak-detail"><span class="streak-seal"><b>${streak.current}</b><small>DAYS</small></span><h3>${streak.current?streak.current+' consecutive days':'Your next streak starts today'}</h3><p>${today}</p>${contextShare("streak","Share movement streak")}<div class="streak-facts"><span><small>Today</small><strong>${distanceText(streak.todayMiles)} / ${distanceText(streak.goalMiles)}</strong></span><span><small>Longest</small><strong>${streak.longest} ${streak.longest===1?'day':'days'}</strong></span></div>${line(Math.min(streak.todayMiles,streak.goalMiles),streak.goalMiles)}<p class="muted">A day qualifies when your corrected Walking and Running total reaches at least one mile. Driving, cycling and other travel never count. If yesterday qualified, the streak stays active while you work toward today’s mile.</p></div>`);
+ open('Movement streak',`<div class="streak-detail"><span class="streak-seal"><b>${streak.current}</b><small>${streak.current===1?'DAY':'DAYS'}</small></span><h3>${streak.current?streak.current+(streak.current===1?' consecutive day':' consecutive days'):'Your next streak starts today'}</h3><p>${today}</p>${contextShare("streak","Share movement streak")}<div class="streak-facts"><span><small>Today</small><strong>${distanceText(streak.todayMiles)} / ${distanceText(streak.goalMiles)}</strong></span><span><small>Longest</small><strong>${streak.longest} ${streak.longest===1?'day':'days'}</strong></span></div>${line(Math.min(streak.todayMiles,streak.goalMiles),streak.goalMiles)}<p class="muted">A day qualifies when your corrected Walking and Running total reaches at least one mile. Driving, cycling and other travel never count. If yesterday qualified, the streak stays active while you work toward today’s mile.</p></div>`);
 }
 function atlasHome(){
  const miles=lifetimeMiles();

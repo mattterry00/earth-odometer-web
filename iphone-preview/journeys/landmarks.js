@@ -10508,6 +10508,7 @@ const landmarkJourneys = [
 for (const {id, location, ...route} of landmarkJourneys) {
  extraJourneys[id] = {
   ...route, collection: 'Landmarks', roadBook: true, scene: {location},
-  stamp: route.closingArt, checkpointArt: route.checkpointArt || [route.art, route.closingArt]
+  stamp: route.closingArt, checkpointArt: route.points.slice(1).map((_, index) =>
+   route.checkpointArt?.[index] || (index === route.points.length - 2 ? route.closingArt : route.art))
  };
 }
