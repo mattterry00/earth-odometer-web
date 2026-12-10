@@ -1020,7 +1020,7 @@ function atlasMedals(){
  '<p class="journey-sequence"><b>On-foot medals:</b> Half Marathon, Marathon, 50K Endurance, 50-Mile Endurance, 100K Endurance, and 100-Mile Endurance use cumulative walking + running miles only. Other medals use lifetime travel.</p>'+
  (earned.length?`<section class="collection"><div class="rail-heading"><button data-slide="-1" aria-label="Previous earned medals">‹</button><h2>Earned</h2><button data-slide="1" aria-label="Next earned medals">›</button></div>
  <div class="medal-rail" tabindex="0" aria-label="Swipe earned medals">${earned.map(earnedTile).join('')}</div>
- ${atlasButton('fullCase','View all earned medals','View all earned ('+earned.length+')　›','case-open')}</section>`:'<p class="journey-sequence">Your first medal unlocks at 1 recorded mile.</p>')+
+ ${atlasButton('fullCase','View all earned medals','View all earned ('+earned.length+')　›','case-open')}</section>`:'<p class="journey-sequence">Your first medal unlocks at 1 recorded mile.</p><button class="outline wide" data-release="sample-confirm">Preview earned medals with sample miles</button>')+
  ` <section class="horizons"><h2>Distance milestones</h2>${medalGoals.filter(g=>medalMilesFor(g)<g.target).map(g=>milestoneShelf(g.title,g.title==='Earth Lap'?'earth':g.title==='Moon Landing'?'moon':null)).join('')||'<p>Every medal earned. Your odometer keeps counting.</p>'}</section>`;
 }
 // Hanging medals react to the same gesture that moves their surface, then settle
@@ -1216,6 +1216,16 @@ document.addEventListener('click',event=>{
  case 'profile':if(tabs.includes(tab))profileOrigin=tab;go('Profile');break;
  }
 });
+// Start new website visitors with the sample; honor saved progress and Start fresh.
+try {
+ if (!localStorage.getItem(journeyStorageKey) && !window.recordedMiles) {
+  miles=1248;
+  dataMode='sample';
+  resetJourneyDemo();
+  preferences.introSeen=true;
+  savePreferences();
+ }
+} catch { journeyStorageAvailable=false; }
 restoreJourneyState();
 if(window.recordedMiles && dataMode==='sample')freshStart();
 saveJourneyState();
