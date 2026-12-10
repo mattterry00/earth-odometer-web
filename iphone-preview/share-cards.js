@@ -53,7 +53,7 @@ function cardContent(kind) {
  if(kind==='earth')return ['EARTH LAP PROGRESS','Around the Earth',earthLapProgress().percent+'%','toward your '+earthLapProgress().label+' Earth lap',distanceText(miles)+' traveled · '+distanceText(24901)+' per lap'];
  if(kind==='streak'){
   const streak=movementStreakSummary();
-  return ['MOVEMENT STREAK','Walking + running',String(streak.current),streak.current===1?'consecutive day':'consecutive days','Longest streak · '+streak.longest+' '+(streak.longest===1?'day':'days')];
+  return ['MOVEMENT STREAK','Movement streak',String(streak.current),streak.current===1?'consecutive day':'consecutive days','Longest streak · '+streak.longest+' '+(streak.longest===1?'day':'days')];
  }
  if(kind.startsWith('checkpoint-')){
   const stop=stops[Number(kind.slice(11))];
