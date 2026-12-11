@@ -866,14 +866,32 @@ function movementStreakDetail(){
  const today=complete?'You reached today’s one-mile goal.':distanceText(remaining)+' remains before local midnight to keep the streak going.';
  open('Movement streak',`<div class="streak-detail"><span class="streak-seal"><b>${streak.current}</b><small>${streak.current===1?'DAY':'DAYS'}</small></span><h3>${streak.current?streak.current+(streak.current===1?' consecutive day':' consecutive days'):'Your next streak starts today'}</h3><p>${today}</p>${contextShare("streak","Share movement streak")}<div class="streak-facts"><span><small>Today</small><strong>${distanceText(streak.todayMiles)} / ${distanceText(streak.goalMiles)}</strong></span><span><small>Longest</small><strong>${streak.longest} ${streak.longest===1?'day':'days'}</strong></span></div>${line(Math.min(streak.todayMiles,streak.goalMiles),streak.goalMiles)}<p class="muted">A day qualifies when your corrected Walking and Running total reaches at least one mile. Driving, cycling and other travel never count. If yesterday qualified, the streak stays active while you work toward today’s mile.</p></div>`);
 }
-function firstMileCaption(){
+function firstMileCaption(today=new Date()){
  const sample=dataMode==='sample';
  const day=sample?'2026-01-01':recordedTotals()?.firstMileDate;
  if(!day)return '';
  const date=new Date(day+'T12:00:00');
  if(!Number.isFinite(date.getTime()))return '';
- return (sample?'Sample first mile':'First mile recorded')+' · '+date.toLocaleDateString(undefined,{month:'short',day:'numeric',year:'numeric'});
+ // Compare local calendar dates across daylight-saving changes.
+ const calendarDay=d=>Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/86400000;
+ const days=calendarDay(today)-calendarDay(date)+1;
+ if(days<1)return '';
+ const formatted=date.toLocaleDateString(undefined,{month:'short',day:'numeric',year:'numeric'});
+ return (sample?'Sample first mile':'First mile recorded')+' · '+formatted+' · '+days.toLocaleString()+(days===1?' day':' days');
 }
+
+let firstMileMidnightTimer;
+function refreshFirstMileCaption(){
+ clearTimeout(firstMileMidnightTimer);
+ if(document.hidden)return;
+ const caption=document.getElementById('first-mile-caption');
+ if(caption)caption.textContent=firstMileCaption();
+ const now=new Date();
+ const midnight=new Date(now.getFullYear(),now.getMonth(),now.getDate()+1);
+ firstMileMidnightTimer=setTimeout(refreshFirstMileCaption,midnight-now+50);
+}
+document.addEventListener('visibilitychange',refreshFirstMileCaption);
+window.addEventListener('pageshow',refreshFirstMileCaption);
 function atlasHome(){
  const miles=lifetimeMiles();
  const lap=earthLapProgress();
@@ -883,7 +901,7 @@ function atlasHome(){
  return brandHeader(true)+trackingStatus()+
  `<div class="card-actions home-share">${atlasButton('share','Share lifetime miles',inkIcon('share')+' Share my miles','context-share')}</div>
  <p class="odometer-label">LIFETIME ${preferences.units==='km'?'KILOMETERS':'MILES'}</p><div class="counter" aria-label="Lifetime odometer ${miles} miles"><div>${rollers}</div></div>
- ${firstMile?`<p style="text-align:center;color:#45645d;margin:8px 0;font-size:13px">${firstMile}</p>`:''}
+ ${firstMile?`<p id="first-mile-caption" style="text-align:center;color:#45645d;margin:8px 0;font-size:13px">${firstMile}</p>`:''}
  <div class="pair"><button data-atlas="today-modes">${inkIcon('sunrise')}<span>Today<b>${todayMiles().toLocaleString(undefined,{maximumFractionDigits:2})} mi</b><small>See breakdown</small></span></button><button data-atlas="year-modes">${inkIcon('calendar')}<span>This Year<b>${yearMiles().toLocaleString(undefined,{maximumFractionDigits:2})} mi</b><small>See breakdown</small></span></button></div>
  ${movementStreakCard()}
  <button class="earth-link" data-atlas="earth" aria-label="Earth lap progress"><span class="orb">${atlasAsset('globe','Teal globe with orbital ring')}<span class="earth-lap-total">Earth laps<b>${(miles/24901).toFixed(2)}</b><small>View progress　›</small></span></span><span class="earth-lap-remaining">${earthLapRemaining(lap)}</span><progress value="${lap.current}" max="24901" aria-label="Progress toward your ${lap.label} Earth lap"></progress></button>`+
