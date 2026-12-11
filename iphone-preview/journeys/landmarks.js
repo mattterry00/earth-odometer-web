@@ -10385,7 +10385,7 @@ const landmarkJourneys = [
     "mode": "road",
     "miles": 3.2,
     "art": "journeys/landmarks/hotspringscruise",
-    "closingArt": "journeys/landmarks/hotspringscruise-finish",
+    "closingArt": "journeys/landmarks/hotspringscruise-downtown",
     "checkpointArt": [
       "journeys/landmarks/hotspringscruise-centennial",
       "journeys/landmarks/hotspringscruise-depot",
