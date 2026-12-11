@@ -98,7 +98,7 @@
     $("route-grid").innerHTML=routes.filter(r=>filter==="all"||r.tier===filter).map(r=>{
       const active=state.activeRoute===r.id;
       const completed=state.stamps.includes(r.id);
-      return '<article class="journey-card '+(active?"active-route":"")+'"><div class="journey-card-meta"><span class="route-tier '+(r.tier==="plus"?"plus":"")+'">'+(r.tier==="plus"?"PLUS":"FREE")+'</span><span>'+number(r.distance)+' mi</span></div><h4>'+r.emoji+' '+r.name+'</h4><p>'+r.desc+'</p><div class="journey-card-meta"><span>'+r.from+' → '+r.to+'</span></div><button type="button" data-route="'+r.id+'" '+(active?"disabled":"")+'>'+(active?"Current journey":completed?"Travel again":"Start journey")+'</button></article>';
+      return '<article class="journey-card '+(active?"active-route":"")+'"><div class="journey-card-meta"><span class="route-tier '+(r.tier==="plus"?"plus":"")+'">'+(r.tier==="plus"?"PLUS":"STANDARD")+'</span><span>'+number(r.distance)+' mi</span></div><h4>'+r.emoji+' '+r.name+'</h4><p>'+r.desc+'</p><div class="journey-card-meta"><span>'+r.from+' → '+r.to+'</span></div><button type="button" data-route="'+r.id+'" '+(active?"disabled":"")+'>'+(active?"Current journey":completed?"Travel again":"Start journey")+'</button></article>';
     }).join("");
     document.querySelectorAll("[data-route]").forEach(b=>b.addEventListener("click",()=>startRoute(b.dataset.route)));
   }

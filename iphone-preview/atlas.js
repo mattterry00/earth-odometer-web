@@ -735,7 +735,7 @@ function destinationCard([key,d], context){
  const inPerson=context==='in-person';
  const completed=!inPerson&&routeFinished(key);
  const locked=!!d.miles&&!canTravel(key)&&!completed;
- const access=d.starter?'Free':locked?'🔒 Premium':'Premium';
+ const access=d.starter?'Standard':locked?'🔒 Premium':'Premium';
  const progress=activeRuns[modeFor(key)]?.key===key?'Active · ':Object.hasOwn(pausedRuns,key)?'Paused · '+pausedRuns[key].toLocaleString()+' / ':'';
  const stamp=completed?'<b class="journey-completed-stamp"><i aria-hidden="true">✓</i> Completed</b>':'';
  const activity=inPerson?(modeFor(key)==='road'?'Drive in person':'Walk in person'):modeLabel[modeFor(key)];
@@ -906,7 +906,7 @@ function atlasHome(){
  ${movementStreakCard()}
  <button class="earth-link" data-atlas="earth" aria-label="Earth lap progress"><span class="orb">${atlasAsset('globe','Teal globe with orbital ring')}<span class="earth-lap-total">Earth laps<b>${(miles/24901).toFixed(2)}</b><small>View progress　›</small></span></span><span class="earth-lap-remaining">${earthLapRemaining(lap)}</span><progress value="${lap.current}" max="24901" aria-label="Progress toward your ${lap.label} Earth lap"></progress></button>`+
  pausedJourneyBanner()+
- (miles===0?'<div class="empty-note"><strong>A lifetime of miles starts here.</strong><p>Choose a free journey to start collecting stamps. Your first medal unlocks at 1 mile.</p></div>':'')+
+ (miles===0?'<div class="empty-note"><strong>A lifetime of miles starts here.</strong><p>Choose a Standard journey to start collecting stamps. Your first medal unlocks at 1 mile.</p></div>':'')+
  journeyChoices()+
  (latestRewardNotice()?`<div class="reward atlas-card"><span aria-hidden="true">✦</span><div>In your medal case<strong>Your latest medals</strong>${atlasButton('rewards','View rewards','View rewards','pill')} ${atlasButton('later','Dismiss','Dismiss','outline')}</div></div>`:'')+
  `<small class="sample-caption">Design preview · ${dataMode==='fresh'?'Fresh start':'Sample travel data'}</small>`;
@@ -931,7 +931,7 @@ function catalogSection(entries, starter){
  const available=entries.filter(([,route])=>Boolean(route.starter)===starter);
  if(!available.length)return '';
  const cards=list=>list.map(([key,route])=>'<div data-catalog-mode="'+modeFor(key)+'">'+destinationCard([key,route])+'</div>').join('');
- const title=starter?'Free journeys':'Premium journeys';
+ const title=starter?'Standard journeys':'Premium journeys';
  const tier=starter?'free':'premium';
  const groups=['Landmarks','National Parks','History','American Classics'].map(name=>{
   const group=available.filter(([key,route])=>journeyCollection(key,route)===name);
