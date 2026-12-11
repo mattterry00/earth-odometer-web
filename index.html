@@ -11,8 +11,11 @@
         history.replaceState(history.state, "", location.pathname + location.search);
       }
       window.addEventListener("pageshow", () => {
-        window.scrollTo({ top: 0, left: 0, behavior: "instant" });
-        history.scrollRestoration = previousRestoration;
+        // Allow the browser to finish restoring the previous viewport first.
+        requestAnimationFrame(() => requestAnimationFrame(() => {
+          window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+          history.scrollRestoration = previousRestoration;
+        }));
       }, { once: true });
     }
   </script>
