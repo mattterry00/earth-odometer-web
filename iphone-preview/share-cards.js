@@ -12,16 +12,17 @@ function travelModes(period) {
  if(totals){
   if(totals.categories){
    const amounts=totals.categories[period]||{};
-   return ['Walking','Running','Cycling','Driving','Flying'].map(type=>[type,amounts[type]||0]);
+   return ['Walking','Running','Cycling','Driving','Flying','Cruising'].map(type=>[type,amounts[type]||0]);
   }
   const activity=totals.activityMiles||{};
   const running=activity.running?.[period]||0;
   const cycling=activity.cycling?.[period]||0;
   const flying=activity.flying?.[period]||0;
+  const cruising=activity.cruising?.[period]||0;
   const foot=(year?totals.walkYear:totals.walkToday)||0;
   const total=year?yearMiles():todayMiles();
   return [['Walking',Math.max(0,foot-running)],['Running',running],['Cycling',cycling],
-          ['Driving',Math.max(0,total-foot-cycling-flying)],['Flying',flying]];
+          ['Driving',Math.max(0,total-foot-cycling-flying-cruising)],['Flying',flying],['Cruising',cruising]];
  }
  const sample=dataMode==='sample';
  const addedFoot=previewTotals.foot-(sample?26.2:0);
