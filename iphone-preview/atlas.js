@@ -1042,7 +1042,7 @@ function atlasMedals(){
  const running=activity.running?.lifetime||0;
  const breakdown=(totals?.categories?Object.entries(totals.categories.lifetime||{}).map(([type,value])=>[type.toLowerCase(),value]):[['walking',Math.max(0,(totals?.footLifetime||0)-running)],['running',running],
                   ['cycling',activity.cycling?.lifetime||0],['driving',totals?.roadLifetime||0],
-                  ['flying',activity.flying?.lifetime||0]]).filter(([,value])=>value>0);
+                  ['flying',activity.flying?.lifetime||0], ['cruising',activity.cruising?.lifetime||0]]).filter(([,value])=>value>0);
  const mileage=totals&&breakdown.length?breakdown.map(([label,value])=>distanceText(value)+' '+label).join(' + '):
   distanceText(miles)+(!totals&&dataMode==='sample'?' · Sample progress':' total');
  return mark()+atlasAsset('laurels','Medals · Every mile counts.','laurels')+'<p class="medal-explainer">'+earned.length+' of '+medalGoals.length+' medals earned · '+mileage+'.</p>'+
