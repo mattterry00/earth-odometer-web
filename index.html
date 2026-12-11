@@ -2,6 +2,20 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <script>
+    const pageNavigation = performance.getEntriesByType("navigation")[0];
+    if (pageNavigation ? pageNavigation.type === "reload" : performance.navigation?.type === 1) {
+      const previousRestoration = history.scrollRestoration;
+      history.scrollRestoration = "manual";
+      if (location.hash) {
+        history.replaceState(history.state, "", location.pathname + location.search);
+      }
+      window.addEventListener("pageshow", () => {
+        window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+        history.scrollRestoration = previousRestoration;
+      }, { once: true });
+    }
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#081b21">
   <meta name="description" content="Earth Odometer is the odometer for your life. Discover the distance behind your everyday movement, explore virtual journeys, and celebrate every mile.">
