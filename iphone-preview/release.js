@@ -104,10 +104,14 @@ function openTravelSettings(title, body){
  }, {once:true});
 }
 function helpInfo(){open('iPhone guide','<iframe title="Earth Odometer iPhone guide" src="guide.html" style="width:100%;height:65vh;border:0"></iframe>')}
+function offerTrackingSetup(){
+ window.webkit?.messageHandlers?.driveTest?.postMessage({section:'tracking-setup'});
+}
 function finishReleaseSetup(){
  nativeBilling?.postMessage('ready');
  if(nativeBilling){requestDailyBackup();document.addEventListener('visibilitychange',requestDailyBackup);setInterval(requestDailyBackup,3600000);}
  if(!preferences.introSeen)showOnboarding();
+ else offerTrackingSetup();
 }
 document.addEventListener('change',e=>{if(e.target.id==='tracking-demo'){preferences.trackingDemo=e.target.value;savePreferences();toast('Preview tracking message updated.')}});
 document.addEventListener('click',e=>{
@@ -147,7 +151,7 @@ document.addEventListener('click',e=>{
  if(action==='units'){preferences.units=b.dataset.unit;savePreferences();render();return;}
  if(action==='add'){addPreviewMiles(Number(b.dataset.amount),b.dataset.mode);return;}
  if(action==='intro'||action==='intro-next'||action==='intro-back'){showOnboarding(action==='intro'?0:onboardingStep+(action==='intro-next'?1:-1));return;}
- if(action==='intro-finish'||action==='intro-dismiss'){preferences.introSeen=true;savePreferences();if(action==='intro-finish'){freshStart();go('Journeys');}else go('Home');return;}
+ if(action==='intro-finish'||action==='intro-dismiss'){preferences.introSeen=true;savePreferences();if(action==='intro-finish'){freshStart();go('Journeys');}else go('Home');offerTrackingSetup();return;}
  if(action==='drive-test'){window.webkit.messageHandlers.driveTest.postMessage('open');return;}
  if(action==='tracking'){if(window.webkit?.messageHandlers?.driveTest)window.webkit.messageHandlers.driveTest.postMessage('open');else trackingDetails();return;}
  if(action==='permissions'){open('iPhone setup guidance','<p>When the native iPhone app is available, enable the location and motion permissions it requests for background travel tracking. This browser preview cannot request or verify those permissions.</p><p>If tracking stops, the app should show the specific permission or device issue here. No live tracking check is running in this preview.</p>');return;}
@@ -167,7 +171,7 @@ document.addEventListener('click',e=>{
  if(action==='privacy'){open('Privacy & saved data','<div class="release-panel"><h3>No location collected here.</h3><p>This preview stores sample miles, journey progress and settings locally in this browser. It does not connect to Health, Motion & Fitness, GPS or iCloud. Clearing browser data removes this progress.</p><p>Sharing or saving a card happens only when you choose it. Cards identify their data as a design preview.</p><p>A production privacy policy and native permission disclosures still need to be provided before the real iPhone app launches.</p><button class="outline wide" data-release="fresh-confirm">Reset preview progress</button></div>');}
 });
 
-dialog.addEventListener('close',()=>{if(document.querySelector('#dialog-title').textContent==='Welcome to Earth Odometer'){preferences.introSeen=true;savePreferences();}});
+dialog.addEventListener('close',()=>{if(!preferences.introSeen && document.querySelector('#dialog-title').textContent==='Welcome to Earth Odometer'){preferences.introSeen=true;savePreferences();offerTrackingSetup();}});
 
 function roadBackupState(){
  if(!recordedTotals())return null;
