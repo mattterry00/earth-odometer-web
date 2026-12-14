@@ -34,7 +34,10 @@ function localizeDistances(root){
  root.querySelectorAll('[aria-label]').forEach(el=>el.setAttribute('aria-label',convert(el.getAttribute('aria-label'))));
 }
 function trackingStatus(){
- if(window.webkit?.messageHandlers?.driveTest)return '<button class="tracking-status" data-release="drive-test">Activity tracking &amp; entries ›</button>';
+ const native=window.webkit?.messageHandlers?.driveTest;
+ const missing=native?locationMessage(window.recordedMiles?.needsAlways,window.recordedMiles?.needsPrecision):demoRoad?locationMessage(demoLocation!=='always',!demoPrecise):'';
+ if(missing)return '<button class="tracking-status" data-release="'+(native?'location-settings':'demo-home-settings')+'">Finish setup for automatic drives and bike rides. '+missing+' Open Settings ›</button>';
+ if(native)return '<button class="tracking-status" data-release="drive-test">Activity tracking &amp; entries ›</button>';
  const state=preferences.trackingDemo;
  const text=state==='permission'?'Preview · permission needed':state==='issue'?'Preview · tracking needs attention':'Preview · automatic tracking off';
  return '<button class="tracking-status" data-release="tracking"><span aria-hidden="true">'+(state==='off'?'○':'!')+'</span>'+text+' <span aria-hidden="true">›</span></button>';
@@ -57,11 +60,11 @@ function showOnboarding(step=0){
  onboardingStep=step;
  const pages=[
   ['Every mile is part of your story.','Walking, running, cycling, driving, flying, and cruising all add to one lifetime odometer.','Most medals recognize cumulative travel across all modes. Half Marathon, Marathon, 50K Endurance, 50-Mile Endurance, 100K Endurance, and 100-Mile Endurance count walking and running miles only; none requires a single outing or verified race.'],
-  ['Everyday travel. Extraordinary places.','Choose one walking or running journey and one road journey. Matching travel advances each route and unlocks checkpoint stamps. You do not need to visit the destination.','Pause anytime. Your progress and stamps stay saved. With no active journey, miles still count toward your totals. Extra miles beyond a finish stay in your totals and are not carried into your next journey.'],
+  ['Everyday travel. Extraordinary places.','Choose one walking or running journey and one road journey. Matching travel advances each route and unlocks checkpoint stamps. You do not need to visit the destination.','Share a stamp you’ve collected, a medal you’ve earned, today’s miles, or your lifetime distance. Pause anytime. Your progress and stamps stay saved. With no active journey, miles still count toward your totals. Extra miles beyond a finish stay in your totals and are not carried into your next journey.'],
   ['Your first journey starts here.','Standard includes 15 walking or running journeys and 15 driving journeys. Start short, collect your first stamp, and build from there.',window.webkit?.messageHandlers?.driveTest ? 'You control tracking in Profile & settings. Walking and running tracking uses Motion & Fitness or Apple Health. Drive tracking uses location when enabled, including in the background for automatic drives.' : 'This is an interactive preview. Automatic tracking, iPhone permissions and purchases are not connected. No location is collected.']
  ];
  const [title,body,detail]=pages[step];
- open('Welcome to Earth Odometer','<div class="onboarding">'+(step===0?'<img src="assets/brand.png" alt="Earth Odometer logo">':'')+'<small>STEP '+(step+1)+' OF 3</small><h3>'+title+'</h3><p>'+body+'</p><p class="muted">'+detail+'</p><div class="onboarding-dots" aria-hidden="true">'+pages.map((_,i)=>'<i class="'+(i===step?'selected':'')+'"></i>').join('')+'</div>'+(step?'<button class="outline" data-release="intro-back">Back</button>':'')+'<button class="pill wide" data-release="'+(step===2?'intro-finish':'intro-next')+'">'+(step===2?'Start at zero and choose a journey':'Continue')+'</button><button class="quiet wide" data-release="intro-dismiss">Explore on my own</button></div>');
+ open('Welcome to Earth Odometer','<div class="onboarding">'+(step===0?'<img src="assets/brand.png" alt="Earth Odometer logo">':'')+'<small>STEP '+(step+1)+' OF 3</small><h3>'+title+'</h3><p>'+body+'</p><p class="muted">'+detail+'</p><div class="onboarding-dots" aria-hidden="true">'+pages.map((_,i)=>'<i class="'+(i===step?'selected':'')+'"></i>').join('')+'</div>'+(step?'<button class="outline" data-release="intro-back">Back</button>':'')+'<button class="pill wide" data-release="'+(step===2?'intro-finish':'intro-next')+'">'+(step===2?'Start at zero and choose a journey':'Continue')+'</button><button class="quiet wide" data-release="intro-dismiss">Skip</button></div>');
 }
 function freshStart(){
  if(window.recordedMiles && dataMode==='fresh'){go('Home');return;}
@@ -104,6 +107,29 @@ function openTravelSettings(title, body){
  }, {once:true});
 }
 function helpInfo(){open('iPhone guide','<iframe title="Earth Odometer iPhone guide" src="guide.html" style="width:100%;height:65vh;border:0"></iframe>')}
+let welcomeContinueTour=false;
+let welcomeReminderOffered=false;
+let demoLocation='never',demoPrecise=true,demoRoad=false,demoWalking=false;
+function showWelcomeReminder(tour){
+ welcomeContinueTour=tour;
+ welcomeReminderOffered=true;
+ open('Turn on automatic mileage tracking?', '<p>Earth Odometer can count your miles as you go. You can change which activities you track anytime in Settings.</p><button class="pill wide" data-release="welcome-enable">Turn on tracking</button><button class="quiet wide" data-release="welcome-later">Maybe later</button>');
+}
+function finishWelcomeChoice(tour){
+ preferences.introSeen=true;savePreferences();
+ if(tour)showOnboarding(1);else go('Home');
+}
+function locationMessage(always,precise){
+ return [always?'Choose Always for Location access.':'',precise?'Turn on Precise Location.':''].filter(Boolean).join(' ');
+}
+function showDemoLocation(){
+ open('Location access','<p>Simulated iPhone permission</p><label><input id="welcome-precise" type="checkbox" '+(demoPrecise?'checked':'')+'> Precise Location</label>'+
+ ['While Using the App','Always','Don’t allow'].map((label,i)=>'<button class="outline wide" data-release="demo-location-'+i+'">'+label+'</button>').join(''));
+}
+function showDemoReview(){
+ const missing=locationMessage(demoLocation!=='always',!demoPrecise);
+ open('Automatic tracking','<p>Walking &amp; running '+(demoWalking?'on':'off')+' · Driving and cycling '+(missing?'need setup':'on')+'</p>'+(missing?'<h3>Finish setup for automatic drives and bike rides</h3><p>'+missing+'</p><button class="pill wide" data-release="demo-settings">Open Settings</button>':'')+'<button class="outline wide" data-release="demo-resume">Continue</button>');
+}
 function offerTrackingSetup(){
  window.webkit?.messageHandlers?.driveTest?.postMessage({section:'tracking-setup'});
 }
@@ -116,6 +142,27 @@ function finishReleaseSetup(){
 document.addEventListener('change',e=>{if(e.target.id==='tracking-demo'){preferences.trackingDemo=e.target.value;savePreferences();toast('Preview tracking message updated.')}});
 document.addEventListener('click',e=>{
  const b=e.target.closest('[data-release]');if(!b)return;const action=b.dataset.release;
+ if(action==='intro'){welcomeReminderOffered=false;showOnboarding(0);return;}
+ if(!welcomeReminderOffered && onboardingStep===0 && ['intro-next','intro-dismiss'].includes(action)){showWelcomeReminder(action==='intro-next');return;}
+ if(action==='welcome-enable'||action==='welcome-later'){
+  const native=window.webkit?.messageHandlers?.driveTest;
+  if(action==='welcome-later'){finishWelcomeChoice(false);native?.postMessage({section:'defer-welcome-tracking'});return;}
+  if(native){finishWelcomeChoice(welcomeContinueTour);native.postMessage({section:'enable-welcome-tracking'});return;}
+  open('Motion & Fitness access','<p>Simulated permission for walking and running.</p><button class="pill wide" data-release="demo-motion-allow">Allow</button><button class="outline wide" data-release="demo-motion-deny">Don’t allow</button>');return;
+ }
+ if(action.startsWith('demo-motion-')){demoWalking=action==='demo-motion-allow';showDemoLocation();return;}
+ if(action.startsWith('demo-location-')){
+  demoLocation=['while','always','never'][Number(action.slice(-1))];demoRoad=true;
+  demoPrecise=document.getElementById('welcome-precise').checked;
+  if(demoLocation==='always' && demoPrecise)finishWelcomeChoice(welcomeContinueTour);else showDemoReview();return;
+ }
+ if(action==='demo-settings'||action==='demo-home-settings'){
+  if(action==='demo-home-settings')welcomeContinueTour=false;
+  open('Simulated iPhone Settings','<label>Location access <select id="welcome-access">'+['never','while','always'].map((value,i)=>'<option value="'+value+'" '+(demoLocation===value?'selected':'')+'>'+['Never','While Using the App','Always'][i]+'</option>').join('')+'</select></label><label><input type="checkbox" id="welcome-precise" '+(demoPrecise?'checked':'')+'> Precise Location</label><button class="pill wide" data-release="demo-return">Return to Earth Odometer</button>');return;
+ }
+ if(action==='demo-return'){demoLocation=document.getElementById('welcome-access').value;demoPrecise=document.getElementById('welcome-precise').checked;showDemoReview();return;}
+ if(action==='demo-resume'){finishWelcomeChoice(welcomeContinueTour);return;}
+ if(action==='location-settings'){window.webkit.messageHandlers.driveTest.postMessage({section:'open-location-settings'});return;}
  if(action==='travel-backup'){
   if(!recordedTotals()){toast('Return to recorded travel to manage backups.');return;}
   window.webkit.messageHandlers.driveTest.postMessage({section:action});return;
@@ -150,8 +197,8 @@ document.addEventListener('click',e=>{
  if(action==='award-preview'){celebrateMedals([medalGoals[0]],true);return;}
  if(action==='units'){preferences.units=b.dataset.unit;savePreferences();render();return;}
  if(action==='add'){addPreviewMiles(Number(b.dataset.amount),b.dataset.mode);return;}
- if(action==='intro'||action==='intro-next'||action==='intro-back'){showOnboarding(action==='intro'?0:onboardingStep+(action==='intro-next'?1:-1));return;}
- if(action==='intro-finish'||action==='intro-dismiss'){preferences.introSeen=true;savePreferences();if(action==='intro-finish'){freshStart();go('Journeys');}else go('Home');offerTrackingSetup();return;}
+ if(action==='intro-next'||action==='intro-back'){showOnboarding(onboardingStep+(action==='intro-next'?1:-1));return;}
+ if(action==='intro-finish'||action==='intro-dismiss'){preferences.introSeen=true;savePreferences();go(action==='intro-finish'?'Journeys':'Home');return;}
  if(action==='drive-test'){window.webkit.messageHandlers.driveTest.postMessage('open');return;}
  if(action==='tracking'){if(window.webkit?.messageHandlers?.driveTest)window.webkit.messageHandlers.driveTest.postMessage('open');else trackingDetails();return;}
  if(action==='permissions'){open('iPhone setup guidance','<p>When the native iPhone app is available, enable the location and motion permissions it requests for background travel tracking. This browser preview cannot request or verify those permissions.</p><p>If tracking stops, the app should show the specific permission or device issue here. No live tracking check is running in this preview.</p>');return;}
@@ -171,7 +218,7 @@ document.addEventListener('click',e=>{
  if(action==='privacy'){open('Privacy & saved data','<div class="release-panel"><h3>No location collected here.</h3><p>This preview stores sample miles, journey progress and settings locally in this browser. It does not connect to Health, Motion & Fitness, GPS or iCloud. Clearing browser data removes this progress.</p><p>Sharing or saving a card happens only when you choose it. Cards identify their data as a design preview.</p><p>A production privacy policy and native permission disclosures still need to be provided before the real iPhone app launches.</p><button class="outline wide" data-release="fresh-confirm">Reset preview progress</button></div>');}
 });
 
-dialog.addEventListener('close',()=>{if(!preferences.introSeen && document.querySelector('#dialog-title').textContent==='Welcome to Earth Odometer'){preferences.introSeen=true;savePreferences();offerTrackingSetup();}});
+dialog.addEventListener('close',()=>{if(!preferences.introSeen && document.querySelector('#dialog-title').textContent==='Welcome to Earth Odometer'){showWelcomeReminder(false);}});
 
 function roadBackupState(){
  if(!recordedTotals())return null;
