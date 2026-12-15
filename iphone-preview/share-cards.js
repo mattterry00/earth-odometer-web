@@ -7,22 +7,24 @@ function inkIcon(name) {
  };
  return '<svg class="ink-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="'+paths[name]+'"/></svg>';
 }
+const modeLabels={Walking:'Walk',Running:'Run',Cycling:'Cycle',Driving:'Drive',Train:'Train',Flying:'Fly',Cruising:'Cruise'};
 function travelModes(period) {
  const year=period==='year', totals=recordedTotals();
  if(totals){
   if(totals.categories){
    const amounts=totals.categories[period]||{};
-   return ['Walking','Running','Cycling','Driving','Flying','Cruising'].map(type=>[type,amounts[type]||0]);
+   return Object.entries(modeLabels).map(([key,label])=>[label,amounts[key]||0]);
   }
   const activity=totals.activityMiles||{};
   const running=activity.running?.[period]||0;
   const cycling=activity.cycling?.[period]||0;
   const flying=activity.flying?.[period]||0;
+  const train=activity.train?.[period]||0;
   const cruising=activity.cruising?.[period]||0;
   const foot=(year?totals.walkYear:totals.walkToday)||0;
   const total=year?yearMiles():todayMiles();
-  return [['Walking',Math.max(0,foot-running)],['Running',running],['Cycling',cycling],
-          ['Driving',Math.max(0,total-foot-cycling-flying-cruising)],['Flying',flying],['Cruising',cruising]];
+  return [['Walk',Math.max(0,foot-running)],['Run',running],['Cycle',cycling],
+          ['Drive',Math.max(0,total-foot-cycling-flying-cruising-train)],['Train',train],['Fly',flying],['Cruise',cruising]];
  }
  const sample=dataMode==='sample';
  const addedFoot=previewTotals.foot-(sample?26.2:0);
@@ -30,19 +32,18 @@ function travelModes(period) {
  const running=previewTotals.running||0;
  const walking=(sample?(year?40:4.2):0)+addedFoot-running;
  const driving=(sample?(year?198:19.8):0)+addedRoad;
- return [['Walking',Math.max(0,walking)],['Running',running],['Cycling',previewTotals.cycling||0],
-         ['Driving',Math.max(0,driving)],['Train',sample?(year?24:8):0],['Boat',sample&&year?6:0],
-         ['Flying',(sample&&year?980:0)+(previewTotals.flying||0)]];
+ return [['Walk',Math.max(0,walking)],['Run',running],['Cycle',previewTotals.cycling||0],
+         ['Drive',Math.max(0,driving)],['Train',sample?(year?24:8):0],['Fly',(sample&&year?980:0)+(previewTotals.flying||0)],['Cruise',sample&&year?6:0]];
 }
 function onFootMiles(period){
- return travelModes(period).filter(([label])=>label==='Walking'||label==='Running').reduce((sum,[,value])=>sum+value,0);
+ return travelModes(period).filter(([label])=>label==='Walk'||label==='Run').reduce((sum,[,value])=>sum+value,0);
 }
 function showModes(period) {
  const year=period==='year', rows=travelModes(period);
  const details=rows.map(([label,value])=>{
   return '<p class="mode-detail"><b>'+label+'</b>'+distanceText(value)+'</p>';
  }).join('');
- open(year?'How you traveled this year':'How you traveled today','<p>'+(recordedTotals()?'Recorded':'Sample')+' travel breakdown · '+distanceText(year?yearMiles():todayMiles())+' total</p>'+details+(recordedTotals()?'<p class="muted">Walking includes short or uncertain segments. Recognized runs and miles you classify as running appear under Running.</p>':'')+
+ open(year?'How you traveled this year':'How you traveled today','<p>'+(recordedTotals()?'Recorded':'Sample')+' travel breakdown · '+distanceText(year?yearMiles():todayMiles())+' total</p>'+details+(recordedTotals()?'<p class="muted">Walk includes short or uncertain segments on foot. Recognized runs and miles you classify as running appear under Run.</p>':'')+
   '<button data-card="'+period+'" class="primary full">'+(year?'Share yearly recap':'Share my miles')+'</button>');
 }
 const contextShare=(key,label)=>'<button class="context-share" data-card="'+key+'">'+inkIcon('share')+' '+label+'</button>';
