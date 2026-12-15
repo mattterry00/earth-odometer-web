@@ -40,9 +40,17 @@ function onFootMiles(period){
 }
 function showModes(period) {
  const year=period==='year', rows=travelModes(period);
- const details=rows.map(([label,value])=>{
-  return '<p class="mode-detail"><b>'+label+'</b>'+distanceText(value)+'</p>';
- }).join('');
+ const primary=['Walk','Run','Drive'];
+ const other=rows.filter(([label])=>!primary.includes(label));
+ const visible=primary.map(label=>rows.find(([name])=>name===label))
+  .concat(other.filter(([,value])=>value>0));
+ const hidden=other.filter(([,value])=>!(value>0));
+ const renderRows=items=>items.map(([label,value])=>
+  '<p class="mode-detail"><b>'+label+'</b>'+distanceText(value)+'</p>'
+ ).join('');
+ const details=renderRows(visible)+(hidden.length
+  ? '<details class="more-activities"><summary>More activities</summary>'+renderRows(hidden)+'</details>'
+  : '');
  open(year?'How you traveled this year':'How you traveled today','<p>'+(recordedTotals()?'Recorded':'Sample')+' travel breakdown · '+distanceText(year?yearMiles():todayMiles())+' total</p>'+details+(recordedTotals()?'<p class="muted">Walk includes short or uncertain segments on foot. Recognized runs and miles you classify as running appear under Run.</p>':'')+
   '<button data-card="'+period+'" class="primary full">'+(year?'Share yearly recap':'Share my miles')+'</button>');
 }
