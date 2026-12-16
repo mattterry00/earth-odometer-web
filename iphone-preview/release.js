@@ -179,7 +179,7 @@ document.addEventListener('click',e=>{
   window.webkit.messageHandlers.driveTest.postMessage(payload);return;
  }
  if(action==='trains'){
-  openTravelSettings('Train','<p>On iPhone, review a possible train trip before its miles count. Station-to-station estimates cover gaps on supported Amtrak and Boston MBTA routes.</p><p>Sample trip · Harvard → Park Street</p><p id="demo-rail-review"><b>Did you take this train?</b> <button id="demo-rail-yes">Yes, count this trip</button> <button id="demo-rail-no">Dismiss suggestion</button></p>');
+  openTravelSettings('Train','<p>On iPhone, review a possible train trip before its miles count. Station-to-station estimates cover gaps on supported Amtrak and Boston MBTA routes.</p><p>Sample trip · Harvard → Park Street</p><p id="demo-rail-review"><b>Did you take this train?</b> <button class="pill wide" id="demo-rail-yes">Yes, count this trip</button> <button class="pill wide" id="demo-rail-no">Dismiss suggestion</button></p>');
   const review=document.getElementById('demo-rail-review');
   document.getElementById('demo-rail-yes').onclick=()=>{review.textContent='Confirmed sample train trip.';};
   document.getElementById('demo-rail-no').onclick=()=>{review.textContent='Suggestion dismissed.';};
