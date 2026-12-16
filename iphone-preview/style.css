@@ -249,3 +249,25 @@ button.account-chevron {
 .pair > [data-atlas$="-modes"] :is(b, small) { grid-column: 1 / -1; min-width: 0; }
 .pair > [data-atlas$="-modes"] b { overflow-wrap: anywhere; }
 .pair > [data-atlas$="-modes"] small { margin: 0; }
+
+/* Profile and Settings use the same green action style as the rest of the app.
+   Native pickers, switches and unselected segments remain distinguishable. */
+.release-profile .settings-list button,
+.release-profile .preview-controls button,
+body:has(.release-profile) #detail button:not([role="radio"]),
+#detail #demo-rail-review button {
+  min-height:44px;
+  border:1px solid var(--eo-gold);
+  border-radius:14px;
+  background:linear-gradient(135deg,var(--eo-forest),var(--eo-forest-deep));
+  color:var(--eo-cream);
+  box-shadow:0 3px 9px var(--eo-button-shadow);
+  font:700 14px/1.3 system-ui,sans-serif;
+}
+.release-profile .settings-list button span { color:#f5e9d2; font-weight:500; }
+.release-profile .settings-list button { min-height:60px; }
+.release-profile :is(.settings-list,.preview-controls) button:disabled,
+body:has(.release-profile) #detail button:disabled { opacity:.45; cursor:default; }
+.release-profile :is(.settings-list,.preview-controls) button:focus-visible,
+body:has(.release-profile) #detail button:focus-visible { outline:3px solid var(--eo-gold);outline-offset:2px; }
+#demo-rail-review button { display:block;width:100%;margin-top:8px;padding:10px 14px; }
