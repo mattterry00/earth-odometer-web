@@ -249,3 +249,20 @@ button.account-chevron {
 .pair > [data-atlas$="-modes"] :is(b, small) { grid-column: 1 / -1; min-width: 0; }
 .pair > [data-atlas$="-modes"] b { overflow-wrap: anywhere; }
 .pair > [data-atlas$="-modes"] small { margin: 0; }
+
+/* Profile and its settings sheets use the standard forest action palette. */
+.release-profile button,
+.release-profile .segments button[aria-pressed],
+body:has(.release-profile) dialog button,
+body:has(.release-profile) dialog .segments button[aria-pressed] {
+  background:linear-gradient(135deg,var(--eo-forest),var(--eo-forest-deep));
+  color:var(--eo-cream);
+  border-color:var(--eo-gold);
+}
+.release-profile .settings-list button span { color:var(--eo-cream); }
+.release-profile .segments button[aria-pressed=true],
+body:has(.release-profile) dialog .segments button[aria-pressed=true] {
+  box-shadow:inset 0 0 0 2px var(--eo-gold);
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
