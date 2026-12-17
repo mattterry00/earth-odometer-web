@@ -1046,7 +1046,7 @@ function atlasMedals(){
  const mileage=totals&&breakdown.length?breakdown.map(([label,value])=>distanceText(value)+' '+label).join(' + '):
   distanceText(miles)+(!totals&&dataMode==='sample'?' · Sample progress':' total');
  return mark()+atlasAsset('laurels','Medals · Every mile counts.','laurels')+'<p class="medal-explainer">'+earned.length+' of '+medalGoals.length+' medals earned · '+mileage+'.</p>'+
- '<p class="journey-sequence"><b>On-foot medals:</b> Half Marathon, Marathon, 50K Endurance, 50-Mile Endurance, 100K Endurance, and 100-Mile Endurance use cumulative walking + running miles only. Other medals use lifetime travel.</p>'+
+ '<p class="journey-sequence"><b>On-foot medals:</b> Half Marathon, Marathon, 50K Endurance, 50-Mile Endurance, 100K Endurance, 100-Mile Endurance, 250-Mile Endurance, 500-Mile Endurance, 750-Mile Endurance, and 1,000-Mile Endurance use cumulative walking + running miles only. Other medals use lifetime travel.</p>'+
  (earned.length?`<section class="collection"><div class="rail-heading"><button data-slide="-1" aria-label="Previous earned medals">‹</button><h2>Earned</h2><button data-slide="1" aria-label="Next earned medals">›</button></div>
  <div class="medal-rail" tabindex="0" aria-label="Swipe earned medals">${earned.map(earnedTile).join('')}</div>
  ${atlasButton('fullCase','View all earned medals','View all earned ('+earned.length+')　›','case-open')}</section>`:'<p class="journey-sequence">Your first medal unlocks at 1 recorded mile.</p><button class="outline wide" data-release="sample-confirm">Preview earned medals with sample miles</button>')+
