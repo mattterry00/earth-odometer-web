@@ -1,7 +1,7 @@
 // Product flows for the browser preview. Native tracking and billing are not connected.
 const preferenceKey='earth-odometer.preferences.v1';
-let preferences={units:'mi',introSeen:false,premiumPreview:false,trackingDemo:'off'};
-try{const p=JSON.parse(localStorage.getItem(preferenceKey)||'null');if(p){preferences.units=p.units==='km'?'km':'mi';preferences.introSeen=!!p.introSeen;preferences.premiumPreview=!!p.premiumPreview;preferences.trackingDemo=['off','permission','issue'].includes(p.trackingDemo)?p.trackingDemo:'off';}}catch{}
+let preferences={units:'mi',introSeen:false,premiumPreview:false,trackingDemo:'off',demoHealth:false,demoStepEnabled:false,demoStepInches:28};
+try{const p=JSON.parse(localStorage.getItem(preferenceKey)||'null');if(p){preferences.units=p.units==='km'?'km':'mi';preferences.introSeen=!!p.introSeen;preferences.premiumPreview=!!p.premiumPreview;preferences.demoHealth=!!p.demoHealth;preferences.demoStepEnabled=!!p.demoStepEnabled;preferences.demoStepInches=Number.isFinite(p.demoStepInches)&&p.demoStepInches>=4&&p.demoStepInches<=72?p.demoStepInches:28;preferences.trackingDemo=['off','permission','issue'].includes(p.trackingDemo)?p.trackingDemo:'off';}}catch{}
 const nativeBilling = window.webkit?.messageHandlers?.membershipReady;
 let nativePremium = null;
 function hasPremium(){return nativeBilling ? nativePremium === true : preferences.premiumPreview;}
@@ -44,7 +44,7 @@ function trackingStatus(){
 }
 function trackingDetails(){
  const state=preferences.trackingDemo;
- open('Tracking status','<div class="release-panel"><h3>'+(state==='permission'?'Location permission needed':state==='issue'?'Tracking needs attention':'Automatic tracking is not connected')+'</h3><p>'+(state==='permission'?'This is a preview of the permission-needed state. In the iPhone app, location and motion permissions will let your miles add up in the background.':state==='issue'?'This is a preview of an interrupted-tracking state. In the iPhone app, this screen will explain the detected issue and how to recover.':'This browser preview does not collect location or motion data. Use the sample-trip controls in Profile to try the experience.')+'</p><p><strong>Walking distance:</strong> In the iPhone app, allow Motion &amp; Fitness. Include Apple Health distance is optional and does not require a Watch. If Health has no distance, available iPhone walking distance still counts; overlapping readings are not added twice. Use Refresh walking &amp; running distance if mileage is missing.</p><p><strong>Journey pause is separate.</strong> Pausing a virtual journey never pauses your lifetime odometer.</p><button class="pill wide" data-release="permissions">View iPhone setup guidance</button></div>');
+ open('Tracking status','<div class="release-panel"><h3>'+(state==='permission'?'Location permission needed':state==='issue'?'Tracking needs attention':'Automatic tracking is not connected')+'</h3><p>'+(state==='permission'?'This is a preview of the permission-needed state. In the iPhone app, location and motion permissions will let your miles add up in the background.':state==='issue'?'This is a preview of an interrupted-tracking state. In the iPhone app, this screen will explain the detected issue and how to recover.':'This browser preview does not collect location or motion data. Use the sample-trip controls in Profile to try the experience.')+'</p><p>These preview controls do not record real miles.</p><section class="release-panel"><h3>Walking &amp; Running</h3><label><input type="checkbox" id="demo-health-distance" '+(preferences.demoHealth?'checked':'')+'> Include Apple Health distance</label><p>Your iPhone uses motion sensors to estimate walking and running distance automatically. Apple Health stores this distance and can include readings from an Apple Watch or compatible apps. No Watch or manual step length is required. Earth Odometer compares Health and iPhone Motion &amp; Fitness distance for the same period and uses the larger reading, never adding overlapping miles twice.</p><label><input type="checkbox" id="demo-step-enabled" '+(preferences.demoStepEnabled?'checked':'')+'> Use my step length</label><div id="demo-step-control" '+(preferences.demoStepEnabled?'':'hidden')+'><label for="demo-step-inches">Step length (inches)</label><input id="demo-step-inches" type="number" min="4" max="72" step="0.25" value="'+preferences.demoStepInches+'"><p>Walk 20 natural steps on level ground. Divide the distance in inches by 20.</p></div><p>Your custom step length applies to future iPhone walking and running step estimates, even with Apple Health enabled. It does not change Apple Health’s distance or miles already recorded.</p></section><p><strong>Journey pause is separate.</strong> Pausing a virtual journey never pauses your lifetime odometer.</p><button class="pill wide" data-release="permissions">View iPhone setup guidance</button></div>');
 }
 function premiumInfo(key=''){
  if(nativeBilling){
@@ -139,7 +139,11 @@ function finishReleaseSetup(){
  if(!preferences.introSeen)showOnboarding();
  else offerTrackingSetup();
 }
-document.addEventListener('change',e=>{if(e.target.id==='tracking-demo'){preferences.trackingDemo=e.target.value;savePreferences();toast('Preview tracking message updated.')}});
+document.addEventListener('change',e=>{
+ if(e.target.id==='demo-health-distance'){preferences.demoHealth=e.target.checked;savePreferences();return;}
+ if(e.target.id==='demo-step-enabled'){preferences.demoStepEnabled=e.target.checked;document.getElementById('demo-step-control').hidden=!e.target.checked;savePreferences();return;}
+ if(e.target.id==='demo-step-inches'){const value=e.target.valueAsNumber;if(Number.isFinite(value)&&value>=4&&value<=72){preferences.demoStepInches=Math.round(value*4)/4;savePreferences();}e.target.value=preferences.demoStepInches;return;}
+ if(e.target.id==='tracking-demo'){preferences.trackingDemo=e.target.value;savePreferences();toast('Preview tracking message updated.')}});
 document.addEventListener('click',e=>{
  const b=e.target.closest('[data-release]');if(!b)return;const action=b.dataset.release;
  if(action==='intro'){welcomeReminderOffered=false;showOnboarding(0);return;}
