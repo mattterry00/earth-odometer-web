@@ -110,14 +110,19 @@ function refreshDistanceHistory(){
   (recordedTotals()?'<p class="muted">Walk includes short or uncertain segments on foot. Recognized runs and miles you classify as running appear under Run.</p>':'<p class="muted">Sample travel history · No real trips are recorded in this preview.</p>')+
   (distancePeriod==='today'||distancePeriod==='year'?'<button data-card="'+distancePeriod+'" class="primary full">'+(distancePeriod==='year'?'Share yearly recap':'Share my miles')+'</button>':'');
 }
+// The annual card is its own report; the Today card offers only daily history.
+function distancePeriodChoices(period){
+ return period==='year'?[]:[['today','Today'],['yesterday','Yesterday'],['range','Date range']];
+}
 function showModes(period){
  distancePeriod=['today','yesterday','year','range'].includes(period)?period:'today';
  const today=localDayKey();
  if(!rangeFrom||!rangeThrough){rangeFrom=offsetDayKey(-1);rangeThrough=rangeFrom;}
- const choices=[['today','Today'],['yesterday','Yesterday'],['year','This Year'],['range','Date range']];
- open('Distance breakdown','<section id="distance-history"><div class="distance-periods" role="group" aria-label="Distance period">'+
+ const choices=distancePeriodChoices(distancePeriod);
+ const controls=choices.length?'<div class="distance-periods" role="group" aria-label="Distance period">'+
   choices.map(([key,label])=>'<button class="'+(key===distancePeriod?'pill':'outline')+'" data-distance-period="'+key+'" aria-pressed="'+(key===distancePeriod)+'">'+label+'</button>').join('')+
-  '</div>'+(distancePeriod==='range'?'<div class="distance-date-fields"><label for="history-from">From<input id="history-from" type="date" max="'+today+'" value="'+rangeFrom+'"></label><label for="history-through">Through<input id="history-through" type="date" max="'+today+'" value="'+rangeThrough+'"></label></div>':'')+'<div id="history-results"></div></section>');
+  '</div>':'';
+ open(distancePeriod==='year'?'This Year':'Distance breakdown','<section id="distance-history">'+controls+(distancePeriod==='range'?'<div class="distance-date-fields"><label for="history-from">From<input id="history-from" type="date" max="'+today+'" value="'+rangeFrom+'"></label><label for="history-through">Through<input id="history-through" type="date" max="'+today+'" value="'+rangeThrough+'"></label></div>':'')+'<div id="history-results"></div></section>');
  const root=document.querySelector('#distance-history');
  root.querySelectorAll('[data-distance-period]').forEach(button=>button.addEventListener('click',()=>showModes(button.dataset.distancePeriod)));
  const from=root.querySelector('#history-from'),through=root.querySelector('#history-through');

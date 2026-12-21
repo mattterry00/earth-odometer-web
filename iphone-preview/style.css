@@ -284,3 +284,5 @@ body:has(.release-profile) #detail button:focus-visible { outline:3px solid var(
 #distance-history .history-validation{color:#a33b26}
 body:has(.release-profile) #detail .distance-periods button[aria-pressed="false"]{background:linear-gradient(135deg,#fffaf0,var(--eo-paper));color:var(--eo-ink)}
 @media(max-width:340px){.distance-date-fields{grid-template-columns:1fr}}
+
+.distance-periods button[data-distance-period="range"]{grid-column:1/-1}
