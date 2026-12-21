@@ -38,21 +38,94 @@ function travelModes(period) {
 function onFootMiles(period){
  return travelModes(period).filter(([label])=>label==='Walk'||label==='Run').reduce((sum,[,value])=>sum+value,0);
 }
-function showModes(period) {
- const year=period==='year', rows=travelModes(period);
+// Use local calendar components, never UTC ISO conversion, for date-only keys.
+function localDayKey(date=new Date()){
+ return [date.getFullYear(),String(date.getMonth()+1).padStart(2,'0'),String(date.getDate()).padStart(2,'0')].join('-');
+}
+function offsetDayKey(days,now=new Date()){
+ const day=new Date(now.getFullYear(),now.getMonth(),now.getDate()+days);
+ return localDayKey(day);
+}
+function readableDay(key){
+ const [y,m,d]=key.split('-').map(Number);
+ return new Date(y,m-1,d).toLocaleDateString(undefined,{month:'short',day:'numeric',year:'numeric'});
+}
+function sumRecordedRange(days,from,through,today=localDayKey()){
+ const amounts={};
+ if(!from||!through||from>through||from>today)return amounts;
+ const last=through<today?through:today;
+ for(const [date,values] of Object.entries(days||{})){
+  if(date<from||date>last)continue;
+  for(const [mode,value] of Object.entries(values)){
+   if(Object.hasOwn(modeLabels,mode)&&Number.isFinite(value)&&value>0)amounts[mode]=(amounts[mode]||0)+value;
+  }
+ }
+ return amounts;
+}
+function historyDailyCategories(){
+ const native=recordedTotals();
+ if(native){
+  if(native.dailyCategories)return native.dailyCategories;
+  // Older/debug bridges provide today only. Never invent historical records.
+  return {[localDayKey()]:Object.fromEntries(Object.entries(modeLabels).map(([key,label])=>[key,travelModes('today').find(([name])=>name===label)?.[1]||0]))};
+ }
+ const today=Object.fromEntries(Object.entries(modeLabels).map(([key,label])=>[key,travelModes('today').find(([name])=>name===label)?.[1]||0]));
+ const days={[localDayKey()]:today};
+ if(dataMode==='sample'){
+  // Relative demonstration history, not data from the visitor's device.
+  [{Walking:2,Driving:38},{Walking:2,Driving:8},{Walking:3,Driving:23},{Walking:5,Driving:29},{Walking:4,Driving:24},{Walking:2,Driving:10}].forEach((day,i)=>{days[offsetDayKey(-i-1)]=day;});
+ }
+ return days;
+}
+let distancePeriod='today',rangeFrom='',rangeThrough='';
+function distanceHistoryRows(period,from,through){
+ if(period==='today'||period==='year')return travelModes(period);
+ const totals=sumRecordedRange(historyDailyCategories(),from,through);
+ return Object.entries(modeLabels).map(([mode,label])=>[label,totals[mode]||0]);
+}
+function refreshDistanceHistory(){
+ const root=document.querySelector('#distance-history');
+ if(!root||!dialog.open)return;
+ const today=localDayKey(),yesterday=offsetDayKey(-1);
+ const from=distancePeriod==='today'?today:distancePeriod==='yesterday'?yesterday:distancePeriod==='year'?today.slice(0,4)+'-01-01':rangeFrom;
+ const through=distancePeriod==='yesterday'?yesterday:distancePeriod==='range'?rangeThrough:today;
+ const fromInput=root.querySelector('#history-from'),throughInput=root.querySelector('#history-through');
+ if(fromInput){fromInput.max=today;throughInput.max=today;}
+ const result=root.querySelector('#history-results');
+ if(!from||!through||from>through||through>today){
+  result.innerHTML='<p role="status" class="history-validation">Choose a valid date range ending today or earlier.</p>';return;
+ }
+ const rows=distanceHistoryRows(distancePeriod,from,through);
  const primary=['Walk','Run','Drive'];
  const other=rows.filter(([label])=>!primary.includes(label));
- const visible=primary.map(label=>rows.find(([name])=>name===label))
-  .concat(other.filter(([,value])=>value>0));
+ const visible=primary.map(label=>rows.find(([name])=>name===label)).concat(other.filter(([,value])=>value>0));
  const hidden=other.filter(([,value])=>!(value>0));
- const renderRows=items=>items.map(([label,value])=>
-  '<p class="mode-detail"><b>'+label+'</b>'+distanceText(value)+'</p>'
- ).join('');
- const details=renderRows(visible)+(hidden.length
-  ? '<details class="more-activities"><summary>More activities</summary>'+renderRows(hidden)+'</details>'
-  : '');
- open(year?'How you traveled this year':'How you traveled today','<p>'+(recordedTotals()?'Recorded':'Sample')+' travel breakdown · '+distanceText(year?yearMiles():todayMiles())+' total</p>'+details+(recordedTotals()?'<p class="muted">Walk includes short or uncertain segments on foot. Recognized runs and miles you classify as running appear under Run.</p>':'')+
-  '<button data-card="'+period+'" class="primary full">'+(year?'Share yearly recap':'Share my miles')+'</button>');
+ const renderRows=items=>items.map(([label,value])=>'<p class="mode-detail"><b>'+label+'</b>'+distanceText(value)+'</p>').join('');
+ const total=distancePeriod==='today'?todayMiles():distancePeriod==='year'?yearMiles():rows.reduce((sum,[,value])=>sum+value,0);
+ const expanded=result.querySelector('.more-activities')?.open;
+ result.innerHTML='<p class="history-date">'+(from===through?readableDay(from):readableDay(from)+' – '+readableDay(through))+'</p>'+
+  '<div class="history-total" aria-live="polite"><small>Total distance</small><strong>'+distanceText(total)+'</strong></div>'+
+  (total===0?'<p class="muted">No distance recorded for this period.</p>':'')+
+  renderRows(visible)+(hidden.length?'<details class="more-activities" '+(expanded?'open':'')+'><summary>More activities</summary>'+renderRows(hidden)+'</details>':'')+
+  (recordedTotals()?'<p class="muted">Walk includes short or uncertain segments on foot. Recognized runs and miles you classify as running appear under Run.</p>':'<p class="muted">Sample travel history · No real trips are recorded in this preview.</p>')+
+  (distancePeriod==='today'||distancePeriod==='year'?'<button data-card="'+distancePeriod+'" class="primary full">'+(distancePeriod==='year'?'Share yearly recap':'Share my miles')+'</button>':'');
+}
+function showModes(period){
+ distancePeriod=['today','yesterday','year','range'].includes(period)?period:'today';
+ const today=localDayKey();
+ if(!rangeFrom||!rangeThrough){rangeFrom=offsetDayKey(-1);rangeThrough=rangeFrom;}
+ const choices=[['today','Today'],['yesterday','Yesterday'],['year','This Year'],['range','Date range']];
+ open('Distance breakdown','<section id="distance-history"><div class="distance-periods" role="group" aria-label="Distance period">'+
+  choices.map(([key,label])=>'<button class="'+(key===distancePeriod?'pill':'outline')+'" data-distance-period="'+key+'" aria-pressed="'+(key===distancePeriod)+'">'+label+'</button>').join('')+
+  '</div>'+(distancePeriod==='range'?'<div class="distance-date-fields"><label for="history-from">From<input id="history-from" type="date" max="'+today+'" value="'+rangeFrom+'"></label><label for="history-through">Through<input id="history-through" type="date" max="'+today+'" value="'+rangeThrough+'"></label></div>':'')+'<div id="history-results"></div></section>');
+ const root=document.querySelector('#distance-history');
+ root.querySelectorAll('[data-distance-period]').forEach(button=>button.addEventListener('click',()=>showModes(button.dataset.distancePeriod)));
+ const from=root.querySelector('#history-from'),through=root.querySelector('#history-through');
+ if(from){
+  from.addEventListener('change',()=>{rangeFrom=from.value;if(rangeFrom&&rangeThrough&&rangeFrom>rangeThrough){rangeThrough=rangeFrom;through.value=rangeThrough;}refreshDistanceHistory();});
+  through.addEventListener('change',()=>{rangeThrough=through.value;if(rangeThrough&&rangeFrom&&rangeThrough<rangeFrom){rangeFrom=rangeThrough;from.value=rangeFrom;}refreshDistanceHistory();});
+ }
+ refreshDistanceHistory();
 }
 const contextShare=(key,label)=>'<button class="context-share" data-card="'+key+'">'+inkIcon('share')+' '+label+'</button>';
 const earthPercent=()=>(100*miles/24901).toLocaleString('en-US',{maximumFractionDigits:1})+'%';

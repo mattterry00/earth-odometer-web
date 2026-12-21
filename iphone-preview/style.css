@@ -271,3 +271,16 @@ body:has(.release-profile) #detail button:disabled { opacity:.45; cursor:default
 .release-profile :is(.settings-list,.preview-controls) button:focus-visible,
 body:has(.release-profile) #detail button:focus-visible { outline:3px solid var(--eo-gold);outline-offset:2px; }
 #demo-rail-review button { display:block;width:100%;margin-top:8px;padding:10px 14px; }
+
+/* Date reports use the same green and cream controls, with full-height touch targets. */
+.distance-periods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:0 0 14px}
+.distance-periods button{min-width:0;width:100%;padding:9px 6px;line-height:1.25}
+.distance-date-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:10px 0 14px}
+.distance-date-fields label{font-weight:650;display:grid;gap:6px;min-width:0}
+.distance-date-fields input{font:inherit;min-height:44px;width:100%;min-width:0;padding:7px;border:1px solid var(--eo-gold);border-radius:10px;color:var(--eo-ink);background:var(--eo-cream);box-sizing:border-box}
+.history-date{margin:10px 0 4px;font-weight:600}
+#distance-history .history-total{background:var(--eo-paper);border:1px solid var(--eo-gold);border-radius:12px;padding:12px;margin:0 0 8px}
+#distance-history .history-total strong{font-size:27px;overflow-wrap:anywhere}
+#distance-history .history-validation{color:#a33b26}
+body:has(.release-profile) #detail .distance-periods button[aria-pressed="false"]{background:linear-gradient(135deg,#fffaf0,var(--eo-paper));color:var(--eo-ink)}
+@media(max-width:340px){.distance-date-fields{grid-template-columns:1fr}}
