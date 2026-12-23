@@ -22,3 +22,6 @@ The Home Today breakdown shows only Today, Yesterday and Date range; its Date ra
 
 ## Illustrated medal guide and endurance motif
 Keep `iphone-preview/medals-guide.html` identical to the app repository's `Preview/medals-guide.html` and update it for every new or redesigned medal. Use the approved 100-Mile Endurance design's left-facing gold winged running shoe and radiating gold lines on all endurance medals, without mountains, roads or other landscapes. Keep lifetime medal artwork unchanged unless requested.
+
+## Gold medal lettering (standing rule)
+Every medal, including all lifetime, endurance, Earth and Moon milestones, uses warm metallic gold for every number, unit and word engraved on the medal face. Match the Half Marathon medal’s gold relief and natural highlights; never use flat white, ivory or cream lettering on medal artwork. Keep the existing cream UI nameplates unchanged. Preserve the original motifs, exact titles and thresholds, green enamel, ribbon, gold artwork, transparency and 464 × 640 canvas. Review the full medal family side-by-side before releasing any artwork; keep all app and website images, share cards and illustrated medal guides in sync.
