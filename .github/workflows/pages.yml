@@ -21,6 +21,8 @@ jobs:
         run: echo "name=github-pages-${{ github.run_attempt }}" >> "$GITHUB_OUTPUT"
       - name: Check out repository
         uses: actions/checkout@v4
+      - name: Guard website source privacy
+        run: python3 scripts/check-website-privacy.py
       - name: Check App Store availability
         run: python3 scripts/app-store-link.py
       - name: Configure GitHub Pages
