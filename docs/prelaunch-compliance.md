@@ -16,7 +16,7 @@ Status: OPEN. This is a release gate, not a representation of compliance or lega
 
 ## 3. Website privacy, fonts and analytics
 - [ ] Confirm production website, preview, beta and launch forms, and embedded services have no unexpected external tracking, session replay, recording, pixels or unnecessary third-party calls. Audit source, runtime network traffic, cookies and storage with clean mobile/desktop sessions; check Jotform and other vendors separately.
-- [ ] Self-host DM Sans and Manrope, retain their original open-font license files, and compare website visually and inspect network to ensure no request to Google Fonts servers. Source fix staged; deployment/runtime verification required.
+- [ ] Self-host DM Sans and Manrope, retain their original open-font license files, and compare website visually and inspect network to ensure no request to Google Fonts servers. Source fix deployed; live DOM confirmed local font declarations. Clean runtime network/visual verification still required.
 - [ ] Keep session replay disabled by default. If considering it in future, obtain legal/privacy review, meaningful consent where required, masking and exclusion of sensitive fields and data; make user choice effective. Do not enable replay merely for launch.
 - [ ] Review accessibility (VoiceOver, screen readers, Dynamic Type, contrast, keyboard/input and touch targets), permission text and responsive rendering before public launch.
 
@@ -45,3 +45,6 @@ Status: OPEN. This is a release gate, not a representation of compliance or lega
 - Apple App Privacy Details: https://developer.apple.com/app-store/app-privacy-details/
 - Apple subscriptions: https://developer.apple.com/app-store/subscriptions/
 - US Copyright Office DMCA agent directory: https://www.copyright.gov/dmca-directory/
+
+## Phase 1 status — December 22, 2026
+Initial scope: United States, ages 13+. The legal identity is confirmed in the private app repository. The local font deployment, user-facing beta form notice, and source privacy-manifest work are complete; final binary, traffic, vendor settings, policies, privacy labels, age screening, purchase testing, content licensing and accessibility remain open. Detailed technical evidence and working legal drafts are kept in the private app repository. Public submission and marketing remain blocked pending verification and owner approval.
