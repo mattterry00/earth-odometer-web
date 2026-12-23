@@ -48,3 +48,6 @@ Status: OPEN. This is a release gate, not a representation of compliance or lega
 
 ## Phase 1 status — December 22, 2026
 Initial scope: United States, ages 13+. The legal identity is confirmed in the private app repository. The local font deployment, user-facing beta form notice, and source privacy-manifest work are complete; final binary, traffic, vendor settings, policies, privacy labels, age screening, purchase testing, content licensing and accessibility remain open. Detailed technical evidence and working legal drafts are kept in the private app repository. Public submission and marketing remain blocked pending verification and owner approval.
+
+## Phase 2 status — December 23, 2026
+Individual developer confirmed; a separate business correspondence address has been selected privately. Verify the complete address and mail receipt before commercial email and test suppression/unsubscribe. The first full native QA run passed core mileage and Watch/iPhone build checks but failed UI onboarding; subscription validation timed out. Simulator test fixes are committed and require a successful rerun. No new TestFlight release or public submission was initiated.
