@@ -19,3 +19,6 @@ Keep the step-length preference available in the phone preview with or without A
 Keep the date selector in the iPhone preview's distance breakdown and Travel history in sync with the app. Yesterday is the prior local day; ranges include both selected dates. Use sample data in the browser only, and never mutate recorded totals when filtering.
 
 The Home Today breakdown shows only Today, Yesterday and Date range; its Date range button spans the row. The separate Home This Year card opens the annual breakdown directly without any period selector, preserving the yearly recap share button.
+
+## Illustrated medal guide and endurance motif
+Keep `iphone-preview/medals-guide.html` identical to the app repository's `Preview/medals-guide.html` and update it for every new or redesigned medal. Use the approved 100-Mile Endurance design's left-facing gold winged running shoe and radiating gold lines on all endurance medals, without mountains, roads or other landscapes. Keep lifetime medal artwork unchanged unless requested.
