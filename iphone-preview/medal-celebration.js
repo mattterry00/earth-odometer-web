@@ -11,7 +11,7 @@ try {
   if (!celebratedMedals.size) {
     const legacy = Number(localStorage.getItem('earth-odometer.celebrated-medal.v1')) || 0;
     for (const goal of medalGoals) {
-      if (goal.target <= legacy && medalMilesFor(goal) >= goal.target) celebratedMedals.add(goal.title);
+      if (!goal.restored && goal.target <= legacy && medalMilesFor(goal) >= goal.target) celebratedMedals.add(goal.title);
     }
   }
 } catch {}
@@ -23,8 +23,7 @@ function celebrateMedals(earned, preview = false) {
     ? contextShare('medal-' + medalGoals.indexOf(goal), 'Share medal') : '';
   open(label, '<div class="award-scene"><div class="award-stage">' + medalArt(goal) +
     '</div><div class="award-caption"><p>' + distanceText(goal.target) + ' of ' + medalScopeText(goal) + '</p>' +
-    (others.length ? '<details><summary>Also earned · ' + others.length + ' more</summary><p>' +
-      others.map(item => item.title).join(' · ') + '</p></details>' : '') + share + '</div></div>');
+    (others.length ? '<p><strong>Also earned:</strong> ' + others.map(item => item.title).join(' · ') + '</p>' : '') + share + '</div></div>');
   const stage = dialog.querySelector('.award-stage');
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
     for (let i = 0; i < 54; i++) {

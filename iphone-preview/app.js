@@ -26,6 +26,8 @@ const medalGoals = [
   {title: 'First Mile', target: 1, mark: '1'},
   {title: '5 Miles', target: 5, mark: '5'},
   {title: '10 Miles', target: 10, mark: '10'},
+  {title: '5K Endurance', target: 5000 / 1609.344, mark: '5K', metric: 'foot', restored: true},
+  {title: '10K Endurance', target: 10000 / 1609.344, mark: '10K', metric: 'foot', restored: true},
   {title: 'Half Marathon', target: 21097.5 / 1609.344, mark: '13.1', metric: 'foot'},
   {title: 'Marathon', target: 42195 / 1609.344, mark: '26.2', metric: 'foot'},
   {title: '50K Endurance', target: 50000 / 1609.344, mark: '50K', metric: 'foot'},

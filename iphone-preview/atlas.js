@@ -14,7 +14,7 @@ function acknowledgedRewardTitles(){
  if(!Array.isArray(titles)||!titles.length){
   let legacy=0;
   try{legacy=Number(localStorage.getItem('earth-odometer.home-rewards.'+dataMode))||0}catch{}
-  titles=medalGoals.filter(goal=>goal.target<=legacy && medalMilesFor(goal)>=goal.target).map(goal=>goal.title);
+  titles=medalGoals.filter(goal=>!goal.restored && goal.target<=legacy && medalMilesFor(goal)>=goal.target).map(goal=>goal.title);
  }
  titles=titles.map(title=>title==='Ultramarathon'?'50K Endurance':title);
  const seen=new Set(titles);rewardReceipts.set(key,seen);return seen;
@@ -1012,7 +1012,7 @@ function atlasPassport(){
 }
 const medalDistance = goal => goal.target.toLocaleString('en-US',{maximumFractionDigits:1});
 function medalImagePath(goal){
- return 'assets/medals/'+goal.title.toLowerCase().replaceAll(',','').replaceAll(' ','-')+'.png'+(location.protocol==='file:'?'':'?v=teal-35');
+ return 'assets/medals/'+goal.title.toLowerCase().replaceAll(',','').replaceAll(' ','-')+'.png'+(location.protocol==='file:'?'':'?v=teal-36');
 }
 function medalArt(goal){
  return '<img class="specimen" src="'+medalImagePath(goal)+'" alt="'+goal.title+' medal">';
@@ -1046,7 +1046,8 @@ function atlasMedals(){
  const mileage=totals&&breakdown.length?breakdown.map(([label,value])=>distanceText(value)+' '+label).join(' + '):
   distanceText(miles)+(!totals&&dataMode==='sample'?' · Sample progress':' total');
  return mark()+atlasAsset('laurels','Medals · Every mile counts.','laurels')+'<p class="medal-explainer">'+earned.length+' of '+medalGoals.length+' medals earned · '+mileage+'.</p>'+
- '<p class="journey-sequence"><b>On-foot medals:</b> Half Marathon, Marathon, 50K Endurance, 50-Mile Endurance, 100K Endurance, 100-Mile Endurance, 250-Mile Endurance, 500-Mile Endurance, 750-Mile Endurance, and 1,000-Mile Endurance use cumulative walking + running miles only. Other medals use lifetime travel.</p>'+
+ '<p class="journey-sequence"><b>On-foot medals:</b> 5K Endurance, 10K Endurance, Half Marathon, Marathon, 50K Endurance, 50-Mile Endurance, 100K Endurance, 100-Mile Endurance, 250-Mile Endurance, 500-Mile Endurance, 750-Mile Endurance, and 1,000-Mile Endurance use cumulative walking + running miles only. Other medals use lifetime travel. Already-qualified 5K and 10K medals appear automatically.</p>'+ 
+ atlasButton('medal-guide','Medal guide','View illustrated medal guide','outline wide')+
  (earned.length?`<section class="collection"><div class="rail-heading"><button data-slide="-1" aria-label="Previous earned medals">‹</button><h2>Earned</h2><button data-slide="1" aria-label="Next earned medals">›</button></div>
  <div class="medal-rail" tabindex="0" aria-label="Swipe earned medals">${earned.map(earnedTile).join('')}</div>
  ${atlasButton('fullCase','View all earned medals','View all earned ('+earned.length+')　›','case-open')}</section>`:'<p class="journey-sequence">Your first medal unlocks at 1 recorded mile.</p><button class="outline wide" data-release="sample-confirm">Preview earned medals with sample miles</button>')+
@@ -1232,6 +1233,7 @@ document.addEventListener('click',event=>{
   break;
  }
  case 'later':latestRewardNotice(true);render();toast('Your rewards are saved in Medals.');break;
+ case 'medal-guide':open('Medal guide','<iframe title="Illustrated medal guide" src="medals-guide.html" style="width:100%;height:65vh;border:0"></iframe>');break;
  case 'earth':{const lap=earthLapProgress();open('Earth Lap',medalPortrait(medalGoals.find(g=>g.title==='Earth Lap'))+contextShare('earth','Share Earth progress')+'<h3>'+lap.percent+'% complete toward your '+lap.label+' Earth lap</h3><p>'+earthLapRemaining(lap)+'</p><p>'+lap.completed+' completed Earth '+(lap.completed===1?'lap':'laps')+' · '+lifetimeMiles().toLocaleString()+' lifetime miles</p>'+line(lap.current,24901));break;}
  case 'moon':open('Moon Landing',medalPortrait(medalGoals.find(g=>g.title==='Moon Landing'))+contextShare('medal-'+medalGoals.findIndex(g=>g.title==='Moon Landing'),'Share Moon progress')+'<h3>238,855 miles</h3><p>'+lifetimeMiles().toLocaleString()+' lifetime miles · '+(lifetimeMiles()/238855*100).toFixed(1)+'% of the way to the Moon</p>');break;
  case 'recap':recap();break;
