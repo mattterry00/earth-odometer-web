@@ -64,7 +64,7 @@ function showOnboarding(step=0){
   ['Your first journey starts here.','Standard includes 15 walking or running journeys and 15 driving journeys. Start short, collect your first stamp, and build from there.',window.webkit?.messageHandlers?.driveTest ? 'You control tracking in Profile & settings. Walking and running uses iPhone Motion & Fitness. The optional Include Apple Health distance setting can include Health data from iPhone or Watch without counting overlapping distance twice. Drive tracking uses location when enabled, including in the background for automatic drives.' : 'This is an interactive preview. Automatic tracking, iPhone permissions and purchases are not connected. No location is collected.']
  ];
  const [title,body,detail]=pages[step];
- open('Welcome to Earth Odometer','<div class="onboarding">'+(step===0?'<img src="assets/brand.png" alt="Earth Odometer logo">':'')+'<small>STEP '+(step+1)+' OF 3</small><h3>'+title+'</h3><p>'+body+'</p><p class="muted">'+detail+'</p><div class="onboarding-dots" aria-hidden="true">'+pages.map((_,i)=>'<i class="'+(i===step?'selected':'')+'"></i>').join('')+'</div>'+(step?'<button class="outline" data-release="intro-back">Back</button>':'')+'<button class="pill wide" data-release="'+(step===2?'intro-finish':'intro-next')+'">'+(step===2?'Start at zero and choose a journey':'Continue')+'</button><button class="quiet wide" data-release="intro-dismiss">Skip</button></div>');
+ open('Welcome to Earth Odometer','<div class="onboarding">'+(step===0?'<img src="assets/brand.png" alt="Earth Odometer logo">':'')+'<small>STEP '+(step+1)+' OF 3</small><h3>'+title+'</h3><p>'+body+'</p><p class="muted">'+detail+'</p><div class="onboarding-dots" aria-hidden="true">'+pages.map((_,i)=>'<i class="'+(i===step?'selected':'')+'"></i>').join('')+'</div>'+(step?'<button class="outline" data-release="intro-back">Back</button>':'')+'<button class="pill wide" data-release="'+(step===2?'intro-finish':'intro-next')+'">'+(step===2?(replayingWalkthrough?'Finish walkthrough':'Start at zero and choose a journey'):'Continue')+'</button><button class="quiet wide" data-release="intro-dismiss">Skip</button></div>');
 }
 function freshStart(){
  if(window.recordedMiles && dataMode==='fresh'){go('Home');return;}
@@ -108,6 +108,7 @@ function openTravelSettings(title, body){
 }
 function helpInfo(){open('iPhone guide','<iframe title="Earth Odometer iPhone guide" src="guide.html" style="width:100%;height:65vh;border:0"></iframe>')}
 let welcomeContinueTour=false;
+let replayingWalkthrough=false;
 let welcomeReminderOffered=false;
 let demoLocation='never',demoPrecise=true,demoRoad=false,demoWalking=false;
 function showWelcomeReminder(tour){
@@ -146,7 +147,7 @@ document.addEventListener('change',e=>{
  if(e.target.id==='tracking-demo'){preferences.trackingDemo=e.target.value;savePreferences();toast('Preview tracking message updated.')}});
 document.addEventListener('click',e=>{
  const b=e.target.closest('[data-release]');if(!b)return;const action=b.dataset.release;
- if(action==='intro'){welcomeReminderOffered=false;showOnboarding(0);return;}
+ if(action==='intro'){replayingWalkthrough=true;welcomeReminderOffered=true;showOnboarding(0);return;}
  if(!welcomeReminderOffered && onboardingStep===0 && ['intro-next','intro-dismiss'].includes(action)){showWelcomeReminder(action==='intro-next');return;}
  if(action==='welcome-enable'||action==='welcome-later'){
   const native=window.webkit?.messageHandlers?.driveTest;
@@ -209,7 +210,7 @@ document.addEventListener('click',e=>{
  if(action==='units'){preferences.units=b.dataset.unit;savePreferences();render();return;}
  if(action==='add'){addPreviewMiles(Number(b.dataset.amount),b.dataset.mode);return;}
  if(action==='intro-next'||action==='intro-back'){showOnboarding(onboardingStep+(action==='intro-next'?1:-1));return;}
- if(action==='intro-finish'||action==='intro-dismiss'){preferences.introSeen=true;savePreferences();go(action==='intro-finish'?'Journeys':'Home');return;}
+ if(action==='intro-finish'||action==='intro-dismiss'){if(replayingWalkthrough){replayingWalkthrough=false;dialog.close();return;}preferences.introSeen=true;savePreferences();go(action==='intro-finish'?'Journeys':'Home');return;}
  if(action==='drive-test'){window.webkit.messageHandlers.driveTest.postMessage('open');return;}
  if(action==='tracking'){if(window.webkit?.messageHandlers?.driveTest)window.webkit.messageHandlers.driveTest.postMessage('open');else trackingDetails();return;}
  if(action==='permissions'){open('iPhone setup guidance','<p>When the native iPhone app is available, enable the location and motion permissions it requests for background travel tracking. This browser preview cannot request or verify those permissions.</p><p>If tracking stops, the app should show the specific permission or device issue here. No live tracking check is running in this preview.</p>');return;}
