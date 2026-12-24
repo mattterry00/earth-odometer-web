@@ -32,7 +32,7 @@ function latestRewardNotice(dismiss = false){
  return pendingRewardGoals().length>0;
 }
 miles = 0;
-const brandHeader = (home=false) => `<div class="brand-lockup ${home?'brand-home':'brand-small'}"><img src="assets/brand.png" alt="Earth Odometer globe and odometer logo"><span>Earth Odometer</span></div>`;
+const brandHeader = () => `<div class="brand-lockup"><img src="assets/brand.png" alt="Earth Odometer globe and odometer logo"><span>Earth Odometer</span></div>`;
 const mark = () => brandHeader();
 const line = (value, max) => `<progress value="${value}" max="${max}" aria-label="Distance progress"></progress>`;
 const caps = text => `<small class="caps">${text}</small>`;
@@ -897,8 +897,8 @@ function atlasHome(){
  const lap=earthLapProgress();
  const firstMile=firstMileCaption();
 
- const rollers=String(Math.floor(preferences.units==='km'?miles*1.609344:miles)).padStart(6,'0').split('').map(d=>`<b>${d}</b>`).join('');
- return brandHeader(true)+trackingStatus()+
+ const rollers=String(Math.floor(preferences.units==='km'?miles*1.609344:miles)).padStart(7,'0').split('').map(d=>`<b>${d}</b>`).join('');
+ return brandHeader()+trackingStatus()+
  `<div class="card-actions home-share">${atlasButton('share','Share lifetime miles',inkIcon('share')+' Share my miles','context-share')}</div>
  <p class="odometer-label">LIFETIME ${preferences.units==='km'?'KILOMETERS':'MILES'}</p><div class="counter" aria-label="Lifetime odometer ${miles} miles"><div>${rollers}</div></div>
  ${firstMile?`<p id="first-mile-caption" style="text-align:center;color:#45645d;margin:8px 0;font-size:13px">${firstMile}</p>`:''}
@@ -1012,7 +1012,7 @@ function atlasPassport(){
 }
 const medalDistance = goal => goal.target.toLocaleString('en-US',{maximumFractionDigits:1});
 function medalImagePath(goal){
- return 'assets/medals/'+goal.title.toLowerCase().replaceAll(',','').replaceAll(' ','-')+'.png'+(location.protocol==='file:'?'':'?v=gold-lettering-41');
+ return 'assets/medals/'+goal.title.toLowerCase().replaceAll(',','').replaceAll(' ','-')+'.png';
 }
 function medalArt(goal){
  return '<img class="specimen" src="'+medalImagePath(goal)+'" alt="'+goal.title+' medal">';
@@ -1050,7 +1050,7 @@ function atlasMedals(){
  atlasButton('medal-guide','Medal guide','View illustrated medal guide','outline wide')+
  (earned.length?`<section class="collection"><div class="rail-heading"><button data-slide="-1" aria-label="Previous earned medals">‹</button><h2>Earned</h2><button data-slide="1" aria-label="Next earned medals">›</button></div>
  <div class="medal-rail" tabindex="0" aria-label="Swipe earned medals">${earned.map(earnedTile).join('')}</div>
- ${atlasButton('fullCase','View all earned medals','View all earned ('+earned.length+')　›','case-open')}</section>`:'<p class="journey-sequence">Your first medal unlocks at 1 recorded mile.</p><button class="outline wide" data-release="sample-confirm">Preview earned medals with sample miles</button>')+
+ ${atlasButton('fullCase','View all earned medals','View all earned ('+earned.length+')　›','case-open')}</section>`:'<p class="journey-sequence">Your first medal unlocks at 1 recorded mile.</p>')+
  ` <section class="horizons"><h2>Distance milestones</h2>${medalGoals.filter(g=>medalMilesFor(g)<g.target).map(g=>milestoneShelf(g.title,g.title==='Earth Lap'?'earth':g.title==='Moon Landing'?'moon':null)).join('')||'<p>Every medal earned. Your odometer keeps counting.</p>'}</section>`;
 }
 // Hanging medals react to the same gesture that moves their surface, then settle
@@ -1233,7 +1233,7 @@ document.addEventListener('click',event=>{
   break;
  }
  case 'later':latestRewardNotice(true);render();toast('Your rewards are saved in Medals.');break;
- case 'medal-guide':open('Medal guide','<iframe title="Illustrated medal guide" src="medals-guide.html?v=gold-lettering-41" style="width:100%;height:65vh;border:0"></iframe>');break;
+ case 'medal-guide':open('Medal guide','<iframe title="Illustrated medal guide" src="medals-guide.html" style="width:100%;height:65vh;border:0"></iframe>');break;
  case 'earth':{const lap=earthLapProgress();open('Earth Lap',medalPortrait(medalGoals.find(g=>g.title==='Earth Lap'))+contextShare('earth','Share Earth progress')+'<h3>'+lap.percent+'% complete toward your '+lap.label+' Earth lap</h3><p>'+earthLapRemaining(lap)+'</p><p>'+lap.completed+' completed Earth '+(lap.completed===1?'lap':'laps')+' · '+lifetimeMiles().toLocaleString()+' lifetime miles</p>'+line(lap.current,24901));break;}
  case 'moon':open('Moon Landing',medalPortrait(medalGoals.find(g=>g.title==='Moon Landing'))+contextShare('medal-'+medalGoals.findIndex(g=>g.title==='Moon Landing'),'Share Moon progress')+'<h3>238,855 miles</h3><p>'+lifetimeMiles().toLocaleString()+' lifetime miles · '+(lifetimeMiles()/238855*100).toFixed(1)+'% of the way to the Moon</p>');break;
  case 'recap':recap();break;
@@ -1247,16 +1247,6 @@ document.addEventListener('click',event=>{
  case 'profile':if(tabs.includes(tab))profileOrigin=tab;go('Profile');break;
  }
 });
-// Start new website visitors with the sample; honor saved progress and Start fresh.
-try {
- if (!localStorage.getItem(journeyStorageKey) && !window.recordedMiles) {
-  miles=1248;
-  dataMode='sample';
-  resetJourneyDemo();
-  preferences.introSeen=true;
-  savePreferences();
- }
-} catch { journeyStorageAvailable=false; }
 restoreJourneyState();
 if(window.recordedMiles && dataMode==='sample')freshStart();
 saveJourneyState();
