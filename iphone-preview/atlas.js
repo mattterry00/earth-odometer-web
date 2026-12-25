@@ -904,6 +904,7 @@ function atlasHome(){
  ${firstMile?`<p id="first-mile-caption" style="text-align:center;color:#45645d;margin:8px 0;font-size:13px">${firstMile}</p>`:''}
  <div class="pair"><button data-atlas="today-modes">${inkIcon('sunrise')}<span>Today<b>${todayMiles().toLocaleString(undefined,{maximumFractionDigits:2})} mi</b><small>See breakdown</small></span></button><button data-atlas="year-modes">${inkIcon('calendar')}<span>This Year<b>${yearMiles().toLocaleString(undefined,{maximumFractionDigits:2})} mi</b><small>See breakdown</small></span></button></div>
  ${movementStreakCard()}
+ ${widgetDiscoveryTip()}
  <button class="earth-link" data-atlas="earth" aria-label="Earth lap progress"><span class="orb">${atlasAsset('globe','Teal globe with orbital ring')}<span class="earth-lap-total">Earth laps<b>${(miles/24901).toFixed(2)}</b><small>View progress　›</small></span></span><span class="earth-lap-remaining">${earthLapRemaining(lap)}</span><progress value="${lap.current}" max="24901" aria-label="Progress toward your ${lap.label} Earth lap"></progress></button>`+
  pausedJourneyBanner()+
  (miles===0?'<div class="empty-note"><strong>A lifetime of miles starts here.</strong><p>Choose a Standard journey to start collecting stamps. Your first medal unlocks at 1 mile.</p></div>':'')+
