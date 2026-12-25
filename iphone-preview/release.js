@@ -255,14 +255,26 @@ document.addEventListener('click',e=>{
   const update=()=>{total.textContent=(select.value==='one'?'183':'367')+' estimated port-to-port mi';};select.onchange=update;update();return;
  }
  if(action==='flight-settings'||action==='missed-flight'){
-  openTravelSettings(action==='flight-settings'?'Flight tracking':'Add a missed flight','<p>On iPhone, clear airport visits and flight timing can record a flight automatically. Review uncertain trips, or choose airports for a missed flight.</p><label>LAS to DEN: did you fly nonstop? <select id="demo-flight-route"><option value="">Choose</option><option value="yes">Yes</option><option value="no">No</option></select></label><div id="demo-flight-result"></div>');
+  openTravelSettings(action==='flight-settings'?'Flight tracking':'Add a missed flight','<p>On iPhone, clear airport visits and flight timing can record each flight leg automatically. Review uncertain trips or edit a missed connection in Flight history.</p><p>Sample itinerary: LAS to RAP.</p><label>Did you fly nonstop? <select id="demo-flight-route"><option value="">Choose</option><option value="yes">Yes</option><option value="no">No</option></select></label><div id="demo-flight-result"></div>');
   const result=document.getElementById('demo-flight-result');
-  document.getElementById('demo-flight-route').onchange=event=>{
-   if(event.target.value==='yes'){result.textContent='LAS → DEN · about 627 estimated mi';return;}
-   result.innerHTML=event.target.value==='no'?'<label>Connection airport <select id="demo-flight-stop"><option value="">Choose</option><option value="PHX">Phoenix (PHX)</option><option value="SLC">Salt Lake City (SLC)</option></select></label><p id="demo-flight-total"></p>':'';
-   const stop=document.getElementById('demo-flight-stop');
-   if(stop)stop.onchange=()=>{document.getElementById('demo-flight-total').textContent=stop.value?'LAS → '+stop.value+' → DEN · about '+({PHX:857,SLC:758})[stop.value]+' estimated mi':'';};
-  };return;
+  const places={LAS:[36.0801,-115.1522],RAP:[44.0453,-103.0574],DEN:[39.8617,-104.6732],SLC:[40.7884,-111.9778],ORD:[41.9742,-87.9073],PHX:[33.4342,-112.0116],MSP:[44.882,-93.2218]};
+  const names={DEN:'Denver',SLC:'Salt Lake City',ORD:'Chicago',PHX:'Phoenix',MSP:'Minneapolis'};
+  const rad=n=>n*Math.PI/180;
+  const milesBetween=(a,b)=>{const [lat1,lon1]=places[a].map(rad),[lat2,lon2]=places[b].map(rad);const h=Math.sin((lat2-lat1)/2)**2+Math.cos(lat1)*Math.cos(lat2)*Math.sin((lon2-lon1)/2)**2;return 3958.76*2*Math.asin(Math.min(1,Math.sqrt(h)));};
+  let stops=[''], saved=false;
+  const draw=()=>{
+   const mode=document.getElementById('demo-flight-route').value;
+   if(!mode){result.innerHTML='';return;}
+   const codes=['LAS',...(mode==='no'?stops:[]),'RAP'];
+   const valid=codes.every(c=>places[c])&&new Set(codes).size===codes.length;
+   const total=valid?codes.slice(1).reduce((sum,code,i)=>sum+milesBetween(codes[i],code),0):0;
+   result.innerHTML=(mode==='no'?'<p>Select each connection in the order you flew.</p>'+stops.map((stop,i)=>'<label>Connection airport '+(i+1)+' <select data-demo-stop="'+i+'"><option value="">Choose</option>'+Object.keys(names).map(code=>'<option value="'+code+'" '+(stop===code?'selected':'')+'>'+names[code]+' ('+code+')</option>').join('')+'</select></label>'+(stops.length>1?'<button class="outline wide" data-demo-remove="'+i+'">Remove connection '+(i+1)+'</button>':'')).join('')+'<button class="pill wide" id="demo-add-connection">Add connection</button>':'')+(valid?'<p>'+codes.join(' → ')+' · about '+Math.round(total)+' estimated mi</p>':'<p>Choose distinct airports.</p>')+'<button class="pill wide" id="demo-save-flight" '+(!valid?'disabled':'')+'>Save flight</button><p id="demo-flight-message" role="status"></p><p class="muted">Sample only. In the app, possible overlaps are blocked; review existing flights or add only missing legs.</p>';
+   result.querySelectorAll('[data-demo-stop]').forEach(select=>select.onchange=()=>{stops[Number(select.dataset.demoStop)]=select.value;draw();});
+   result.querySelectorAll('[data-demo-remove]').forEach(button=>button.onclick=()=>{stops.splice(Number(button.dataset.demoRemove),1);draw();});
+   const add=result.querySelector('#demo-add-connection');if(add)add.onclick=()=>{stops.push('');draw();};
+   result.querySelector('#demo-save-flight').onclick=()=>{result.querySelector('#demo-flight-message').textContent=saved?'Possible overlap: no miles added. Review the existing flight instead.':'Sample itinerary saved. No real miles added.';saved=true;};
+  };
+  document.getElementById('demo-flight-route').onchange=draw;return;
  }
  if(action==='profile-history'){go('History');return;}
  if(action==='award-preview'){celebrateMedals([medalGoals[0]],true);return;}
