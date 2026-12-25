@@ -13,3 +13,11 @@
 #leaf .journey-guide h3 { margin: 1rem 0; font: small-caps 600 1.2rem Georgia, serif; }
 #leaf .journey-guide h4 { margin: 1.1rem 0 .3rem; font: 600 1rem Georgia, serif; }
 #leaf .journey-guide p { margin: 0; font: 1rem/1.5 Georgia, serif; }
+
+/* Keep every earned stamp readable inside the outer app scroller. */
+html { -webkit-text-size-adjust: 100%; }
+.action { display: inline-flex; align-items: center; min-height: 40px; margin: 3px 14px 3px 0; }
+.route-itinerary { margin: 12px 0; padding: 8px 0; border-block: 1px solid #c9c4af; list-style: none; color: #194b4b; }
+.route-itinerary li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; gap: 12px; padding: 4px 0; line-height: 1.35; }
+.route-itinerary li span { min-width: 0; }
+.route-itinerary li b { white-space: nowrap; text-align: right; }
