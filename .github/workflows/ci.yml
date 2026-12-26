@@ -1,0 +1,19 @@
+name: Website PR checks (no deploy)
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - run: git diff --check HEAD^1 HEAD
+      - name: Validate GitHub Actions definitions
+        run: go run github.com/rhysd/actionlint/cmd/actionlint@v1.7.7 -shellcheck= -pyflakes=
+      - name: Guard website source privacy
+        run: python3 scripts/check-website-privacy.py
