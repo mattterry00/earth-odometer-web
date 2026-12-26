@@ -2,6 +2,10 @@ name: Deploy Earth Odometer website
 on:
   push:
     branches: [main]
+    # CI/agent-instruction-only commits must never publish the live website.
+    paths-ignore:
+      - 'AGENTS.md'
+      - '.github/**'
   workflow_dispatch:
 permissions:
   contents: read
