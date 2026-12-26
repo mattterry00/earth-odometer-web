@@ -20,8 +20,13 @@ const recordedTotals=()=>dataMode==='fresh'?window.recordedMiles:null;
 const lifetimeMiles=()=>recordedTotals()?.lifetime??miles;
 const medalMiles=()=>Math.max(0,Number(window.recordedMiles?.lifetime ?? lifetimeMiles()) || 0);
 const footMedalMiles=()=>Math.max(0,Number(window.recordedMiles?.footLifetime ?? previewTotals?.foot ?? 0) || 0);
-const medalMilesFor=goal=>goal?.metric==='foot'?footMedalMiles():medalMiles();
-const medalScopeText=goal=>goal?.metric==='foot'?'walking + running':'lifetime travel';
+const flightMedalMiles=()=>{const totals=recordedTotals();const raw=totals?(totals.categories?totals.categories.lifetime?.Flying:totals.activityMiles?.flying?.lifetime):previewTotals?.flying;const number=Number(raw);return Number.isFinite(number)&&number>0?number:0;};
+const medalMilesFor=goal=>goal?.metric==='flight'?flightMedalMiles():goal?.metric==='foot'?footMedalMiles():medalMiles();
+const medalEarned=goal=>goal.firstFlight?medalMilesFor(goal)>0:medalMilesFor(goal)>=goal.target;
+const medalProgress=goal=>goal.firstFlight?(medalEarned(goal)?1:0):Math.max(0,Math.min(1,medalMilesFor(goal)/goal.target));
+const medalScopeText=goal=>goal?.metric==='flight'?'flying':goal?.metric==='foot'?'walking + running':'lifetime travel';
+const medalRequirement=goal=>goal.firstFlight?'First recorded flight':distanceText(goal.target)+(goal.metric==='flight'?' flown':goal.metric==='foot'?' on foot':' traveled');
+const medalProgressLabel=goal=>goal.firstFlight?(medalEarned(goal)?'First flight recorded':'Record your first flight'):(displayNumber(medalMilesFor(goal))+' / '+distanceText(goal.target));
 const yearMiles=()=>recordedTotals()?.year??miles;
 const displayNumber=n=>(preferences.units==='km'?n*1.609344:n).toLocaleString('en-US',{maximumFractionDigits:recordedTotals()?2:1});
 const distanceText=n=>displayNumber(n)+' '+preferences.units;
@@ -59,7 +64,7 @@ function canTravel(key){return destinations[key]?.starter||hasPremium();}
 function showOnboarding(step=0){
  onboardingStep=step;
  const pages=[
-  ['Every mile is part of your story.','Walking, running, cycling, driving, rail travel, flying, and cruising all add to one lifetime odometer.','Most medals recognize cumulative travel across all modes. 5K Endurance, 10K Endurance, Half Marathon, Marathon, 50K Endurance, 50-Mile Endurance, 100K Endurance, 100-Mile Endurance, 250-Mile Endurance, 500-Mile Endurance, 750-Mile Endurance, and 1,000-Mile Endurance count walking and running miles only; none requires a single outing or verified race.'],
+  ['Every mile is part of your story.','Walking, running, cycling, driving, rail travel, flying, and cruising all add to one lifetime odometer.','Most medals recognize cumulative travel across all modes. 5K Endurance, 10K Endurance, Half Marathon, Marathon, 50K Endurance, 50-Mile Endurance, 100K Endurance, 100-Mile Endurance, 250-Mile Endurance, 500-Mile Endurance, 750-Mile Endurance, and 1,000-Mile Endurance count walking and running miles only; none requires a single outing or verified race. Flight Milestones count only accumulated flying miles; First Flight requires a successfully recorded flight of any positive distance.'],
   ['Everyday travel. Extraordinary places.','Choose one walking or running journey and one road journey. Matching travel advances each route and unlocks checkpoint stamps. You do not need to visit the destination.','Share a stamp you’ve collected, a medal you’ve earned, today’s miles, or your lifetime distance. Pause anytime. Your progress and stamps stay saved. With no active journey, miles still count toward your totals. Extra miles beyond a finish stay in your totals and are not carried into your next journey.'],
   ['Your first journey starts here.','Standard includes 15 walking or running journeys and 15 driving journeys. Start short, collect your first stamp, and build from there.',window.webkit?.messageHandlers?.driveTest ? 'You control tracking in Profile & settings. Walking and running uses iPhone Motion & Fitness. The optional Include Apple Health distance setting can include Health data from iPhone or Watch without counting overlapping distance twice. Drive tracking uses location when enabled, including in the background for automatic drives.' : 'This is an interactive preview. Automatic tracking, iPhone permissions and purchases are not connected. No location is collected.']
  ];
@@ -277,7 +282,7 @@ document.addEventListener('click',e=>{
   document.getElementById('demo-flight-route').onchange=draw;return;
  }
  if(action==='profile-history'){go('History');return;}
- if(action==='award-preview'){celebrateMedals([medalGoals[0]],true);return;}
+ if(action==='award-preview'){celebrateMedals([medalGoals.find(g=>g.title==='First Mile')],true);return;}
  if(action==='units'){preferences.units=b.dataset.unit;savePreferences();render();return;}
  if(action==='add'){addPreviewMiles(Number(b.dataset.amount),b.dataset.mode);return;}
  if(action==='intro-next'||action==='intro-back'){showOnboarding(onboardingStep+(action==='intro-next'?1:-1));return;}

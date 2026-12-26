@@ -18,7 +18,7 @@ function mapArt(distance=842){
 const routeMiles=()=>Math.min(2448,Math.max(0,842+miles-1248));
 const nextStop=()=>routeMiles()>=2448?"Journey complete":"Next: "+stops.find(s=>!s.completed&&!s.journey && s.mile>routeMiles()).city;
 function journey(clickable=true){return `<${clickable?'button':'div'} class="journey" ${clickable?'data-action="journey" aria-label="Open Route 66 journey"':''}>${mapArt()}<div class="journey-info"><div class="progress-title"><span><strong>${routeMiles().toLocaleString()}</strong> / 2,448 mi</span><b>${nextStop()}</b></div><div class="progress-row"><progress max="2448" value="${routeMiles()}" aria-label="Route 66 progress"></progress><span>${Math.round(routeMiles()/2448*100)}%</span></div></div></${clickable?'button':'div'}>`;}
-function mileage(){const laps=miles/24901;return `<section class="mileage-card" aria-label="Lifetime mileage"><div class="mileage-main"><div class="small-label">LIFETIME ODOMETER</div><div class="rollers" role="img" aria-label="${miles.toFixed(1)} miles">${String(Math.floor(miles)).padStart(6,'0').split('').map(d=>`<span class="roller" aria-hidden="true">${d}</span>`).join('')}<span class="decimal" aria-hidden="true">.</span><span class="roller light" aria-hidden="true">${Math.round(miles*10)%10}</span></div><div class="earth"><span class="earth-emoji" aria-hidden="true">🌎</span><strong>${laps.toFixed(2)}</strong><b>Earth laps</b></div></div><div class="lap-ring" style="--progress:${(laps%1)*100}%" aria-label="${Math.floor(laps%1*100)} percent of current Earth lap"><span>${Math.floor(laps%1*100)}%</span></div></section>`;}
+function mileage(){const laps=miles/24901;return `<section class="mileage-card" aria-label="Lifetime mileage"><div class="mileage-main"><div class="small-label">LIFETIME ODOMETER</div><div class="rollers" role="img" aria-label="${miles.toFixed(1)} miles">${String(Math.floor(miles)).padStart(7,'0').split('').map(d=>`<span class="roller" aria-hidden="true">${d}</span>`).join('')}<span class="decimal" aria-hidden="true">.</span><span class="roller light" aria-hidden="true">${Math.round(miles*10)%10}</span></div><div class="earth"><span class="earth-emoji" aria-hidden="true">🌎</span><strong>${laps.toFixed(2)}</strong><b>Earth laps</b></div></div><div class="lap-ring" style="--progress:${(laps%1)*100}%" aria-label="${Math.floor(laps%1*100)} percent of current Earth lap"><span>${Math.floor(laps%1*100)}%</span></div></section>`;}
 function home(){return title('Your journey')+journey()+mileage()+`<button class="primary full" data-action="journey">View journey</button><div class="mini-stats"><div><small>Today</small><strong>23.4 mi</strong></div><div><small>This year</small><strong>1,248 mi</strong></div><button data-action="recap" aria-label="Yearly recap">▥ &nbsp; Recap</button></div><div class="home-actions"><button class="textbutton" data-tab="Journeys">Explore journeys</button><button class="textbutton" data-action="share">↑ &nbsp; Share</button></div><button class="moon-row" data-action="moon"><span>☾ &nbsp; Moon Landing</span><span>${(miles/238855*100).toFixed(1)}% &nbsp; ›</span></button>${note('Sample miles · Automatic tracking is not enabled.')}`;}
 function journeys(){return title('Journeys')+segments(['Explore','My journeys'],collection,'collection')+journey()+(collection==='Explore'?'':'<p class="lead">Route 66 is your active demo journey.</p>')+note('Sample journeys · Real-mile progress is not yet connected.');}
 function explorer(passport=false){return `<div class="explorer"><div class="avatar">MT</div><div><b>Matt</b><small>Virtual explorer</small><small>Demo passport</small></div><div class="postmark" aria-hidden="true">${passport?'≋ ◎':'◎'}</div></div>`;}
@@ -55,12 +55,24 @@ const medalGoals = [
   {title: 'To the Moon and Back', target: 477710, mark: '☾'},
   {title: '500,000 Miles', target: 500000, mark: '500K'},
   {title: '750,000 Miles', target: 750000, mark: '750K'},
-  {title: '1,000,000 Miles', target: 1000000, mark: '1M'}
+  {title: '1,000,000 Miles', target: 1000000, mark: '1M'},
+  {"title": "First Flight", "target": 0, "mark": "✈", "metric": "flight", "restored": true, "art": "first-flight.png", "firstFlight": true},
+  {"title": "Regional Flyer", "target": 500, "mark": "500", "metric": "flight", "restored": true, "art": "500-mile-flight.png"},
+  {"title": "Frequent Flyer", "target": 1000, "mark": "1,000", "metric": "flight", "restored": true, "art": "1000-mile-flight.png"},
+  {"title": "Cross-Country Flyer", "target": 2500, "mark": "2,500", "metric": "flight", "restored": true, "art": "2500-mile-flight.png"},
+  {"title": "Long-Haul Flyer", "target": 5000, "mark": "5,000", "metric": "flight", "restored": true, "art": "5000-mile-flight.png"},
+  {"title": "Sky Explorer", "target": 10000, "mark": "10,000", "metric": "flight", "restored": true, "art": "10000-mile-flight.png"},
+  {"title": "Globe Flyer", "target": 25000, "mark": "25,000", "metric": "flight", "restored": true, "art": "25000-mile-flight.png"},
+  {"title": "Sky Voyager", "target": 50000, "mark": "50,000", "metric": "flight", "restored": true, "art": "50000-mile-flight.png"},
+  {"title": "Sky Veteran", "target": 100000, "mark": "100,000", "metric": "flight", "restored": true, "art": "100000-mile-flight.png"},
+  {"title": "Global Aviator", "target": 250000, "mark": "250,000", "metric": "flight", "restored": true, "art": "250000-mile-flight.png"},
+  {"title": "Million Mile Club — Halfway", "target": 500000, "mark": "500,000", "metric": "flight", "restored": true, "art": "500000-mile-flight.png"},
+  {"title": "Million Mile Flyer", "target": 1000000, "mark": "1,000,000", "metric": "flight", "restored": true, "art": "1000000-mile-flight.png"}
 ];
 medalGoals.sort((a,b)=>a.target-b.target);
 
 function medalsEntry() {
-  const count = medalGoals.filter(goal => medalMilesFor(goal) >= goal.target).length;
+  const count = medalGoals.filter(goal => medalEarned(goal)).length;
   return `<button class="medals-entry" data-action="medals">
     <span aria-hidden="true">🏅</span><b>Medals</b>
     <small>${count} of ${medalGoals.length} earned</small><span aria-hidden="true">›</span>
@@ -72,13 +84,13 @@ function medalBadge(goal) {
 }
 
 function showMedals() {
-  const earned = medalGoals.filter(goal => medalMilesFor(goal) >= goal.target);
-  const upcoming = medalGoals.filter(goal => medalMilesFor(goal) < goal.target);
+  const earned = medalGoals.filter(goal => medalEarned(goal));
+  const upcoming = medalGoals.filter(goal => !medalEarned(goal));
   const tiles = earned.map(goal => `<li>${medalBadge(goal)}<strong>${goal.title}</strong>
-    <small>${goal.target.toLocaleString()} mi ${goal.metric==='foot'?'on foot':'traveled'}</small></li>`).join('');
+    <small>${medalRequirement(goal)}</small></li>`).join('');
   const rows = upcoming.map(goal => `<li>${medalBadge(goal)}<div><strong>${goal.title}</strong>
-    <small>${medalMilesFor(goal).toLocaleString()} / ${goal.target.toLocaleString()} mi</small>
-    <progress aria-label="${goal.title} progress" value="${medalMilesFor(goal)}" max="${goal.target}"></progress></div></li>`).join('');
+    <small>${medalProgressLabel(goal)}</small>
+    <progress aria-label="${goal.title} progress" value="${medalProgress(goal)}" max="1"></progress></div></li>`).join('');
   open('Medals', `<div class="medals-collection"><h3>Every mile counts.</h3>
     <p>Demo collection · ${earned.length} of ${medalGoals.length} earned</p>
     <h4>Earned</h4>${tiles ? `<ul class="earned-medals">${tiles}</ul>` : '<p>Your first medal unlocks at one mile.</p>'}

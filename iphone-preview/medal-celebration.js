@@ -11,7 +11,7 @@ try {
   if (!celebratedMedals.size) {
     const legacy = Number(localStorage.getItem('earth-odometer.celebrated-medal.v1')) || 0;
     for (const goal of medalGoals) {
-      if (!goal.restored && goal.target <= legacy && medalMilesFor(goal) >= goal.target) celebratedMedals.add(goal.title);
+      if (!goal.restored && goal.target <= legacy && medalEarned(goal)) celebratedMedals.add(goal.title);
     }
   }
 } catch {}
@@ -19,10 +19,10 @@ function celebrateMedals(earned, preview = false) {
   const goal = earned.reduce((highest, item) => item.target > highest.target ? item : highest);
   const others = earned.filter(item => item !== goal);
   const label = preview ? goal.title + ' preview' : 'You earned ' + goal.title;
-  const share = !preview || medalMilesFor(goal) >= goal.target
+  const share = !preview || medalEarned(goal)
     ? contextShare('medal-' + medalGoals.indexOf(goal), 'Share medal') : '';
   open(label, '<div class="award-scene"><div class="award-stage">' + medalArt(goal) +
-    '</div><div class="award-caption"><p>' + distanceText(goal.target) + ' of ' + medalScopeText(goal) + '</p>' +
+    '</div><div class="award-caption"><p>' + medalRequirement(goal) + '</p>' +
     (others.length ? '<p><strong>Also earned:</strong> ' + others.map(item => item.title).join(' · ') + '</p>' : '') + share + '</div></div>');
   const stage = dialog.querySelector('.award-stage');
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
@@ -48,7 +48,7 @@ function celebrateMedals(earned, preview = false) {
 function checkMedalAwards() {
   if (document.hidden || dialog.open || !recordedTotals()) return;
   if(pendingFinishes.length){showCompletion(pendingFinishes[0]);return;}
-  const earned = medalGoals.filter(goal => !celebratedMedals.has(goal.title) && medalMilesFor(goal) >= goal.target);
+  const earned = medalGoals.filter(goal => !celebratedMedals.has(goal.title) && medalEarned(goal));
   if (!earned.length) return;
   celebrateMedals(earned);
   earned.forEach(goal => celebratedMedals.add(goal.title));

@@ -4,7 +4,7 @@ const atlasButton = (action, label, contents, cls = '') => `<button data-atlas="
 const tabs = ['Home','Journeys','Passport','Medals'];
 let passportMode = 'map';
 const rewardReceipts = new Map();
-const earnedMedalGoals=()=>medalGoals.filter(goal=>medalMilesFor(goal)>=goal.target);
+const earnedMedalGoals=()=>medalGoals.filter(goal=>medalEarned(goal));
 const rewardReceiptKey=()=> 'earth-odometer.home-rewards.v2.'+dataMode;
 function acknowledgedRewardTitles(){
  const key=rewardReceiptKey();
@@ -14,7 +14,7 @@ function acknowledgedRewardTitles(){
  if(!Array.isArray(titles)||!titles.length){
   let legacy=0;
   try{legacy=Number(localStorage.getItem('earth-odometer.home-rewards.'+dataMode))||0}catch{}
-  titles=medalGoals.filter(goal=>!goal.restored && goal.target<=legacy && medalMilesFor(goal)>=goal.target).map(goal=>goal.title);
+  titles=medalGoals.filter(goal=>!goal.restored && goal.target<=legacy && medalEarned(goal)).map(goal=>goal.title);
  }
  titles=titles.map(title=>title==='Ultramarathon'?'50K Endurance':title);
  const seen=new Set(titles);rewardReceipts.set(key,seen);return seen;
@@ -1013,22 +1013,22 @@ function atlasPassport(){
 }
 const medalDistance = goal => goal.target.toLocaleString('en-US',{maximumFractionDigits:1});
 function medalImagePath(goal){
- return 'assets/medals/'+goal.title.toLowerCase().replaceAll(',','').replaceAll(' ','-')+'.png';
+ return 'assets/medals/'+(goal.art||goal.title.toLowerCase().replaceAll(',','').replaceAll(' ','-')+'.png')+(location.protocol==='file:'?'':'?v=flight-medals-1');
 }
 function medalArt(goal){
  return '<img class="specimen" src="'+medalImagePath(goal)+'" alt="'+goal.title+' medal">';
 }
 function medalPortrait(goal){
- const earned=medalMilesFor(goal)>=goal.target;
+ const earned=medalEarned(goal);
  return '<figure class="medal-portrait">'+medalArt(goal)+'<figcaption>'+(earned?'Earned medal':'Locked milestone')+'</figcaption></figure>';
 }
 function earnedTile(goal){
  const distanceRule=goal.metric==='foot'?'on foot':'traveled';
- return `<button class="case-tile" data-medal="${medalGoals.indexOf(goal)}" aria-label="${goal.title}">${medalArt(goal)}<span class="nameplate"><b>${goal.title}</b><small>${distanceText(goal.target)} ${distanceRule}</small></span></button>`;
+ return `<button class="case-tile" data-medal="${medalGoals.indexOf(goal)}" aria-label="${goal.title}">${medalArt(goal)}<span class="nameplate"><b>${goal.title}</b><small>${medalRequirement(goal)}</small></span></button>`;
 }
 function milestoneShelf(title,action){
- const goal=medalGoals.find(g=>g.title===title),miles=medalMilesFor(goal),earned=miles>=goal.target;
- return `<button class="horizon-medal" ${action?`data-atlas="${action}"`:`data-medal="${medalGoals.indexOf(goal)}"`} aria-label="${title} progress">${medalArt(goal)}<span><small>${earned?'EARNED':'UPCOMING'}</small><strong>${title}</strong><span>${displayNumber(miles)} / ${distanceText(goal.target)}</span>${line(miles,goal.target)}</span></button>`;
+ const goal=medalGoals.find(g=>g.title===title),miles=medalMilesFor(goal),earned=medalEarned(goal);
+ return `<button class="horizon-medal" ${action?`data-atlas="${action}"`:`data-medal="${medalGoals.indexOf(goal)}"`} aria-label="${title} progress">${medalArt(goal)}<span><small>${earned?'EARNED':'UPCOMING'}</small><strong>${title}</strong><span>${medalProgressLabel(goal)}</span>${goal.firstFlight?'':line(miles,goal.target)}</span></button>`;
 }
 function fullMedalCase(){
  const earned=earnedMedalGoals();
@@ -1047,12 +1047,13 @@ function atlasMedals(){
  const mileage=totals&&breakdown.length?breakdown.map(([label,value])=>distanceText(value)+' '+label).join(' + '):
   distanceText(miles)+(!totals&&dataMode==='sample'?' · Sample progress':' total');
  return mark()+atlasAsset('laurels','Medals · Every mile counts.','laurels')+'<p class="medal-explainer">'+earned.length+' of '+medalGoals.length+' medals earned · '+mileage+'.</p>'+
- '<p class="journey-sequence"><b>On-foot medals:</b> 5K Endurance, 10K Endurance, Half Marathon, Marathon, 50K Endurance, 50-Mile Endurance, 100K Endurance, 100-Mile Endurance, 250-Mile Endurance, 500-Mile Endurance, 750-Mile Endurance, and 1,000-Mile Endurance use cumulative walking + running miles only. Other medals use lifetime travel. Already-qualified 5K and 10K medals appear automatically.</p>'+ 
+ '<p class="journey-sequence"><b>On-foot medals:</b> 5K Endurance, 10K Endurance, Half Marathon, Marathon, 50K Endurance, 50-Mile Endurance, 100K Endurance, 100-Mile Endurance, 250-Mile Endurance, 500-Mile Endurance, 750-Mile Endurance, and 1,000-Mile Endurance use cumulative walking + running miles only. Flight Milestones use recorded flying miles only. Other medals use lifetime travel. Already-qualified medals appear automatically.</p>'+ 
  atlasButton('medal-guide','Medal guide','View illustrated medal guide','outline wide')+
  (earned.length?`<section class="collection"><div class="rail-heading"><button data-slide="-1" aria-label="Previous earned medals">‹</button><h2>Earned</h2><button data-slide="1" aria-label="Next earned medals">›</button></div>
  <div class="medal-rail" tabindex="0" aria-label="Swipe earned medals">${earned.map(earnedTile).join('')}</div>
  ${atlasButton('fullCase','View all earned medals','View all earned ('+earned.length+')　›','case-open')}</section>`:'<p class="journey-sequence">Your first medal unlocks at 1 recorded mile.</p>')+
- ` <section class="horizons"><h2>Distance milestones</h2>${medalGoals.filter(g=>medalMilesFor(g)<g.target).map(g=>milestoneShelf(g.title,g.title==='Earth Lap'?'earth':g.title==='Moon Landing'?'moon':null)).join('')||'<p>Every medal earned. Your odometer keeps counting.</p>'}</section>`;
+ ` <section class="horizons"><h2>Distance milestones</h2>${medalGoals.filter(g=>g.metric!=='flight'&&!medalEarned(g)).map(g=>milestoneShelf(g.title,g.title==='Earth Lap'?'earth':g.title==='Moon Landing'?'moon':null)).join('')||'<p>Every distance medal earned.</p>'}</section>`+
+ `<section class="horizons"><h2>Flight Milestones</h2><p class="journey-sequence">${distanceText(flightMedalMiles())} flown · ${medalGoals.filter(g=>g.metric==='flight'&&medalEarned(g)).length} of 12 earned.</p>${medalGoals.filter(g=>g.metric==='flight').map(g=>milestoneShelf(g.title)).join('')}</section>`;
 }
 // Hanging medals react to the same gesture that moves their surface, then settle
 // with a short damped swing. Nothing moves on its own.
@@ -1210,7 +1211,7 @@ document.addEventListener('click',event=>{
  if(b.dataset.slide){const rail=main.querySelector('.medal-rail');rail.scrollBy({left:Number(b.dataset.slide)*rail.clientWidth,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});return}
  if(action==='fullCase'){fullMedalCase();return}
  if(action==='backToCase'){fullMedalCase();return}
- if(b.dataset.medal!==undefined){const goal=medalGoals[Number(b.dataset.medal)],miles=medalMilesFor(goal),onFoot=goal.metric==='foot';open(goal.title,medalPortrait(goal)+contextShare('medal-'+medalGoals.indexOf(goal),'Share medal')+'<p>'+distanceText(goal.target)+' of '+medalScopeText(goal)+'</p><p>'+(onFoot?'Earned from cumulative walking and running miles only. Driving, cycling, flying, and other travel do not count. It does not need to be completed in one outing and is not a verified race finish.':'Earned across all travel modes. This is a cumulative distance milestone.')+'</p>'+(miles<goal.target?'<p>'+(100*miles/goal.target).toFixed(1)+'% complete · '+Math.ceil(goal.target-miles).toLocaleString()+' mi to go</p>'+line(miles,goal.target):'')+(b.closest('.case-grid')?atlasButton('backToCase','Back to medal case','← Back to medal case','outline'):''));return}
+ if(b.dataset.medal!==undefined){const goal=medalGoals[Number(b.dataset.medal)],miles=medalMilesFor(goal),onFoot=goal.metric==='foot';open(goal.title,medalPortrait(goal)+contextShare('medal-'+medalGoals.indexOf(goal),'Share medal')+'<p>'+medalRequirement(goal)+'</p><p>'+(goal.firstFlight?'Earned on your first successfully recorded flight, regardless of distance.':goal.metric==='flight'?'Earned from cumulative recorded flying miles only, across as many flights as needed.':onFoot?'Earned from cumulative walking and running miles only. Driving, cycling, flying, and other travel do not count. It does not need to be completed in one outing and is not a verified race finish.':'Earned across all travel modes. This is a cumulative distance milestone.')+'</p>'+(!medalEarned(goal)?(goal.firstFlight?'<p>Record your first flight to unlock this medal.</p>':'<p>'+(100*medalProgress(goal)).toFixed(1)+'% complete · '+distanceText(Math.max(0,goal.target-miles))+' to go</p>'+line(miles,goal.target)):'')+(b.closest('.case-grid')?atlasButton('backToCase','Back to medal case','← Back to medal case','outline'):''));return}
  switch(b.dataset.atlas){
  case 'local-stamps':{
   window.webkit?.messageHandlers?.driveTest?.postMessage({section:'in-person',route:''});
