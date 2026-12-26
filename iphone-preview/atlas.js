@@ -1013,7 +1013,7 @@ function atlasPassport(){
 }
 const medalDistance = goal => goal.target.toLocaleString('en-US',{maximumFractionDigits:1});
 function medalImagePath(goal){
- return 'assets/medals/'+(goal.art||goal.title.toLowerCase().replaceAll(',','').replaceAll(' ','-')+'.png')+(location.protocol==='file:'?'':'?v=flight-medals-1');
+ return 'assets/medals/'+(goal.art||goal.title.toLowerCase().replaceAll(',','').replaceAll(' ','-')+'.png')+(location.protocol==='file:'?'':'?v=flight-medals-2');
 }
 function medalArt(goal){
  return '<img class="specimen" src="'+medalImagePath(goal)+'" alt="'+goal.title+' medal">';
