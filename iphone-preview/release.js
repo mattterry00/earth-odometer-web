@@ -18,8 +18,8 @@ let dataMode='fresh',lastCompletion=null,onboardingStep=0;
 function savePreferences(){try{localStorage.setItem(preferenceKey,JSON.stringify(preferences))}catch{toast('Settings could not be saved in this browser.')}}
 const recordedTotals=()=>dataMode==='fresh'?window.recordedMiles:null;
 const lifetimeMiles=()=>recordedTotals()?.lifetime??miles;
-const medalMiles=()=>Math.max(0,Number(window.recordedMiles?.lifetime ?? lifetimeMiles()) || 0);
-const footMedalMiles=()=>Math.max(0,Number(window.recordedMiles?.footLifetime ?? previewTotals?.foot ?? 0) || 0);
+const medalMiles=()=>Math.max(0,Number(recordedTotals()?.lifetime ?? lifetimeMiles()) || 0);
+const footMedalMiles=()=>Math.max(0,Number(recordedTotals()?.footLifetime ?? previewTotals?.foot ?? 0) || 0);
 const flightMedalMiles=()=>{const totals=recordedTotals();const raw=totals?(totals.categories?totals.categories.lifetime?.Flying:totals.activityMiles?.flying?.lifetime):previewTotals?.flying;const number=Number(raw);return Number.isFinite(number)&&number>0?number:0;};
 const medalMilesFor=goal=>goal?.metric==='flight'?flightMedalMiles():goal?.metric==='foot'?footMedalMiles():medalMiles();
 const medalEarned=goal=>goal.firstFlight?medalMilesFor(goal)>0:medalMilesFor(goal)>=goal.target;
