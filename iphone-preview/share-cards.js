@@ -8,12 +8,15 @@ function inkIcon(name) {
  return '<svg class="ink-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="'+paths[name]+'"/></svg>';
 }
 const modeLabels={Walking:'Walk',Running:'Run',Cycling:'Cycle',Driving:'Drive',Train:'Train',Flying:'Fly',Cruising:'Cruise'};
+const betaTransportTracking=()=>globalThis.eoBetaTransportTracking===true;
+// Existing confirmed beta trips stay visible and included in totals after installing the public app.
+const supportedTransportRows=(rows,recorded=false)=>rows.filter(([label,value])=>betaTransportTracking()||!['Train','Cruise'].includes(label)||(recorded&&value>0));
 function travelModes(period) {
  const year=period==='year', totals=recordedTotals();
  if(totals){
   if(totals.categories){
    const amounts=totals.categories[period]||{};
-   return Object.entries(modeLabels).map(([key,label])=>[label,amounts[key]||0]);
+   return supportedTransportRows(Object.entries(modeLabels).map(([key,label])=>[label,amounts[key]||0]),true);
   }
   const activity=totals.activityMiles||{};
   const running=activity.running?.[period]||0;
@@ -23,17 +26,18 @@ function travelModes(period) {
   const cruising=activity.cruising?.[period]||0;
   const foot=(year?totals.walkYear:totals.walkToday)||0;
   const total=year?yearMiles():todayMiles();
-  return [['Walk',Math.max(0,foot-running)],['Run',running],['Cycle',cycling],
-          ['Drive',Math.max(0,total-foot-cycling-flying-cruising-train)],['Train',train],['Fly',flying],['Cruise',cruising]];
+  return supportedTransportRows([['Walk',Math.max(0,foot-running)],['Run',running],['Cycle',cycling],
+          ['Drive',Math.max(0,total-foot-cycling-flying-cruising-train)],['Train',train],['Fly',flying],['Cruise',cruising]],true);
  }
  const sample=dataMode==='sample';
  const addedFoot=previewTotals.foot-(sample?26.2:0);
  const addedRoad=previewTotals.road-(sample?1221.8:0);
  const running=previewTotals.running||0;
  const walking=(sample?(year?40:4.2):0)+addedFoot-running;
- const driving=(sample?(year?198:19.8):0)+addedRoad;
- return [['Walk',Math.max(0,walking)],['Run',running],['Cycle',previewTotals.cycling||0],
-         ['Drive',Math.max(0,driving)],['Train',sample?(year?24:8):0],['Fly',(sample&&year?980:0)+(previewTotals.flying||0)],['Cruise',sample&&year?6:0]];
+ // Keep the illustrative sample total unchanged without displaying unreleased modes.
+ const driving=(sample?(year?198:19.8):0)+addedRoad+(sample&&!betaTransportTracking()?(year?30:8):0);
+ return supportedTransportRows([['Walk',Math.max(0,walking)],['Run',running],['Cycle',previewTotals.cycling||0],
+         ['Drive',Math.max(0,driving)],['Train',sample?(year?24:8):0],['Fly',(sample&&year?980:0)+(previewTotals.flying||0)],['Cruise',sample&&year?6:0]]);
 }
 function onFootMiles(period){
  return travelModes(period).filter(([label])=>label==='Walk'||label==='Run').reduce((sum,[,value])=>sum+value,0);
@@ -81,7 +85,7 @@ let distancePeriod='today',rangeFrom='',rangeThrough='';
 function distanceHistoryRows(period,from,through){
  if(period==='today'||period==='year')return travelModes(period);
  const totals=sumRecordedRange(historyDailyCategories(),from,through);
- return Object.entries(modeLabels).map(([mode,label])=>[label,totals[mode]||0]);
+ return supportedTransportRows(Object.entries(modeLabels).map(([mode,label])=>[label,totals[mode]||0]),!!recordedTotals());
 }
 function refreshDistanceHistory(){
  const root=document.querySelector('#distance-history');
