@@ -1038,7 +1038,7 @@ function fullMedalCase(){
 function atlasMedals(){
  const miles=medalMiles();
  const earned=earnedMedalGoals();
- const totals=window.recordedMiles || recordedTotals();
+ const totals=recordedTotals();
  const activity=totals?.activityMiles||{};
  const running=activity.running?.lifetime||0;
  const breakdown=(totals?.categories?Object.entries(totals.categories.lifetime||{}).map(([type,value])=>[type.toLowerCase(),value]):[['walking',Math.max(0,(totals?.footLifetime||0)-running)],['running',running],
@@ -1087,7 +1087,7 @@ function bindMedalSwing(){
   bindings.push({stop,remove:()=>scroller.removeEventListener('scroll',scroll)});
  };
  attach(main.querySelector('.medal-rail'),'scrollLeft',main.querySelector('.medal-rail'),.5);
- attach(main,'scrollTop',main.querySelector('.horizons'),.28);
+ main.querySelectorAll('.horizons').forEach(section=>attach(main,'scrollTop',section,.28));
  const caseGrid=dialog.querySelector('.case-grid');
  attach(caseGrid,'scrollTop',caseGrid,.45);
  const change=()=>{if(reduced.matches)bindings.forEach(binding=>binding.stop());};
