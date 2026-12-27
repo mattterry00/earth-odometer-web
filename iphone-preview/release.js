@@ -50,23 +50,22 @@ function trackingStatus(){
 // Sample values only, in memory; do not ask for or persist a real height.
 let demoGait={mode:'automatic',height:null,manual:28,feet:'',inches:''};
 function demoGaitBounds(){const base=demoGait.height==null?28:demoGait.height*.415;return [Math.max(12,base*.8),Math.min(44,base*1.2)];}
-function demoComparisonStep(){const [lo,hi]=demoGaitBounds();return demoGait.mode==='manual'?Math.max(lo,Math.min(hi,demoGait.manual)):demoGait.mode==='height'&&demoGait.height!=null?demoGait.height*.415:null;}
+function demoComparisonStep(){const [lo,hi]=demoGaitBounds();return demoGait.mode==='manual'?Math.max(lo,Math.min(hi,demoGait.manual)):demoGait.height!=null?demoGait.height*.415:null;}
 function demoComparisonSetting(){return demoComparisonStep()==null?'Apple automatic':demoGait.mode==='manual'?'Manual step length':'Height-based estimate';}
-const demoGaitChoices=[['automatic','Automatic','Use iPhone estimates and learn from verified walks.'],['height','Estimate using my height','Start with your height and learn from verified walks.'],['manual','Use my step length','Use a measured walking step length.']];
 function demoEditingHeight(){return demoGait.feet!==''||demoGait.inches!=='';}
 function demoEnteredHeight(){if(!/^\d+$/.test(demoGait.feet)||!/^\d+$/.test(demoGait.inches))return null;const feet=Number(demoGait.feet),inches=Number(demoGait.inches),height=feet*12+inches;return feet>=3&&feet<=8&&inches>=0&&inches<=11&&height>=36&&height<=96?height:null;}
-function demoChoiceDisabled(mode){return (demoEditingHeight()&&demoEnteredHeight()==null)||(mode==='height'&&demoEnteredHeight()==null&&demoGait.height==null);}
-function demoChoicePrompt(){return demoEditingHeight()?(demoEnteredHeight()==null?'Enter a valid height in feet and inches.':'Choose an estimate below to save your height and activate that method.'):'Choose how Earth Odometer estimates your distance.';}
-function demoChooseGait(mode){if(!demoGaitChoices.some(c=>c[0]===mode)||demoChoiceDisabled(mode))return false;const entered=demoEnteredHeight();if(entered!=null){demoGait.height=entered;demoGait.feet='';demoGait.inches='';}if(mode==='manual'&&demoGait.mode!=='manual')demoGait.manual=demoComparisonStep()??(demoGait.height==null?28:demoGait.height*.415);demoGait.mode=mode;return true;}
+function demoSaveHeight(){const entered=demoEnteredHeight();if(entered==null)return false;demoGait.height=entered;demoGait.feet='';demoGait.inches='';const [lo,hi]=demoGaitBounds();demoGait.manual=Math.max(lo,Math.min(hi,demoGait.manual));return true;}
+function demoToggleManual(enabled){if(demoEditingHeight())return false;if(enabled&&demoGait.mode!=='manual')demoGait.manual=demoComparisonStep()??28;demoGait.mode=enabled?'manual':'automatic';return true;}
 function gaitPreviewControls(){
  const [lo,hi]=demoGaitBounds(), walk=demoComparisonStep();
  return '<h3>Height (optional)</h3>'+
  (demoGait.height!=null?'<p>Saved sample: '+Math.floor(demoGait.height/12)+' ft '+demoGait.height%12+' in</p><button class="pill wide" data-release="demo-height-remove" '+(demoEditingHeight()?'disabled':'')+'>Remove height</button>':'')+
  '<label for="demo-height-feet">Feet (sample)</label><input id="demo-height-feet" type="number" min="3" max="8" step="1" placeholder="Feet" value="'+(demoGait.feet===''?'':Number(demoGait.feet))+'"><label for="demo-height-inches">Inches (sample)</label><input id="demo-height-inches" type="number" min="0" max="11" step="1" placeholder="Inches" value="'+(demoGait.inches===''?'':Number(demoGait.inches))+'">'+
- '<p>Height stays in private on-device calibration settings in the app. This preview uses sample values only.</p>'+
+ '<button class="pill wide" id="demo-height-save" data-release="demo-height-save" '+(demoEnteredHeight()==null?'disabled':'')+'>Save height</button>'+
+ '<p>Height stays private on your iPhone. Saving it automatically provides a starting estimate unless manual step length is enabled. This preview uses sample values only.</p>'+
  '<button id="demo-height-cancel" class="outline wide" data-release="demo-height-cancel" '+(demoEditingHeight()?'':'hidden')+'>Cancel height entry</button>'+
- '<h3>Distance calibration</h3><p id="demo-gait-prompt" aria-live="polite">'+demoChoicePrompt()+'</p>'+
- demoGaitChoices.map(([k,label,description])=>'<button class="pill wide" type="button" data-release="demo-gait-choice" data-mode="'+k+'" aria-pressed="'+(demoGait.mode===k)+'" '+(demoChoiceDisabled(k)?'disabled':'')+'><strong>'+(demoGait.mode===k?'✓ ':'')+label+'</strong><span style="display:block;font-size:.85em">'+description+(demoGait.mode===k?' · Current selection':'')+'</span></button>').join('')+
+ '<p>Active estimate: <strong>'+demoComparisonSetting()+'</strong></p>'+
+ '<label><input type="checkbox" id="demo-manual-step" '+(demoGait.mode==='manual'?'checked':'')+' '+(demoEditingHeight()?'disabled':'')+'> Use my step length (advanced)</label>'+
  (demoGait.mode==='manual'?'<label for="demo-step-inches">Walking step (inches)</label><input id="demo-step-inches" type="number" min="'+lo+'" max="'+hi+'" step="0.25" value="'+walk.toFixed(2)+'"><p>Allowed range: '+lo.toFixed(1)+'–'+hi.toFixed(1)+' in. Walk 20 natural steps, measure and divide by 20.</p>':'')+
  (walk!=null?'<p>Walking estimate: <strong>'+walk.toFixed(1)+' in</strong><br>Running estimate: <strong>'+(walk*1.30).toFixed(1)+' in</strong></p>':'')+
  (demoGait.mode!=='manual'?'<p>Automatic learning uses several reliable outdoor walks when precise location and Motion &amp; Fitness are available. The browser does not measure walks.</p>':'')+
@@ -215,21 +214,22 @@ document.addEventListener('change',e=>{
   return;
  }
  if(e.target.id==='demo-health-distance'){preferences.demoHealth=e.target.checked;savePreferences();return;}
+ if(e.target.id==='demo-manual-step'){if(demoToggleManual(e.target.checked))trackingDetails();return;}
  if(e.target.id==='demo-step-inches'){const value=e.target.valueAsNumber,[lo,hi]=demoGaitBounds();if(Number.isFinite(value))demoGait.manual=Math.max(lo,Math.min(hi,value));trackingDetails();return;}
  if(e.target.id==='tracking-demo'){preferences.trackingDemo=e.target.value;savePreferences();toast('Preview tracking message updated.')}});
 document.addEventListener('input',e=>{
  if(e.target.id!=='demo-height-feet'&&e.target.id!=='demo-height-inches')return;
  demoGait[e.target.id==='demo-height-feet'?'feet':'inches']=e.target.value;
- const prompt=document.getElementById('demo-gait-prompt');if(prompt)prompt.textContent=demoChoicePrompt();
+ const save=document.getElementById('demo-height-save');if(save)save.disabled=demoEnteredHeight()==null;
+ const manual=document.getElementById('demo-manual-step');if(manual)manual.disabled=demoEditingHeight();
  const cancel=document.getElementById('demo-height-cancel');if(cancel)cancel.hidden=!demoEditingHeight();
- document.querySelectorAll('[data-release="demo-gait-choice"]').forEach(choice=>choice.disabled=demoChoiceDisabled(choice.dataset.mode));
  document.querySelectorAll('[data-release="gait-comparison-sample"],[data-release="demo-height-remove"]').forEach(button=>button.disabled=demoEditingHeight());
 });
 document.addEventListener('click',e=>{
  const b=e.target.closest('[data-release]');if(!b)return;const action=b.dataset.release;
- if(action==='demo-gait-choice'){if(demoChooseGait(b.dataset.mode))trackingDetails();return;}
+ if(action==='demo-height-save'){if(demoSaveHeight())trackingDetails();return;}
  if(action==='demo-height-cancel'){demoGait.feet='';demoGait.inches='';trackingDetails();return;}
- if(action==='demo-height-remove'){demoGait.height=null;demoGait.feet='';demoGait.inches='';if(demoGait.mode==='height')demoGait.mode='automatic';trackingDetails();return;}
+ if(action==='demo-height-remove'){demoGait.height=null;demoGait.feet='';demoGait.inches='';trackingDetails();return;}
  if(action==='profile-picture'){
   const native=window.webkit?.messageHandlers?.driveTest;
   if(native){native.postMessage({section:'profile-picture'});return;}
@@ -323,7 +323,7 @@ document.addEventListener('click',e=>{
  if(action==='intro-next'||action==='intro-back'){showOnboarding(onboardingStep+(action==='intro-next'?1:-1));return;}
  if(action==='intro-finish'||action==='intro-dismiss'){if(replayingWalkthrough){replayingWalkthrough=false;dialog.close();return;}preferences.introSeen=true;savePreferences();go(action==='intro-finish'?'Journeys':'Home');return;}
  if(action==='drive-test'){window.webkit.messageHandlers.driveTest.postMessage('open');return;}
- if(action==='gait-comparison-sample'){if(demoEditingHeight())return;const step=demoComparisonStep(),baseline=.45,custom=step==null?baseline:1000*step*.0254/1609.344,personalized=custom>=baseline*.8&&custom<=baseline*1.2?custom:baseline,diff=(personalized/baseline-1)*100;open('Compare distance estimates','<div class="release-panel"><p>Sample only · no real miles recorded</p><p>Setting used at start: <strong>'+demoComparisonSetting()+'</strong></p>'+(step!=null?'<p>Walking step at start: '+step.toFixed(1)+' in</p>':'')+'<h3>Steps: 1,000</h3><p>Apple automatic: 0.450 mi</p><p>Personalized: '+personalized.toFixed(3)+' mi</p><p>Difference: '+(diff>=0?'+':'')+diff.toFixed(1)+'%</p><p>These are two estimates of the same walk, not additional mileage.</p><button class="pill wide" data-release="tracking">Back to tracking</button></div>');return;}if(action==='tracking'){if(window.webkit?.messageHandlers?.driveTest)window.webkit.messageHandlers.driveTest.postMessage('open');else trackingDetails();return;}
+ if(action==='gait-comparison-sample'){if(demoEditingHeight())return;const step=demoComparisonStep(),baseline=.45,raw=step==null?null:1000*step*.0254/1609.344,accepted=raw!=null&&raw>=baseline*.8&&raw<=baseline*1.2,final=accepted?raw:baseline,percent=n=>((n/baseline-1)*100>=0?'+':'')+((n/baseline-1)*100).toFixed(1)+'%';open('Compare distance estimates','<div class="release-panel"><p>Sample only · no real miles recorded</p><p>Setting used at start: <strong>'+demoComparisonSetting()+'</strong></p>'+(step!=null?'<p>Walking step at start: '+step.toFixed(1)+' in</p>':'')+'<h3>Steps: 1,000</h3><p>Apple automatic: 0.450 mi</p><p>Raw personalized (walking): '+(raw==null?'Not active':raw.toFixed(3)+' mi')+'</p>'+(raw==null?'':'<p>Raw difference from Apple: '+percent(raw)+'</p>')+'<p>Final iPhone estimate: '+final.toFixed(3)+' mi</p><p>Final difference from Apple: '+percent(final)+'</p><p>'+(raw==null?'No personalized step length was active; Apple automatic was used.':accepted?'Sample walking classification and personalized estimate passed the safeguards.':'The personalized estimate differs from Apple automatic by more than 20%; Apple automatic was used.')+'</p><p>Raw personalized assumes every step was walking; the final estimate includes motion classification and safeguards. No miles are recorded.</p><button class="pill wide" data-release="tracking">Back to tracking</button></div>');return;}if(action==='tracking'){if(window.webkit?.messageHandlers?.driveTest)window.webkit.messageHandlers.driveTest.postMessage('open');else trackingDetails();return;}
  if(action==='permissions'){open('iPhone setup guidance','<p>When the native iPhone app is available, enable the location and motion permissions it requests for background travel tracking. This browser preview cannot request or verify those permissions.</p><p>If tracking stops, the app should show the specific permission or device issue here. No live tracking check is running in this preview.</p>');return;}
  if(action==='premium'){premiumInfo(b.dataset.key||'');return;}
  if(action==='premium-enable'){if(nativeBilling){premiumInfo();return;}preferences.premiumPreview=true;savePreferences();if(b.dataset.key)destinationDetail(b.dataset.key);else go('Journeys');toast('All journeys unlocked.');return;}
