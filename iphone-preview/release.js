@@ -47,9 +47,33 @@ function trackingStatus(){
  const text=state==='permission'?'Preview · permission needed':state==='issue'?'Preview · tracking needs attention':'Preview · automatic tracking off';
  return '<button class="tracking-status" data-release="tracking"><span aria-hidden="true">'+(state==='off'?'○':'!')+'</span>'+text+' <span aria-hidden="true">›</span></button>';
 }
+// Sample values only, in memory; do not ask for or persist a real height.
+let demoGait={mode:'automatic',height:null,manual:28,feet:'',inches:''};
+function demoGaitBounds(){const base=demoGait.height==null?28:demoGait.height*.415;return [Math.max(12,base*.8),Math.min(44,base*1.2)];}
+function demoComparisonStep(){const [lo,hi]=demoGaitBounds();return demoGait.mode==='manual'?Math.max(lo,Math.min(hi,demoGait.manual)):demoGait.height!=null?demoGait.height*.415:null;}
+function demoComparisonSetting(){return demoComparisonStep()==null?'Apple automatic':demoGait.mode==='manual'?'Manual step length':'Height-based estimate';}
+function demoEditingHeight(){return demoGait.feet!==''||demoGait.inches!=='';}
+function demoEnteredHeight(){if(!/^\d+$/.test(demoGait.feet)||!/^\d+$/.test(demoGait.inches))return null;const feet=Number(demoGait.feet),inches=Number(demoGait.inches),height=feet*12+inches;return feet>=3&&feet<=8&&inches>=0&&inches<=11&&height>=36&&height<=96?height:null;}
+function demoSaveHeight(){const entered=demoEnteredHeight();if(entered==null)return false;demoGait.height=entered;demoGait.feet='';demoGait.inches='';const [lo,hi]=demoGaitBounds();demoGait.manual=Math.max(lo,Math.min(hi,demoGait.manual));return true;}
+function demoToggleManual(enabled){if(demoEditingHeight())return false;if(enabled&&demoGait.mode!=='manual')demoGait.manual=demoComparisonStep()??28;demoGait.mode=enabled?'manual':'automatic';return true;}
+function gaitPreviewControls(){
+ const [lo,hi]=demoGaitBounds(), walk=demoComparisonStep();
+ return '<h3>Height (optional)</h3>'+
+ (demoGait.height!=null?'<p>Saved sample: '+Math.floor(demoGait.height/12)+' ft '+demoGait.height%12+' in</p><button class="pill wide" data-release="demo-height-remove" '+(demoEditingHeight()?'disabled':'')+'>Remove height</button>':'')+
+ '<label for="demo-height-feet">Feet (sample)</label><input id="demo-height-feet" type="number" min="3" max="8" step="1" placeholder="Feet" value="'+(demoGait.feet===''?'':Number(demoGait.feet))+'"><label for="demo-height-inches">Inches (sample)</label><input id="demo-height-inches" type="number" min="0" max="11" step="1" placeholder="Inches" value="'+(demoGait.inches===''?'':Number(demoGait.inches))+'">'+
+ '<button class="pill wide" id="demo-height-save" data-release="demo-height-save" '+(demoEnteredHeight()==null?'disabled':'')+'>Save height</button>'+
+ '<p>Height stays private on your iPhone. Saving it automatically provides a starting estimate unless manual step length is enabled. This preview uses sample values only.</p>'+
+ '<button id="demo-height-cancel" class="outline wide" data-release="demo-height-cancel" '+(demoEditingHeight()?'':'hidden')+'>Cancel height entry</button>'+
+ '<p>Active estimate: <strong>'+demoComparisonSetting()+'</strong></p>'+
+ '<label><input type="checkbox" id="demo-manual-step" '+(demoGait.mode==='manual'?'checked':'')+' '+(demoEditingHeight()?'disabled':'')+'> Use my step length (advanced)</label>'+
+ (demoGait.mode==='manual'?'<label for="demo-step-inches">Walking step (inches)</label><input id="demo-step-inches" type="number" min="'+lo+'" max="'+hi+'" step="0.25" value="'+walk.toFixed(2)+'"><p>Allowed range: '+lo.toFixed(1)+'–'+hi.toFixed(1)+' in. Walk 20 natural steps, measure and divide by 20.</p>':'')+
+ (walk!=null?'<p>Walking estimate: <strong>'+walk.toFixed(1)+' in</strong><br>Running estimate: <strong>'+(walk*1.30).toFixed(1)+' in</strong></p>':'')+
+ (demoGait.mode!=='manual'?'<p>Automatic learning uses several reliable outdoor walks when precise location and Motion &amp; Fitness are available. The browser does not measure walks.</p>':'')+
+ '<p>Running starts at 30% above walking step length; it is not separately editable. Inconsistent readings fall back to iPhone estimates. Changes apply only to future iPhone estimates, not Apple Health or already recorded mileage.</p>';
+}
 function trackingDetails(){
  const state=preferences.trackingDemo;
- open('Tracking status','<div class="release-panel"><h3>'+(state==='permission'?'Location permission needed':state==='issue'?'Tracking needs attention':'Automatic tracking is not connected')+'</h3><p>'+(state==='permission'?'This is a preview of the permission-needed state. In the iPhone app, location and motion permissions will let your miles add up in the background.':state==='issue'?'This is a preview of an interrupted-tracking state. In the iPhone app, this screen will explain the detected issue and how to recover.':'This browser preview does not collect location or motion data. Use the sample-trip controls in Profile to try the experience.')+'</p><p>These preview controls do not record real miles.</p><section class="release-panel"><h3>Walking &amp; Running</h3><label><input type="checkbox" id="demo-health-distance" '+(preferences.demoHealth?'checked':'')+'> Include Apple Health distance</label><p>Your iPhone uses motion sensors to estimate walking and running distance automatically. Apple Health stores this distance and can include readings from an Apple Watch or compatible apps. No Watch or manual step length is required. Earth Odometer compares Health and iPhone Motion &amp; Fitness distance for the same period and uses the larger reading, never adding overlapping miles twice.</p><label><input type="checkbox" id="demo-step-enabled" '+(preferences.demoStepEnabled?'checked':'')+'> Use my step length</label><div id="demo-step-control" '+(preferences.demoStepEnabled?'':'hidden')+'><label for="demo-step-inches">Step length (inches)</label><input id="demo-step-inches" type="number" min="4" max="72" step="0.25" value="'+preferences.demoStepInches+'"><p>Walk 20 natural steps on level ground. Divide the distance in inches by 20.</p></div><p>Your custom step length applies to future iPhone walking and running step estimates, even with Apple Health enabled. It does not change Apple Health’s distance or miles already recorded.</p></section><p><strong>Journey pause is separate.</strong> Pausing a virtual journey never pauses your lifetime odometer.</p><button class="pill wide" data-release="permissions">View iPhone setup guidance</button></div>');
+ open('Tracking status','<div class="release-panel"><h3>'+(state==='permission'?'Location permission needed':state==='issue'?'Tracking needs attention':'Automatic tracking is not connected')+'</h3><p>'+(state==='permission'?'This is a preview of the permission-needed state. In the iPhone app, location and motion permissions will let your miles add up in the background.':state==='issue'?'This is a preview of an interrupted-tracking state. In the iPhone app, this screen will explain the detected issue and how to recover.':'This browser preview does not collect location or motion data. Use the sample-trip controls in Profile to try the experience.')+'</p><p>These preview controls do not record real miles.</p><section class="release-panel"><h3>Walking &amp; Running</h3><label><input type="checkbox" id="demo-health-distance" '+(preferences.demoHealth?'checked':'')+'> Include Apple Health distance</label><p>Your iPhone uses motion sensors to estimate walking and running distance automatically. Apple Health stores this distance and can include readings from an Apple Watch or compatible apps. No Watch or manual step length is required. Earth Odometer compares Health and iPhone Motion &amp; Fitness distance for the same period and uses the larger reading, never adding overlapping miles twice.</p>' + gaitPreviewControls() + '</section><p><strong>Journey pause is separate.</strong> Pausing a virtual journey never pauses your lifetime odometer.</p><button class="pill wide" data-release="permissions">View iPhone setup guidance</button></div>');
 }
 function premiumInfo(key=''){
  if(nativeBilling){
@@ -69,7 +93,7 @@ function showOnboarding(step=0){
   ['Your first journey starts here.','Standard includes 15 walking or running journeys and 15 driving journeys. Start short, collect your first stamp, and build from there.',window.webkit?.messageHandlers?.driveTest ? 'You control tracking in Profile & settings. Walking and running uses iPhone Motion & Fitness. The optional Include Apple Health distance setting can include Health data from iPhone or Watch without counting overlapping distance twice. Drive tracking uses location when enabled, including in the background for automatic drives.' : 'This is an interactive preview. Automatic tracking, iPhone permissions and purchases are not connected. No location is collected.']
  ];
  const [title,body,detail]=pages[step];
- open('Welcome to Earth Odometer','<div class="onboarding">'+(step===0?'<img src="assets/brand.png" alt="Earth Odometer logo">':'')+'<small>STEP '+(step+1)+' OF 3</small><h3>'+title+'</h3><p>'+body+'</p><p class="muted">'+detail+'</p><div class="onboarding-dots" aria-hidden="true">'+pages.map((_,i)=>'<i class="'+(i===step?'selected':'')+'"></i>').join('')+'</div>'+(step?'<button class="outline" data-release="intro-back">Back</button>':'')+'<button class="pill wide" data-release="'+(step===2?'intro-finish':'intro-next')+'">'+(step===2?(replayingWalkthrough?'Finish walkthrough':'Start at zero and choose a journey'):'Continue')+'</button><button class="quiet wide" data-release="intro-dismiss">Skip</button></div>');
+ open('Welcome to Earth Odometer','<div class="onboarding"><div class="onboarding-copy">'+(step===0?'<img src="assets/brand.png" alt="Earth Odometer logo">':'')+'<small>STEP '+(step+1)+' OF 3</small><h3>'+title+'</h3><p>'+body+'</p><p class="muted">'+detail+'</p><div class="onboarding-dots" aria-hidden="true">'+pages.map((_,i)=>'<i class="'+(i===step?'selected':'')+'"></i>').join('')+'</div></div><div class="onboarding-actions">'+(step?'<button class="outline" data-release="intro-back">Back</button>':'')+'<button class="pill wide" data-release="'+(step===2?'intro-finish':'intro-next')+'">'+(step===2?(replayingWalkthrough?'Finish walkthrough':'Start at zero and choose a journey'):'Continue')+'</button><button class="quiet wide" data-release="intro-dismiss">Skip</button></div></div>');
 }
 function freshStart(){
  if(window.recordedMiles && dataMode==='fresh'){go('Home');return;}
@@ -190,11 +214,22 @@ document.addEventListener('change',e=>{
   return;
  }
  if(e.target.id==='demo-health-distance'){preferences.demoHealth=e.target.checked;savePreferences();return;}
- if(e.target.id==='demo-step-enabled'){preferences.demoStepEnabled=e.target.checked;document.getElementById('demo-step-control').hidden=!e.target.checked;savePreferences();return;}
- if(e.target.id==='demo-step-inches'){const value=e.target.valueAsNumber;if(Number.isFinite(value)&&value>=4&&value<=72){preferences.demoStepInches=Math.round(value*4)/4;savePreferences();}e.target.value=preferences.demoStepInches;return;}
+ if(e.target.id==='demo-manual-step'){if(demoToggleManual(e.target.checked))trackingDetails();return;}
+ if(e.target.id==='demo-step-inches'){const value=e.target.valueAsNumber,[lo,hi]=demoGaitBounds();if(Number.isFinite(value))demoGait.manual=Math.max(lo,Math.min(hi,value));trackingDetails();return;}
  if(e.target.id==='tracking-demo'){preferences.trackingDemo=e.target.value;savePreferences();toast('Preview tracking message updated.')}});
+document.addEventListener('input',e=>{
+ if(e.target.id!=='demo-height-feet'&&e.target.id!=='demo-height-inches')return;
+ demoGait[e.target.id==='demo-height-feet'?'feet':'inches']=e.target.value;
+ const save=document.getElementById('demo-height-save');if(save)save.disabled=demoEnteredHeight()==null;
+ const manual=document.getElementById('demo-manual-step');if(manual)manual.disabled=demoEditingHeight();
+ const cancel=document.getElementById('demo-height-cancel');if(cancel)cancel.hidden=!demoEditingHeight();
+ document.querySelectorAll('[data-release="demo-height-remove"]').forEach(button=>button.disabled=demoEditingHeight());
+});
 document.addEventListener('click',e=>{
  const b=e.target.closest('[data-release]');if(!b)return;const action=b.dataset.release;
+ if(action==='demo-height-save'){if(demoSaveHeight())trackingDetails();return;}
+ if(action==='demo-height-cancel'){demoGait.feet='';demoGait.inches='';trackingDetails();return;}
+ if(action==='demo-height-remove'){demoGait.height=null;demoGait.feet='';demoGait.inches='';trackingDetails();return;}
  if(action==='profile-picture'){
   const native=window.webkit?.messageHandlers?.driveTest;
   if(native){native.postMessage({section:'profile-picture'});return;}
